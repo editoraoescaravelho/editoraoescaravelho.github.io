@@ -15,7 +15,7 @@ import { NARRACOES } from "../narracao";
 // corte cai no começo da fala da batida. Cenas genéricas, escolhidas pelo tipo.
 
 type Batida = { id: string; tipo: string; fala: string } & Record<string, unknown>;
-type Reel = { id: string; livro?: string; trilha?: string; roteiro: Batida[] };
+type Reel = { id: string; livro?: string; trilha?: string; direto?: boolean; roteiro: Batida[] };
 const REELS = dados.reels as unknown as Reel[];
 export const reelPorId = (id: string) => {
   const r = REELS.find((x) => x.id === id);
@@ -64,8 +64,9 @@ const Agua: React.FC<{ y?: number; cor?: string }> = ({ y = 1300, cor = COR.dour
   );
 };
 
-const CenaAbre: React.FC<P> = ({ b, livro }) => {
+const CenaAbre: React.FC<P> = ({ b, livro, reel }) => {
   const f = useCurrentFrame();
+  const direto = !!reel?.direto;
   const { durationInFrames: dur } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: COR.verdeFundo }}>
@@ -79,8 +80,8 @@ const CenaAbre: React.FC<P> = ({ b, livro }) => {
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(4,21,15,0.2) 20%, ${COR.verdeFundo} 75%)` }} />
       {b.semRetrato ? <Poeira n={120} semente="neve-abre" cor="#F4F7F8" /> : <Agua y={1380} />}
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 820 }}>
-        <TituloFenda texto={s(b.titulo)} inicio={4} tamanho={s(b.titulo).length > 14 ? 104 : s(b.titulo).length > 6 ? 150 : 300} cor={COR.dourado} passo={s(b.titulo).length > 6 ? 1.6 : 3} />
-        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 54, color: COR.papel, opacity: interpolate(f, [20, 34], [0, 1], clamp), marginTop: 10, textAlign: "center", padding: "0 80px" }}>{s(b.sub)}</div>
+        <TituloFenda texto={s(b.titulo)} inicio={direto ? -90 : 4} tamanho={s(b.titulo).length > 14 ? 104 : s(b.titulo).length > 6 ? 150 : 300} cor={COR.dourado} passo={s(b.titulo).length > 6 ? 1.6 : 3} />
+        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 54, color: COR.papel, opacity: direto ? 1 : interpolate(f, [20, 34], [0, 1], clamp), marginTop: 10, textAlign: "center", padding: "0 80px" }}>{s(b.sub)}</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -167,15 +168,17 @@ const CenaNumero: React.FC<P> = ({ b }) => {
   );
 };
 
-const CenaTexto: React.FC<P> = ({ b }) => {
+const CenaTexto: React.FC<P> = ({ b, reel }) => {
   const f = useCurrentFrame();
+  const passo = reel?.direto ? 7 : 16;
+  const atraso = reel?.direto ? 0 : 4;
   const linhas = s(b.texto).split("\n");
   return (
     <AbsoluteFill>
       <Fundo tom="#123E30" />
       <AbsoluteFill style={{ justifyContent: "center", padding: "0 90px", paddingBottom: 300 }}>
         {linhas.map((l, k) => {
-          const u = interpolate(f, [4 + k * 16, 20 + k * 16], [0, 1], { ...clamp, easing: mola });
+          const u = interpolate(f, [atraso + k * passo, atraso + 12 + k * passo], [0, 1], { ...clamp, easing: mola });
           return (
             <div key={k} style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 124, lineHeight: 1.06, color: COR.papel, opacity: u, transform: `translateX(${(1 - u) * (k % 2 ? 120 : -120)}px)`, filter: `blur(${(1 - u) * 10}px)` }}>
               <Rico t={l} />
@@ -290,7 +293,7 @@ export const ReelCurto: React.FC<{ reel: string }> = ({ reel }) => {
         return (
           <Sequence key={b.id} from={inicio} durationInFrames={dur} name={b.id}>
             {C ? <C b={b} livro={livro} nar={nar} idx={k} inicio={inicio} reel={r} /> : null}
-            <ClaraoInicio />
+            {r.direto && k === 0 ? null : <ClaraoInicio />}
           </Sequence>
         );
       })}

@@ -27,6 +27,9 @@ import docPelotaoA from "./doc-pelotao-abertura-a.json";
 import docPelotaoB from "./doc-pelotao-abertura-b.json";
 import docRoboA from "./doc-robo-abertura-a.json";
 import docRoboB from "./doc-robo-abertura-b.json";
+import duploMaisSerioA from "./duplo-mais-serio-a.json";
+import duploMaisSerioB from "./duplo-mais-serio-b.json";
+import saramagoODuplo from "./saramago-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
 
 // Índices de narração gerados por scripts/gerar_voz.py (pontes e Reels curtos).
@@ -60,4 +63,7 @@ export const NARRACOES: Record<string, Narracao> = {
   "comeco-turmalin": comecoTurmalin,
   "comeco-bergkristall": comecoBergkristall,
   "dickens-bergkristall": dickensBergkristall,
+  "duplo-mais-serio-a": duploMaisSerioA as Narracao,
+  "duplo-mais-serio-b": duploMaisSerioB as Narracao,
+  "saramago-o-duplo": saramagoODuplo as Narracao,
 };

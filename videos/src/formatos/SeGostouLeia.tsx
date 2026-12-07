@@ -23,6 +23,8 @@ type Ponte = {
   id: string;
   de: { titulo: string; autor: string; ano: string; subtitulo?: string };
   para: string;
+  gancho?: string;
+  trilha?: string;
   selo: string;
   roteiro: BatidaRoteiro[];
 };
@@ -141,10 +143,10 @@ const CenaGancho: React.FC<CenaProps> = ({ p }) => {
       <Poeira n={50} semente="branca" cor="#FFFFFF" forca={0.8} deriva={frame * 6} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 400 }}>
         <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 62, color: COR.verde, opacity: interpolate(frame, [0, 8], [0, 1], clamp), letterSpacing: `${interpolate(frame, [0, dur], [0, 0.06])}em` }}>
-          Se você amou
+          {p.gancho ?? "Se você amou"}
         </div>
         <div style={{ height: 18 }} />
-        <TituloFenda texto={p.de.titulo} inicio={8} tamanho={p.de.titulo.length > 12 ? 142 : 172} cor={COR.verde} passo={1.3} />
+        <TituloFenda texto={p.de.titulo} inicio={8} tamanho={p.de.titulo.length > 15 ? 112 : p.de.titulo.length > 12 ? 142 : 172} cor={COR.verde} passo={1.3} />
         <div style={{ marginTop: 10, fontFamily: TITULO, fontWeight: 600, fontSize: 30, letterSpacing: "0.3em", textTransform: "uppercase", color: "#24352F", opacity: interpolate(frame, [30, 42], [0, 1], clamp) }}>
           {sobrenome(p.de.autor)} · {p.de.ano}
         </div>
@@ -659,7 +661,7 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
       <Legenda narracao={nar} ate={fimDaVoz} />
       <Pelicula grao={0.1} vinheta={0.5} />
       {/* som */}
-      <Trilha arquivo={trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} />
+      <Trilha arquivo={p.trilha ?? trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} />
       <Som arquivo={nar.arquivo} em={0} />
       {["outro", "lugar", "autor", "livro"].map((id) => (
         <Som key={id} arquivo={SFX.sopro} em={em(id) - 3} volume={0.2} />

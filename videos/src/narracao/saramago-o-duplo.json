@@ -1,0 +1,566 @@
+{
+ "arquivo": "audio/voz/saramago-o-duplo.mp3",
+ "duracao": 34.691,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "f5866c93e343",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 3.12,
+   "palavras": [
+    0,
+    9
+   ]
+  },
+  {
+   "id": "outro",
+   "inicio": 3.28,
+   "fim": 5.8,
+   "palavras": [
+    9,
+    15
+   ]
+  },
+  {
+   "id": "filme",
+   "inicio": 6.0,
+   "fim": 10.48,
+   "palavras": [
+    15,
+    29
+   ]
+  },
+  {
+   "id": "lugar",
+   "inicio": 10.96,
+   "fim": 13.76,
+   "palavras": [
+    29,
+    38
+   ]
+  },
+  {
+   "id": "ficha",
+   "inicio": 13.8,
+   "fim": 17.48,
+   "palavras": [
+    38,
+    48
+   ]
+  },
+  {
+   "id": "identico",
+   "inicio": 17.68,
+   "fim": 20.08,
+   "palavras": [
+    48,
+    54
+   ]
+  },
+  {
+   "id": "ninguem",
+   "inicio": 20.48,
+   "fim": 23.44,
+   "palavras": [
+    54,
+    62
+   ]
+  },
+  {
+   "id": "cidade",
+   "inicio": 23.92,
+   "fim": 26.08,
+   "palavras": [
+    62,
+    67
+   ]
+  },
+  {
+   "id": "rosto",
+   "inicio": 26.533,
+   "fim": 27.92,
+   "palavras": [
+    67,
+    73
+   ]
+  },
+  {
+   "id": "livro",
+   "inicio": 28.387,
+   "fim": 31.28,
+   "palavras": [
+    73,
+    80
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 31.36,
+   "fim": 34.72,
+   "palavras": [
+    80,
+    91
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Se",
+   "inicio": 0.0,
+   "fim": 0.08
+  },
+  {
+   "t": "você",
+   "inicio": 0.16,
+   "fim": 0.32
+  },
+  {
+   "t": "gostou",
+   "inicio": 0.4,
+   "fim": 0.8
+  },
+  {
+   "t": "de",
+   "inicio": 0.88,
+   "fim": 0.96
+  },
+  {
+   "t": "O",
+   "inicio": 1.12,
+   "fim": 1.2
+  },
+  {
+   "t": "Homem",
+   "inicio": 1.28,
+   "fim": 1.52
+  },
+  {
+   "t": "Duplicado,",
+   "inicio": 1.56,
+   "fim": 2.2
+  },
+  {
+   "t": "do",
+   "inicio": 2.24,
+   "fim": 2.32
+  },
+  {
+   "t": "Saramago,",
+   "inicio": 2.36,
+   "fim": 3.12
+  },
+  {
+   "t": "precisa",
+   "inicio": 3.28,
+   "fim": 3.68
+  },
+  {
+   "t": "conhecer",
+   "inicio": 3.76,
+   "fim": 4.16
+  },
+  {
+   "t": "o",
+   "inicio": 4.2,
+   "fim": 4.24
+  },
+  {
+   "t": "duplo",
+   "inicio": 4.4,
+   "fim": 4.72
+  },
+  {
+   "t": "de",
+   "inicio": 4.76,
+   "fim": 4.8
+  },
+  {
+   "t": "Dostoiévski.",
+   "inicio": 4.88,
+   "fim": 5.8
+  },
+  {
+   "t": "No",
+   "inicio": 6.0,
+   "fim": 6.08
+  },
+  {
+   "t": "Saramago,",
+   "inicio": 6.16,
+   "fim": 6.8
+  },
+  {
+   "t": "um",
+   "inicio": 6.88,
+   "fim": 6.92
+  },
+  {
+   "t": "professor",
+   "inicio": 6.96,
+   "fim": 7.36
+  },
+  {
+   "t": "aluga",
+   "inicio": 7.44,
+   "fim": 7.68
+  },
+  {
+   "t": "um",
+   "inicio": 7.72,
+   "fim": 7.76
+  },
+  {
+   "t": "filme…",
+   "inicio": 7.84,
+   "fim": 8.64
+  },
+  {
+   "t": "e",
+   "inicio": 8.68,
+   "fim": 8.72
+  },
+  {
+   "t": "vê",
+   "inicio": 8.8,
+   "fim": 8.96
+  },
+  {
+   "t": "um",
+   "inicio": 9.0,
+   "fim": 9.04
+  },
+  {
+   "t": "ator",
+   "inicio": 9.2,
+   "fim": 9.36
+  },
+  {
+   "t": "idêntico",
+   "inicio": 9.52,
+   "fim": 10.08
+  },
+  {
+   "t": "a",
+   "inicio": 10.12,
+   "fim": 10.16
+  },
+  {
+   "t": "ele.",
+   "inicio": 10.28,
+   "fim": 10.48
+  },
+  {
+   "t": "Cento",
+   "inicio": 10.96,
+   "fim": 11.2
+  },
+  {
+   "t": "e",
+   "inicio": 11.24,
+   "fim": 11.28
+  },
+  {
+   "t": "cinquenta",
+   "inicio": 11.36,
+   "fim": 11.6
+  },
+  {
+   "t": "e",
+   "inicio": 11.64,
+   "fim": 11.68
+  },
+  {
+   "t": "seis",
+   "inicio": 11.76,
+   "fim": 11.92
+  },
+  {
+   "t": "anos",
+   "inicio": 12.0,
+   "fim": 12.24
+  },
+  {
+   "t": "antes,",
+   "inicio": 12.44,
+   "fim": 12.68
+  },
+  {
+   "t": "em",
+   "inicio": 12.72,
+   "fim": 12.8
+  },
+  {
+   "t": "Petersburgo,",
+   "inicio": 12.88,
+   "fim": 13.76
+  },
+  {
+   "t": "um",
+   "inicio": 13.8,
+   "fim": 13.84
+  },
+  {
+   "t": "funcionário",
+   "inicio": 13.92,
+   "fim": 14.4
+  },
+  {
+   "t": "chega",
+   "inicio": 14.48,
+   "fim": 14.72
+  },
+  {
+   "t": "à",
+   "inicio": 14.76,
+   "fim": 14.8
+  },
+  {
+   "t": "repartição…",
+   "inicio": 14.84,
+   "fim": 15.76
+  },
+  {
+   "t": "e",
+   "inicio": 15.8,
+   "fim": 15.84
+  },
+  {
+   "t": "encontra",
+   "inicio": 15.96,
+   "fim": 16.32
+  },
+  {
+   "t": "um",
+   "inicio": 16.36,
+   "fim": 16.4
+  },
+  {
+   "t": "colega",
+   "inicio": 16.48,
+   "fim": 16.8
+  },
+  {
+   "t": "novo.",
+   "inicio": 16.88,
+   "fim": 17.48
+  },
+  {
+   "t": "Idêntico",
+   "inicio": 17.68,
+   "fim": 18.4
+  },
+  {
+   "t": "a",
+   "inicio": 18.44,
+   "fim": 18.48
+  },
+  {
+   "t": "ele.",
+   "inicio": 18.56,
+   "fim": 18.96
+  },
+  {
+   "t": "Até",
+   "inicio": 19.12,
+   "fim": 19.44
+  },
+  {
+   "t": "no",
+   "inicio": 19.52,
+   "fim": 19.6
+  },
+  {
+   "t": "nome.",
+   "inicio": 19.68,
+   "fim": 20.08
+  },
+  {
+   "t": "Sem",
+   "inicio": 20.48,
+   "fim": 20.64
+  },
+  {
+   "t": "filme",
+   "inicio": 20.8,
+   "fim": 21.04
+  },
+  {
+   "t": "nenhum.",
+   "inicio": 21.12,
+   "fim": 21.76
+  },
+  {
+   "t": "E",
+   "inicio": 21.92,
+   "fim": 22.0
+  },
+  {
+   "t": "ninguém",
+   "inicio": 22.16,
+   "fim": 22.48
+  },
+  {
+   "t": "acha",
+   "inicio": 22.6,
+   "fim": 22.72
+  },
+  {
+   "t": "isso",
+   "inicio": 22.76,
+   "fim": 22.88
+  },
+  {
+   "t": "estranho.",
+   "inicio": 22.96,
+   "fim": 23.44
+  },
+  {
+   "t": "Dois",
+   "inicio": 23.92,
+   "fim": 24.16
+  },
+  {
+   "t": "livros.",
+   "inicio": 24.24,
+   "fim": 24.8
+  },
+  {
+   "t": "A",
+   "inicio": 24.96,
+   "fim": 25.04
+  },
+  {
+   "t": "mesma",
+   "inicio": 25.2,
+   "fim": 25.44
+  },
+  {
+   "t": "pergunta.",
+   "inicio": 25.52,
+   "fim": 26.08
+  },
+  {
+   "t": "Qual",
+   "inicio": 26.533,
+   "fim": 26.56
+  },
+  {
+   "t": "dos",
+   "inicio": 26.64,
+   "fim": 26.8
+  },
+  {
+   "t": "dois",
+   "inicio": 26.88,
+   "fim": 27.04
+  },
+  {
+   "t": "é",
+   "inicio": 27.12,
+   "fim": 27.147
+  },
+  {
+   "t": "o",
+   "inicio": 27.173,
+   "fim": 27.2
+  },
+  {
+   "t": "verdadeiro?",
+   "inicio": 27.28,
+   "fim": 27.92
+  },
+  {
+   "t": "O",
+   "inicio": 28.387,
+   "fim": 28.4
+  },
+  {
+   "t": "Duplo.",
+   "inicio": 28.48,
+   "fim": 29.04
+  },
+  {
+   "t": "Nova",
+   "inicio": 29.2,
+   "fim": 29.36
+  },
+  {
+   "t": "tradução,",
+   "inicio": 29.44,
+   "fim": 30.16
+  },
+  {
+   "t": "direto",
+   "inicio": 30.28,
+   "fim": 30.56
+  },
+  {
+   "t": "do",
+   "inicio": 30.6,
+   "fim": 30.64
+  },
+  {
+   "t": "russo.",
+   "inicio": 30.72,
+   "fim": 31.28
+  },
+  {
+   "t": "Leia",
+   "inicio": 31.36,
+   "fim": 31.52
+  },
+  {
+   "t": "a",
+   "inicio": 31.6,
+   "fim": 31.68
+  },
+  {
+   "t": "amostra",
+   "inicio": 31.76,
+   "fim": 32.0
+  },
+  {
+   "t": "grátis:",
+   "inicio": 32.08,
+   "fim": 32.72
+  },
+  {
+   "t": "número",
+   "inicio": 32.827,
+   "fim": 33.04
+  },
+  {
+   "t": "zero",
+   "inicio": 33.12,
+   "fim": 33.28
+  },
+  {
+   "t": "um,",
+   "inicio": 33.36,
+   "fim": 33.68
+  },
+  {
+   "t": "no",
+   "inicio": 33.72,
+   "fim": 33.76
+  },
+  {
+   "t": "link",
+   "inicio": 33.84,
+   "fim": 34.0
+  },
+  {
+   "t": "da",
+   "inicio": 34.08,
+   "fim": 34.16
+  },
+  {
+   "t": "bio.",
+   "inicio": 34.28,
+   "fim": 34.72
+  }
+ ]
+}
