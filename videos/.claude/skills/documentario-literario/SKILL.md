@@ -30,6 +30,9 @@ Leia também: `docs/PLANO_INSTAGRAM.md` (formatos e regras de conteúdo), `docs/
 - Os vídeos do selo têm narração com a voz do perfil (`scripts/gerar_voz.py`, ElevenLabs pela API). O formato "lista e segredo" sem narração (texto e música) foi **vetado** pelo Mestre em 03/12 ("vídeos ruins sem voz"); não produzir Reels sem voz.
 - Nenhum formato novo por conta própria: ideia nova vem como proposta escrita para o Mestre aprovar antes de produzir.
 
+## 1c. Nada sobre texto (Mestre, 07/12/2026)
+Nenhum ornamento (gravura, carimbo, ramo, retrato, logo) em cima de texto, nem do texto de fundo esmaecido. Nos posts: `scripts/sobreposicao.py` (automático no `fatiar_carrossel.py --post`). Nos vídeos: conferir na folha de quadros. Sempre abrir o arquivo final e olhar antes de dizer que está pronto.
+
 ## 2. Roteiro e gancho
 Regras de 01/12/2026, depois que os Reels caíram de 124 e 92 visualizações para 14, 13, 8, 4 e 0: abríamos devagar (fundo escuro, fade, uma palavra só como "Londres," ou "Em 1872") e o público de teste, que não nos conhece, passava no primeiro segundo. Diagnóstico completo em `docs/PLANO_INSTAGRAM.md`.
 - **O quadro 1 já é o melhor quadro**: nada de tela escura, fade de entrada, logo ou título do selo antes do conteúdo. Texto grande e legível no quadro 0 (ele vira a capa no feed), com a cena já montada e a câmera já em movimento.

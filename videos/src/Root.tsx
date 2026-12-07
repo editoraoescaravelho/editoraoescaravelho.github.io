@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition, Still } from "remotion";
 import { ListasComposicoes } from "./listas/Lista";
+import { comChecagem, type Ocultar } from "./carrossel/checagem";
 import { StoriesStills } from "./stories/Stories";
 import { Vinheta } from "./Vinheta";
 import { VINHETA_ANIMADA_DURACAO_S, VinhetaAnimada } from "./VinhetaAnimada";
@@ -83,7 +84,7 @@ export const RemotionRoot: React.FC = () => {
         <Still key={c.id} id={`Carrossel-${c.id}`} component={Carrossel} width={LARGURA_SLIDE * numeroDeSlides(c)} height={ALTURA_CARROSSEL} defaultProps={{ id: c.id }} />
       ))}
       {POSTS.map((p) => (
-        <Still key={p.id} id={`Post-${p.id}`} component={p.componente} width={p.largura * p.slides} height={p.altura} />
+        <Still key={p.id} id={`Post-${p.id}`} component={comChecagem(p.componente)} width={p.largura * p.slides} height={p.altura} defaultProps={{ ocultar: "" as Ocultar }} />
       ))}
       {/* Reels "lista e segredo": texto e música, sem narração (src/listas) */}
       <ListasComposicoes />

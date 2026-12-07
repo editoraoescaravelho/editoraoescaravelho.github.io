@@ -56,7 +56,7 @@ export const Marca: React.FC<{ n: number; total: number; claro?: boolean; dica?:
 export const Papel: React.FC<{ tom?: string; semente?: number }> = ({ tom = PAPEL, semente = 8 }) => (
   <AbsoluteFill style={{ background: `radial-gradient(ellipse 90% 70% at 45% 35%, #F8F1DF, ${tom} 55%, #D6C6A3 100%)` }}>
     <AbsoluteFill style={{ opacity: 0.55, mixBlendMode: "multiply" }}>
-      <svg width="100%" height="100%">
+      <svg data-fundo width="100%" height="100%">
         <filter id={`fibra-${semente}`}>
           <feTurbulence type="fractalNoise" baseFrequency="0.01 0.35" numOctaves={3} seed={semente} />
           <feColorMatrix type="matrix" values="0 0 0 0 0.5  0 0 0 0 0.4  0 0 0 0 0.25  0 0 0 0.32 -0.06" />
@@ -70,7 +70,7 @@ export const Papel: React.FC<{ tom?: string; semente?: number }> = ({ tom = PAPE
 /** Grão fino sobre o painel inteiro. */
 export const Grao: React.FC<{ forca?: number }> = ({ forca = 0.13 }) => (
   <AbsoluteFill style={{ mixBlendMode: "overlay", opacity: forca, pointerEvents: "none", zIndex: 30 }}>
-    <svg width="100%" height="100%">
+    <svg data-fundo width="100%" height="100%">
       <filter id="grao-painel">
         <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={3} stitchTiles="stitch" />
         <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 2 -0.5" />
@@ -89,6 +89,7 @@ export const Gravura: React.FC<{ nome: string; cor?: string; estilo?: React.CSSP
       {/* a máscara CSS não segura o render; a <Img> invisível segura até a imagem carregar */}
       <Img src={src} style={{ position: "absolute", width: 1, height: 1, opacity: 0, pointerEvents: "none" }} />
       <div
+      data-ornamento
       style={{
         background: cor,
         WebkitMaskImage: url,
