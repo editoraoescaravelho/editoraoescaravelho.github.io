@@ -120,6 +120,12 @@ Formato a mais, que soma aos outros (não substitui os documentários, os trecho
 
 **Primeiro lote (posts 51 a 54):** os 10 finais mais tristes da literatura russa (contagem), 6 clássicos que cabem numa tarde (lista), a caverna de gelo de Bergkristall (segredo), o livro que o próprio Dostoiévski disse que não deu certo (segredo).
 
+## Nada sobre texto (Mestre, 07/12/2026)
+Nenhum ornamento, gravura, carimbo, retrato ou logo pode ficar em cima de texto, nem do texto de fundo esmaecido (o defeito do post 48: o ramo de pinheiro sobre o trecho de Granit). Checagem automática: `videos/scripts/sobreposicao.py` (roda sozinha no `fatiar_carrossel.py --post`, que falha se achar cruzamento; mapa em `out/sobreposicao/<id>.png`). Ornamentos novos usam `Gravura` (já marcada como ornamento) ou `data-ornamento`; fundos (papel, grão) levam `data-fundo`. E antes de dar qualquer post como pronto, abrir o JPG final e olhar.
+
+## Alcance (Business Suite, 28 dias até 07/12/2026)
+Quem dá alcance são os Reels: 51 lista dos finais tristes (106 contas, formato vetado), 18 Dostoiévski aos 24 (99), 32 O Médico e o Monstro / O Duplo (80), 40 trecho de Goliádkin (40), 43 documentário Dickens (27). Imagens e carrosséis ficam entre 2 e 5 contas. As hashtags são quase as mesmas nos bons e nos ruins; o que explica é formato Reels + tema Dostoiévski/O Duplo + gancho na primeira frase. Prioridade: Reels narrados com a voz do perfil, com O Duplo à frente.
+
 ## Formatos novos: só com aprovação (Mestre, 03/12/2026)
 Nenhum formato novo começa por conta própria. Ideia de formato vem como proposta escrita (o que é, referência, exemplo de roteiro, custo) para o Mestre aprovar antes de produzir qualquer peça. Os formatos em uso seguem: documentários, começos e trechos narrados, carrosséis, conversa com o leitor (45 a 48) e Stories.
 
