@@ -143,7 +143,7 @@ const CenaGancho: React.FC<CenaProps> = ({ p }) => {
       <Petersburgo paleta="noiteBranca" zoom={[1.45, 1.05]} pan={[-160, 40]} tilt={[120, -30]} acesas={0.08} lampiaoPerto={false} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(240,230,210,0.25), rgba(30,43,40,0.25) 100%)" }} />
       <Poeira n={50} semente="branca" cor="#FFFFFF" forca={0.8} deriva={frame * 6} />
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 400 }}>
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: p.direto ? 330 : 400 }}>
         <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 62, color: COR.verde, opacity: p.direto ? 1 : interpolate(frame, [0, 8], [0, 1], clamp), letterSpacing: `${interpolate(frame, [0, dur], [0, 0.06])}em` }}>
           {p.gancho ?? "Se você amou"}
         </div>
@@ -525,7 +525,7 @@ const CenaCidade: React.FC<CenaProps> = ({ b, nar, inicio }) => {
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         <line x1={0} y1={1040 + (1 - corte) * 900} x2={1080} y2={880 + (1 - corte) * 900} stroke={COR.douradoClaro} strokeWidth={5} style={{ filter: `drop-shadow(0 0 14px ${COR.dourado})` }} />
       </svg>
-      {linhas[0] ? linha(linhas[0], 6, 560, COR.verde) : null}
+      {linhas[0] ? linha(linhas[0], 6, 400, COR.verde) : null}
       {linhas[1] ? linha(linhas[1], Math.max(20, t2), 1120, COR.papel) : null}
     </AbsoluteFill>
   );

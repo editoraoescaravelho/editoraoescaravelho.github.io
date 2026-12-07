@@ -60,6 +60,8 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 52 | `52-lista-classicos-numa-tarde` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: NÃO POSTAR: versão 1 reprovada na revisão de 03/12 (mesmos defeitos do 51). A versão 2 (retratos em tela cheia, sem Bergkristall) aguarda os retratos de Gógol, Melville, Kafka, Machado e Tolstói; o MP4 desta pasta ainda é o antigo. |
 | 53 | `53-segredo-caverna-azul` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: lista e segredo, versão 2 (03/12: imagem em tela cheia em toda cena); abertura A recomendada (reels.mp4); B em reels_b.mp4; folha a cada 1 s em folha-1s.jpg; o documentário 50 (externo, outro chat) conta a mesma história em versão longa: se os dois forem aprovados, espaçar na agenda |
 | 54 | `54-segredo-dostoievski-duplo` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: lista e segredo, versão 2 (03/12: imagem em tela cheia em toda cena); abertura A recomendada (reels.mp4); B em reels_b.mp4; folha a cada 1 s em folha-1s.jpg |
+| 55 | `55-reels-duplo-mais-serio` | reels | MP4, 32 s | 07/12, lote narrado (prioridade O Duplo). Abertura A recomendada (reels.mp4); B em reels_b.mp4. Trilha: Chopin, noturno op. 62 nº 2. |
+| 56 | `56-reels-se-gostou-saramago` | reels | MP4, 38 s | 07/12, lote narrado (prioridade O Duplo). Formato 'Se gostou, leia' (o do post 6); trilha: Chopin, prelúdio op. 28 nº 13. |
 
 ## Legendas
 
@@ -481,4 +483,27 @@ Legenda alternativa (abertura B):
 Aos 24 anos, Dostoiévski escreveu um livro que ele mesmo disse que falhou, e que ainda assim chamou de a ideia mais séria que já teve.
 Tem livro que o autor criticou e você ama?
 #dostoiévski #literaturarussa #clássicos #oduplo #leitores
+
+### 55 · reels-duplo-mais-serio
+
+Anos depois de publicar O Duplo, Dostoiévski admitiu que errou na forma. Mas sobre a ideia, escreveu que nunca tinha expressado nada mais sério.
+Um funcionário de Petersburgo encontra, na própria repartição, um homem com o seu rosto e o seu nome. E aos poucos vai sendo substituído por si mesmo.
+Você confia mais no que o autor diz da própria obra ou no que você sente lendo?
+Comente DUPLO e eu te mando o link da amostra grátis no direct. Ou nº 01 no link da bio.
+#dostoiévski #literaturarussa #oduplo #clássicos #dicadeleitura
+
+Legenda alternativa (abertura B):
+
+Dostoiévski admitiu que errou neste livro. E mesmo assim disse que nunca expressou nada mais sério do que esta ideia: um homem substituído por si mesmo.
+O Duplo, em nova tradução direta do russo.
+Comente DUPLO e eu te mando o link da amostra grátis no direct. Ou nº 01 no link da bio.
+#dostoiévski #literaturarussa #oduplo #clássicos #leitores
+
+### 56 · reels-se-gostou-saramago
+
+Se você gostou de O Homem Duplicado, do Saramago, precisa conhecer o duplo de Dostoiévski.
+No Saramago, um professor aluga um filme e vê um ator idêntico a ele. Cento e cinquenta e seis anos antes, em Petersburgo, um funcionário encontra na repartição um colega novo, idêntico a ele, até no nome. E ninguém acha isso estranho.
+Qual dos dois você leu primeiro?
+Leia a amostra grátis: nº 01 no link da bio.
+#dostoiévski #saramago #oduplo #literaturarussa #dicadeleitura
 
