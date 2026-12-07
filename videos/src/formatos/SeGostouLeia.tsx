@@ -24,6 +24,8 @@ type Ponte = {
   de: { titulo: string; autor: string; ano: string; subtitulo?: string };
   para: string;
   gancho?: string;
+  /** regras do gancho: título já na tela no quadro 0 */
+  direto?: boolean;
   trilha?: string;
   selo: string;
   roteiro: BatidaRoteiro[];
@@ -142,12 +144,12 @@ const CenaGancho: React.FC<CenaProps> = ({ p }) => {
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(240,230,210,0.25), rgba(30,43,40,0.25) 100%)" }} />
       <Poeira n={50} semente="branca" cor="#FFFFFF" forca={0.8} deriva={frame * 6} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 400 }}>
-        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 62, color: COR.verde, opacity: interpolate(frame, [0, 8], [0, 1], clamp), letterSpacing: `${interpolate(frame, [0, dur], [0, 0.06])}em` }}>
+        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 62, color: COR.verde, opacity: p.direto ? 1 : interpolate(frame, [0, 8], [0, 1], clamp), letterSpacing: `${interpolate(frame, [0, dur], [0, 0.06])}em` }}>
           {p.gancho ?? "Se você amou"}
         </div>
         <div style={{ height: 18 }} />
-        <TituloFenda texto={p.de.titulo} inicio={8} tamanho={p.de.titulo.length > 15 ? 112 : p.de.titulo.length > 12 ? 142 : 172} cor={COR.verde} passo={1.3} />
-        <div style={{ marginTop: 10, fontFamily: TITULO, fontWeight: 600, fontSize: 30, letterSpacing: "0.3em", textTransform: "uppercase", color: "#24352F", opacity: interpolate(frame, [30, 42], [0, 1], clamp) }}>
+        <TituloFenda texto={p.de.titulo} inicio={p.direto ? -90 : 8} tamanho={p.de.titulo.length > 15 ? 112 : p.de.titulo.length > 12 ? 142 : 172} cor={COR.verde} passo={1.3} />
+        <div style={{ marginTop: 10, fontFamily: TITULO, fontWeight: 600, fontSize: 30, letterSpacing: "0.3em", textTransform: "uppercase", color: "#24352F", opacity: p.direto ? 1 : interpolate(frame, [30, 42], [0, 1], clamp) }}>
           {sobrenome(p.de.autor)} · {p.de.ano}
         </div>
       </AbsoluteFill>

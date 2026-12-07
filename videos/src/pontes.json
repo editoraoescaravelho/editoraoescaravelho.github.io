@@ -144,6 +144,7 @@
     {
       "id": "saramago-o-duplo",
       "gancho": "Se você gostou de",
+      "direto": true,
       "de": {
         "titulo": "O Homem Duplicado",
         "autor": "José Saramago",
