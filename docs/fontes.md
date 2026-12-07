@@ -98,6 +98,18 @@ Verificado em 29/11/2026 (salvo indicação).
 - Telêmaco é o filho de Odisseu (Ulisses) na Odisseia de Homero.
 - "Nasceu servo" e a frase do morto ("você vai perecer muitas vezes e nunca vai perecer"): sinopse do catálogo (livros.json).
 
+## José Saramago, O Homem Duplicado (ponte com O Duplo, Reels de 07/12/2026)
+
+- *O Homem Duplicado*, romance de José Saramago publicado em 2002: https://en.wikipedia.org/wiki/The_Double_(Saramago_novel) e Companhia das Letras, https://www.companhiadasletras.com.br/livro/9788535912883/o-homem-duplicado
+- Enredo (mesmas páginas): Tertuliano Máximo Afonso, professor de história, aluga um filme indicado por um colega e vê nele um ator idêntico a ele (António Claro).
+- Ponte: O Duplo saiu em 1846 (seção O Duplo acima); 2002 − 1846 = cento e cinquenta e seis anos antes.
+- A capa do Saramago não aparece no vídeo (só o título, em texto).
+
+## "Nada mais sério" (Reels duplo-mais-serio A e B, 07/12/2026)
+
+- A frase do gancho e a admissão "na forma, falhei" vêm da seção "Lista e segredo" acima (Diário de um Escritor, 1877, citado em https://en.wikipedia.org/wiki/The_Double_(Dostoevsky_novel)): "I have never expressed in my writings anything more serious" / "as far as form was concerned, I failed utterly". Tradução nossa.
+- "Substituído por si mesmo": sinopse do nº 01 (livros.json).
+
 ## Lista e segredo (Reels sem narração, 03/12/2026)
 
 **"O livro que o próprio Dostoiévski disse que não deu certo" (O Duplo)**

@@ -140,6 +140,102 @@
           "fala": "Leia a amostra grátis: número zero um, no link da bio."
         }
       ]
+    },
+    {
+      "id": "saramago-o-duplo",
+      "gancho": "Se você gostou de",
+      "direto": true,
+      "de": {
+        "titulo": "O Homem Duplicado",
+        "autor": "José Saramago",
+        "ano": "2002",
+        "fonte": "fontes.md › Saramago"
+      },
+      "para": "01",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/chopin-preludio-op28-13.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Se você gostou de O Homem Duplicado, do Saramago,"
+        },
+        {
+          "id": "outro",
+          "tipo": "outro",
+          "fala": "precisa conhecer o duplo de Dostoiévski.",
+          "titulo": "o duplo de",
+          "nome": "Dostoiévski"
+        },
+        {
+          "id": "filme",
+          "tipo": "linha",
+          "fala": "No Saramago, um professor aluga um filme… e vê um ator idêntico a ele.",
+          "texto": "Um ator *idêntico a ele.*",
+          "fonte": "fontes.md › Saramago"
+        },
+        {
+          "id": "lugar",
+          "tipo": "lugar",
+          "fala": "Cento e cinquenta e seis anos antes, em Petersburgo,",
+          "linha1": "Petersburgo",
+          "linha2": "1846",
+          "fonte": "fontes.md › O Duplo › primeira publicação; Saramago (2002)"
+        },
+        {
+          "id": "ficha",
+          "tipo": "ficha",
+          "fala": "um funcionário chega à repartição… e encontra um colega novo.",
+          "cargo": "Conselheiro titular",
+          "nome": "Iákov Petróvitch Golyádkin",
+          "fonte": "sinopse do nº 01"
+        },
+        {
+          "id": "identico",
+          "tipo": "identico",
+          "fala": "Idêntico a ele. Até no nome.",
+          "carimbo": "Idêntico"
+        },
+        {
+          "id": "ninguem",
+          "tipo": "linha",
+          "fala": "Sem filme nenhum. E ninguém acha isso estranho.",
+          "texto": "E ninguém acha isso *estranho.*",
+          "tag": "whispers"
+        },
+        {
+          "id": "cidade",
+          "tipo": "cidade",
+          "fala": "Dois livros. A mesma pergunta.",
+          "linhas": [
+            "Dois livros.",
+            "A mesma pergunta."
+          ]
+        },
+        {
+          "id": "rosto",
+          "tipo": "rosto",
+          "fala": "Qual dos dois é o verdadeiro?",
+          "texto": "Qual dos dois é *o verdadeiro?*",
+          "tag": "softly"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Duplo. Nova tradução, direto do russo.",
+          "tag": "warmly"
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero um, no link da bio."
+        }
+      ]
     }
   ]
 }
