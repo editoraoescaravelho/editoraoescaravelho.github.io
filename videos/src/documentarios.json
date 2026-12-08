@@ -771,17 +771,17 @@
     {
      "id": "a",
      "recomendada": true,
-     "fala": "Em mil novecentos e vinte e quatro, um personagem de romance gritou: eu descobri as explosões atômicas.",
+     "fala": "Num romance de mais de cem anos, um personagem grita: eu descobri as explosões atômicas.",
      "texto": "topo",
      "planos": [
       {
        "batida": "febre",
-       "quadro": 40
+       "quadro": 175
       },
       {
-       "batida": "po",
+       "batida": "vulcao",
        "quadro": 60,
-       "palavra": "gritou"
+       "palavra": "personagem"
       }
      ]
     },
@@ -889,6 +889,133 @@
      "id": "chamada",
      "tipo": "chamada",
      "fala": "Siga o perfil para saber quando ele chegar."
+    }
+   ]
+  },
+  {
+   "id": "doc-nabokov",
+   "livro": "01",
+   "titulo": "O livro que Nabokov salvou",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/chopin-noturno-op32-2.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Nabokov detestava Dostoiévski. Mas disse que um livro dele era uma obra de arte perfeita.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "duplo",
+       "quadro": 40
+      },
+      {
+       "batida": "perfeita",
+       "quadro": 20,
+       "palavra": "mas"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "fala": "Ele chamou Crime e Castigo de lenga-lenga horrorosa. E salvou um único livro de Dostoiévski.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "crime",
+       "quadro": 10
+      },
+      {
+       "batida": "duplo",
+       "quadro": 40,
+       "palavra": "salvou"
+      }
+     ]
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "nabokov",
+     "tipo": "nabokov",
+     "fala": "Vladimir Nabokov, o autor de Lolita, dava aulas de literatura russa nos Estados Unidos."
+    },
+    {
+     "id": "mediocre",
+     "tipo": "mediocre",
+     "fala": "E não poupava Dostoiévski. Escreveu que ele não era um grande escritor… e sim um escritor bem medíocre."
+    },
+    {
+     "id": "crime",
+     "tipo": "crime",
+     "fala": "Numa entrevista, chamou Crime e Castigo de lenga-lenga horrorosa."
+    },
+    {
+     "id": "profeta",
+     "tipo": "profeta",
+     "fala": "Disse que Dostoiévski era um profeta, um jornalista de bobagens e um comediante desleixado."
+    },
+    {
+     "id": "salvava",
+     "tipo": "salvava",
+     "fala": "Mas havia um livro que ele salvava.",
+     "pausa": 0.6,
+     "tag": "softly"
+    },
+    {
+     "id": "duplo",
+     "tipo": "duplo",
+     "fala": "O Duplo. Um funcionário de Petersburgo encontra um homem idêntico a ele… que vai tomando o lugar dele no emprego.",
+     "transicao": "tinta"
+    },
+    {
+     "id": "perfeita",
+     "tipo": "perfeita",
+     "fala": "Nas aulas, Nabokov disse: é a melhor coisa que ele escreveu. Uma obra de arte perfeita.",
+     "pausa": 0.4
+    },
+    {
+     "id": "gogol",
+     "tipo": "gogol",
+     "fala": "Com uma alfinetada: o livro imita Gógol, o do conto O Nariz, de um jeito descarado."
+    },
+    {
+     "id": "anos",
+     "tipo": "anos",
+     "fala": "E lamentou que quase ninguém lesse O Duplo, porque é dos anos quarenta, muito antes dos grandes romances."
+    },
+    {
+     "id": "irmao",
+     "tipo": "irmao",
+     "fala": "O próprio Dostoiévski, ao terminar, escreveu ao irmão: é dez vezes superior a Gente Pobre.",
+     "transicao": "fenda"
+    },
+    {
+     "id": "nojo",
+     "tipo": "nojo",
+     "fala": "Dois meses depois, no meio das críticas, escreveu: peguei nojo do Goliádkin.",
+     "pausa": 0.4
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Nós traduzimos O Duplo direto do russo. Leia, e decida quem tinha razão.",
+     "tag": "warmly",
+     "pausa": 0.4
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link da amostra grátis.",
+     "palavra": "DUPLO"
     }
    ]
   }

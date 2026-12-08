@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useContext } from "react";
 import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame } from "remotion";
 import { Poeira } from "../doc/efeitos";
 import { SFX } from "../doc/som";
@@ -6,7 +6,7 @@ import { TEXTO, TITULO, clamp } from "../doc/tema";
 import type { PropsCena } from "./Documentario";
 import { CENAS_ROBO } from "./cenasRobo";
 import { Figura, Folha, Neve, PAPEL, prog, suave, tremida } from "./papel";
-import { Som } from "./som";
+import { SemSom, Som } from "./som";
 
 // Episódio: o pó que explode sozinho (Krakatit, de Karel Čapek, 1924; "em breve" no selo).
 // O que Prokop diz vem da nossa tradução do tcheco (cap. I e II); o vulcão, as datas e o resto, de docs/fontes.md › Krakatit.
@@ -50,6 +50,7 @@ const Zoom: React.FC<{ cortes?: number[]; origem?: string; passo?: number; child
 
 const Entra: React.FC<{ em: number; children: React.ReactNode; dur?: number }> = ({ em, children, dur = 14 }) => {
   const f = useCurrentFrame();
+  if (useContext(SemSom)) return null; // sob a frase do gancho, o texto da cena não aparece
   const u = prog(f, em, em + dur);
   return <div style={{ opacity: u, transform: `translateY(${(1 - u) * 22}px)`, filter: `blur(${(1 - u) * 6}px)` }}>{children}</div>;
 };
@@ -312,14 +313,14 @@ const CenaVulcao: React.FC<PropsCena> = ({ dur, q }) => {
           {/* mar */}
           <rect x={-40} y={1300} width={1160} height={400} fill="#06101C" />
           {/* ilha-vulcão */}
-          <path d="M260,1300 L470,1010 L520,1000 L610,1010 L820,1300 Z" fill="#0A0605" />
+          <path d="M260,1300 L470,1090 L520,1080 L610,1090 L820,1300 Z" fill="#0A0605" />
           {/* coluna de cinza */}
           {Array.from({ length: 16 }, (_, i) => {
             const u = prog(f, tExp + i * 2, tExp + i * 2 + 60, Easing.out(Easing.cubic));
-            return u > 0 ? <circle key={i} cx={540 + (random(`vc${i}`) - 0.5) * 160 * u} cy={1000 - u * (250 + i * 30)} r={50 + u * 90} fill={i % 3 ? "#3A2E28" : "#5A4438"} opacity={0.9} /> : null;
+            return u > 0 ? <circle key={i} cx={540 + (random(`vc${i}`) - 0.5) * 220 * u} cy={1080 - u * (60 + i * 16)} r={40 + u * 70} fill={i % 3 ? "#3A2E28" : "#5A4438"} opacity={0.9} /> : null;
           })}
           {/* lava */}
-          <path d="M520,1000 C500,1080 470,1150 440,1300 L470,1300 C500,1160 520,1080 540,1004 Z" fill={C.brasa} opacity={prog(f, tExp, tExp + 10)} />
+          <path d="M520,1080 C500,1140 470,1200 440,1300 L470,1300 C500,1210 520,1140 540,1084 Z" fill={C.brasa} opacity={prog(f, tExp, tExp + 10)} />
           {/* anéis do som, sobre o mar */}
           {[0, 1, 2].map((k) => (
             <ellipse key={k} cx={540} cy={1300} rx={anel(k) * 900} ry={anel(k) * 160} fill="none" stroke="#F2C76B" strokeWidth={4} opacity={(1 - anel(k)) * 0.9} />
@@ -421,6 +422,7 @@ const CenaFebre: React.FC<PropsCena> = ({ dur, q }) => {
     { t: tAt, txt: "átomos" },
   ];
   const ativo = pal.filter((p) => f >= p.t - 2).length;
+  const emGancho = useContext(SemSom);
   return (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse 70% 55% at 50% 58%, ${ativo >= 3 ? "#28344A" : "#2A1C14"}, #06060A 82%)` }}>
       <Cam dur={dur} de={1.0} ate={1.2}>
@@ -443,7 +445,7 @@ const CenaFebre: React.FC<PropsCena> = ({ dur, q }) => {
       </Cam>
       <Rotulo texto="ARDENDO EM FEBRE" y={290} tamanho={38} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 370 }}>
-        <div style={{ display: "flex", gap: 30, fontFamily: TITULO, fontStyle: "italic", fontWeight: 600, fontSize: 76, color: C.ouro, textShadow: sombra }}>
+        <div style={{ display: emGancho ? "none" : "flex", gap: 30, fontFamily: TITULO, fontStyle: "italic", fontWeight: 600, fontSize: 76, color: C.ouro, textShadow: sombra }}>
           {pal.map((p) => (
             <span key={p.txt} style={{ opacity: prog(f, p.t - 4, p.t + 6) }}>{p.txt}</span>
           ))}

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useContext } from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame } from "remotion";
 import { Feixes, Poeira } from "../doc/efeitos";
 import { Livro3D } from "../doc/Livro3D";
@@ -8,7 +8,7 @@ import { COR, TEXTO, TITULO, capaLocal, clamp } from "../doc/tema";
 import type { PropsCena } from "./Documentario";
 import { CenaChamada } from "./cenasPelotao2";
 import { Escrita, Figura, Folha, Multidao, Neve, PAPEL, prog, suave } from "./papel";
-import { Som } from "./som";
+import { SemSom, Som } from "./som";
 
 // Episódio: a palavra que Dostoiévski pôs no russo (stuchevátsia: "esbater-se", "apagar-se"). Texto na tela
 // só em português ou transliterado (regra do Mestre, 29/11: nada do original em cirílico).
@@ -19,8 +19,8 @@ import { Som } from "./som";
 
 const W = 1080;
 const H = 1920;
-const C = { tinta: "#14110E", papel: "#EEE6D3", papelEsc: "#D9CCB0", vela: "#F2B25C", sala1: "#3A2414", sala2: "#0E0805", creme: "#EFE6D2", ouro: "#D7A55B" } as const;
-const sombra = "0 3px 18px rgba(0,0,0,0.85), 0 0 4px rgba(0,0,0,0.6)";
+export const C = { tinta: "#14110E", papel: "#EEE6D3", papelEsc: "#D9CCB0", vela: "#F2B25C", sala1: "#3A2414", sala2: "#0E0805", creme: "#EFE6D2", ouro: "#D7A55B" } as const;
+export const sombra = "0 3px 18px rgba(0,0,0,0.85), 0 0 4px rgba(0,0,0,0.6)";
 const S = {
   pena: "audio/sfx/doc/pena.ogg",
   relogio: "audio/sfx/doc/relogio.ogg",
@@ -33,34 +33,35 @@ const S = {
   coracao: "audio/sfx/doc/coracao.ogg",
 } as const;
 
-const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <svg width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
     {children}
   </svg>
 );
 
 /** Câmera contínua: aproxima e desliza sem parar (origem alta, para o texto do topo não fugir). */
-const Cam: React.FC<{ dur: number; de?: number; ate?: number; dx?: number; children: React.ReactNode }> = ({ dur, de = 1.0, ate = 1.14, dx = 80, children }) => {
+export const Cam: React.FC<{ dur: number; de?: number; ate?: number; dx?: number; children: React.ReactNode }> = ({ dur, de = 1.0, ate = 1.14, dx = 80, children }) => {
   const f = useCurrentFrame();
   const u = interpolate(f, [0, dur], [0, 1], { ...clamp, easing: suave });
   return <AbsoluteFill style={{ transform: `translateX(${dx * (u - 0.5)}px) scale(${de + (ate - de) * u})`, transformOrigin: "50% 35%" }}>{children}</AbsoluteFill>;
 };
 
 /** Corte seco de enquadramento: em cada quadro de `cortes`, a imagem salta para mais perto. */
-const Zoom: React.FC<{ cortes?: number[]; origem?: string; passo?: number; children: React.ReactNode }> = ({ cortes = [], origem = "50% 62%", passo = 0.3, children }) => {
+export const Zoom: React.FC<{ cortes?: number[]; origem?: string; passo?: number; children: React.ReactNode }> = ({ cortes = [], origem = "50% 62%", passo = 0.3, children }) => {
   const f = useCurrentFrame();
   const k = cortes.filter((c) => c > 4 && f >= c).length;
   const dx = k === 0 ? 0 : k % 2 ? -34 : 28;
   return <AbsoluteFill style={{ transform: `translateX(${dx}px) scale(${1 + passo * k})`, transformOrigin: origem }}>{children}</AbsoluteFill>;
 };
 
-const Entra: React.FC<{ em: number; children: React.ReactNode; dur?: number }> = ({ em, children, dur = 14 }) => {
+export const Entra: React.FC<{ em: number; children: React.ReactNode; dur?: number }> = ({ em, children, dur = 14 }) => {
   const f = useCurrentFrame();
+  if (useContext(SemSom)) return null; // sob a frase do gancho, o texto da cena não aparece
   const u = prog(f, em, em + dur);
   return <div style={{ opacity: u, transform: `translateY(${(1 - u) * 22}px)`, filter: `blur(${(1 - u) * 6}px)` }}>{children}</div>;
 };
 
-const Rotulo: React.FC<{ texto: string; em?: number; y?: number; cor?: string; tamanho?: number }> = ({ texto, em = 0, y = 280, cor = C.creme, tamanho = 34 }) => (
+export const Rotulo: React.FC<{ texto: string; em?: number; y?: number; cor?: string; tamanho?: number }> = ({ texto, em = 0, y = 280, cor = C.creme, tamanho = 34 }) => (
   <AbsoluteFill style={{ alignItems: "center", paddingTop: y }}>
     <Entra em={em}>
       <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: tamanho, letterSpacing: "0.28em", color: cor, textAlign: "center", padding: "0 70px", textShadow: cor === C.tinta ? "none" : sombra }}>{texto}</div>
@@ -68,7 +69,7 @@ const Rotulo: React.FC<{ texto: string; em?: number; y?: number; cor?: string; t
   </AbsoluteFill>
 );
 
-const Frase: React.FC<{ l1: string; l2?: string; em?: number; em2?: number; y?: number; tamanho?: number; escuro?: boolean }> = ({ l1, l2, em = 0, em2, y = 320, tamanho = 92, escuro = false }) => (
+export const Frase: React.FC<{ l1: string; l2?: string; em?: number; em2?: number; y?: number; tamanho?: number; escuro?: boolean }> = ({ l1, l2, em = 0, em2, y = 320, tamanho = 92, escuro = false }) => (
   <AbsoluteFill style={{ alignItems: "center", paddingTop: y }}>
     <Entra em={em}>
       <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: tamanho, lineHeight: 1.05, color: escuro ? C.tinta : C.creme, textAlign: "center", padding: "0 60px", textShadow: escuro ? "none" : sombra }}>{l1}</div>
@@ -82,12 +83,12 @@ const Frase: React.FC<{ l1: string; l2?: string; em?: number; em2?: number; y?: 
 );
 
 /** Fundo de papel de desenho (claro), com vinheta. */
-const Papel: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
+export const Papel: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
   <AbsoluteFill style={{ background: `radial-gradient(ellipse 85% 70% at 50% 45%, ${C.papel}, ${C.papelEsc} 75%, #B9A988)` }}>{children}</AbsoluteFill>
 );
 
 /** Sala à luz de vela. */
-const Sala: React.FC<{ luz?: number; children?: React.ReactNode }> = ({ luz = 1, children }) => {
+export const Sala: React.FC<{ luz?: number; children?: React.ReactNode }> = ({ luz = 1, children }) => {
   const f = useCurrentFrame();
   const tremor = 1 + Math.sin(f / 3.1) * 0.03 + Math.sin(f / 7.3) * 0.03;
   return (
@@ -96,7 +97,7 @@ const Sala: React.FC<{ luz?: number; children?: React.ReactNode }> = ({ luz = 1,
 };
 
 /** Vela acesa (chama tremendo). */
-const Vela: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => {
+export const Vela: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => {
   const f = useCurrentFrame();
   const t = 1 + Math.sin(f / 2.7) * 0.1 + Math.sin(f / 5.3) * 0.08;
   return (

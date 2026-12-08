@@ -1,106 +1,96 @@
 {
  "arquivo": "audio/voz/doc-krakatit-abertura-a.mp3",
- "duracao": 6.348,
+ "duracao": 5.878,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "2ad2112d482e",
+ "marca": "d7240a8c1467",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 6.32,
+   "fim": 5.84,
    "palavras": [
     0,
-    17
+    15
    ]
   }
  ],
  "palavras": [
   {
-   "t": "Em",
+   "t": "Num",
    "inicio": 0.0,
-   "fim": 0.16
-  },
-  {
-   "t": "mil",
-   "inicio": 0.24,
-   "fim": 0.32
-  },
-  {
-   "t": "novecentos",
-   "inicio": 0.4,
-   "fim": 0.88
-  },
-  {
-   "t": "e",
-   "inicio": 0.96,
-   "fim": 1.0
-  },
-  {
-   "t": "vinte",
-   "inicio": 1.04,
-   "fim": 1.12
-  },
-  {
-   "t": "e",
-   "inicio": 1.2,
-   "fim": 1.28
-  },
-  {
-   "t": "quatro,",
-   "inicio": 1.36,
-   "fim": 1.84
-  },
-  {
-   "t": "um",
-   "inicio": 1.88,
-   "fim": 1.92
-  },
-  {
-   "t": "personagem",
-   "inicio": 2.0,
-   "fim": 2.56
-  },
-  {
-   "t": "de",
-   "inicio": 2.6,
-   "fim": 2.64
+   "fim": 0.24
   },
   {
    "t": "romance",
-   "inicio": 2.72,
-   "fim": 3.12
+   "inicio": 0.36,
+   "fim": 0.72
   },
   {
-   "t": "gritou:",
-   "inicio": 3.16,
-   "fim": 3.8
+   "t": "de",
+   "inicio": 0.8,
+   "fim": 0.88
+  },
+  {
+   "t": "mais",
+   "inicio": 0.96,
+   "fim": 1.2
+  },
+  {
+   "t": "de",
+   "inicio": 1.28,
+   "fim": 1.36
+  },
+  {
+   "t": "cem",
+   "inicio": 1.48,
+   "fim": 1.6
+  },
+  {
+   "t": "anos,",
+   "inicio": 1.68,
+   "fim": 2.24
+  },
+  {
+   "t": "um",
+   "inicio": 2.28,
+   "fim": 2.32
+  },
+  {
+   "t": "personagem",
+   "inicio": 2.4,
+   "fim": 2.88
+  },
+  {
+   "t": "grita:",
+   "inicio": 2.96,
+   "fim": 3.48
   },
   {
    "t": "eu",
-   "inicio": 4.0,
-   "fim": 4.08
+   "inicio": 3.68,
+   "fim": 3.76
   },
   {
    "t": "descobri",
-   "inicio": 4.16,
-   "fim": 4.64
+   "inicio": 3.88,
+   "fim": 4.24
   },
   {
    "t": "as",
-   "inicio": 4.68,
-   "fim": 4.72
+   "inicio": 4.28,
+   "fim": 4.32
   },
   {
    "t": "explosões",
-   "inicio": 4.8,
-   "fim": 5.36
+   "inicio": 4.4,
+   "fim": 4.88
   },
   {
    "t": "atômicas.",
-   "inicio": 5.48,
-   "fim": 6.32
+   "inicio": 5.0,
+   "fim": 5.84
   }
  ]
 }

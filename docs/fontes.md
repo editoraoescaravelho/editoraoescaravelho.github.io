@@ -256,6 +256,23 @@ Livro em tradução do tcheco pelo selo ("em breve": nunca "à venda"). Falas de
 | gente poderosa caça Prokop atrás da fórmula | enredo (cs.wikipedia, resumo; e o próprio livro: Carson, Balttin, Daimon) |
 | Čapek, autor da peça que deu ao mundo a palavra robô | seção "Documentário 3" acima |
 
+## Documentário 6: o livro que Nabokov salvou (doc-nabokov, 08/12/2026)
+
+| Fato no vídeo | Fonte |
+|---|---|
+| Nabokov deu aulas de literatura russa nos EUA (Wellesley e Cornell); as aulas saíram em livro em 1981 | *Lectures on Russian Literature* (ed. Fredson Bowers, 1981); en.wikipedia.org/wiki/Lectures_on_Russian_Literature |
+| "não um grande escritor, e sim um escritor bem medíocre" | *Lectures on Russian Literature*, cap. "Fyodor Dostoevski": "Dostoevski is not a great writer, but a rather mediocre one" |
+| "lenga-lenga horrorosa" (Crime e Castigo) | Entrevista à BBC (1969), em *Strong Opinions*: "the ghastly *Crime and Punishment* rigmarole" (lib.ru, NABOKOW/Inter13) |
+| "profeta, jornalista de bobagens, comediante desleixado" | Entrevista à *Playboy* (1964), em *Strong Opinions*: "a prophet, a claptrap journalist and a slapdash comedian" (lib.ru, NABOKOW/Inter03) |
+| "A melhor coisa que ele escreveu me parece ser O Duplo […] É uma obra de arte perfeita" | *Lectures*; trecho publicado no *New York Times* (23/08/1981): "The very best thing he ever wrote seems to me to be *The Double*. […] It is a perfect work of art, that story, but it hardly exists for the followers of Dostoyevsky the Prophet, because it was written in the 1840's, long before his so-called great novels" |
+| "quase ninguém lia O Duplo" (voz: "lamentou que quase ninguém lesse") | Paráfrase do mesmo trecho ("it hardly exists for the followers…"); na tela sem aspas |
+| "imitação descarada de O Nariz, de Gógol" | Entrevista a Alfred Appel (1966/67), em *Strong Opinions*: "Dostoevski's *The Double* is his best work though an obvious and shameless imitation of Gogol's 'Nose'" (lib.ru, NABOKOW/Inter06) |
+| Carta ao irmão, 1º/2/1846: Goliádkin "dez vezes acima de Gente Pobre" | Dostoiévski, carta a M. M. Dostoiévski, 1º/2/1846: "Голядкин выше Бедных людей в 10 раз" (rvb.ru, PSS t. 28/1, carta 33) |
+| Carta de 1º/4/1846: "peguei nojo do Goliádkin" | Carta a M. M. Dostoiévski, 1º/4/1846: "Мне Голядкин опротивел" (rvb.ru, carta 34) |
+| Datas na linha do tempo: O Duplo 1846, Crime e Castigo 1866, O Idiota 1869, Os Irmãos Karamázov 1880 | Datas de publicação em livro/revista (en.wikipedia, Fyodor Dostoevsky bibliography) |
+
+Tela só em português (regra do Mestre); as frases em russo ficam só aqui.
+
 ## Conversa com o leitor (posts de interação, 02/12/2026)
 
 - **Patronímico**: o nome do meio russo vem do nome do pai e vem sempre depois do nome ("Iákov Petróvitch" = Iákov, filho de Piotr). https://en.wikipedia.org/wiki/East_Slavic_name — "The patronymic name is based on the given name of the father… If used with the given name, the patronymic always follows it".

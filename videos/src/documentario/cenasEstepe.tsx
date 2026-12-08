@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useContext } from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame } from "remotion";
 import { Poeira } from "../doc/efeitos";
 import { SFX } from "../doc/som";
@@ -6,7 +6,7 @@ import { TEXTO, TITULO, clamp } from "../doc/tema";
 import type { PropsCena } from "./Documentario";
 import { CenaChamada, CenaLivro } from "./cenasPelotao2";
 import { Escrita, Figura, Folha, PAPEL, prog, suave, tremida } from "./papel";
-import { Som } from "./som";
+import { SemSom, Som } from "./som";
 
 // Episódio: o prisioneiro da estepe (O Peregrino Encantado, caps. V a IX, na tradução de Otávio Serra).
 // Tudo o que se conta está no próprio livro (docs/fontes.md › O Peregrino Encantado). Identidade:
@@ -57,6 +57,7 @@ const Zoom: React.FC<{ cortes?: number[]; origem?: string; passo?: number; child
 
 const Entra: React.FC<{ em: number; children: React.ReactNode; dur?: number; style?: React.CSSProperties }> = ({ em, children, dur = 14, style }) => {
   const f = useCurrentFrame();
+  if (useContext(SemSom)) return null; // sob a frase do gancho, o texto da cena não aparece
   const u = prog(f, em, em + dur);
   return <div style={{ opacity: u, transform: `translateY(${(1 - u) * 22}px)`, filter: `blur(${(1 - u) * 6}px)`, ...style }}>{children}</div>;
 };

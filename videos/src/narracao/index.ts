@@ -36,6 +36,9 @@ import docApagarB from "./doc-apagar-abertura-b.json";
 import docKrakatit from "./doc-krakatit.json";
 import docKrakatitA from "./doc-krakatit-abertura-a.json";
 import docKrakatitB from "./doc-krakatit-abertura-b.json";
+import docNabokov from "./doc-nabokov.json";
+import docNabokovA from "./doc-nabokov-abertura-a.json";
+import docNabokovB from "./doc-nabokov-abertura-b.json";
 import duploMaisSerioA from "./duplo-mais-serio-a.json";
 import duploMaisSerioB from "./duplo-mais-serio-b.json";
 import saramagoODuplo from "./saramago-o-duplo.json";
@@ -65,6 +68,9 @@ export const NARRACOES: Record<string, Narracao> = {
   "doc-krakatit": docKrakatit as Narracao,
   "doc-krakatit-abertura-a": docKrakatitA as Narracao,
   "doc-krakatit-abertura-b": docKrakatitB as Narracao,
+  "doc-nabokov": docNabokov as Narracao,
+  "doc-nabokov-abertura-a": docNabokovA as Narracao,
+  "doc-nabokov-abertura-b": docNabokovB as Narracao,
   "bergkristall-73": bergkristall73 as Narracao,
   "odisseia-peregrino": odisseiaPeregrino as Narracao,
   "comeco-duplo": comecoDuplo as Narracao,
