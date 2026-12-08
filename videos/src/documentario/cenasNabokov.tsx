@@ -85,7 +85,7 @@ const CenaCrime: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <Sala luz={0.8}>
       <Cam dur={dur} de={1.0} ate={1.12}>
-        <Zoom cortes={[q("crime") - 2]} origem="50% 60%" passo={0.35}>
+        <Zoom cortes={[q("crime") - 2]} origem="50% 36%" passo={0.3}>
         <Svg>
           <rect x={60} y={1200} width={960} height={40} fill="#2A1C10" />
         </Svg>
