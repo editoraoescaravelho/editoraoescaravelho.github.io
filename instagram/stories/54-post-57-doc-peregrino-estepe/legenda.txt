@@ -1,0 +1,4 @@
+Story "post novo" do post 57 da fila (doc-peregrino-estepe, documentario).
+Chamada no story: Para ele não fugir, cortaram as solas dos pés dele.
+Figurinha de LINK (colar na faixa livre do terço de baixo): link: post do feed
+(depois de postar, copie o link do post: ··· › Copiar link). Publicar no mesmo dia do post.

@@ -1,0 +1,4 @@
+Story "post novo" do post 58 da fila (doc-duplo-apagar, documentario).
+Chamada no story: A palavra que Dostoiévski pôs no russo nasceu numa aula de desenho.
+Figurinha de LINK (colar na faixa livre do terço de baixo): link: post do feed
+(depois de postar, copie o link do post: ··· › Copiar link). Publicar no mesmo dia do post.
