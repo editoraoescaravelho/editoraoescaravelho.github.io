@@ -49,9 +49,11 @@ const CenaNabokov: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <Lousa quadro={<Giz linhas={["Literatura russa"]} inicio={Math.max(4, tAulas - 10)} fim={tAulas + 20} tamanho={80} top={200} />}>
       <Cam dur={dur} de={1.0} ate={1.14} dx={-60}>
+        <Zoom cortes={[q("literatura")]} origem="72% 55%" passo={0.35}>
         <Svg>
           <Figura x={840} y={1390} h={640} pose="casaco" sentido={-1} cor="#0B0704" semente="nab" balanco={0.5} />
         </Svg>
+        </Zoom>
       </Cam>
       <Frase l1="Vladimir Nabokov" l2="o autor de Lolita" em={2} em2={Math.max(10, q("lolita") - 6)} y={300} tamanho={86} />
       <Som arquivo={S.giz} em={Math.max(4, tAulas - 10)} volume={0.5} />
@@ -65,7 +67,7 @@ const CenaMediocre: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <AbsoluteFill style={{ background: "#1C140E" }}>
       <Cam dur={dur} de={1.04} ate={1.16} dx={50}>
-        <Zoom cortes={[Math.max(20, tMed - 24)]} origem="50% 55%" passo={0.22}>
+        <Zoom cortes={[Math.max(20, tMed - 24)]} origem="8% 45%" passo={0.15}>
           <Lousa quadro={<Giz linhas={["Dostoiévski:", "não um grande escritor,", "um escritor bem medíocre"]} inicio={Math.max(6, q("escreveu") - 4)} fim={tMed + 14} tamanho={64} top={110} />} />
         </Zoom>
       </Cam>
@@ -83,6 +85,7 @@ const CenaCrime: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <Sala luz={0.8}>
       <Cam dur={dur} de={1.0} ate={1.12}>
+        <Zoom cortes={[q("crime") - 2]} origem="50% 60%" passo={0.35}>
         <Svg>
           <rect x={60} y={1200} width={960} height={40} fill="#2A1C10" />
         </Svg>
@@ -92,6 +95,7 @@ const CenaCrime: React.FC<PropsCena> = ({ dur, q }) => {
           <div style={{ fontFamily: TITULO, fontSize: 28, letterSpacing: "0.2em", color: C.ouro }}>DOSTOIÉVSKI</div>
           <div style={{ width: 300, height: 3, background: C.ouro }} />
         </div>
+        </Zoom>
       </Cam>
       <Frase l1="“lenga-lenga" l2="horrorosa”" em={Math.max(0, tLenga - 6)} y={320} tamanho={100} />
       <Som arquivo={S.livro} em={tLenga} volume={0.8} />
@@ -110,7 +114,8 @@ const CenaProfeta: React.FC<PropsCena> = ({ dur, q }) => {
   ];
   return (
     <Papel>
-      <Cam dur={dur} de={1.0} ate={1.12} dx={-50}>
+      <Cam dur={dur} de={1.22} ate={1.3} dx={-50}>
+        <Zoom cortes={[q("jornalista") - 3, q("comediante") - 3]} origem="45% 48%" passo={-0.12}>
         <Svg>
           {/* moldura oval com o perfil em recorte */}
           <ellipse cx={540} cy={960} rx={230} ry={290} fill="#F7F1E3" stroke="#6B5A3E" strokeWidth={10} />
@@ -124,6 +129,7 @@ const CenaProfeta: React.FC<PropsCena> = ({ dur, q }) => {
             </div>
           );
         })}
+        </Zoom>
       </Cam>
       <Rotulo texto="ENTREVISTA À PLAYBOY · 1964" y={300} tamanho={34} cor={C.tinta} />
       {itens.map((it, i) => (
@@ -142,12 +148,14 @@ const CenaSalvava: React.FC<PropsCena> = ({ dur, q }) => {
     <AbsoluteFill style={{ background: "#050403" }}>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 30% 40% at 50% 62%, rgba(242,200,130,${0.6 * luz}), rgba(0,0,0,0) 70%)` }} />
       <Cam dur={dur} de={1.0} ate={1.1} dx={0}>
+        <Zoom cortes={[q("livro")]} origem="50% 65%" passo={0.4}>
         <Svg>
           {Array.from({ length: 7 }, (_, i) => (
             <rect key={i} x={170 + i * 110} y={1000 + (i % 2) * 20} width={90} height={300 - (i % 3) * 30} fill={i === 3 ? `rgba(215,165,91,${0.3 + 0.7 * luz})` : "#1A1410"} stroke="#0A0806" strokeWidth={4} />
           ))}
           <rect x={60} y={1300} width={960} height={30} fill="#1A1410" />
         </Svg>
+        </Zoom>
       </Cam>
       <Frase l1="um livro" l2="que ele salvava" em={Math.max(0, tLivro - 8)} y={320} tamanho={98} />
       <Som arquivo={S.coracao} em={tLivro} volume={0.4} />
@@ -192,7 +200,8 @@ const CenaPerfeita: React.FC<PropsCena> = ({ dur, q }) => {
   const tObra = q("obra");
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 50% 50%, #2A3A30, #070A08 80%)" }}>
-      <Cam dur={dur} de={1.0} ate={1.12} dx={-40}>
+      <Cam dur={dur} de={1.15} ate={1.24} dx={-40}>
+        <Zoom cortes={[q("obra") - 2]} origem="50% 45%" passo={-0.15}>
         <div style={{ position: "absolute", left: 110, top: 640, width: 860, height: 520, transform: "rotate(-1.5deg)" }}>
           <Folha style={{ inset: 0 }} cor={PAPEL.claro} borda={0.4} />
           <div style={{ position: "absolute", left: 50, top: 34, fontFamily: TITULO, fontWeight: 600, fontSize: 26, letterSpacing: "0.24em", color: "#6E5A3E" }}>NABOKOV · LIÇÕES DE LITERATURA RUSSA</div>
@@ -203,6 +212,7 @@ const CenaPerfeita: React.FC<PropsCena> = ({ dur, q }) => {
             style={{ position: "absolute", left: 50, top: 110, width: 780, fontFamily: TEXTO, fontStyle: "italic", fontSize: 58, lineHeight: 1.4 }}
           />
         </div>
+        </Zoom>
       </Cam>
       <Rotulo texto="NAS AULAS" y={300} tamanho={40} />
       <Som arquivo={S.giz} em={Math.max(4, tMelhor - 6)} volume={0.45} />
@@ -217,7 +227,8 @@ const CenaGogol: React.FC<PropsCena> = ({ dur, q }) => {
   const u = Math.max(prog(f, 4, 20) * 0.75, prog(f, tNariz - 8, tNariz + 10, Easing.out(Easing.back(1.6))));
   return (
     <Papel>
-      <Cam dur={dur} de={1.0} ate={1.14} dx={60}>
+      <Cam dur={dur} de={1.15} ate={1.25} dx={60}>
+        <Zoom cortes={[q("nariz")]} origem="50% 60%" passo={-0.15}>
         <Svg>
           <g transform={`translate(540,${1320 - u * 40}) scale(${0.6 + 0.4 * u})`} opacity={u}>
             {/* o nariz de uniforme: corpo de casaca, chapéu de plumas, sem cabeça além do nariz */}
@@ -237,6 +248,7 @@ const CenaGogol: React.FC<PropsCena> = ({ dur, q }) => {
             <path d="M60,-640 C110,-700 150,-690 170,-650" stroke="#F7F1E3" strokeWidth={10} fill="none" />
           </g>
         </Svg>
+        </Zoom>
       </Cam>
       <Frase l1="“imitação descarada" l2="de O Nariz, de Gógol”" em={4} em2={Math.max(12, tNariz - 6)} y={300} tamanho={72} escuro />
       <Som arquivo={SFX.sopro} em={tNariz} volume={0.35} />
@@ -256,7 +268,8 @@ const CenaAnos: React.FC<PropsCena> = ({ dur, q }) => {
   const x = (a: number) => 170 + ((a - 1844) / 38) * 680;
   return (
     <Papel>
-      <Cam dur={dur} de={1.05} ate={1.0} dx={-60}>
+      <Cam dur={dur} de={1.17} ate={1.1} dx={-60}>
+        <Zoom cortes={[q("muito")]} origem="50% 52%" passo={-0.12}>
         <Svg>
           <line x1={100} y1={1000} x2={980} y2={1000} stroke={C.tinta} strokeWidth={5} />
           {marcos.map((m, i) => {
@@ -270,6 +283,7 @@ const CenaAnos: React.FC<PropsCena> = ({ dur, q }) => {
             );
           })}
         </Svg>
+        </Zoom>
       </Cam>
       <Frase l1="quase ninguém lia" l2="O Duplo" em={2} y={300} tamanho={92} escuro />
     </Papel>
@@ -281,7 +295,8 @@ const CenaIrmao: React.FC<PropsCena> = ({ dur, q }) => {
   const tDez = q("dez");
   return (
     <Sala>
-      <Cam dur={dur} de={1.0} ate={1.12} dx={-50}>
+      <Cam dur={dur} de={1.15} ate={1.22} dx={-50}>
+        <Zoom cortes={[q("dez") - 4]} origem="50% 50%" passo={-0.15}>
         <div style={{ position: "absolute", left: 120, top: 640, width: 840, height: 520, transform: "rotate(1.5deg)" }}>
           <Folha style={{ inset: 0 }} cor={PAPEL.claro} borda={0.45} />
           <div style={{ position: "absolute", left: 50, top: 34, fontFamily: TITULO, fontWeight: 600, fontSize: 22, letterSpacing: "0.16em", color: "#6E5A3E" }}>AO IRMÃO MIKHAIL · 1º DE FEVEREIRO DE 1846</div>
@@ -290,6 +305,7 @@ const CenaIrmao: React.FC<PropsCena> = ({ dur, q }) => {
         <Svg>
           <Vela x={930} y={1350} s={0.9} />
         </Svg>
+        </Zoom>
       </Cam>
       <Rotulo texto="O PRÓPRIO DOSTOIÉVSKI" y={300} tamanho={40} />
       <Som arquivo={S.giz} em={Math.max(6, tDez - 20)} volume={0.5} />
@@ -304,12 +320,14 @@ const CenaNojo: React.FC<PropsCena> = ({ dur, q }) => {
   const apaga = prog(f, tNojo + 10, dur, Easing.inOut(Easing.quad));
   return (
     <Sala luz={1 - apaga * 0.8}>
-      <Cam dur={dur} de={1.12} ate={1.24}>
+      <Cam dur={dur} de={1.15} ate={1.25}>
+        <Zoom cortes={[q("nojo") - 4]} origem="50% 50%" passo={-0.15}>
         <div style={{ position: "absolute", left: 140, top: 660, width: 800, height: 420, transform: "rotate(-2deg)" }}>
           <Folha style={{ inset: 0 }} cor={PAPEL.claro} borda={0.5} />
           <div style={{ position: "absolute", left: 50, top: 34, fontFamily: TITULO, fontWeight: 600, fontSize: 26, letterSpacing: "0.24em", color: "#6E5A3E" }}>1º DE ABRIL DE 1846</div>
-          <Escrita linhas={["“Peguei nojo do Goliádkin.”"]} inicio={Math.max(4, tNojo - 14)} fim={tNojo + 16} style={{ position: "absolute", left: 50, top: 160, width: 720, fontFamily: TEXTO, fontStyle: "italic", fontSize: 70 }} />
+          <Escrita linhas={["“Peguei nojo do Goliádkin.”"]} inicio={Math.max(4, tNojo - 14)} fim={tNojo + 16} style={{ position: "absolute", left: 50, top: 160, width: 720, fontFamily: TEXTO, fontStyle: "italic", fontSize: 60 }} />
         </div>
+        </Zoom>
       </Cam>
       <Rotulo texto="DOIS MESES DEPOIS" y={300} tamanho={40} />
       <Som arquivo={S.coracao} em={tNojo} volume={0.45} />
