@@ -53,6 +53,13 @@ Verificado em 29/11/2026 (salvo indicação).
 - **A narrativa se passa a bordo, no lago Ládoga, de Konevets a Valaam, com escala em Korela**: texto do cap. 1, https://mybook.ru/author/nikolaj-leskov/ocharovannyj-strannik-1/read/ — «Мы плыли по Ладожскому озеру от острова Коневца к Валааму и на пути зашли по корабельной надобности в пристань к Кореле».
 - **Viagem de Leskov ao Ládoga e a Valaam em 1872**: https://ru.wikipedia.org/wiki/Очарованный_странник — «Летом 1872 года Лесков совершил путешествие по Ладожскому озеру на остров Валаам… и в город Корелу».
 
+- **Episódio "o prisioneiro da estepe" (doc-estepe, 08/12/2026)**: tudo vem do próprio livro, caps. V a IX, na tradução de Otávio Serra (EPUB do selo). Trechos usados:
+  - "Seja nosso amigo, Iván" (literal, entre aspas no vídeo).
+  - A operação, citada literal no papel: "um artista deles, num minutinho só, cortou a pelinha das minhas solas e derramou ali dentro crina de cavalo picada"; depois, "o tempo todo eu andava de gatinhas".
+  - "Dez anos inteiros: com vinte e três anos me levaram para as Areias de Rin, e no meu trigésimo quarto ano eu fugi."
+  - Os dois forasteiros e o deus Talafá; os fogos "vermelho que nem sangue", depois amarelo, depois azul; a caixa deixada para trás, os "tubinhos de papel", a "terra cáustica", as duas semanas esfregando os calcanhares, o pus; "soltei o maior fogo de artifício que tinha e fui embora".
+  - No vídeo, as aspas só aparecem nas duas falas literais; o resto é narração.
+
 ## Adalbert Stifter e Bunte Steine (verificado em 29/11/2026)
 
 - **Nascimento e morte**: 23 out. 1805, Oberplan, Boêmia (hoje Horní Planá, Tchéquia); 28 jan. 1868, Linz. https://de.wikipedia.org/wiki/Adalbert_Stifter
@@ -210,6 +217,61 @@ Fonte primária: Karel Čapek, "O slově robot" (Lidové noviny, 1933), reproduz
 | Josef Čapek, pintor, morreu em abril de 1945 no campo de Bergen-Belsen | Memorial de Buchenwald, https://www.buchenwald.de/en/geschichte/biografien/ltg-ausstellung/josef-capek : «4/1945 (Bergen-Belsen concentration camp)» (dia incerto: só "abril") |
 | Krakatit (1924): um engenheiro inventa um explosivo de força nunca vista | https://cs.wikipedia.org/wiki/Krakatit : «v roce 1924 byl vydán knižně» e «chemik inženýr Prokop, jemuž se podaří vyrobit nevídaně silnou výbušninu» |
 | Não usar: "traduzida para trinta línguas até 1923" (só fontes secundárias que se repetem) | — |
+
+## Documentário 4: a palavra que Dostoiévski pôs no russo (doc-apagar, 08/12/2026)
+
+Fonte primária: Dostoiévski, *Diário de um Escritor*, novembro de 1877, cap. I, seção II, "A história do verbo stuchevátsia", texto e notas da edição acadêmica: https://azbyka.ru/fiction/dnevnik-pisatelya-1877-1880-1881/81/ (notas: https://azbyka.ru/fiction/dnevnik-pisatelya-1877-1880-1881/114/). Traduções nossas.
+
+| No vídeo | Fonte |
+| --- | --- |
+| a gíria nasceu na turma dele na Escola de Engenharia, do sombreado a nanquim nas plantas ("do escuro para o claro, para o branco, até o nada") | Diário 1877: «Словцо это изобрелось в том классе Главного инженерного училища, в котором был и я»; «стушевывать данную плоскость, с темного на светлое, на белое, и на нет» |
+| "Cadê fulano? Ih, se esbateu por aí" | Diário 1877: «„Где такой-то? — Э, куда-то стушевался!"» (no vídeo, sem aspas tipográficas, como fala da cena) |
+| sumir aos poucos, não de repente, como a sombra no desenho | Diário 1877: «уничтожиться не вдруг, не провалившись сквозь землю, с громом и треском, а […] неприметно» |
+| uns três anos depois, pôs a palavra no livro | Diário 1877: «Года через три я припомнил его и вставил в повесть» |
+| fim de 1845, leitura dos primeiros capítulos na casa de Bielínski; Turguêniev ouviu metade e saiu com pressa; Bielínski interrompeu para elogiar a palavra | Diário 1877: «в начале декабря 45-го года, Белинский настоял, чтоб я прочел у него хоть две-три главы»; «Тургенев, прослушал лишь половину […] и уехал, очень куда-то спешил»; «Белинский прервал меня именно с тем, чтоб похвалить выражение». Data confirmada pelo comentário de Fridlender (Obras em 15 vols., t. 1): https://rvb.ru/dostoevski/02comm/02.htm (nota 536: leu provavelmente os quatro primeiros capítulos; o vídeo diz "os primeiros capítulos") |
+| Goliádkin quer "se esbater" | O Duplo, cap. IV: «этак взять — да и стушеваться» (https://ilibrary.ru/text/18/p.4/index.html); na nossa tradução: "assim pegar — e apagar-se" |
+| o livro foi mal recebido | carta ao irmão Mikhail, 1º/4/1846: «Белинский и все мною недовольны за Голядкина» (https://rvb.ru/dostoevski/01text/vol15/01text/369.htm) |
+| "Da novela todos se esqueceram, e ela merece isso" (entre aspas no vídeo; tradução fiel) | Diário 1877: «Повесть все забыли, она и стоит того» |
+| encontrava a palavra nos jornais, em papéis oficiais e em teses | Diário 1877: «я даже в деловых бумагах, публикуемых в газетах, его встречаю, и даже в ученых диссертациях» |
+| o que mais lhe agradava: ter posto uma palavrinha nova na fala russa | Diário 1877: «удалось ввести совсем новое словечко в русскую речь» |
+| ressalva: a palavra já se ouvia no tempo de Púchkin | nota 529 da edição acadêmica: Dostoiévski «не совсем прав», a palavra já se usava na fala da época de Púchkin (Reiser, 1979) |
+| na nossa tradução, a palavra virou "apagar-se" | tradução de Otávio Serra, cap. IV |
+
+Na tela não aparece o original em cirílico (regra do Mestre, 29/11): só a transliteração *stuchevátsia*.
+
+## Documentário 5: Krakatit, o pó que explode sozinho (doc-krakatit, 08/12/2026)
+
+Livro em tradução do tcheco pelo selo ("em breve": nunca "à venda"). Falas de Prokop tiradas da nossa tradução (capítulos conferidos no texto):
+
+| No vídeo | Fonte |
+| --- | --- |
+| Prokop, engenheiro químico, trabalha com explosivos no seu barracão de laboratório | cap. I: "você ainda trabalha com explosivos?" "Ainda."; cap. IV: "o meu barracão de laboratório lá em cima"; cs.wikipedia: «chemik inženýr Prokop» (https://cs.wikipedia.org/wiki/Krakatit) |
+| o pó deixado na mesa explode sozinho; arrebenta as janelas; ele vai ao chão | cap. I: "aquilo explode sozinho… Eu só deixei o pó na mesa"; "Fui parar no chão. Arrebentou as janelas" |
+| ele grita o nome, Krakatit, de Krakatoa | cap. I: "Krakatoa. Krakatit. […] Quando explodiu, caí no chão e gritei Krakatit."; cs.wikipedia: «Čapek jej nazval podle indonéské sopky Krakatoa» |
+| Krakatoa, 1883, ouvida a 4.800 km | https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa — explosão de 27/8/1883 ouvida em Rodrigues, perto de Maurício, "4,800 km" de distância |
+| 150 gramas num pote de porcelana; "isso arrebenta Praga inteira" (entre aspas; literal da tradução) | cap. I: "uns cento e cinquenta gramas. Lá em cima, naquele pote por-ce-lânico"; "Rapaz, isso arrebenta Praga inteira." |
+| em febre, quebra a matéria: em pó, em moléculas, em átomos; "Eu descobri as explosões atômicas." (literal) | cap. III: "Em pó. Em moléculas. Em átomos. Mas eu quebrei também os átomos."; "Eu descobri as explosões atômicas." |
+| escrito em 1924; 21 anos antes de Hiroshima | livro em 1924 (cs.wikipedia: «v roce 1924 byl vydán knižně»); Hiroshima, 6/8/1945: https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki. O vídeo não diz que Čapek "previu a bomba" (a leitura é discutida) |
+| explode com ondas elétricas, como as do rádio | cap. III: "Com ondas hertzianas"; "foram algumas ondas eletromagnéticas"; mais adiante, a Marconi's Wireless investiga as ondas que detonam o Krakatit |
+| gente poderosa caça Prokop atrás da fórmula | enredo (cs.wikipedia, resumo; e o próprio livro: Carson, Balttin, Daimon) |
+| Čapek, autor da peça que deu ao mundo a palavra robô | seção "Documentário 3" acima |
+
+## Documentário 6: o livro que Nabokov salvou (doc-nabokov, 08/12/2026)
+
+| Fato no vídeo | Fonte |
+|---|---|
+| Nabokov deu aulas de literatura russa nos EUA (Wellesley e Cornell); as aulas saíram em livro em 1981 | *Lectures on Russian Literature* (ed. Fredson Bowers, 1981); en.wikipedia.org/wiki/Lectures_on_Russian_Literature |
+| "não um grande escritor, e sim um escritor bem medíocre" | *Lectures on Russian Literature*, cap. "Fyodor Dostoevski": "Dostoevski is not a great writer, but a rather mediocre one" |
+| "lenga-lenga horrorosa" (Crime e Castigo) | Entrevista à BBC (1969), em *Strong Opinions*: "the ghastly *Crime and Punishment* rigmarole" (lib.ru, NABOKOW/Inter13) |
+| "profeta, jornalista de bobagens, comediante desleixado" | Entrevista à *Playboy* (1964), em *Strong Opinions*: "a prophet, a claptrap journalist and a slapdash comedian" (lib.ru, NABOKOW/Inter03) |
+| "A melhor coisa que ele escreveu me parece ser O Duplo […] É uma obra de arte perfeita" | *Lectures*; trecho publicado no *New York Times* (23/08/1981): "The very best thing he ever wrote seems to me to be *The Double*. […] It is a perfect work of art, that story, but it hardly exists for the followers of Dostoyevsky the Prophet, because it was written in the 1840's, long before his so-called great novels" |
+| "quase ninguém lia O Duplo" (voz: "lamentou que quase ninguém lesse") | Paráfrase do mesmo trecho ("it hardly exists for the followers…"); na tela sem aspas |
+| "imitação descarada de O Nariz, de Gógol" | Entrevista a Alfred Appel (1966/67), em *Strong Opinions*: "Dostoevski's *The Double* is his best work though an obvious and shameless imitation of Gogol's 'Nose'" (lib.ru, NABOKOW/Inter06) |
+| Carta ao irmão, 1º/2/1846: Goliádkin "dez vezes acima de Gente Pobre" | Dostoiévski, carta a M. M. Dostoiévski, 1º/2/1846: "Голядкин выше Бедных людей в 10 раз" (rvb.ru, PSS t. 28/1, carta 33) |
+| Carta de 1º/4/1846: "peguei nojo do Goliádkin" | Carta a M. M. Dostoiévski, 1º/4/1846: "Мне Голядкин опротивел" (rvb.ru, carta 34) |
+| Datas na linha do tempo: O Duplo 1846, Crime e Castigo 1866, O Idiota 1869, Os Irmãos Karamázov 1880 | Datas de publicação em livro/revista (en.wikipedia, Fyodor Dostoevsky bibliography) |
+
+Tela só em português (regra do Mestre); as frases em russo ficam só aqui.
 
 ## Conversa com o leitor (posts de interação, 02/12/2026)
 

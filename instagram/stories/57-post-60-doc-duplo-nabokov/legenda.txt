@@ -1,0 +1,4 @@
+Story "post novo" do post 60 da fila (doc-duplo-nabokov, documentario).
+Chamada no story: Nabokov detestava Dostoiévski. Mas salvou um livro dele.
+Figurinha de LINK (colar na faixa livre do terço de baixo): link: post do feed
+(depois de postar, copie o link do post: ··· › Copiar link). Publicar no mesmo dia do post.

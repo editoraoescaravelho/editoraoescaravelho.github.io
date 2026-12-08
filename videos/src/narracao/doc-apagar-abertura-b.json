@@ -1,0 +1,101 @@
+{
+ "arquivo": "audio/voz/doc-apagar-abertura-b.mp3",
+ "duracao": 7.314,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "1a5ea3d09e5b",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 7.28,
+   "palavras": [
+    0,
+    16
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Desse",
+   "inicio": 0.0,
+   "fim": 0.32
+  },
+  {
+   "t": "livro,",
+   "inicio": 0.4,
+   "fim": 0.88
+  },
+  {
+   "t": "o",
+   "inicio": 0.96,
+   "fim": 1.04
+  },
+  {
+   "t": "próprio",
+   "inicio": 1.12,
+   "fim": 1.44
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 1.48,
+   "fim": 2.08
+  },
+  {
+   "t": "escreveu:",
+   "inicio": 2.16,
+   "fim": 2.64
+  },
+  {
+   "t": "todos",
+   "inicio": 3.12,
+   "fim": 3.44
+  },
+  {
+   "t": "esqueceram,",
+   "inicio": 3.52,
+   "fim": 4.4
+  },
+  {
+   "t": "e",
+   "inicio": 4.48,
+   "fim": 4.56
+  },
+  {
+   "t": "ele",
+   "inicio": 4.64,
+   "fim": 4.72
+  },
+  {
+   "t": "merece.",
+   "inicio": 4.8,
+   "fim": 5.48
+  },
+  {
+   "t": "Mas",
+   "inicio": 5.68,
+   "fim": 5.84
+  },
+  {
+   "t": "uma",
+   "inicio": 5.92,
+   "fim": 6.0
+  },
+  {
+   "t": "palavra",
+   "inicio": 6.08,
+   "fim": 6.4
+  },
+  {
+   "t": "dele",
+   "inicio": 6.48,
+   "fim": 6.72
+  },
+  {
+   "t": "ficou.",
+   "inicio": 6.8,
+   "fim": 7.28
+  }
+ ]
+}

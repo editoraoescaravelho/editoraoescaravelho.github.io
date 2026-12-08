@@ -1,0 +1,101 @@
+{
+ "arquivo": "audio/voz/doc-estepe-abertura-b.mp3",
+ "duracao": 5.486,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "15c154693e38",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 5.44,
+   "palavras": [
+    0,
+    16
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Ele",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "passou",
+   "inicio": 0.32,
+   "fim": 0.72
+  },
+  {
+   "t": "dez",
+   "inicio": 0.92,
+   "fim": 1.12
+  },
+  {
+   "t": "anos",
+   "inicio": 1.28,
+   "fim": 1.44
+  },
+  {
+   "t": "preso",
+   "inicio": 1.52,
+   "fim": 1.8
+  },
+  {
+   "t": "na",
+   "inicio": 1.84,
+   "fim": 1.92
+  },
+  {
+   "t": "estepe.",
+   "inicio": 2.08,
+   "fim": 2.72
+  },
+  {
+   "t": "E",
+   "inicio": 2.76,
+   "fim": 2.8
+  },
+  {
+   "t": "fugiu",
+   "inicio": 2.88,
+   "fim": 3.28
+  },
+  {
+   "t": "com",
+   "inicio": 3.36,
+   "fim": 3.44
+  },
+  {
+   "t": "uma",
+   "inicio": 3.52,
+   "fim": 3.68
+  },
+  {
+   "t": "caixa",
+   "inicio": 3.76,
+   "fim": 4.0
+  },
+  {
+   "t": "de",
+   "inicio": 4.04,
+   "fim": 4.08
+  },
+  {
+   "t": "fogos",
+   "inicio": 4.24,
+   "fim": 4.48
+  },
+  {
+   "t": "de",
+   "inicio": 4.56,
+   "fim": 4.613
+  },
+  {
+   "t": "artifício.",
+   "inicio": 4.667,
+   "fim": 5.44
+  }
+ ]
+}

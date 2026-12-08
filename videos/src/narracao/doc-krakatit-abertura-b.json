@@ -1,0 +1,101 @@
+{
+ "arquivo": "audio/voz/doc-krakatit-abertura-b.mp3",
+ "duracao": 5.329,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "30bf1e7a9070",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 5.28,
+   "palavras": [
+    0,
+    16
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Um",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "químico",
+   "inicio": 0.24,
+   "fim": 0.72
+  },
+  {
+   "t": "deixa",
+   "inicio": 0.76,
+   "fim": 0.96
+  },
+  {
+   "t": "um",
+   "inicio": 1.04,
+   "fim": 1.12
+  },
+  {
+   "t": "pouco",
+   "inicio": 1.16,
+   "fim": 1.36
+  },
+  {
+   "t": "de",
+   "inicio": 1.44,
+   "fim": 1.6
+  },
+  {
+   "t": "pó",
+   "inicio": 1.68,
+   "fim": 1.84
+  },
+  {
+   "t": "em",
+   "inicio": 1.92,
+   "fim": 2.0
+  },
+  {
+   "t": "cima",
+   "inicio": 2.04,
+   "fim": 2.16
+  },
+  {
+   "t": "da",
+   "inicio": 2.24,
+   "fim": 2.32
+  },
+  {
+   "t": "mesa.",
+   "inicio": 2.4,
+   "fim": 3.12
+  },
+  {
+   "t": "E",
+   "inicio": 3.16,
+   "fim": 3.2
+  },
+  {
+   "t": "o",
+   "inicio": 3.28,
+   "fim": 3.36
+  },
+  {
+   "t": "pó",
+   "inicio": 3.44,
+   "fim": 3.6
+  },
+  {
+   "t": "explode",
+   "inicio": 3.76,
+   "fim": 4.4
+  },
+  {
+   "t": "sozinho.",
+   "inicio": 4.56,
+   "fim": 5.28
+  }
+ ]
+}

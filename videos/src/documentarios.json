@@ -475,6 +475,549 @@
      "volume": 0.86
     }
    ]
+  },
+  {
+   "id": "doc-estepe",
+   "livro": "02",
+   "titulo": "O prisioneiro da estepe",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/chopin-preludio-op28-24.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Para ele não fugir, cortaram as solas dos pés dele e enfiaram crina de cavalo lá dentro.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "crina",
+       "quadro": 230,
+       "congelar": true
+      },
+      {
+       "batida": "gatinhas",
+       "quadro": 30,
+       "palavra": "crina"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "fala": "Ele passou dez anos preso na estepe. E fugiu com uma caixa de fogos de artifício.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "caixa",
+       "quadro": 10
+      },
+      {
+       "batida": "tubinho",
+       "quadro": 6,
+       "palavra": "fugiu"
+      }
+     ]
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "duelo",
+     "tipo": "duelo",
+     "fala": "Rússia, século dezenove. Iván, um ex-servo, mata um tártaro num duelo de chicote, e foge com os tártaros para a estepe."
+    },
+    {
+     "id": "amigo",
+     "tipo": "amigo",
+     "fala": "Lá, eles gostam dele. Dizem: seja nosso amigo, Iván."
+    },
+    {
+     "id": "fuga",
+     "tipo": "fuga",
+     "fala": "Mas ele tenta fugir. E é pego."
+    },
+    {
+     "id": "crina",
+     "tipo": "crina",
+     "fala": "Nas palavras dele: um artista deles, num minutinho só, cortou a pelinha das minhas solas e derramou ali dentro crina de cavalo picada.",
+     "pausa": 0.5
+    },
+    {
+     "id": "gatinhas",
+     "tipo": "gatinhas",
+     "fala": "Quando a pele sara, cada passo espeta a carne viva. Ele passa a andar de gatinhas."
+    },
+    {
+     "id": "dez",
+     "tipo": "dez",
+     "fala": "Assim ele vive dez anos. Dos vinte e três aos trinta e quatro."
+    },
+    {
+     "id": "laco",
+     "tipo": "laco",
+     "fala": "Até que uma noite de inverno o céu da estepe pega fogo… e quem vai sair dessa noite como deus é ele."
+    },
+    {
+     "id": "talafa",
+     "tipo": "talafa",
+     "fala": "Dois forasteiros chegam ao acampamento. Dizem que têm um deus, Talafá, que manda o próprio fogo."
+    },
+    {
+     "id": "fogos",
+     "tipo": "fogos",
+     "fala": "De noite, o céu assobia e estoura: vermelho que nem sangue, depois amarelo, depois azul.",
+     "transicao": "clarao"
+    },
+    {
+     "id": "caixa",
+     "tipo": "caixa",
+     "fala": "Os tártaros se escondem. Os forasteiros fogem… e deixam para trás uma caixa."
+    },
+    {
+     "id": "tubinho",
+     "tipo": "tubinho",
+     "fala": "Dentro, tubinhos de papel. Iván acende um, e entende: não é deus nenhum. São fogos de artifício."
+    },
+    {
+     "id": "rendidos",
+     "tipo": "rendidos",
+     "fala": "Os tártaros caem de bruços e pedem perdão. Agora, o deus do fogo é ele."
+    },
+    {
+     "id": "caustica",
+     "tipo": "caustica",
+     "fala": "Mas no fundo da caixa havia outra coisa: uma terra cáustica, que queima a carne.",
+     "pausa": 0.5
+    },
+    {
+     "id": "cura",
+     "tipo": "cura",
+     "fala": "Ele finge que está morrendo e passa duas semanas esfregando aquilo nos calcanhares… até a crina sair com o pus."
+    },
+    {
+     "id": "adeus",
+     "tipo": "adeus",
+     "fala": "Manda todos rezarem três dias dentro das tendas, solta o maior fogo de artifício que tinha… e vai embora.",
+     "transicao": "tinta"
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Isso é um capítulo só de O Peregrino Encantado, de Nikolai Leskov, que traduzimos direto do russo.",
+     "tag": "warmly",
+     "pausa": 0.4
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente peregrino, e eu te mando o link da amostra grátis.",
+     "palavra": "PEREGRINO"
+    }
+   ]
+  },
+  {
+   "id": "doc-apagar",
+   "livro": "01",
+   "titulo": "A palavra que Dostoiévski pôs no russo",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/chopin-noturno-op9-1.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Dostoiévski se gabava de ter posto uma palavra nova na língua russa. E ela nasceu numa aula de desenho.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "esbater",
+       "quadro": 120
+      },
+      {
+       "batida": "giria",
+       "quadro": 30,
+       "palavra": "nasceu"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "fala": "Desse livro, o próprio Dostoiévski escreveu: todos esqueceram, e ele merece. Mas uma palavra dele ficou.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "esquecido",
+       "quadro": 40
+      },
+      {
+       "batida": "ficou",
+       "quadro": 30,
+       "palavra": "palavra"
+      }
+     ]
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "escola",
+     "tipo": "escola",
+     "fala": "São Petersburgo. Na Escola de Engenharia, o jovem Dostoiévski e os colegas passam horas desenhando plantas a nanquim."
+    },
+    {
+     "id": "esbater",
+     "tipo": "esbater",
+     "fala": "O mais difícil era o sombreado: levar a tinta do preto ao claro, ao branco… até o nada."
+    },
+    {
+     "id": "giria",
+     "tipo": "giria",
+     "fala": "Um dia, na turma, nasce uma gíria. Cadê fulano? Ih… se esbateu por aí."
+    },
+    {
+     "id": "sentido",
+     "tipo": "sentido",
+     "fala": "Quer dizer: sumiu. Não de repente, com estrondo… mas aos poucos, como a sombra no desenho."
+    },
+    {
+     "id": "livro-duplo",
+     "tipo": "duplo",
+     "fala": "Uns três anos depois, Dostoiévski se lembra da palavra e a põe num livro: O Duplo.",
+     "transicao": "tinta"
+    },
+    {
+     "id": "bielinski",
+     "tipo": "bielinski",
+     "fala": "No fim de 1845, ele lê os primeiros capítulos numa noite na casa do crítico Bielínski. Turguêniev está lá, ouve só metade e vai embora com pressa."
+    },
+    {
+     "id": "interrompe",
+     "tipo": "interrompe",
+     "fala": "Quando a palavra aparece, Bielínski interrompe a leitura… só para elogiar a palavra.",
+     "pausa": 0.5
+    },
+    {
+     "id": "goliadkin",
+     "tipo": "goliadkin",
+     "fala": "No livro, quem quer se esbater é Goliádkin, um funcionário que só queria sumir no meio da multidão."
+    },
+    {
+     "id": "esquecido",
+     "tipo": "esquecido",
+     "fala": "O livro foi mal recebido. Mais de trinta anos depois, Dostoiévski escreve: da novela todos se esqueceram, e ela merece.",
+     "transicao": "fenda"
+    },
+    {
+     "id": "ficou",
+     "tipo": "ficou",
+     "fala": "Mas a palavra ficou. Ele a encontrava nos jornais, em papéis oficiais, até em teses acadêmicas.",
+     "pausa": 0.4
+    },
+    {
+     "id": "orgulho",
+     "tipo": "orgulho",
+     "fala": "E escreveu que o que mais lhe agradava era isso: ter conseguido pôr uma palavrinha nova na fala russa."
+    },
+    {
+     "id": "ressalva",
+     "tipo": "ressalva",
+     "fala": "Os estudiosos dizem que ele exagerou um pouco: a palavra já se ouvia no tempo de Púchkin."
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Na nossa nova tradução de O Duplo, direta do russo, essa palavra virou… apagar-se.",
+     "tag": "warmly",
+     "pausa": 0.4
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link da amostra grátis.",
+     "palavra": "DUPLO"
+    }
+   ]
+  },
+  {
+   "id": "doc-krakatit",
+   "livro": "10",
+   "titulo": "O pó que explode sozinho",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/chopin-fantasia-op49.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Num romance de mais de cem anos, um personagem grita: eu descobri as explosões atômicas.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "febre",
+       "quadro": 175
+      },
+      {
+       "batida": "vulcao",
+       "quadro": 60,
+       "palavra": "personagem"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "fala": "Um químico deixa um pouco de pó em cima da mesa. E o pó explode sozinho.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "po",
+       "quadro": 20
+      },
+      {
+       "batida": "chao",
+       "quadro": 4,
+       "palavra": "explode"
+      }
+     ]
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "praga",
+     "tipo": "praga",
+     "fala": "Praga, anos vinte. O engenheiro químico Prokop trabalha sozinho, num barracão de laboratório, com explosivos."
+    },
+    {
+     "id": "po",
+     "tipo": "po",
+     "fala": "Uma noite, ele deixa um pouco de pó em cima da mesa… e o pó explode sozinho.",
+     "pausa": 0.4
+    },
+    {
+     "id": "chao",
+     "tipo": "chao",
+     "fala": "Arrebenta as janelas. Prokop vai parar no chão."
+    },
+    {
+     "id": "nome",
+     "tipo": "nome",
+     "fala": "Caído, ele grita um nome: Krakatit. De Krakatoa, o vulcão."
+    },
+    {
+     "id": "vulcao",
+     "tipo": "vulcao",
+     "fala": "O vulcão que, em mil oitocentos e oitenta e três, explodiu tão forte que foi ouvido a quatro mil e oitocentos quilômetros.",
+     "transicao": "clarao"
+    },
+    {
+     "id": "pote",
+     "tipo": "pote",
+     "fala": "E Prokop fez mais. Cento e cinquenta gramas, guardados num pote de porcelana.",
+     "transicao": "tinta"
+    },
+    {
+     "id": "praga-inteira",
+     "tipo": "inteira",
+     "fala": "Nas palavras dele: isso arrebenta Praga inteira.",
+     "pausa": 0.5,
+     "tag": "serious"
+    },
+    {
+     "id": "febre",
+     "tipo": "febre",
+     "fala": "Ardendo em febre, ele diz que quebra a própria matéria. Em pó. Em moléculas. Em átomos."
+    },
+    {
+     "id": "atomica",
+     "tipo": "atomica",
+     "fala": "E solta: eu descobri as explosões atômicas.",
+     "pausa": 0.4
+    },
+    {
+     "id": "ano",
+     "tipo": "ano",
+     "fala": "Isso foi escrito em mil novecentos e vinte e quatro. Vinte e um anos antes de Hiroshima.",
+     "pausa": 0.6,
+     "tag": "softly"
+    },
+    {
+     "id": "ondas",
+     "tipo": "ondas",
+     "fala": "E tem pior: o pó não precisa de fogo. Pode explodir com ondas elétricas, como as do rádio."
+    },
+    {
+     "id": "caca",
+     "tipo": "caca",
+     "fala": "Logo, gente poderosa começa a caçar Prokop atrás da fórmula."
+    },
+    {
+     "id": "capek",
+     "tipo": "capek",
+     "fala": "Quem escreveu isso foi Karel Čapek, o autor da peça que deu ao mundo a palavra robô.",
+     "transicao": "fenda"
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Aqui no Escaravelho, estamos traduzindo Krakatit direto do tcheco.",
+     "tag": "warmly",
+     "pausa": 0.4,
+     "transicao": "dissolve"
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Siga o perfil para saber quando ele chegar."
+    }
+   ]
+  },
+  {
+   "id": "doc-nabokov",
+   "livro": "01",
+   "titulo": "O livro que Nabokov salvou",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/chopin-noturno-op32-2.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Nabokov detestava Dostoiévski. Mas disse que um livro dele era uma obra de arte perfeita.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "duplo",
+       "quadro": 40
+      },
+      {
+       "batida": "perfeita",
+       "quadro": 20,
+       "palavra": "mas"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "fala": "Ele chamou Crime e Castigo de lenga-lenga horrorosa. E salvou um único livro de Dostoiévski.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "crime",
+       "quadro": 10
+      },
+      {
+       "batida": "duplo",
+       "quadro": 40,
+       "palavra": "salvou"
+      }
+     ]
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "nabokov",
+     "tipo": "nabokov",
+     "fala": "Vladimir Nabokov, o autor de Lolita, dava aulas de literatura russa nos Estados Unidos."
+    },
+    {
+     "id": "mediocre",
+     "tipo": "mediocre",
+     "fala": "E não poupava Dostoiévski. Escreveu que ele não era um grande escritor… e sim um escritor bem medíocre."
+    },
+    {
+     "id": "crime",
+     "tipo": "crime",
+     "fala": "Numa entrevista, chamou Crime e Castigo de lenga-lenga horrorosa."
+    },
+    {
+     "id": "profeta",
+     "tipo": "profeta",
+     "fala": "Disse que Dostoiévski era um profeta, um jornalista de bobagens e um comediante desleixado."
+    },
+    {
+     "id": "salvava",
+     "tipo": "salvava",
+     "fala": "Mas havia um livro que ele salvava.",
+     "pausa": 0.6,
+     "tag": "softly"
+    },
+    {
+     "id": "duplo",
+     "tipo": "duplo",
+     "fala": "O Duplo. Um funcionário de Petersburgo encontra um homem idêntico a ele… que vai tomando o lugar dele no emprego.",
+     "transicao": "tinta"
+    },
+    {
+     "id": "perfeita",
+     "tipo": "perfeita",
+     "fala": "Nas aulas, Nabokov disse: é a melhor coisa que ele escreveu. Uma obra de arte perfeita.",
+     "pausa": 0.4
+    },
+    {
+     "id": "gogol",
+     "tipo": "gogol",
+     "fala": "Com uma alfinetada: o livro imita Gógol, o do conto O Nariz, de um jeito descarado."
+    },
+    {
+     "id": "anos",
+     "tipo": "anos",
+     "fala": "E lamentou que quase ninguém lesse O Duplo, porque é dos anos quarenta, muito antes dos grandes romances."
+    },
+    {
+     "id": "irmao",
+     "tipo": "irmao",
+     "fala": "O próprio Dostoiévski, ao terminar, escreveu ao irmão: é dez vezes superior a Gente Pobre.",
+     "transicao": "fenda"
+    },
+    {
+     "id": "nojo",
+     "tipo": "nojo",
+     "fala": "Dois meses depois, no meio das críticas, escreveu: peguei nojo do Goliádkin.",
+     "pausa": 0.4
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Nós traduzimos O Duplo direto do russo. Leia, e decida quem tinha razão.",
+     "tag": "warmly",
+     "pausa": 0.4
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link da amostra grátis.",
+     "palavra": "DUPLO"
+    }
+   ]
   }
  ]
 }

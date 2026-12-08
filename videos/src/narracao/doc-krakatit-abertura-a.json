@@ -1,0 +1,96 @@
+{
+ "arquivo": "audio/voz/doc-krakatit-abertura-a.mp3",
+ "duracao": 5.878,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "d7240a8c1467",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 5.84,
+   "palavras": [
+    0,
+    15
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Num",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "romance",
+   "inicio": 0.36,
+   "fim": 0.72
+  },
+  {
+   "t": "de",
+   "inicio": 0.8,
+   "fim": 0.88
+  },
+  {
+   "t": "mais",
+   "inicio": 0.96,
+   "fim": 1.2
+  },
+  {
+   "t": "de",
+   "inicio": 1.28,
+   "fim": 1.36
+  },
+  {
+   "t": "cem",
+   "inicio": 1.48,
+   "fim": 1.6
+  },
+  {
+   "t": "anos,",
+   "inicio": 1.68,
+   "fim": 2.24
+  },
+  {
+   "t": "um",
+   "inicio": 2.28,
+   "fim": 2.32
+  },
+  {
+   "t": "personagem",
+   "inicio": 2.4,
+   "fim": 2.88
+  },
+  {
+   "t": "grita:",
+   "inicio": 2.96,
+   "fim": 3.48
+  },
+  {
+   "t": "eu",
+   "inicio": 3.68,
+   "fim": 3.76
+  },
+  {
+   "t": "descobri",
+   "inicio": 3.88,
+   "fim": 4.24
+  },
+  {
+   "t": "as",
+   "inicio": 4.28,
+   "fim": 4.32
+  },
+  {
+   "t": "explosões",
+   "inicio": 4.4,
+   "fim": 4.88
+  },
+  {
+   "t": "atômicas.",
+   "inicio": 5.0,
+   "fim": 5.84
+  }
+ ]
+}
