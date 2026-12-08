@@ -204,10 +204,12 @@ const CenaPraga: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <Barracao>
       <Cam dur={dur - tLab} de={1.04} ate={1.16}>
+        <Zoom cortes={[q("explosivos")]} origem="40% 65%" passo={0.3}>
         <Svg>
           <Mesa po={0} />
-          <Figura x={250} y={1420} h={440} pose="casaco" sentido={1} inclina={10} cor="#07050A" semente="prokop" balanco={0.5} />
+          <Figura x={250} y={1370} h={400} pose="casaco" sentido={1} inclina={10} cor="#07050A" semente="prokop" balanco={0.5} />
         </Svg>
+      </Zoom>
       </Cam>
       <Frase l1="Prokop" l2="engenheiro químico" em={tLab + 4} y={300} tamanho={88} />
       <Som arquivo={S.porta} em={tLab} volume={0.4} />
@@ -253,6 +255,7 @@ const CenaChao: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <Barracao luz={0.25}>
       <Cam dur={dur} de={1.1} ate={1.0} dx={40}>
+        <Zoom cortes={[q("prokop")]} origem="35% 70%" passo={0.35}>
         <Svg>
           {/* cacos da janela no chão */}
           {Array.from({ length: 26 }, (_, i) => (
@@ -269,6 +272,7 @@ const CenaChao: React.FC<PropsCena> = ({ dur, q }) => {
             <Figura x={330} y={1340} h={300} pose="casaco" sentido={1} cor="#07050A" semente="prokop2" balanco={0.3} />
           </g>
         </Svg>
+      </Zoom>
       </Cam>
       <Frase l1="arrebenta as janelas" l2="Prokop vai ao chão" em={2} em2={Math.max(10, tChao - 8)} y={300} tamanho={80} />
       <Som arquivo={S.vidro} em={2} volume={0.6} />
@@ -285,14 +289,16 @@ const CenaNome: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 50% 45%, #2A1C14, #07050A 80%)" }}>
       <Cam dur={dur} de={1.0} ate={1.1}>
+        <Zoom cortes={[q("krakatoa") - 2]} origem="50% 40%" passo={0.12}>
         <AbsoluteFill style={{ alignItems: "center", paddingTop: 700 }}>
-          <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 170, letterSpacing: "0.06em", color: C.ouro, textShadow: sombra }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 136, letterSpacing: "0.06em", color: C.ouro, textShadow: sombra }}>
             {letras.split("").map((l, i) => (
               <span key={i} style={{ opacity: prog(f, tK - 4 + i * 2, tK + 4 + i * 2) }}>{l}</span>
             ))}
           </div>
           <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 64, color: C.creme, marginTop: 30, opacity: prog(f, tV - 4, tV + 8), textShadow: sombra }}>de Krakatoa, o vulcão</div>
         </AbsoluteFill>
+      </Zoom>
       </Cam>
       <Rotulo texto="ELE GRITA UM NOME" y={300} tamanho={40} />
       <Som arquivo={SFX.sopro} em={Math.max(0, tK - 4)} volume={0.4} />
@@ -374,10 +380,12 @@ const CenaInteira: React.FC<PropsCena> = ({ dur, q }) => {
       <CeuPraga claro={1} />
       <AbsoluteFill style={{ transform: `translate(${tr.x}px, ${tr.y}px)` }}>
         <Cam dur={dur} de={1.15} ate={1.0} dx={40}>
+        <Zoom cortes={[q("praga")]} origem="50% 70%" passo={0.3}>
           <Svg>
             <SilhuetaPraga janelas={0.5} />
           </Svg>
-        </Cam>
+        </Zoom>
+      </Cam>
       </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 320 }}>
         <Entra em={Math.max(0, q("isso") - 4)}>
@@ -426,6 +434,7 @@ const CenaFebre: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse 70% 55% at 50% 58%, ${ativo >= 3 ? "#28344A" : "#2A1C14"}, #06060A 82%)` }}>
       <Cam dur={dur} de={1.0} ate={1.2}>
+        <Zoom cortes={[q("po"), q("molec"), q("atomos")]} origem="50% 52%" passo={0.12}>
         <Svg>
           {ativo < 2 ? (
             // a matéria (um bloco) que se esfarela em pó
@@ -437,11 +446,12 @@ const CenaFebre: React.FC<PropsCena> = ({ dur, q }) => {
               return <rect key={i} x={380 + gx * 40 + Math.cos(ang) * u * 260} y={820 + gy * 40 + Math.sin(ang) * u * 260} width={38 * (1 - u * 0.7)} height={38 * (1 - u * 0.7)} fill="#B7A68A" />;
             })
           ) : ativo === 2 ? (
-            Array.from({ length: 7 }, (_, i) => <Atomo key={i} x={240 + (i % 3) * 300} y={760 + Math.floor(i / 3) * 260} r={60} semente={`m${i}`} />)
+            Array.from({ length: 7 }, (_, i) => <Atomo key={i} x={300 + (i % 3) * 240} y={760 + Math.floor(i / 3) * 260} r={60} semente={`m${i}`} />)
           ) : (
             <Atomo x={540} y={980} r={170} quebra={prog(f, tAt + 10, dur, Easing.inOut(Easing.quad))} semente="grande" />
           )}
         </Svg>
+      </Zoom>
       </Cam>
       <Rotulo texto="ARDENDO EM FEBRE" y={290} tamanho={38} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 370 }}>
@@ -464,7 +474,8 @@ const CenaAtomica: React.FC<PropsCena> = ({ dur, q }) => {
   const tEu = q("eu");
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 50% 45%, #2E3A50, #07080C 80%)" }}>
-      <Cam dur={dur} de={1.0} ate={1.1}>
+      <Cam dur={dur} de={1.15} ate={1.22}>
+        <Zoom cortes={[q("explos") - 4]} origem="50% 45%" passo={-0.13}>
         <div style={{ position: "absolute", left: 110, top: 660, width: 860, height: 440, transform: "rotate(1.5deg)" }}>
           <Folha style={{ inset: 0 }} cor={PAPEL.claro} borda={0.4} />
           <div style={{ position: "absolute", left: 50, top: 34, fontFamily: TITULO, fontWeight: 600, fontSize: 26, letterSpacing: "0.26em", color: "#6E5A3E" }}>KRAKATIT · 1924 · CAP. III</div>
@@ -474,6 +485,7 @@ const CenaAtomica: React.FC<PropsCena> = ({ dur, q }) => {
             ))}
           </div>
         </div>
+      </Zoom>
       </Cam>
       <Rotulo texto="E SOLTA" y={300} tamanho={40} />
       <Som arquivo={S.coracao} em={Math.max(0, tEu)} volume={0.5} />
@@ -490,10 +502,12 @@ const CenaAno: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 70% 55% at 50% 50%, #1E1A16, #050403 80%)" }}>
       <Cam dur={dur} de={1.0} ate={1.08} dx={0}>
+        <Zoom cortes={[q("hiroshima") - 8]} origem="50% 38%" passo={0.22}>
         <AbsoluteFill style={{ alignItems: "center", paddingTop: 560 }}>
           <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 280, lineHeight: 1, color: ano >= 1945 ? C.creme : C.ouro, textShadow: sombra }}>{ano}</div>
           <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 60, color: C.creme, marginTop: 30, opacity: prog(f, t1 - 2, t1 + 10), textShadow: sombra }}>Hiroshima</div>
         </AbsoluteFill>
+      </Zoom>
       </Cam>
       <Rotulo texto="ESCRITO EM 1924" y={300} tamanho={42} />
       <Som arquivo={S.relogio} em={t0} volume={0.5} />
@@ -540,6 +554,7 @@ const CenaCaca: React.FC<PropsCena> = ({ dur, q }) => {
       <CeuPraga />
       <Neve n={70} semente="caca" forca={0.5} />
       <Cam dur={dur} de={1.0} ate={1.12} dx={-80}>
+        <Zoom cortes={[q("formula") - 6]} origem="60% 72%" passo={0.35}>
         <Svg>
           <SilhuetaPraga y={1120} cor="#0A1020" janelas={0.2} />
           <rect x={-40} y={1250} width={1160} height={600} fill={C.recorte} />
@@ -548,6 +563,7 @@ const CenaCaca: React.FC<PropsCena> = ({ dur, q }) => {
             <Figura key={k} x={interpolate(f, [0, dur], [-200 - k * 150, 380 - k * 150], clamp)} y={1330} h={360 + k * 20} pose="casaco" sentido={1} cor="#000" semente={`ca${k}`} inclina={8} />
           ))}
         </Svg>
+      </Zoom>
       </Cam>
       <Frase l1="todos querem" l2="a fórmula" em={2} em2={Math.max(10, tCaca)} y={300} tamanho={96} />
       {Array.from({ length: Math.ceil(dur / 10) }, (_, k) => (
@@ -563,9 +579,11 @@ const CenaCapek: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 50% 55%, #2A2420, #08070A 80%)" }}>
       <Cam dur={dur} de={1.0} ate={1.1}>
+        <Zoom cortes={[q("autor")]} origem="50% 31%" passo={0.12}>
         <div style={{ position: "absolute", left: 300, top: 600, width: 480, height: 700, boxShadow: "0 30px 60px rgba(0,0,0,0.6)", transform: "rotate(-2deg)" }}>
           <Img src={staticFile("historia/rur/capa-josef-capek-1920.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </div>
+      </Zoom>
       </Cam>
       <Frase l1="Karel Čapek" l2="o autor de R.U.R." em={2} em2={Math.max(10, tRobo - 10)} y={300} tamanho={90} />
       <Poeira n={40} semente="capek" />
