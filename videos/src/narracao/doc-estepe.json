@@ -1,0 +1,1515 @@
+{
+ "arquivo": "audio/voz/doc-estepe.mp3",
+ "duracao": 100.441,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "3185c42a4289",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "duelo",
+   "inicio": 0.0,
+   "fim": 8.32,
+   "palavras": [
+    0,
+    21
+   ]
+  },
+  {
+   "id": "amigo",
+   "inicio": 8.4,
+   "fim": 12.32,
+   "palavras": [
+    21,
+    30
+   ]
+  },
+  {
+   "id": "fuga",
+   "inicio": 12.4,
+   "fim": 14.68,
+   "palavras": [
+    30,
+    37
+   ]
+  },
+  {
+   "id": "crina",
+   "inicio": 14.88,
+   "fim": 23.52,
+   "palavras": [
+    37,
+    60
+   ]
+  },
+  {
+   "id": "gatinhas",
+   "inicio": 23.56,
+   "fim": 29.36,
+   "palavras": [
+    60,
+    76
+   ]
+  },
+  {
+   "id": "dez",
+   "inicio": 29.48,
+   "fim": 33.44,
+   "palavras": [
+    76,
+    89
+   ]
+  },
+  {
+   "id": "laco",
+   "inicio": 33.52,
+   "fim": 40.2,
+   "palavras": [
+    89,
+    111
+   ]
+  },
+  {
+   "id": "talafa",
+   "inicio": 40.48,
+   "fim": 46.8,
+   "palavras": [
+    111,
+    127
+   ]
+  },
+  {
+   "id": "fogos",
+   "inicio": 46.84,
+   "fim": 53.28,
+   "palavras": [
+    127,
+    142
+   ]
+  },
+  {
+   "id": "caixa",
+   "inicio": 53.36,
+   "fim": 58.4,
+   "palavras": [
+    142,
+    155
+   ]
+  },
+  {
+   "id": "tubinho",
+   "inicio": 58.44,
+   "fim": 65.36,
+   "palavras": [
+    155,
+    172
+   ]
+  },
+  {
+   "id": "rendidos",
+   "inicio": 65.44,
+   "fim": 70.96,
+   "palavras": [
+    172,
+    187
+   ]
+  },
+  {
+   "id": "caustica",
+   "inicio": 71.04,
+   "fim": 76.32,
+   "palavras": [
+    187,
+    202
+   ]
+  },
+  {
+   "id": "cura",
+   "inicio": 76.44,
+   "fim": 83.52,
+   "palavras": [
+    202,
+    222
+   ]
+  },
+  {
+   "id": "adeus",
+   "inicio": 83.56,
+   "fim": 90.48,
+   "palavras": [
+    222,
+    241
+   ]
+  },
+  {
+   "id": "selo",
+   "inicio": 91.0,
+   "fim": 96.8,
+   "palavras": [
+    241,
+    258
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 96.96,
+   "fim": 100.48,
+   "palavras": [
+    258,
+    269
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Rússia,",
+   "inicio": 0.0,
+   "fim": 0.72
+  },
+  {
+   "t": "século",
+   "inicio": 0.8,
+   "fim": 1.12
+  },
+  {
+   "t": "dezenove.",
+   "inicio": 1.2,
+   "fim": 2.32
+  },
+  {
+   "t": "Iván,",
+   "inicio": 2.4,
+   "fim": 2.88
+  },
+  {
+   "t": "um",
+   "inicio": 2.96,
+   "fim": 3.04
+  },
+  {
+   "t": "ex-servo,",
+   "inicio": 3.12,
+   "fim": 3.76
+  },
+  {
+   "t": "mata",
+   "inicio": 3.84,
+   "fim": 4.0
+  },
+  {
+   "t": "um",
+   "inicio": 4.08,
+   "fim": 4.16
+  },
+  {
+   "t": "tártaro",
+   "inicio": 4.24,
+   "fim": 4.64
+  },
+  {
+   "t": "num",
+   "inicio": 4.72,
+   "fim": 4.8
+  },
+  {
+   "t": "duelo",
+   "inicio": 4.88,
+   "fim": 5.2
+  },
+  {
+   "t": "de",
+   "inicio": 5.24,
+   "fim": 5.28
+  },
+  {
+   "t": "chicote,",
+   "inicio": 5.32,
+   "fim": 6.0
+  },
+  {
+   "t": "e",
+   "inicio": 6.04,
+   "fim": 6.08
+  },
+  {
+   "t": "foge",
+   "inicio": 6.24,
+   "fim": 6.48
+  },
+  {
+   "t": "com",
+   "inicio": 6.56,
+   "fim": 6.64
+  },
+  {
+   "t": "os",
+   "inicio": 6.72,
+   "fim": 6.8
+  },
+  {
+   "t": "tártaros",
+   "inicio": 6.88,
+   "fim": 7.28
+  },
+  {
+   "t": "para",
+   "inicio": 7.36,
+   "fim": 7.44
+  },
+  {
+   "t": "a",
+   "inicio": 7.52,
+   "fim": 7.6
+  },
+  {
+   "t": "estepe.",
+   "inicio": 7.68,
+   "fim": 8.32
+  },
+  {
+   "t": "Lá,",
+   "inicio": 8.4,
+   "fim": 8.8
+  },
+  {
+   "t": "eles",
+   "inicio": 8.84,
+   "fim": 9.04
+  },
+  {
+   "t": "gostam",
+   "inicio": 9.12,
+   "fim": 9.44
+  },
+  {
+   "t": "dele.",
+   "inicio": 9.52,
+   "fim": 10.08
+  },
+  {
+   "t": "Dizem:",
+   "inicio": 10.12,
+   "fim": 10.64
+  },
+  {
+   "t": "seja",
+   "inicio": 10.8,
+   "fim": 11.04
+  },
+  {
+   "t": "nosso",
+   "inicio": 11.12,
+   "fim": 11.24
+  },
+  {
+   "t": "amigo,",
+   "inicio": 11.28,
+   "fim": 11.653
+  },
+  {
+   "t": "Iván.",
+   "inicio": 11.707,
+   "fim": 12.32
+  },
+  {
+   "t": "Mas",
+   "inicio": 12.4,
+   "fim": 12.48
+  },
+  {
+   "t": "ele",
+   "inicio": 12.56,
+   "fim": 12.72
+  },
+  {
+   "t": "tenta",
+   "inicio": 12.8,
+   "fim": 13.04
+  },
+  {
+   "t": "fugir.",
+   "inicio": 13.08,
+   "fim": 13.68
+  },
+  {
+   "t": "E",
+   "inicio": 13.84,
+   "fim": 13.92
+  },
+  {
+   "t": "é",
+   "inicio": 14.0,
+   "fim": 14.08
+  },
+  {
+   "t": "pego.",
+   "inicio": 14.2,
+   "fim": 14.68
+  },
+  {
+   "t": "Nas",
+   "inicio": 14.88,
+   "fim": 14.96
+  },
+  {
+   "t": "palavras",
+   "inicio": 15.04,
+   "fim": 15.44
+  },
+  {
+   "t": "dele:",
+   "inicio": 15.52,
+   "fim": 16.08
+  },
+  {
+   "t": "um",
+   "inicio": 16.16,
+   "fim": 16.24
+  },
+  {
+   "t": "artista",
+   "inicio": 16.32,
+   "fim": 16.72
+  },
+  {
+   "t": "deles,",
+   "inicio": 16.8,
+   "fim": 17.36
+  },
+  {
+   "t": "num",
+   "inicio": 17.4,
+   "fim": 17.44
+  },
+  {
+   "t": "minutinho",
+   "inicio": 17.52,
+   "fim": 18.0
+  },
+  {
+   "t": "só,",
+   "inicio": 18.16,
+   "fim": 18.56
+  },
+  {
+   "t": "cortou",
+   "inicio": 18.6,
+   "fim": 18.96
+  },
+  {
+   "t": "a",
+   "inicio": 19.0,
+   "fim": 19.04
+  },
+  {
+   "t": "pelinha",
+   "inicio": 19.12,
+   "fim": 19.52
+  },
+  {
+   "t": "das",
+   "inicio": 19.6,
+   "fim": 19.68
+  },
+  {
+   "t": "minhas",
+   "inicio": 19.76,
+   "fim": 20.0
+  },
+  {
+   "t": "solas",
+   "inicio": 20.04,
+   "fim": 20.4
+  },
+  {
+   "t": "e",
+   "inicio": 20.56,
+   "fim": 20.64
+  },
+  {
+   "t": "derramou",
+   "inicio": 20.72,
+   "fim": 21.12
+  },
+  {
+   "t": "ali",
+   "inicio": 21.2,
+   "fim": 21.28
+  },
+  {
+   "t": "dentro",
+   "inicio": 21.36,
+   "fim": 21.68
+  },
+  {
+   "t": "crina",
+   "inicio": 21.84,
+   "fim": 22.16
+  },
+  {
+   "t": "de",
+   "inicio": 22.2,
+   "fim": 22.24
+  },
+  {
+   "t": "cavalo",
+   "inicio": 22.32,
+   "fim": 22.64
+  },
+  {
+   "t": "picada.",
+   "inicio": 22.72,
+   "fim": 23.52
+  },
+  {
+   "t": "Quando",
+   "inicio": 23.56,
+   "fim": 23.68
+  },
+  {
+   "t": "a",
+   "inicio": 23.76,
+   "fim": 23.8
+  },
+  {
+   "t": "pele",
+   "inicio": 23.84,
+   "fim": 24.08
+  },
+  {
+   "t": "sara,",
+   "inicio": 24.16,
+   "fim": 24.72
+  },
+  {
+   "t": "cada",
+   "inicio": 24.76,
+   "fim": 24.96
+  },
+  {
+   "t": "passo",
+   "inicio": 25.2,
+   "fim": 25.48
+  },
+  {
+   "t": "espeta",
+   "inicio": 25.52,
+   "fim": 26.0
+  },
+  {
+   "t": "a",
+   "inicio": 26.04,
+   "fim": 26.08
+  },
+  {
+   "t": "carne",
+   "inicio": 26.16,
+   "fim": 26.4
+  },
+  {
+   "t": "viva.",
+   "inicio": 26.48,
+   "fim": 27.16
+  },
+  {
+   "t": "Ele",
+   "inicio": 27.44,
+   "fim": 27.6
+  },
+  {
+   "t": "passa",
+   "inicio": 27.68,
+   "fim": 27.88
+  },
+  {
+   "t": "a",
+   "inicio": 27.92,
+   "fim": 27.973
+  },
+  {
+   "t": "andar",
+   "inicio": 28.027,
+   "fim": 28.24
+  },
+  {
+   "t": "de",
+   "inicio": 28.28,
+   "fim": 28.32
+  },
+  {
+   "t": "gatinhas.",
+   "inicio": 28.4,
+   "fim": 29.36
+  },
+  {
+   "t": "Assim",
+   "inicio": 29.48,
+   "fim": 29.76
+  },
+  {
+   "t": "ele",
+   "inicio": 29.84,
+   "fim": 29.92
+  },
+  {
+   "t": "vive",
+   "inicio": 30.0,
+   "fim": 30.24
+  },
+  {
+   "t": "dez",
+   "inicio": 30.32,
+   "fim": 30.56
+  },
+  {
+   "t": "anos.",
+   "inicio": 30.64,
+   "fim": 31.2
+  },
+  {
+   "t": "Dos",
+   "inicio": 31.28,
+   "fim": 31.36
+  },
+  {
+   "t": "vinte",
+   "inicio": 31.44,
+   "fim": 31.52
+  },
+  {
+   "t": "e",
+   "inicio": 31.6,
+   "fim": 31.68
+  },
+  {
+   "t": "três",
+   "inicio": 31.76,
+   "fim": 31.92
+  },
+  {
+   "t": "aos",
+   "inicio": 32.16,
+   "fim": 32.32
+  },
+  {
+   "t": "trinta",
+   "inicio": 32.4,
+   "fim": 32.56
+  },
+  {
+   "t": "e",
+   "inicio": 32.64,
+   "fim": 32.72
+  },
+  {
+   "t": "quatro.",
+   "inicio": 32.76,
+   "fim": 33.44
+  },
+  {
+   "t": "Até",
+   "inicio": 33.52,
+   "fim": 33.64
+  },
+  {
+   "t": "que",
+   "inicio": 33.68,
+   "fim": 33.76
+  },
+  {
+   "t": "uma",
+   "inicio": 33.84,
+   "fim": 33.92
+  },
+  {
+   "t": "noite",
+   "inicio": 34.0,
+   "fim": 34.24
+  },
+  {
+   "t": "de",
+   "inicio": 34.28,
+   "fim": 34.32
+  },
+  {
+   "t": "inverno",
+   "inicio": 34.4,
+   "fim": 34.8
+  },
+  {
+   "t": "o",
+   "inicio": 34.96,
+   "fim": 35.04
+  },
+  {
+   "t": "céu",
+   "inicio": 35.2,
+   "fim": 35.36
+  },
+  {
+   "t": "da",
+   "inicio": 35.44,
+   "fim": 35.52
+  },
+  {
+   "t": "estepe",
+   "inicio": 35.68,
+   "fim": 36.0
+  },
+  {
+   "t": "pega",
+   "inicio": 36.08,
+   "fim": 36.24
+  },
+  {
+   "t": "fogo…",
+   "inicio": 36.4,
+   "fim": 37.04
+  },
+  {
+   "t": "e",
+   "inicio": 37.08,
+   "fim": 37.12
+  },
+  {
+   "t": "quem",
+   "inicio": 37.2,
+   "fim": 37.36
+  },
+  {
+   "t": "vai",
+   "inicio": 37.44,
+   "fim": 37.52
+  },
+  {
+   "t": "sair",
+   "inicio": 37.6,
+   "fim": 37.84
+  },
+  {
+   "t": "dessa",
+   "inicio": 37.88,
+   "fim": 38.08
+  },
+  {
+   "t": "noite",
+   "inicio": 38.16,
+   "fim": 38.4
+  },
+  {
+   "t": "como",
+   "inicio": 38.48,
+   "fim": 38.72
+  },
+  {
+   "t": "deus",
+   "inicio": 38.8,
+   "fim": 39.2
+  },
+  {
+   "t": "é",
+   "inicio": 39.44,
+   "fim": 39.52
+  },
+  {
+   "t": "ele.",
+   "inicio": 39.6,
+   "fim": 40.2
+  },
+  {
+   "t": "Dois",
+   "inicio": 40.48,
+   "fim": 40.68
+  },
+  {
+   "t": "forasteiros",
+   "inicio": 40.72,
+   "fim": 41.44
+  },
+  {
+   "t": "chegam",
+   "inicio": 41.52,
+   "fim": 41.76
+  },
+  {
+   "t": "ao",
+   "inicio": 41.8,
+   "fim": 41.84
+  },
+  {
+   "t": "acampamento.",
+   "inicio": 41.92,
+   "fim": 42.88
+  },
+  {
+   "t": "Dizem",
+   "inicio": 42.96,
+   "fim": 43.2
+  },
+  {
+   "t": "que",
+   "inicio": 43.24,
+   "fim": 43.28
+  },
+  {
+   "t": "têm",
+   "inicio": 43.36,
+   "fim": 43.52
+  },
+  {
+   "t": "um",
+   "inicio": 43.56,
+   "fim": 43.6
+  },
+  {
+   "t": "deus,",
+   "inicio": 43.68,
+   "fim": 44.24
+  },
+  {
+   "t": "Talafá,",
+   "inicio": 44.28,
+   "fim": 44.96
+  },
+  {
+   "t": "que",
+   "inicio": 45.0,
+   "fim": 45.04
+  },
+  {
+   "t": "manda",
+   "inicio": 45.2,
+   "fim": 45.44
+  },
+  {
+   "t": "o",
+   "inicio": 45.52,
+   "fim": 45.6
+  },
+  {
+   "t": "próprio",
+   "inicio": 45.64,
+   "fim": 45.92
+  },
+  {
+   "t": "fogo.",
+   "inicio": 46.08,
+   "fim": 46.8
+  },
+  {
+   "t": "De",
+   "inicio": 46.84,
+   "fim": 46.88
+  },
+  {
+   "t": "noite,",
+   "inicio": 46.96,
+   "fim": 47.44
+  },
+  {
+   "t": "o",
+   "inicio": 47.48,
+   "fim": 47.52
+  },
+  {
+   "t": "céu",
+   "inicio": 47.6,
+   "fim": 47.76
+  },
+  {
+   "t": "assobia",
+   "inicio": 47.84,
+   "fim": 48.48
+  },
+  {
+   "t": "e",
+   "inicio": 48.56,
+   "fim": 48.64
+  },
+  {
+   "t": "estoura:",
+   "inicio": 48.8,
+   "fim": 49.52
+  },
+  {
+   "t": "vermelho",
+   "inicio": 49.6,
+   "fim": 50.08
+  },
+  {
+   "t": "que",
+   "inicio": 50.16,
+   "fim": 50.24
+  },
+  {
+   "t": "nem",
+   "inicio": 50.293,
+   "fim": 50.4
+  },
+  {
+   "t": "sangue,",
+   "inicio": 50.48,
+   "fim": 51.04
+  },
+  {
+   "t": "depois",
+   "inicio": 51.12,
+   "fim": 51.36
+  },
+  {
+   "t": "amarelo,",
+   "inicio": 51.44,
+   "fim": 52.08
+  },
+  {
+   "t": "depois",
+   "inicio": 52.16,
+   "fim": 52.4
+  },
+  {
+   "t": "azul.",
+   "inicio": 52.48,
+   "fim": 53.28
+  },
+  {
+   "t": "Os",
+   "inicio": 53.36,
+   "fim": 53.44
+  },
+  {
+   "t": "tártaros",
+   "inicio": 53.52,
+   "fim": 53.92
+  },
+  {
+   "t": "se",
+   "inicio": 53.96,
+   "fim": 54.0
+  },
+  {
+   "t": "escondem.",
+   "inicio": 54.08,
+   "fim": 54.8
+  },
+  {
+   "t": "Os",
+   "inicio": 54.84,
+   "fim": 54.88
+  },
+  {
+   "t": "forasteiros",
+   "inicio": 54.96,
+   "fim": 55.52
+  },
+  {
+   "t": "fogem…",
+   "inicio": 55.6,
+   "fim": 56.24
+  },
+  {
+   "t": "e",
+   "inicio": 56.28,
+   "fim": 56.32
+  },
+  {
+   "t": "deixam",
+   "inicio": 56.4,
+   "fim": 56.72
+  },
+  {
+   "t": "para",
+   "inicio": 56.8,
+   "fim": 56.88
+  },
+  {
+   "t": "trás",
+   "inicio": 56.96,
+   "fim": 57.28
+  },
+  {
+   "t": "uma",
+   "inicio": 57.36,
+   "fim": 57.52
+  },
+  {
+   "t": "caixa.",
+   "inicio": 57.6,
+   "fim": 58.4
+  },
+  {
+   "t": "Dentro,",
+   "inicio": 58.44,
+   "fim": 58.96
+  },
+  {
+   "t": "tubinhos",
+   "inicio": 59.0,
+   "fim": 59.44
+  },
+  {
+   "t": "de",
+   "inicio": 59.48,
+   "fim": 59.52
+  },
+  {
+   "t": "papel.",
+   "inicio": 59.6,
+   "fim": 60.08
+  },
+  {
+   "t": "Iván",
+   "inicio": 60.4,
+   "fim": 60.72
+  },
+  {
+   "t": "acende",
+   "inicio": 60.8,
+   "fim": 61.12
+  },
+  {
+   "t": "um,",
+   "inicio": 61.2,
+   "fim": 61.44
+  },
+  {
+   "t": "e",
+   "inicio": 61.48,
+   "fim": 61.52
+  },
+  {
+   "t": "entende:",
+   "inicio": 61.64,
+   "fim": 62.32
+  },
+  {
+   "t": "não",
+   "inicio": 62.4,
+   "fim": 62.48
+  },
+  {
+   "t": "é",
+   "inicio": 62.56,
+   "fim": 62.6
+  },
+  {
+   "t": "deus",
+   "inicio": 62.64,
+   "fim": 62.88
+  },
+  {
+   "t": "nenhum.",
+   "inicio": 62.96,
+   "fim": 63.52
+  },
+  {
+   "t": "São",
+   "inicio": 63.56,
+   "fim": 63.76
+  },
+  {
+   "t": "fogos",
+   "inicio": 63.84,
+   "fim": 64.16
+  },
+  {
+   "t": "de",
+   "inicio": 64.2,
+   "fim": 64.24
+  },
+  {
+   "t": "artifício.",
+   "inicio": 64.32,
+   "fim": 65.36
+  },
+  {
+   "t": "Os",
+   "inicio": 65.44,
+   "fim": 65.52
+  },
+  {
+   "t": "tártaros",
+   "inicio": 65.6,
+   "fim": 66.08
+  },
+  {
+   "t": "caem",
+   "inicio": 66.16,
+   "fim": 66.32
+  },
+  {
+   "t": "de",
+   "inicio": 66.4,
+   "fim": 66.48
+  },
+  {
+   "t": "bruços",
+   "inicio": 66.6,
+   "fim": 66.96
+  },
+  {
+   "t": "e",
+   "inicio": 67.04,
+   "fim": 67.12
+  },
+  {
+   "t": "pedem",
+   "inicio": 67.2,
+   "fim": 67.44
+  },
+  {
+   "t": "perdão.",
+   "inicio": 67.52,
+   "fim": 68.24
+  },
+  {
+   "t": "Agora,",
+   "inicio": 68.32,
+   "fim": 68.96
+  },
+  {
+   "t": "o",
+   "inicio": 69.0,
+   "fim": 69.04
+  },
+  {
+   "t": "deus",
+   "inicio": 69.2,
+   "fim": 69.36
+  },
+  {
+   "t": "do",
+   "inicio": 69.44,
+   "fim": 69.52
+  },
+  {
+   "t": "fogo",
+   "inicio": 69.6,
+   "fim": 69.92
+  },
+  {
+   "t": "é",
+   "inicio": 70.08,
+   "fim": 70.24
+  },
+  {
+   "t": "ele.",
+   "inicio": 70.4,
+   "fim": 70.96
+  },
+  {
+   "t": "Mas",
+   "inicio": 71.04,
+   "fim": 71.12
+  },
+  {
+   "t": "no",
+   "inicio": 71.2,
+   "fim": 71.28
+  },
+  {
+   "t": "fundo",
+   "inicio": 71.32,
+   "fim": 71.52
+  },
+  {
+   "t": "da",
+   "inicio": 71.6,
+   "fim": 71.68
+  },
+  {
+   "t": "caixa",
+   "inicio": 71.76,
+   "fim": 72.16
+  },
+  {
+   "t": "havia",
+   "inicio": 72.2,
+   "fim": 72.56
+  },
+  {
+   "t": "outra",
+   "inicio": 72.6,
+   "fim": 72.88
+  },
+  {
+   "t": "coisa:",
+   "inicio": 72.96,
+   "fim": 73.52
+  },
+  {
+   "t": "uma",
+   "inicio": 73.6,
+   "fim": 73.68
+  },
+  {
+   "t": "terra",
+   "inicio": 73.84,
+   "fim": 74.08
+  },
+  {
+   "t": "cáustica,",
+   "inicio": 74.16,
+   "fim": 74.8
+  },
+  {
+   "t": "que",
+   "inicio": 74.88,
+   "fim": 74.96
+  },
+  {
+   "t": "queima",
+   "inicio": 75.12,
+   "fim": 75.36
+  },
+  {
+   "t": "a",
+   "inicio": 75.4,
+   "fim": 75.44
+  },
+  {
+   "t": "carne.",
+   "inicio": 75.52,
+   "fim": 76.32
+  },
+  {
+   "t": "Ele",
+   "inicio": 76.44,
+   "fim": 76.56
+  },
+  {
+   "t": "finge",
+   "inicio": 76.6,
+   "fim": 76.88
+  },
+  {
+   "t": "que",
+   "inicio": 76.92,
+   "fim": 76.96
+  },
+  {
+   "t": "está",
+   "inicio": 77.04,
+   "fim": 77.2
+  },
+  {
+   "t": "morrendo",
+   "inicio": 77.28,
+   "fim": 77.68
+  },
+  {
+   "t": "e",
+   "inicio": 77.76,
+   "fim": 77.92
+  },
+  {
+   "t": "passa",
+   "inicio": 78.0,
+   "fim": 78.32
+  },
+  {
+   "t": "duas",
+   "inicio": 78.4,
+   "fim": 78.56
+  },
+  {
+   "t": "semanas",
+   "inicio": 78.64,
+   "fim": 79.12
+  },
+  {
+   "t": "esfregando",
+   "inicio": 79.2,
+   "fim": 79.68
+  },
+  {
+   "t": "aquilo",
+   "inicio": 79.8,
+   "fim": 80.08
+  },
+  {
+   "t": "nos",
+   "inicio": 80.16,
+   "fim": 80.24
+  },
+  {
+   "t": "calcanhares…",
+   "inicio": 80.32,
+   "fim": 81.12
+  },
+  {
+   "t": "até",
+   "inicio": 81.24,
+   "fim": 81.44
+  },
+  {
+   "t": "a",
+   "inicio": 81.48,
+   "fim": 81.52
+  },
+  {
+   "t": "crina",
+   "inicio": 81.6,
+   "fim": 82.0
+  },
+  {
+   "t": "sair",
+   "inicio": 82.04,
+   "fim": 82.4
+  },
+  {
+   "t": "com",
+   "inicio": 82.48,
+   "fim": 82.56
+  },
+  {
+   "t": "o",
+   "inicio": 82.64,
+   "fim": 82.72
+  },
+  {
+   "t": "pus.",
+   "inicio": 82.92,
+   "fim": 83.52
+  },
+  {
+   "t": "Manda",
+   "inicio": 83.56,
+   "fim": 83.84
+  },
+  {
+   "t": "todos",
+   "inicio": 83.92,
+   "fim": 84.24
+  },
+  {
+   "t": "rezarem",
+   "inicio": 84.36,
+   "fim": 84.8
+  },
+  {
+   "t": "três",
+   "inicio": 84.88,
+   "fim": 85.04
+  },
+  {
+   "t": "dias",
+   "inicio": 85.2,
+   "fim": 85.44
+  },
+  {
+   "t": "dentro",
+   "inicio": 85.52,
+   "fim": 85.72
+  },
+  {
+   "t": "das",
+   "inicio": 85.76,
+   "fim": 85.92
+  },
+  {
+   "t": "tendas,",
+   "inicio": 86.0,
+   "fim": 86.64
+  },
+  {
+   "t": "solta",
+   "inicio": 86.72,
+   "fim": 86.96
+  },
+  {
+   "t": "o",
+   "inicio": 87.04,
+   "fim": 87.08
+  },
+  {
+   "t": "maior",
+   "inicio": 87.12,
+   "fim": 87.52
+  },
+  {
+   "t": "fogo",
+   "inicio": 87.68,
+   "fim": 87.92
+  },
+  {
+   "t": "de",
+   "inicio": 87.96,
+   "fim": 88.0
+  },
+  {
+   "t": "artifício",
+   "inicio": 88.08,
+   "fim": 88.48
+  },
+  {
+   "t": "que",
+   "inicio": 88.56,
+   "fim": 88.72
+  },
+  {
+   "t": "tinha…",
+   "inicio": 88.76,
+   "fim": 89.36
+  },
+  {
+   "t": "e",
+   "inicio": 89.4,
+   "fim": 89.44
+  },
+  {
+   "t": "vai",
+   "inicio": 89.52,
+   "fim": 89.68
+  },
+  {
+   "t": "embora.",
+   "inicio": 89.76,
+   "fim": 90.48
+  },
+  {
+   "t": "Isso",
+   "inicio": 91.0,
+   "fim": 91.12
+  },
+  {
+   "t": "é",
+   "inicio": 91.2,
+   "fim": 91.227
+  },
+  {
+   "t": "um",
+   "inicio": 91.253,
+   "fim": 91.28
+  },
+  {
+   "t": "capítulo",
+   "inicio": 91.36,
+   "fim": 91.84
+  },
+  {
+   "t": "só",
+   "inicio": 91.92,
+   "fim": 92.16
+  },
+  {
+   "t": "de",
+   "inicio": 92.24,
+   "fim": 92.32
+  },
+  {
+   "t": "O",
+   "inicio": 92.36,
+   "fim": 92.4
+  },
+  {
+   "t": "Peregrino",
+   "inicio": 92.48,
+   "fim": 92.96
+  },
+  {
+   "t": "Encantado,",
+   "inicio": 93.04,
+   "fim": 93.68
+  },
+  {
+   "t": "de",
+   "inicio": 93.72,
+   "fim": 93.76
+  },
+  {
+   "t": "Nikolai",
+   "inicio": 93.84,
+   "fim": 94.24
+  },
+  {
+   "t": "Leskov,",
+   "inicio": 94.36,
+   "fim": 94.96
+  },
+  {
+   "t": "que",
+   "inicio": 95.0,
+   "fim": 95.04
+  },
+  {
+   "t": "traduzimos",
+   "inicio": 95.16,
+   "fim": 95.6
+  },
+  {
+   "t": "direto",
+   "inicio": 95.68,
+   "fim": 96.08
+  },
+  {
+   "t": "do",
+   "inicio": 96.16,
+   "fim": 96.24
+  },
+  {
+   "t": "russo.",
+   "inicio": 96.36,
+   "fim": 96.8
+  },
+  {
+   "t": "Comente",
+   "inicio": 96.96,
+   "fim": 97.36
+  },
+  {
+   "t": "peregrino,",
+   "inicio": 97.52,
+   "fim": 98.24
+  },
+  {
+   "t": "e",
+   "inicio": 98.28,
+   "fim": 98.32
+  },
+  {
+   "t": "eu",
+   "inicio": 98.36,
+   "fim": 98.4
+  },
+  {
+   "t": "te",
+   "inicio": 98.48,
+   "fim": 98.56
+  },
+  {
+   "t": "mando",
+   "inicio": 98.64,
+   "fim": 98.8
+  },
+  {
+   "t": "o",
+   "inicio": 98.88,
+   "fim": 98.92
+  },
+  {
+   "t": "link",
+   "inicio": 98.96,
+   "fim": 99.2
+  },
+  {
+   "t": "da",
+   "inicio": 99.24,
+   "fim": 99.28
+  },
+  {
+   "t": "amostra",
+   "inicio": 99.36,
+   "fim": 99.76
+  },
+  {
+   "t": "grátis.",
+   "inicio": 99.84,
+   "fim": 100.48
+  }
+ ],
+ "cortes": {
+  "crina": 14.833,
+  "caustica": 70.9,
+  "selo": 90.7
+ }
+}
