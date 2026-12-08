@@ -454,12 +454,12 @@ const CenaEsquecido: React.FC<PropsCena> = ({ dur, q }) => {
       <Cam dur={dur} de={1.0} ate={1.1} dx={-40}>
         <Svg>
           {/* página de revista, colunas cinzentas */}
-          <rect x={120} y={600} width={840} height={760} fill="#F6F0E2" stroke="#8C7A5A" strokeWidth={3} />
-          {Array.from({ length: 26 }, (_, i) => (
-            <rect key={i} x={170} y={640 + i * 27} width={(i % 7 === 6 ? 420 : 740) - (i % 3) * 20} height={10} fill="#CFC3A8" />
+          <rect x={120} y={670} width={840} height={700} fill="#F6F0E2" stroke="#8C7A5A" strokeWidth={3} />
+          {Array.from({ length: 24 }, (_, i) => (
+            <rect key={i} x={170} y={706 + i * 27} width={(i % 7 === 6 ? 420 : 740) - (i % 3) * 20} height={10} fill="#CFC3A8" />
           ))}
         </Svg>
-        <div style={{ position: "absolute", left: 160, top: 770, width: 760, height: 420, background: "#FBF7EC", border: "3px solid #8E2B1E", padding: "34px 40px", boxSizing: "border-box" }}>
+        <div style={{ position: "absolute", left: 160, top: 830, width: 760, height: 420, background: "#FBF7EC", border: "3px solid #8E2B1E", padding: "34px 40px", boxSizing: "border-box" }}>
           <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 26, letterSpacing: "0.24em", color: "#8E2B1E" }}>DIÁRIO DE UM ESCRITOR · 1877</div>
           <Escrita
             linhas={["“Da novela todos se esqueceram,", "e ela merece isso”"]}
