@@ -256,7 +256,7 @@ const Cena: React.FC<{ t: number; cfg: ConfigPop; imgs: Record<string, HTMLImage
     });
   const sobeEm = (p: Peca, j: number, w: ReturnType<typeof jan>) => {
     const qp = naJanela(w, p.palavra);
-    const ini = qp !== undefined ? qp - 0.25 : w.de / FPS + (w.de === 0 ? -1 : VIRA * 0.45) + j * 0.09;
+    const ini = qp !== undefined ? Math.max(qp - 0.25, w.de / FPS + VIRA * 0.8) : w.de / FPS + (w.de === 0 ? -1 : VIRA * 0.8) + j * 0.09;
     const s = rampa(t, ini, ini + 0.8, sobe);
     const qs = naJanela(w, p.sai);
     const deita = qs !== undefined ? rampa(t, qs - 0.2, qs + 0.35) : 0;
@@ -299,17 +299,19 @@ const Cena: React.FC<{ t: number; cfg: ConfigPop; imgs: Record<string, HTMLImage
         <meshStandardMaterial map={tx.mesa} roughness={0.62} metalness={0.05} />
       </mesh>
 
-      <Livro tampa={-8 + fecha * 98} dePe={dePe} baixo={pagAtual.chao} fundo={vira < 0.5 ? pagAnt.fundo : pagAtual.fundo} capa={tx.capa} corCapa={cfg.corCapa}>
-        {/* a folha que vira: da página de baixo (mundo anterior) para a de cima (mundo novo) */}
+      <Livro tampa={-8 + fecha * 98} dePe={dePe} baixo={vira < 1 ? pagAnt.chao : pagAtual.chao} fundo={pagAtual.fundo} capa={tx.capa} corCapa={cfg.corCapa}>
+        {/* a folha que vira: a página de cima (fundo do mundo anterior) cai para a frente, como quem vira a página
+            em direção ao leitor; o verso dela é o chão do mundo novo, e atrás aparece o fundo novo.
+            As duas faces ficam viradas para a luz (de frente e por cima), então a folha nunca passa escura. */}
         {vira < 1 && fecha === 0 ? (
-          <group position={[0, TOPO + 0.0012, 0]} rotation={[-vira * 97.6 * GRAU, 0, 0]}>
-            <mesh position={[0, 0.0003 + Math.sin(vira * Math.PI) * 0.014, D / 2 - 0.004]} rotation={[-Math.PI / 2, 0, 0]} castShadow receiveShadow>
+          <group position={[0, TOPO + 0.0012, 0]} rotation={[-(1 - vira) * 97.6 * GRAU, 0, 0]}>
+            <mesh position={[0, 0.0004 + Math.sin(vira * Math.PI) * 0.012, D / 2 - 0.004]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
               <planeGeometry args={[W, D - 0.008]} />
-              <meshStandardMaterial map={pagAnt.chao} roughness={0.95} side={THREE.FrontSide} />
+              <meshStandardMaterial map={pagAtual.chao} roughness={0.95} side={THREE.FrontSide} emissive="#FFFFFF" emissiveMap={pagAtual.chao} emissiveIntensity={0.6 * Math.sin(vira * Math.PI)} />
             </mesh>
-            <mesh position={[0, -0.0003 + Math.sin(vira * Math.PI) * 0.014, D / 2 - 0.004]} rotation={[Math.PI / 2, 0, Math.PI]} receiveShadow>
+            <mesh position={[0, -0.0004 + Math.sin(vira * Math.PI) * 0.012, D / 2 - 0.004]} rotation={[Math.PI / 2, 0, Math.PI]} castShadow receiveShadow>
               <planeGeometry args={[W, D - 0.008]} />
-              <meshStandardMaterial map={pagAtual.fundo} roughness={0.9} side={THREE.FrontSide} />
+              <meshStandardMaterial map={pagAnt.fundo} roughness={0.9} side={THREE.FrontSide} emissive="#FFFFFF" emissiveMap={pagAnt.fundo} emissiveIntensity={0.6 * Math.sin(vira * Math.PI)} />
             </mesh>
           </group>
         ) : null}
