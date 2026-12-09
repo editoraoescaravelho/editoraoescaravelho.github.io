@@ -183,7 +183,7 @@ const Gancho: React.FC<{
         );
       })}
       {/* a frase fica onde a imagem tem céu ou chão vazio: no topo ou na base (abertura › texto) */}
-      <AbsoluteFill style={{ background: topo ? "linear-gradient(0deg, rgba(5,12,10,0) 56%, rgba(5,12,10,0.78) 70%, rgba(5,12,10,0.9) 86%, rgba(5,12,10,0.94) 100%)" : "linear-gradient(180deg, rgba(5,12,10,0) 42%, rgba(5,12,10,0.78) 58%, rgba(5,12,10,0.88) 76%, rgba(5,12,10,0.94) 100%)" }} />
+      <AbsoluteFill style={{ background: topo ? "linear-gradient(0deg, rgba(5,12,10,0) 56%, rgba(5,12,10,0.97) 63%, rgba(5,12,10,0.97) 100%)" : "linear-gradient(180deg, rgba(5,12,10,0) 40%, rgba(5,12,10,0.97) 47%, rgba(5,12,10,0.97) 100%)" }} />
       <div style={{ position: "absolute", left: 64, right: 64, ...(topo ? { top: 250 } : { bottom: 1920 - 1390 }), textAlign: "center", fontFamily: TITULO, fontWeight: 700, fontSize: 86, lineHeight: 1.06, color: COR.papel, textShadow: "0 3px 18px rgba(0,0,0,0.9)" }}>
         {ws.map((w, j) => (
           <span key={j} style={{ color: j === agora ? COR.dourado : COR.papel }}>

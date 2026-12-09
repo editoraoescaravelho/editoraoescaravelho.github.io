@@ -150,15 +150,13 @@ const Ceu: React.FC<{ semente: string; n?: number }> = ({ semente, n = 70 }) => 
 };
 
 const Citacao: React.FC<{ em: number; texto: string; autor?: string; cor?: string; y?: number; tamanho?: number }> = ({ em, texto, autor, cor = A.papel, y = 1090, tamanho = 62 }) => (
-  <AbsoluteFill style={{ alignItems: "center", paddingTop: y, padding: `${y}px 80px 0` }}>
+  <AbsoluteFill style={{ alignItems: "center", padding: `${y}px 70px 0` }}>
     <Entra em={em}>
-      <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: tamanho, lineHeight: 1.2, color: cor, textAlign: "center", textShadow: sombra }}>{texto}</div>
+      <div style={{ background: "rgba(8,18,31,0.88)", padding: "18px 30px 22px", boxShadow: "0 10px 30px rgba(0,0,0,0.45)" }}>
+        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: tamanho, lineHeight: 1.2, color: cor, textAlign: "center" }}>{texto}</div>
+        {autor ? <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.22em", color: A.ouro, marginTop: 14, textAlign: "center" }}>{autor}</div> : null}
+      </div>
     </Entra>
-    {autor ? (
-      <Entra em={em + 10}>
-        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.22em", color: A.ouro, marginTop: 18, textAlign: "center", textShadow: sombra }}>{autor}</div>
-      </Entra>
-    ) : null}
   </AbsoluteFill>
 );
 
@@ -190,10 +188,10 @@ const CenaPasseio: React.FC<PropsCena> = ({ dur, q }) => {
         </AbsoluteFill>
       </Trecho>
       <Trecho de={t2} ate={dur}>
-        <Foto foto="cabana" dur={dur - t2} largura={1700} cy={780} dx={-220} />
-        <AbsoluteFill style={{ alignItems: "center", paddingTop: 1150 }}>
+        <Foto foto="cabana" dur={dur - t2} largura={1500} cy={680} dx={-200} />
+        <AbsoluteFill style={{ alignItems: "center", paddingTop: 1190 }}>
           <Entra em={4}>
-            <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 78, color: A.papel, textShadow: sombra }}>Friedrich Simony</div>
+            <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 74, color: A.papel, textShadow: sombra }}>Friedrich Simony</div>
           </Entra>
           <Entra em={q("geleiras") - t2 - 2}>
             <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 28, letterSpacing: "0.26em", color: A.ouro, textShadow: sombra }}>AS GELEIRAS DO DACHSTEIN</div>
@@ -245,18 +243,17 @@ const CenaInverno: React.FC<PropsCena> = ({ dur, q }) => {
   return (
     <AbsoluteFill>
       <Foto foto="ponta" dur={dur} largura={1150} cy={830} dy={-260} de={1.04} ate={1.14} />
-      <Rotulo texto="KARLS-EISFELD · DACHSTEIN" em={2} />
+      <Rotulo texto="KARLS-EISFELD · DACHSTEIN" em={2} fundo />
+      {/* data e contador em caixas escuras separadas, uma abaixo da outra: nada por cima de nada */}
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 860 }}>
-        <Entra em={tDez - 2}>
-          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 40, letterSpacing: "0.2em", color: A.gelo, textShadow: sombra }}>8 DE DEZEMBRO DE 1842</div>
-        </Entra>
+        <div style={{ background: "rgba(8,18,31,0.9)", padding: "12px 36px 14px", opacity: prog(f, tDez - 2, tDez + 10) }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 36, letterSpacing: "0.2em", color: A.gelo }}>8 DE DEZEMBRO DE 1842</div>
+        </div>
+        <div style={{ marginTop: 18, background: "rgba(8,18,31,0.9)", padding: "4px 48px 18px", textAlign: "center", opacity: prog(f, t57 - 4, t57 + 6) }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 180, lineHeight: 1.05, color: A.papel, fontVariantNumeric: "tabular-nums" }}>{metros} m</div>
+          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 28, letterSpacing: "0.24em", color: A.gelo }}>POR BAIXO DO GELO</div>
+        </div>
       </AbsoluteFill>
-      {f >= t57 - 4 ? (
-        <AbsoluteFill style={{ alignItems: "center", paddingTop: 980, opacity: prog(f, t57 - 4, t57 + 6) }}>
-          <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 210, lineHeight: 1, color: A.papel, textShadow: sombra, fontVariantNumeric: "tabular-nums" }}>{metros} m</div>
-          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 30, letterSpacing: "0.24em", color: A.gelo, textShadow: sombra, marginTop: 6 }}>POR BAIXO DO GELO</div>
-        </AbsoluteFill>
-      ) : null}
       <Som arquivo={S.ventoBaixo} em={0} volume={0.35} />
       <Som arquivo={S.estalo(2)} em={t57} volume={0.25} />
     </AbsoluteFill>
@@ -360,21 +357,20 @@ const CenaPergunta: React.FC<PropsCena> = ({ dur, q }) => {
 };
 
 // ================================================================ 8. a história: Konrad e Sanna
-const Nome: React.FC<{ em: number; texto: string; x: number; y: number }> = ({ em, texto, x, y }) => {
-  const f = useCurrentFrame();
-  const u = prog(f, em, em + 12);
-  return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%, ${(1 - u) * 16}px)`, opacity: u, fontFamily: TITULO, fontWeight: 600, fontSize: 48, color: PAPEL.tinta, background: "rgba(241,237,224,0.85)", padding: "2px 18px 6px" }}>{texto}</div>;
-};
 const CenaHistoria: React.FC<PropsCena> = ({ dur, q }) => {
   const t1 = q("sapateiro") - 4;
   const t2 = q("atravessam") - 4;
   return (
     <AbsoluteFill style={{ background: PAPEL.claro }}>
       <Trecho de={0} ate={t1}>
-        <NoPapel il="irmaos" dur={t1} largura={900} cy={800} de={1.0} ate={1.08} dy={-40} />
-        <Nome em={q("Konrad") - 2} texto="Konrad" x={700} y={430} />
-        <Nome em={q("Sanna") - 2} texto="Sanna" x={380} y={560} />
+        <NoPapel il="irmaos" dur={t1} largura={720} cy={880} de={1.0} ate={1.06} />
         <Rotulo texto="VÉSPERA DE NATAL" cor={PAPEL.tinta} />
+        <AbsoluteFill style={{ alignItems: "center", paddingTop: 318 }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 46, color: PAPEL.tinta, display: "flex", gap: 14 }}>
+            <Entra em={q("Konrad") - 2}>Konrad</Entra>
+            <Entra em={q("Sanna") - 2}>e Sanna</Entra>
+          </div>
+        </AbsoluteFill>
       </Trecho>
       <Trecho de={t1} ate={t2}>
         <NoPapel il="sapato" dur={t2 - t1} largura={1000} cy={820} de={1.08} ate={1.0} />
@@ -512,7 +508,7 @@ const CenaCeu: React.FC<PropsCena> = ({ dur, q }) => {
 // ================================================================ 16. as duas aldeias saem juntas
 const CenaAldeias: React.FC<PropsCena> = ({ dur }) => (
   <AbsoluteFill>
-    <NoPapel il="bandeira" dur={dur} largura={980} cy={810} de={1.0} ate={1.1} dy={60} noite={0.15} />
+    <NoPapel il="bandeira" dur={dur} largura={900} cy={860} de={1.0} ate={1.08} noite={0.15} />
     <Neve n={40} semente="aldeias" forca={0.4} cor="#FFFFFF" />
     <Rotulo texto="GSCHAID E MILLSDORF" em={4} cor={PAPEL.tinta} />
   </AbsoluteFill>
@@ -527,7 +523,7 @@ const CenaLivroC: React.FC<PropsCena> = ({ livro, q }) => {
       <Feixes forca={0.2} angulo={14} x={55} />
       <Poeira n={45} semente="livro-cristal" />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 300 }}>
-        <Livro3D livro={livro as Livro} src={capaLocal(livro as Livro)} largura={520} inicio={0} angulo={32} />
+        <Livro3D livro={livro as Livro} src={capaLocal(livro as Livro)} largura={520} inicio={-60} angulo={32} />
       </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 1250 }}>
         <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 30, letterSpacing: "0.2em", color: COR.dourado, opacity: prog(f, q("traduzimos") - 4, q("traduzimos") + 10), textAlign: "center" }}>TRADUÇÃO DIRETA DO ALEMÃO</div>

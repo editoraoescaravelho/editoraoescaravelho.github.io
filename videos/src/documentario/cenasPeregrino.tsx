@@ -130,7 +130,7 @@ const Estampa: React.FC<{ arquivo: string; prop: number; dur: number; de?: numbe
         <Img src={staticFile(arquivo)} style={{ width: "100%", height: "100%" }} />
       </div>
       <AbsoluteFill style={{ background: `linear-gradient(180deg, #14242B 0%, #14242B ${(topo / H) * 100 - 1}%, rgba(20,36,43,0) ${(topo / H) * 100 + 5}%, rgba(20,36,43,0) ${((topo + alt) / H) * 100 - 8}%, #14242B ${((topo + alt) / H) * 100}%)` }} />
-      {legenda ? <div style={{ position: "absolute", left: 0, right: 0, top: topo + alt - 70, textAlign: "center", fontFamily: TEXTO, fontStyle: "italic", fontSize: 30, color: "#E9DDBE", textShadow: sombra }}>{legenda}</div> : null}
+      {legenda ? <div style={{ position: "absolute", left: 0, right: 0, top: topo + alt + 14, textAlign: "center" }}><span style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 30, color: "#E9DDBE", background: "rgba(20,36,43,0.85)", padding: "4px 18px 6px" }}>{legenda}</span></div> : null}
     </AbsoluteFill>
   );
 };
@@ -201,7 +201,7 @@ const CenaLago: React.FC<PropsCena> = ({ dur, q }) => {
     return (
       <AbsoluteFill>
         <Estampa arquivo="historia/ladoga/valaam-1889-horizonte.jpg" prop={1444 / 880} dur={tVap} de={0.1} ate={0.55} zoom={[1.0, 1.08]} />
-        <Rotulo texto="LAGO LÁDOGA · JUNHO DE 1872" />
+        <Rotulo texto="LAGO LÁDOGA · JUNHO DE 1872" fundo />
         <Som arquivo={S.vento} em={0} volume={0.4} />
       </AbsoluteFill>
     );
@@ -278,13 +278,14 @@ const CenaLaco: React.FC<PropsCena> = ({ dur, q }) => {
       <Cam dur={dur} de={0.96} ate={1.12}>
         {/* o maço do manuscrito cai na mesa, folha por folha */}
         {Array.from({ length: 7 }, (_, i) => {
-          const u = prog(f, 2 + i * 4, 18 + i * 4, Easing.out(Easing.cubic));
+          // a primeira folha já está na mesa no quadro 0 (o quadro não começa vazio); as outras caem por cima
+          const u = i === 0 ? 1 : prog(f, i * 4 - 2, i * 4 + 12, Easing.out(Easing.cubic));
           return (
             <div key={i} style={{ position: "absolute", left: 220, top: 470, width: 640, height: 820, transform: `translateY(${(1 - u) * -1500}px) rotate(${(random(`m${i}`) - 0.5) * 12}deg)`, boxShadow: "0 16px 30px rgba(0,0,0,0.5)" }}>
               <Folha style={{ inset: 0 }} cor="#EFE6D2">
                 <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
                   {Array.from({ length: 13 }, (_, k) => (
-                    <line key={k} x1="12%" y1={130 + k * 46} x2={`${70 + random(`w${i}${k}`) * 18}%`} y2={130 + k * 46} stroke={PAPEL.tinta} strokeWidth={5} opacity={0.3} />
+                    <line key={k} x1="12%" y1={290 + k * 46} x2={`${70 + random(`w${i}${k}`) * 18}%`} y2={290 + k * 46} stroke={PAPEL.tinta} strokeWidth={5} opacity={0.3} />
                   ))}
                 </svg>
               </Folha>
@@ -292,8 +293,8 @@ const CenaLaco: React.FC<PropsCena> = ({ dur, q }) => {
           );
         })}
       </Cam>
-      <Carimbo texto="RECUSADO" em={q("recusar") + 2} x={540} y={760} giro={-10} tamanho={104} />
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1160 }}>
+      <Carimbo texto="RECUSADO" em={q("recusar") + 2} x={540} y={640} giro={-6} tamanho={96} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1300 }}>
         <Entra em={tCru - 2}>
           <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 64, color: "#F1EDE0", textShadow: sombra }}>“material cru”</div>
         </Entra>
@@ -373,7 +374,7 @@ const CenaCavalos: React.FC<PropsCena> = ({ dur, q }) => {
 const CenaValaam: React.FC<PropsCena> = ({ dur }) => (
   <AbsoluteFill>
     <Estampa arquivo="historia/ladoga/valaam-1864-sul.jpg" prop={1390 / 880} dur={dur} de={0.05} ate={0.6} zoom={[1.0, 1.08]} legenda="Valaam, litografia de 1864" />
-    <Rotulo texto="MOSTEIRO DE VALAAM" />
+    <Rotulo texto="MOSTEIRO DE VALAAM" fundo />
     <Som arquivo={SFX.sino} em={8} volume={0.3} />
     <Som arquivo={S.ventoBaixo} em={0} volume={0.3} />
   </AbsoluteFill>
@@ -474,7 +475,7 @@ const CenaRecusa: React.FC<PropsCena> = ({ dur, q }) => {
           </div>
         </Folha>
       </Cam>
-      <Carimbo texto="RECUSADO" em={tInc + 4} x={760} y={480} giro={10} tamanho={64} />
+      <Carimbo texto="RECUSADO" em={tInc + 4} x={640} y={1135} giro={-6} tamanho={70} />
       <Som arquivo={SFX.pagina} em={0} volume={0.45} />
       <Som arquivo={S.carimbo} em={tInc + 4} volume={0.9} />
     </AbsoluteFill>
@@ -717,7 +718,7 @@ const CenaLivroP: React.FC<PropsCena> = ({ livro, q }) => {
       <Feixes forca={0.2} angulo={14} x={55} />
       <Poeira n={45} semente="livro-peregrino" />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 300 }}>
-        <Livro3D livro={livro as Livro} src={capaLocal(livro as Livro)} largura={520} inicio={0} angulo={32} />
+        <Livro3D livro={livro as Livro} src={capaLocal(livro as Livro)} largura={520} inicio={-60} angulo={32} />
       </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 1250 }}>
         <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 30, letterSpacing: "0.2em", color: COR.dourado, opacity: prog(f, q("traduzimos") - 4, q("traduzimos") + 10), textAlign: "center" }}>TRADUÇÃO DIRETA DO RUSSO · TEXTO DE 1873</div>
