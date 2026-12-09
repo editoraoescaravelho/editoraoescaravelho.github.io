@@ -278,5 +278,689 @@
         ]
       }
     }
+  },
+  "doc-krakatit": {
+    "_nota": "Gravuras: docs/prompts_documentarios_3d.md (pasta krakatit/). `substitutos` usa gravuras do Stifter só para testar o motor; apagar quando as do episódio estiverem em public/ilustracoes/.",
+    "capa": "capas/10-krakatit.jpg",
+    "corCapa": "#2B2B2B",
+    "selo": {
+      "linha1": "KAREL ČAPEK",
+      "titulo": "Krakatit",
+      "linha2": "em tradução direta do tcheco"
+    },
+    "chamada": {
+      "topo": "SIGA",
+      "palavra": "O PERFIL",
+      "linha": "Krakatit · nº 10 · em breve"
+    },
+    "substitutos": {
+      "Krakatit_K01_praga": "Bergmilch_M01_castelo_fosso",
+      "Krakatit_K02_mesa_laboratorio": "Kalkstein_K04_mesa_almoco",
+      "Krakatit_K03_prokop_trabalha": "Kalkstein_K03_paroco",
+      "Krakatit_K04_explosao": "Granit_G07_fumaca",
+      "Krakatit_K05_krakatoa": "Bergkristall_B01_montanha",
+      "Krakatit_K06_pote": "Turmalin_T05_berco",
+      "Krakatit_K07_febre": "Kalkstein_K09_lencois",
+      "Krakatit_K08_antena": "Granit_G06_pinheiro_triplo",
+      "Krakatit_K09_perseguidores": "Bergmilch_M07_cavaleiro_portao"
+    },
+    "cenas": {
+      "praga": {
+        "luz": "noite",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Krakatit_K01_praga",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Krakatit_K03_prokop_trabalha",
+            "x": 0.05,
+            "z": 0.32,
+            "h": 0.15,
+            "palavra": "engenheiro"
+          }
+        ]
+      },
+      "po": {
+        "luz": "vela",
+        "cam": "perto",
+        "efeitos": [
+          "clarao:explode",
+          "tremor:explode"
+        ],
+        "pecas": [
+          {
+            "g": "Krakatit_K02_mesa_laboratorio",
+            "z": 0.27,
+            "h": 0.14
+          }
+        ]
+      },
+      "chao": {
+        "luz": "fogo",
+        "cam": "rasante",
+        "efeitos": [
+          "tremor:Arrebenta",
+          "fagulhas:Arrebenta:#FFC070"
+        ],
+        "pecas": [
+          {
+            "g": "Krakatit_K04_explosao",
+            "z": 0.1,
+            "h": 0.22
+          },
+          {
+            "g": "Krakatit_K03_prokop_trabalha",
+            "x": -0.06,
+            "z": 0.34,
+            "h": 0.1,
+            "giro": 0.5
+          }
+        ]
+      },
+      "nome": {
+        "luz": "noite",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Krakatit_K03_prokop_trabalha",
+            "z": 0.3,
+            "h": 0.12
+          }
+        ],
+        "frase": {
+          "l1": "KRAKATIT",
+          "palavra": "Krakatit",
+          "tam": 120
+        }
+      },
+      "vulcao": {
+        "luz": "fogo",
+        "cam": "geral",
+        "alvo": [
+          0,
+          0.22,
+          0.16
+        ],
+        "efeitos": [
+          "clarao:explodiu",
+          "fagulhas:explodiu:#FF9A52"
+        ],
+        "pecas": [
+          {
+            "g": "Krakatit_K05_krakatoa",
+            "z": 0.08,
+            "h": 0.28
+          }
+        ],
+        "frase": {
+          "l1": "4.800 km",
+          "palavra": "quatro",
+          "tam": 120
+        }
+      },
+      "pote": {
+        "luz": "vela",
+        "cam": "detalhe",
+        "pecas": [
+          {
+            "g": "Krakatit_K06_pote",
+            "z": 0.28,
+            "h": 0.13
+          }
+        ],
+        "frase": {
+          "l1": "150 gramas",
+          "palavra": "Cento",
+          "tam": 110
+        }
+      },
+      "praga-inteira": {
+        "luz": "noite",
+        "cam": "alto",
+        "pecas": [
+          {
+            "g": "Krakatit_K01_praga",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Krakatit_K06_pote",
+            "x": 0.08,
+            "z": 0.36,
+            "h": 0.06
+          }
+        ]
+      },
+      "febre": {
+        "luz": "fogo",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Krakatit_K07_febre",
+            "z": 0.27,
+            "h": 0.13,
+            "treme": true
+          }
+        ]
+      },
+      "atomica": {
+        "luz": "frio",
+        "cam": "rasante",
+        "efeitos": [
+          "clarao:atômicas"
+        ],
+        "pecas": [
+          {
+            "g": "Krakatit_K07_febre",
+            "z": 0.27,
+            "h": 0.13
+          }
+        ],
+        "frase": {
+          "l1": "explosões atômicas",
+          "palavra": "atômicas",
+          "tam": 96,
+          "italico": true
+        }
+      },
+      "ano": {
+        "luz": "dia",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Krakatit_K01_praga",
+            "z": 0.05,
+            "h": 0.2
+          }
+        ],
+        "ano": {
+          "de": 1924,
+          "ate": 1945,
+          "palavra": "Vinte",
+          "palavraFim": "Hiroshima",
+          "rotulo": [
+            "KRAKATIT",
+            "HIROSHIMA"
+          ]
+        }
+      },
+      "ondas": {
+        "luz": "noite",
+        "cam": "lado",
+        "efeitos": [
+          "clarao:elétricas"
+        ],
+        "pecas": [
+          {
+            "g": "Krakatit_K08_antena",
+            "z": 0.2,
+            "h": 0.24
+          },
+          {
+            "g": "Krakatit_K06_pote",
+            "x": -0.09,
+            "z": 0.36,
+            "h": 0.06
+          }
+        ]
+      },
+      "caca": {
+        "luz": "noite",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Krakatit_K01_praga",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Krakatit_K09_perseguidores",
+            "anda": [
+              0.1,
+              -0.04
+            ],
+            "z": 0.32,
+            "h": 0.12
+          }
+        ]
+      },
+      "capek": {
+        "luz": "vela",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Krakatit_K02_mesa_laboratorio",
+            "z": 0.27,
+            "h": 0.14
+          }
+        ]
+      }
+    }
+  },
+  "doc-nabokov": {
+    "_nota": "Gravuras: docs/prompts_documentarios_3d.md (pasta duplo-nabokov/). `substitutos` usa gravuras do Stifter só para testar o motor; apagar quando as do episódio estiverem em public/ilustracoes/.",
+    "capa": "capas/01-o-duplo.jpg",
+    "corCapa": "#1F2A33",
+    "selo": {
+      "linha1": "FIÓDOR DOSTOIÉVSKI",
+      "titulo": "O Duplo",
+      "linha2": "nova tradução direta do russo"
+    },
+    "chamada": {
+      "topo": "COMENTE",
+      "palavra": "DUPLO",
+      "linha": "e receba a amostra grátis"
+    },
+    "substitutos": {
+      "Nabokov_N01_anfiteatro": "Kalkstein_K10_escola",
+      "Nabokov_N02_professor": "Kalkstein_K03_paroco",
+      "Nabokov_N03_livro_jogado": "Turmalin_T09_escritos",
+      "Nabokov_N04_goliadkin_pe": "Bergmilch_M04_viajante_manto",
+      "Nabokov_N05_nariz": "Turmalin_T07_flauta_gralha",
+      "Nabokov_N06_carta": "Turmalin_T09_escritos",
+      "Nabokov_N07_vela_apagada": "Bergmilch_M05_lanterna_degrau",
+      "Nabokov_N08_petersburgo": "Bergmilch_M01_castelo_fosso"
+    },
+    "cenas": {
+      "nabokov": {
+        "luz": "dia",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Nabokov_N01_anfiteatro",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Nabokov_N02_professor",
+            "x": 0.05,
+            "z": 0.33,
+            "h": 0.15,
+            "palavra": "aulas"
+          }
+        ]
+      },
+      "mediocre": {
+        "luz": "vela",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Nabokov_N02_professor",
+            "z": 0.28,
+            "h": 0.18
+          }
+        ],
+        "frase": {
+          "l1": "medíocre",
+          "palavra": "medíocre",
+          "tam": 120,
+          "italico": true
+        }
+      },
+      "crime": {
+        "luz": "vela",
+        "cam": "detalhe",
+        "pecas": [
+          {
+            "g": "Nabokov_N03_livro_jogado",
+            "z": 0.28,
+            "h": 0.12,
+            "palavra": "Crime"
+          }
+        ]
+      },
+      "profeta": {
+        "luz": "frio",
+        "cam": "lado",
+        "pecas": [
+          {
+            "g": "Nabokov_N01_anfiteatro",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Nabokov_N02_professor",
+            "x": -0.05,
+            "z": 0.33,
+            "h": 0.14
+          }
+        ]
+      },
+      "salvava": {
+        "luz": "vela",
+        "cam": "rasante",
+        "pecas": [
+          {
+            "g": "Nabokov_N03_livro_jogado",
+            "z": 0.28,
+            "h": 0.12
+          }
+        ]
+      },
+      "duplo": {
+        "luz": "noite",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Nabokov_N08_petersburgo",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Nabokov_N04_goliadkin_pe",
+            "x": -0.06,
+            "z": 0.32,
+            "h": 0.16
+          },
+          {
+            "g": "Nabokov_N04_goliadkin_pe",
+            "x": 0.06,
+            "z": 0.32,
+            "h": 0.16,
+            "espelho": true,
+            "palavra": "idêntico"
+          }
+        ]
+      },
+      "perfeita": {
+        "luz": "dia",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Nabokov_N02_professor",
+            "z": 0.28,
+            "h": 0.18
+          }
+        ],
+        "frase": {
+          "l1": "uma obra de arte",
+          "l2": "perfeita",
+          "palavra": "obra",
+          "tam": 96
+        }
+      },
+      "gogol": {
+        "luz": "noite",
+        "cam": "detalhe",
+        "pecas": [
+          {
+            "g": "Nabokov_N05_nariz",
+            "z": 0.27,
+            "h": 0.18,
+            "palavra": "Nariz"
+          }
+        ]
+      },
+      "anos": {
+        "luz": "frio",
+        "cam": "alto",
+        "pecas": [
+          {
+            "g": "Nabokov_N08_petersburgo",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Nabokov_N03_livro_jogado",
+            "x": 0.07,
+            "z": 0.36,
+            "h": 0.07
+          }
+        ],
+        "frase": {
+          "l1": "anos 1840",
+          "palavra": "anos",
+          "tam": 130
+        }
+      },
+      "irmao": {
+        "luz": "vela",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Nabokov_N06_carta",
+            "z": 0.27,
+            "h": 0.13
+          }
+        ],
+        "frase": {
+          "l1": "dez vezes superior",
+          "palavra": "dez",
+          "tam": 96,
+          "italico": true
+        }
+      },
+      "nojo": {
+        "luz": "noite",
+        "cam": "rasante",
+        "pecas": [
+          {
+            "g": "Nabokov_N07_vela_apagada",
+            "z": 0.27,
+            "h": 0.18
+          },
+          {
+            "g": "Nabokov_N04_goliadkin_pe",
+            "x": 0.08,
+            "z": 0.36,
+            "h": 0.1,
+            "sai": "Goliádkin"
+          }
+        ]
+      }
+    }
+  },
+  "doc-apagar": {
+    "_nota": "Gravuras: docs/prompts_documentarios_3d.md (pasta duplo-apagar/). `substitutos` usa gravuras do Stifter só para testar o motor; apagar quando as do episódio estiverem em public/ilustracoes/.",
+    "capa": "capas/01-o-duplo.jpg",
+    "corCapa": "#1F2A33",
+    "selo": {
+      "linha1": "FIÓDOR DOSTOIÉVSKI",
+      "titulo": "O Duplo",
+      "linha2": "nova tradução direta do russo"
+    },
+    "chamada": {
+      "topo": "COMENTE",
+      "palavra": "DUPLO",
+      "linha": "e receba a amostra grátis"
+    },
+    "substitutos": {
+      "Apagar_A01_castelo": "Bergmilch_M01_castelo_fosso",
+      "Apagar_A02_prancheta": "Turmalin_T04_cavalete_pintura",
+      "Apagar_A03_cadetes": "Granit_G08_criancas_floresta",
+      "Apagar_A04_mao_sombreado": "Kalkstein_K02_instrumento_medicao",
+      "Apagar_A05_leitura": "Kalkstein_K04_mesa_almoco",
+      "Apagar_A06_porta": "Turmalin_T01_portao",
+      "Apagar_A07_multidao": "Bergmilch_M10_mantos_criancas",
+      "Apagar_A08_papeis": "Turmalin_T09_escritos",
+      "Apagar_A09_escrivaninha": "Turmalin_T03_piano_partitura",
+      "Nabokov_N04_goliadkin_pe": "Bergmilch_M04_viajante_manto",
+      "Nabokov_N08_petersburgo": "Bergmilch_M01_castelo_fosso"
+    },
+    "cenas": {
+      "escola": {
+        "luz": "dia",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Apagar_A01_castelo",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Apagar_A02_prancheta",
+            "x": 0.04,
+            "z": 0.33,
+            "h": 0.11,
+            "palavra": "desenhando"
+          }
+        ]
+      },
+      "esbater": {
+        "luz": "vela",
+        "cam": "detalhe",
+        "pecas": [
+          {
+            "g": "Apagar_A04_mao_sombreado",
+            "z": 0.28,
+            "h": 0.13,
+            "sai": "nada"
+          }
+        ]
+      },
+      "giria": {
+        "luz": "dia",
+        "cam": "lado",
+        "pecas": [
+          {
+            "g": "Apagar_A03_cadetes",
+            "z": 0.28,
+            "h": 0.13
+          }
+        ],
+        "frase": {
+          "l1": "se esbateu",
+          "palavra": "esbateu",
+          "tam": 110,
+          "italico": true
+        }
+      },
+      "sentido": {
+        "luz": "frio",
+        "cam": "rasante",
+        "pecas": [
+          {
+            "g": "Nabokov_N04_goliadkin_pe",
+            "anda": [
+              -0.04,
+              0.1
+            ],
+            "z": 0.3,
+            "h": 0.15,
+            "sai": "sombra"
+          }
+        ],
+        "frase": {
+          "l1": "sumiu",
+          "palavra": "sumiu",
+          "tam": 120,
+          "italico": true
+        }
+      },
+      "livro-duplo": {
+        "luz": "vela",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Apagar_A09_escrivaninha",
+            "z": 0.27,
+            "h": 0.15
+          }
+        ]
+      },
+      "bielinski": {
+        "luz": "vela",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Apagar_A05_leitura",
+            "z": 0.22,
+            "h": 0.15
+          }
+        ],
+        "frase": {
+          "l1": "1845",
+          "palavra": "1845",
+          "tam": 130
+        }
+      },
+      "interrompe": {
+        "luz": "vela",
+        "cam": "lado",
+        "pecas": [
+          {
+            "g": "Apagar_A05_leitura",
+            "z": 0.22,
+            "h": 0.15
+          }
+        ]
+      },
+      "goliadkin": {
+        "luz": "noite",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Nabokov_N08_petersburgo",
+            "z": 0.05,
+            "h": 0.2
+          },
+          {
+            "g": "Apagar_A07_multidao",
+            "z": 0.3,
+            "h": 0.12
+          },
+          {
+            "g": "Nabokov_N04_goliadkin_pe",
+            "x": 0.07,
+            "z": 0.36,
+            "h": 0.1,
+            "palavra": "Goliádkin"
+          }
+        ]
+      },
+      "esquecido": {
+        "luz": "frio",
+        "cam": "alto",
+        "pecas": [
+          {
+            "g": "Apagar_A09_escrivaninha",
+            "z": 0.27,
+            "h": 0.15
+          }
+        ],
+        "frase": {
+          "l1": "e ela merece",
+          "palavra": "merece",
+          "tam": 100,
+          "italico": true
+        }
+      },
+      "ficou": {
+        "luz": "dia",
+        "cam": "perto",
+        "pecas": [
+          {
+            "g": "Apagar_A08_papeis",
+            "z": 0.27,
+            "h": 0.13
+          }
+        ]
+      },
+      "orgulho": {
+        "luz": "vela",
+        "cam": "rasante",
+        "pecas": [
+          {
+            "g": "Apagar_A06_porta",
+            "z": 0.22,
+            "h": 0.2
+          }
+        ]
+      },
+      "ressalva": {
+        "luz": "noite",
+        "cam": "geral",
+        "pecas": [
+          {
+            "g": "Nabokov_N08_petersburgo",
+            "z": 0.05,
+            "h": 0.2
+          }
+        ]
+      }
+    }
   }
 }
