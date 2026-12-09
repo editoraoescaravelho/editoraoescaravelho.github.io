@@ -1,3 +1,4 @@
+import { PalcoPop, agendaPop, temPop } from "./PalcoPop";
 import React from "react";
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Freeze, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
@@ -146,7 +147,8 @@ const Gancho: React.FC<{
   CENAS: Record<string, React.FC<PropsCena>>;
   nar: Narracao;
   livro?: Livro;
-}> = ({ ab, dur, q, cenas, qDe, CENAS, nar, livro }) => {
+  soTexto?: boolean;
+}> = ({ ab, dur, q, cenas, qDe, CENAS, nar, livro, soTexto }) => {
   const f = useCurrentFrame();
   const entradas = ab.planos.map((p, j) => (j === 0 ? 0 : Math.max(1, q(p.palavra ?? "") - 2)));
   const bat = nar.batidas[0];
@@ -155,7 +157,7 @@ const Gancho: React.FC<{
   const agora = ws.findIndex((w, j) => f >= Math.round(w.inicio * FPS) - 1 && (j === ws.length - 1 || f < Math.round(ws[j + 1].inicio * FPS) - 1));
   return (
     <AbsoluteFill>
-      {ab.planos.map((p, j) => {
+      {(soTexto ? [] : ab.planos).map((p, j) => {
         const de = entradas[j];
         const ate = entradas[j + 1] ?? dur;
         const c = cenas.find((x) => x.b.id === p.batida);
@@ -223,6 +225,9 @@ export const Documentario: React.FC<{ doc: string; abertura?: string }> = ({ doc
     }
     return 0.07 + 0.11 * v;
   };
+  // episódio no livro pop-up em 3D (src/popdoc.json): o palco substitui as cenas 2D
+  const pop = temPop(d.id);
+  const cenasPop = cenas.map((c) => ({ id: c.b.id, tipo: c.b.tipo, inicio: c.inicio, dur: c.dur }));
   /** q() da cena k: quadro (relativo à cena) em que a palavra é dita */
   const qDe = (k: number) => (palavra: string, ordem = 1) => {
     const bat = nar.batidas[k];
@@ -231,9 +236,22 @@ export const Documentario: React.FC<{ doc: string; abertura?: string }> = ({ doc
     const w = lista[ordem - 1] ?? lista[0];
     return Math.round((w ? w.inicio : bat.inicio) * FPS) - cenas[k].inicio;
   };
+  const agenda = pop
+    ? agendaPop(d.id, cenasPop, ab ? { batidas: ab.planos.map((p) => p.batida), entradas: ab.planos.map((p, j) => (j === 0 ? 0 : Math.max(1, qDe(0)(p.palavra ?? "") - 2))) } : undefined)
+    : undefined;
   return (
     <AbsoluteFill style={{ background: COR.verdeFundo, fontVariantNumeric: "lining-nums" }}>
-      {cenas.map(({ b, inicio, dur, i, k }) => {
+      {pop ? (
+        <>
+          <PalcoPop doc={d.id} cenas={cenasPop} agenda={agenda!} qAbs={(k, palavra) => (palavra ? qDe(k)(palavra) : 0) + cenas[k].inicio} fim={fim} gancho={gancho} />
+          {ab ? (
+            <Sequence from={0} durationInFrames={cenas[0].dur} name="gancho">
+              <Gancho ab={ab} dur={cenas[0].dur} q={qDe(0)} cenas={cenas} qDe={qDe} CENAS={CENAS} nar={nar} livro={livro} soTexto />
+            </Sequence>
+          ) : null}
+        </>
+      ) : null}
+      {(pop ? [] : cenas).map(({ b, inicio, dur, i, k }) => {
         const C = CENAS[b.tipo];
         const q = qDe(k);
         if (b.tipo === TIPO_GANCHO && ab) {
