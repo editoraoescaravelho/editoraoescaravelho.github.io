@@ -1,0 +1,1050 @@
+{
+ "arquivo": "audio/voz/doc-nabokov.mp3",
+ "duracao": 68.911,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "153a95bff239",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "nabokov",
+   "inicio": 0.0,
+   "fim": 5.6,
+   "palavras": [
+    0,
+    14
+   ]
+  },
+  {
+   "id": "mediocre",
+   "inicio": 5.76,
+   "fim": 12.64,
+   "palavras": [
+    14,
+    32
+   ]
+  },
+  {
+   "id": "crime",
+   "inicio": 13.04,
+   "fim": 17.4,
+   "palavras": [
+    32,
+    41
+   ]
+  },
+  {
+   "id": "profeta",
+   "inicio": 17.6,
+   "fim": 22.88,
+   "palavras": [
+    41,
+    55
+   ]
+  },
+  {
+   "id": "salvava",
+   "inicio": 23.28,
+   "fim": 25.32,
+   "palavras": [
+    55,
+    62
+   ]
+  },
+  {
+   "id": "duplo",
+   "inicio": 25.52,
+   "fim": 31.84,
+   "palavras": [
+    62,
+    82
+   ]
+  },
+  {
+   "id": "perfeita",
+   "inicio": 32.24,
+   "fim": 38.0,
+   "palavras": [
+    82,
+    98
+   ]
+  },
+  {
+   "id": "gogol",
+   "inicio": 38.16,
+   "fim": 43.76,
+   "palavras": [
+    98,
+    114
+   ]
+  },
+  {
+   "id": "anos",
+   "inicio": 43.92,
+   "fim": 49.52,
+   "palavras": [
+    114,
+    132
+   ]
+  },
+  {
+   "id": "irmao",
+   "inicio": 49.84,
+   "fim": 55.68,
+   "palavras": [
+    132,
+    147
+   ]
+  },
+  {
+   "id": "nojo",
+   "inicio": 55.76,
+   "fim": 60.48,
+   "palavras": [
+    147,
+    159
+   ]
+  },
+  {
+   "id": "selo",
+   "inicio": 60.994,
+   "fim": 65.92,
+   "palavras": [
+    159,
+    172
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 66.0,
+   "fim": 68.96,
+   "palavras": [
+    172,
+    183
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Vladimir",
+   "inicio": 0.0,
+   "fim": 0.48
+  },
+  {
+   "t": "Nabokov,",
+   "inicio": 0.52,
+   "fim": 1.28
+  },
+  {
+   "t": "o",
+   "inicio": 1.36,
+   "fim": 1.4
+  },
+  {
+   "t": "autor",
+   "inicio": 1.44,
+   "fim": 1.76
+  },
+  {
+   "t": "de",
+   "inicio": 1.84,
+   "fim": 1.92
+  },
+  {
+   "t": "Lolita,",
+   "inicio": 1.96,
+   "fim": 2.64
+  },
+  {
+   "t": "dava",
+   "inicio": 2.72,
+   "fim": 2.96
+  },
+  {
+   "t": "aulas",
+   "inicio": 3.08,
+   "fim": 3.28
+  },
+  {
+   "t": "de",
+   "inicio": 3.32,
+   "fim": 3.36
+  },
+  {
+   "t": "literatura",
+   "inicio": 3.44,
+   "fim": 4.0
+  },
+  {
+   "t": "russa",
+   "inicio": 4.08,
+   "fim": 4.4
+  },
+  {
+   "t": "nos",
+   "inicio": 4.48,
+   "fim": 4.56
+  },
+  {
+   "t": "Estados",
+   "inicio": 4.68,
+   "fim": 4.96
+  },
+  {
+   "t": "Unidos.",
+   "inicio": 5.04,
+   "fim": 5.6
+  },
+  {
+   "t": "E",
+   "inicio": 5.76,
+   "fim": 5.92
+  },
+  {
+   "t": "não",
+   "inicio": 6.0,
+   "fim": 6.16
+  },
+  {
+   "t": "poupava",
+   "inicio": 6.24,
+   "fim": 6.8
+  },
+  {
+   "t": "Dostoiévski.",
+   "inicio": 6.84,
+   "fim": 7.76
+  },
+  {
+   "t": "Escreveu",
+   "inicio": 7.92,
+   "fim": 8.44
+  },
+  {
+   "t": "que",
+   "inicio": 8.48,
+   "fim": 8.56
+  },
+  {
+   "t": "ele",
+   "inicio": 8.64,
+   "fim": 8.72
+  },
+  {
+   "t": "não",
+   "inicio": 8.8,
+   "fim": 8.88
+  },
+  {
+   "t": "era",
+   "inicio": 8.96,
+   "fim": 9.12
+  },
+  {
+   "t": "um",
+   "inicio": 9.2,
+   "fim": 9.28
+  },
+  {
+   "t": "grande",
+   "inicio": 9.32,
+   "fim": 9.52
+  },
+  {
+   "t": "escritor…",
+   "inicio": 9.6,
+   "fim": 10.32
+  },
+  {
+   "t": "e",
+   "inicio": 10.4,
+   "fim": 10.48
+  },
+  {
+   "t": "sim",
+   "inicio": 10.56,
+   "fim": 10.8
+  },
+  {
+   "t": "um",
+   "inicio": 10.96,
+   "fim": 11.04
+  },
+  {
+   "t": "escritor",
+   "inicio": 11.12,
+   "fim": 11.52
+  },
+  {
+   "t": "bem",
+   "inicio": 11.76,
+   "fim": 11.92
+  },
+  {
+   "t": "medíocre.",
+   "inicio": 12.0,
+   "fim": 12.64
+  },
+  {
+   "t": "Numa",
+   "inicio": 13.04,
+   "fim": 13.253
+  },
+  {
+   "t": "entrevista,",
+   "inicio": 13.307,
+   "fim": 13.92
+  },
+  {
+   "t": "chamou",
+   "inicio": 14.0,
+   "fim": 14.24
+  },
+  {
+   "t": "Crime",
+   "inicio": 14.32,
+   "fim": 14.56
+  },
+  {
+   "t": "e",
+   "inicio": 14.6,
+   "fim": 14.64
+  },
+  {
+   "t": "Castigo",
+   "inicio": 14.72,
+   "fim": 15.2
+  },
+  {
+   "t": "de",
+   "inicio": 15.28,
+   "fim": 15.44
+  },
+  {
+   "t": "lenga-lenga",
+   "inicio": 15.68,
+   "fim": 16.48
+  },
+  {
+   "t": "horrorosa.",
+   "inicio": 16.56,
+   "fim": 17.4
+  },
+  {
+   "t": "Disse",
+   "inicio": 17.6,
+   "fim": 17.84
+  },
+  {
+   "t": "que",
+   "inicio": 17.92,
+   "fim": 18.0
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 18.04,
+   "fim": 18.72
+  },
+  {
+   "t": "era",
+   "inicio": 18.76,
+   "fim": 18.8
+  },
+  {
+   "t": "um",
+   "inicio": 18.84,
+   "fim": 18.88
+  },
+  {
+   "t": "profeta,",
+   "inicio": 18.96,
+   "fim": 19.76
+  },
+  {
+   "t": "um",
+   "inicio": 19.8,
+   "fim": 19.84
+  },
+  {
+   "t": "jornalista",
+   "inicio": 19.92,
+   "fim": 20.48
+  },
+  {
+   "t": "de",
+   "inicio": 20.52,
+   "fim": 20.56
+  },
+  {
+   "t": "bobagens",
+   "inicio": 20.64,
+   "fim": 21.28
+  },
+  {
+   "t": "e",
+   "inicio": 21.32,
+   "fim": 21.36
+  },
+  {
+   "t": "um",
+   "inicio": 21.4,
+   "fim": 21.44
+  },
+  {
+   "t": "comediante",
+   "inicio": 21.52,
+   "fim": 22.08
+  },
+  {
+   "t": "desleixado.",
+   "inicio": 22.16,
+   "fim": 22.88
+  },
+  {
+   "t": "Mas",
+   "inicio": 23.28,
+   "fim": 23.36
+  },
+  {
+   "t": "havia",
+   "inicio": 23.44,
+   "fim": 23.68
+  },
+  {
+   "t": "um",
+   "inicio": 23.76,
+   "fim": 23.84
+  },
+  {
+   "t": "livro",
+   "inicio": 23.92,
+   "fim": 24.16
+  },
+  {
+   "t": "que",
+   "inicio": 24.24,
+   "fim": 24.32
+  },
+  {
+   "t": "ele",
+   "inicio": 24.4,
+   "fim": 24.48
+  },
+  {
+   "t": "salvava.",
+   "inicio": 24.6,
+   "fim": 25.32
+  },
+  {
+   "t": "O",
+   "inicio": 25.52,
+   "fim": 25.6
+  },
+  {
+   "t": "Duplo.",
+   "inicio": 25.68,
+   "fim": 26.28
+  },
+  {
+   "t": "Um",
+   "inicio": 26.48,
+   "fim": 26.56
+  },
+  {
+   "t": "funcionário",
+   "inicio": 26.64,
+   "fim": 27.12
+  },
+  {
+   "t": "de",
+   "inicio": 27.2,
+   "fim": 27.24
+  },
+  {
+   "t": "Petersburgo",
+   "inicio": 27.28,
+   "fim": 27.92
+  },
+  {
+   "t": "encontra",
+   "inicio": 28.0,
+   "fim": 28.32
+  },
+  {
+   "t": "um",
+   "inicio": 28.4,
+   "fim": 28.44
+  },
+  {
+   "t": "homem",
+   "inicio": 28.48,
+   "fim": 28.72
+  },
+  {
+   "t": "idêntico",
+   "inicio": 28.8,
+   "fim": 29.36
+  },
+  {
+   "t": "a",
+   "inicio": 29.44,
+   "fim": 29.48
+  },
+  {
+   "t": "ele…",
+   "inicio": 29.52,
+   "fim": 29.92
+  },
+  {
+   "t": "que",
+   "inicio": 29.96,
+   "fim": 30.0
+  },
+  {
+   "t": "vai",
+   "inicio": 30.08,
+   "fim": 30.16
+  },
+  {
+   "t": "tomando",
+   "inicio": 30.24,
+   "fim": 30.64
+  },
+  {
+   "t": "o",
+   "inicio": 30.667,
+   "fim": 30.693
+  },
+  {
+   "t": "lugar",
+   "inicio": 30.72,
+   "fim": 30.96
+  },
+  {
+   "t": "dele",
+   "inicio": 31.04,
+   "fim": 31.2
+  },
+  {
+   "t": "no",
+   "inicio": 31.28,
+   "fim": 31.36
+  },
+  {
+   "t": "emprego.",
+   "inicio": 31.44,
+   "fim": 31.84
+  },
+  {
+   "t": "Nas",
+   "inicio": 32.24,
+   "fim": 32.4
+  },
+  {
+   "t": "aulas,",
+   "inicio": 32.48,
+   "fim": 32.88
+  },
+  {
+   "t": "Nabokov",
+   "inicio": 32.96,
+   "fim": 33.44
+  },
+  {
+   "t": "disse:",
+   "inicio": 33.56,
+   "fim": 33.84
+  },
+  {
+   "t": "é",
+   "inicio": 34.08,
+   "fim": 34.12
+  },
+  {
+   "t": "a",
+   "inicio": 34.16,
+   "fim": 34.2
+  },
+  {
+   "t": "melhor",
+   "inicio": 34.24,
+   "fim": 34.72
+  },
+  {
+   "t": "coisa",
+   "inicio": 34.88,
+   "fim": 35.12
+  },
+  {
+   "t": "que",
+   "inicio": 35.2,
+   "fim": 35.28
+  },
+  {
+   "t": "ele",
+   "inicio": 35.32,
+   "fim": 35.36
+  },
+  {
+   "t": "escreveu.",
+   "inicio": 35.4,
+   "fim": 35.92
+  },
+  {
+   "t": "Uma",
+   "inicio": 36.16,
+   "fim": 36.32
+  },
+  {
+   "t": "obra",
+   "inicio": 36.4,
+   "fim": 36.64
+  },
+  {
+   "t": "de",
+   "inicio": 36.72,
+   "fim": 36.8
+  },
+  {
+   "t": "arte",
+   "inicio": 36.96,
+   "fim": 37.12
+  },
+  {
+   "t": "perfeita.",
+   "inicio": 37.2,
+   "fim": 38.0
+  },
+  {
+   "t": "Com",
+   "inicio": 38.16,
+   "fim": 38.32
+  },
+  {
+   "t": "uma",
+   "inicio": 38.4,
+   "fim": 38.48
+  },
+  {
+   "t": "alfinetada:",
+   "inicio": 38.56,
+   "fim": 39.36
+  },
+  {
+   "t": "o",
+   "inicio": 39.44,
+   "fim": 39.48
+  },
+  {
+   "t": "livro",
+   "inicio": 39.52,
+   "fim": 39.84
+  },
+  {
+   "t": "imita",
+   "inicio": 39.92,
+   "fim": 40.32
+  },
+  {
+   "t": "Gógol,",
+   "inicio": 40.4,
+   "fim": 40.96
+  },
+  {
+   "t": "o",
+   "inicio": 41.0,
+   "fim": 41.04
+  },
+  {
+   "t": "do",
+   "inicio": 41.08,
+   "fim": 41.12
+  },
+  {
+   "t": "conto",
+   "inicio": 41.2,
+   "fim": 41.52
+  },
+  {
+   "t": "O",
+   "inicio": 41.6,
+   "fim": 41.68
+  },
+  {
+   "t": "Nariz,",
+   "inicio": 41.72,
+   "fim": 42.24
+  },
+  {
+   "t": "de",
+   "inicio": 42.32,
+   "fim": 42.36
+  },
+  {
+   "t": "um",
+   "inicio": 42.4,
+   "fim": 42.48
+  },
+  {
+   "t": "jeito",
+   "inicio": 42.56,
+   "fim": 42.8
+  },
+  {
+   "t": "descarado.",
+   "inicio": 42.88,
+   "fim": 43.76
+  },
+  {
+   "t": "E",
+   "inicio": 43.92,
+   "fim": 44.0
+  },
+  {
+   "t": "lamentou",
+   "inicio": 44.04,
+   "fim": 44.48
+  },
+  {
+   "t": "que",
+   "inicio": 44.56,
+   "fim": 44.64
+  },
+  {
+   "t": "quase",
+   "inicio": 44.72,
+   "fim": 44.96
+  },
+  {
+   "t": "ninguém",
+   "inicio": 45.04,
+   "fim": 45.44
+  },
+  {
+   "t": "lesse",
+   "inicio": 45.56,
+   "fim": 45.76
+  },
+  {
+   "t": "O",
+   "inicio": 45.787,
+   "fim": 45.813
+  },
+  {
+   "t": "Duplo,",
+   "inicio": 45.84,
+   "fim": 46.32
+  },
+  {
+   "t": "porque",
+   "inicio": 46.4,
+   "fim": 46.52
+  },
+  {
+   "t": "é",
+   "inicio": 46.56,
+   "fim": 46.6
+  },
+  {
+   "t": "dos",
+   "inicio": 46.64,
+   "fim": 46.72
+  },
+  {
+   "t": "anos",
+   "inicio": 46.8,
+   "fim": 46.96
+  },
+  {
+   "t": "quarenta,",
+   "inicio": 47.04,
+   "fim": 47.68
+  },
+  {
+   "t": "muito",
+   "inicio": 47.72,
+   "fim": 48.08
+  },
+  {
+   "t": "antes",
+   "inicio": 48.24,
+   "fim": 48.4
+  },
+  {
+   "t": "dos",
+   "inicio": 48.48,
+   "fim": 48.56
+  },
+  {
+   "t": "grandes",
+   "inicio": 48.64,
+   "fim": 48.88
+  },
+  {
+   "t": "romances.",
+   "inicio": 48.96,
+   "fim": 49.52
+  },
+  {
+   "t": "O",
+   "inicio": 49.84,
+   "fim": 49.92
+  },
+  {
+   "t": "próprio",
+   "inicio": 50.0,
+   "fim": 50.32
+  },
+  {
+   "t": "Dostoiévski,",
+   "inicio": 50.36,
+   "fim": 51.067
+  },
+  {
+   "t": "ao",
+   "inicio": 51.093,
+   "fim": 51.12
+  },
+  {
+   "t": "terminar,",
+   "inicio": 51.28,
+   "fim": 51.76
+  },
+  {
+   "t": "escreveu",
+   "inicio": 51.84,
+   "fim": 52.24
+  },
+  {
+   "t": "ao",
+   "inicio": 52.28,
+   "fim": 52.32
+  },
+  {
+   "t": "irmão:",
+   "inicio": 52.4,
+   "fim": 52.72
+  },
+  {
+   "t": "é",
+   "inicio": 52.96,
+   "fim": 53.2
+  },
+  {
+   "t": "dez",
+   "inicio": 53.36,
+   "fim": 53.52
+  },
+  {
+   "t": "vezes",
+   "inicio": 53.68,
+   "fim": 53.92
+  },
+  {
+   "t": "superior",
+   "inicio": 54.0,
+   "fim": 54.56
+  },
+  {
+   "t": "a",
+   "inicio": 54.587,
+   "fim": 54.613
+  },
+  {
+   "t": "Gente",
+   "inicio": 54.64,
+   "fim": 54.88
+  },
+  {
+   "t": "Pobre.",
+   "inicio": 54.96,
+   "fim": 55.68
+  },
+  {
+   "t": "Dois",
+   "inicio": 55.76,
+   "fim": 55.92
+  },
+  {
+   "t": "meses",
+   "inicio": 56.0,
+   "fim": 56.24
+  },
+  {
+   "t": "depois,",
+   "inicio": 56.32,
+   "fim": 56.88
+  },
+  {
+   "t": "no",
+   "inicio": 56.92,
+   "fim": 56.96
+  },
+  {
+   "t": "meio",
+   "inicio": 57.04,
+   "fim": 57.2
+  },
+  {
+   "t": "das",
+   "inicio": 57.28,
+   "fim": 57.36
+  },
+  {
+   "t": "críticas,",
+   "inicio": 57.44,
+   "fim": 58.0
+  },
+  {
+   "t": "escreveu:",
+   "inicio": 58.08,
+   "fim": 58.64
+  },
+  {
+   "t": "peguei",
+   "inicio": 58.88,
+   "fim": 59.2
+  },
+  {
+   "t": "nojo",
+   "inicio": 59.36,
+   "fim": 59.68
+  },
+  {
+   "t": "do",
+   "inicio": 59.76,
+   "fim": 59.84
+  },
+  {
+   "t": "Goliádkin.",
+   "inicio": 59.92,
+   "fim": 60.48
+  },
+  {
+   "t": "Nós",
+   "inicio": 60.994,
+   "fim": 61.04
+  },
+  {
+   "t": "traduzimos",
+   "inicio": 61.12,
+   "fim": 61.68
+  },
+  {
+   "t": "O",
+   "inicio": 61.72,
+   "fim": 61.76
+  },
+  {
+   "t": "Duplo",
+   "inicio": 61.84,
+   "fim": 62.24
+  },
+  {
+   "t": "direto",
+   "inicio": 62.32,
+   "fim": 62.72
+  },
+  {
+   "t": "do",
+   "inicio": 62.76,
+   "fim": 62.8
+  },
+  {
+   "t": "russo.",
+   "inicio": 62.88,
+   "fim": 63.28
+  },
+  {
+   "t": "Leia,",
+   "inicio": 63.6,
+   "fim": 64.08
+  },
+  {
+   "t": "e",
+   "inicio": 64.12,
+   "fim": 64.16
+  },
+  {
+   "t": "decida",
+   "inicio": 64.24,
+   "fim": 64.64
+  },
+  {
+   "t": "quem",
+   "inicio": 64.72,
+   "fim": 64.88
+  },
+  {
+   "t": "tinha",
+   "inicio": 64.96,
+   "fim": 65.2
+  },
+  {
+   "t": "razão.",
+   "inicio": 65.32,
+   "fim": 65.92
+  },
+  {
+   "t": "Comente",
+   "inicio": 66.0,
+   "fim": 66.32
+  },
+  {
+   "t": "duplo,",
+   "inicio": 66.4,
+   "fim": 66.88
+  },
+  {
+   "t": "e",
+   "inicio": 66.92,
+   "fim": 66.96
+  },
+  {
+   "t": "eu",
+   "inicio": 67.0,
+   "fim": 67.04
+  },
+  {
+   "t": "te",
+   "inicio": 67.12,
+   "fim": 67.2
+  },
+  {
+   "t": "mando",
+   "inicio": 67.32,
+   "fim": 67.44
+  },
+  {
+   "t": "o",
+   "inicio": 67.467,
+   "fim": 67.493
+  },
+  {
+   "t": "link",
+   "inicio": 67.52,
+   "fim": 67.68
+  },
+  {
+   "t": "da",
+   "inicio": 67.76,
+   "fim": 67.84
+  },
+  {
+   "t": "amostra",
+   "inicio": 67.92,
+   "fim": 68.24
+  },
+  {
+   "t": "grátis.",
+   "inicio": 68.32,
+   "fim": 68.96
+  }
+ ],
+ "cortes": {
+  "salvava": 23.2,
+  "perfeita": 32.167,
+  "nojo": 55.567,
+  "selo": 60.8
+ }
+}

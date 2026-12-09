@@ -1,0 +1,116 @@
+{
+ "arquivo": "audio/voz/doc-apagar-abertura-a.mp3",
+ "duracao": 6.426,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "88d61476ea99",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.4,
+   "palavras": [
+    0,
+    19
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Dostoiévski",
+   "inicio": 0.0,
+   "fim": 0.8
+  },
+  {
+   "t": "se",
+   "inicio": 0.88,
+   "fim": 0.96
+  },
+  {
+   "t": "gabava",
+   "inicio": 1.0,
+   "fim": 1.44
+  },
+  {
+   "t": "de",
+   "inicio": 1.52,
+   "fim": 1.6
+  },
+  {
+   "t": "ter",
+   "inicio": 1.68,
+   "fim": 1.76
+  },
+  {
+   "t": "posto",
+   "inicio": 1.84,
+   "fim": 2.133
+  },
+  {
+   "t": "uma",
+   "inicio": 2.187,
+   "fim": 2.24
+  },
+  {
+   "t": "palavra",
+   "inicio": 2.32,
+   "fim": 2.64
+  },
+  {
+   "t": "nova",
+   "inicio": 2.8,
+   "fim": 3.12
+  },
+  {
+   "t": "na",
+   "inicio": 3.16,
+   "fim": 3.2
+  },
+  {
+   "t": "língua",
+   "inicio": 3.28,
+   "fim": 3.52
+  },
+  {
+   "t": "russa.",
+   "inicio": 3.56,
+   "fim": 4.12
+  },
+  {
+   "t": "E",
+   "inicio": 4.32,
+   "fim": 4.4
+  },
+  {
+   "t": "ela",
+   "inicio": 4.48,
+   "fim": 4.56
+  },
+  {
+   "t": "nasceu",
+   "inicio": 4.64,
+   "fim": 5.04
+  },
+  {
+   "t": "numa",
+   "inicio": 5.12,
+   "fim": 5.28
+  },
+  {
+   "t": "aula",
+   "inicio": 5.4,
+   "fim": 5.56
+  },
+  {
+   "t": "de",
+   "inicio": 5.6,
+   "fim": 5.68
+  },
+  {
+   "t": "desenho.",
+   "inicio": 5.8,
+   "fim": 6.4
+  }
+ ]
+}

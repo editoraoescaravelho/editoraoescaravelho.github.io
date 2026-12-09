@@ -10,12 +10,19 @@ import { A, CARMIM, COR, Gravura, Grao, L, M, Marca, Papel, Rotulo, SEPIA, Slide
 // ---------------------------------------------------------------- 11 · Bergkristall nasceu com outro nome
 export const SabiaBergkristall: React.FC = () => {
   const flocos = Array.from({ length: 260 }, (_, i) => ({ x: random(`bx${i}`) * L, y: random(`by${i}`) * A, r: 1 + random(`br${i}`) * 3.4 }));
+  // nenhum floco onde há texto (regra de 07/12: nada sobre texto)
+  const areasDeTexto = [
+    [M - 20, 100, L - M + 20, 300],
+    [M - 20, 390, L - M + 20, 720],
+    [M - 20, 1045, L - M + 20, 1185],
+  ];
+  const livres = flocos.filter((f) => !areasDeTexto.some(([x0, y0, x1, y1]) => f.x > x0 - f.r && f.x < x1 + f.r && f.y > y0 - f.r && f.y < y1 + f.r));
   return (
     <AbsoluteFill style={{ background: "#0B1822" }}>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 55% at 50% 40%, #1E3546, #0A141C 80%)" }} />
       <Gravura nome="Bergkristall_B01_montanha" cor="#C9D9E2" estilo={{ position: "absolute", left: 30, right: 30, top: 640, height: 420, opacity: 0.5 }} />
       <svg width={L} height={A} style={{ position: "absolute", inset: 0 }}>
-        {flocos.map((f, k) => (
+        {livres.map((f, k) => (
           <circle key={k} cx={f.x} cy={f.y} r={f.r} fill="#F2F6F8" opacity={0.6} />
         ))}
       </svg>

@@ -283,14 +283,14 @@
       "tipo": "carrossel",
       "post": "curso-de-fonetica",
       "nota": "conversa com o leitor (sem venda)",
-      "legenda": "Literatura russa sem sofrimento: curso rápido de fonética para leitores de Dostoiévski e Leskov.\nLição 1: Iákov Petróvitch Goliádkin. O nome, o patronímico (filho de Piotr) e o sobrenome.\nLição 2: Krestián Ivánovitch, Antón Antónovitch Sietótchkin, Iván Severiánitch Fliáguin, Rodión Románovitch Raskólnikov.\nLição 3: e quando você decorou, o Piotr vira Petruchka.\nQual nome russo você nunca conseguiu pronunciar?\n#literaturarussa #dostoiévski #clássicos #leitores #memesliterarios"
+      "legenda": "Nomes russos em três lições: o nome, o patronímico e o sobrenome, para leitores de Dostoiévski e Leskov.\nO herói de O Duplo ainda nem acordou na primeira página e você já travou em Iákov Petróvitch Goliádkin. Petróvitch quer dizer \"filho de Piotr\".\nDepois vêm Krestián Ivánovitch, Antón Antónovitch Sietótchkin, Iván Severiánitch Fliáguin, Rodión Románovitch Raskólnikov. E quando você decorou, o Piotr vira Petruchka.\nQual nome russo você nunca conseguiu pronunciar?\n#literaturarussa #dostoiévski #clássicos #leitores #humorliterario"
     },
     {
       "slug": "conversa-cinco-coisas-dostoievski",
       "tipo": "carrossel",
       "post": "cinco-coisas-dostoievski",
       "nota": "conversa com o leitor (sem venda)",
-      "legenda": "Dostoiévski: 5 coisas que você só entende depois de ler os livros dele. Do nome com três apelidos à vergonha alheia que vira literatura.\nQual livro dele mais mexeu com você?\n#dostoiévski #literaturarussa #clássicos #leitores #booktokbrasil"
+      "legenda": "Dostoiévski: 5 sintomas de quem já leu os livros dele. Do nome com três apelidos à vergonha alheia por um homem de 1846.\nQual desses sintomas você tem? E qual livro dele foi o culpado?\n#dostoiévski #literaturarussa #clássicos #leitores #booktokbrasil"
     },
     {
       "slug": "conversa-por-onde-comecar-stifter",
@@ -310,15 +310,111 @@
       "slug": "doc-peregrino-ladoga",
       "tipo": "reels",
       "externo": true,
-      "nota": "documentário (feito no chat de documentários; a pasta é mantida por lá); o Mestre escolheu a abertura A (reels.mp4)",
+      "nota": "documentário (feito no chat de documentários; a pasta é mantida por lá); aprovado pelo Mestre em 08/12/2026",
       "legenda": "Como nasceu O Peregrino Encantado, de Nikolai Leskov: a viagem ao lago Ládoga em 1872, a recusa da revista e o livro que saiu em pedaços num jornal. Literatura russa, história e clássicos.\nLeskov viu uma manada de cavalos numa ilha de monges e imaginou um gigante de capuz negro montado num deles. Escreveu a vida desse homem, mandou para uma grande revista e ouviu que era \"material cru\". Em casa não havia um tostão. O livro saiu num jornal, em 1873, e disseram que não tinha enredo: eram contas enfiadas num fio.\nAqui no Escaravelho, traduzimos O Peregrino Encantado direto do russo, do texto de 1873.\nComente PEREGRINO e eu te mando o link da amostra grátis · nº 02 no link da bio\n#leskov #literaturarussa #clássicos #livros #operegrinoencantado"
     },
     {
       "slug": "doc-cristal-caverna-azul",
       "tipo": "reels",
       "externo": true,
-      "nota": "documentário (feito no chat de documentários; a pasta é mantida por lá); o Mestre escolheu a abertura A (reels.mp4)",
+      "nota": "documentário (feito no chat de documentários; a pasta é mantida por lá); aprovado pelo Mestre em 08/12/2026",
       "legenda": "Como nasceu Cristal de Rocha (Bergkristall), de Adalbert Stifter: um passeio perto de Hallstatt, duas crianças pegas por uma tempestade e uma caverna de gelo azul debaixo do Dachstein. Conto de Natal, literatura alemã e clássicos.\nEm dezembro de 1842, o geólogo Friedrich Simony rastejou 57 metros por baixo de uma geleira e viu o gelo deixar passar uma luz azul. Anos depois, Stifter ouviu essa história num passeio e imaginou duas crianças lá dentro. Mas, quando escreveu a cena, fez as crianças fugirem da caverna.\nAqui no Escaravelho, traduzimos Cristal de Rocha direto do alemão, com as ilustrações da nossa edição.\nComente CRISTAL e eu te mando o link da amostra grátis · nº 06 no link da bio\n#stifter #contodenatal #literaturaalema #clássicos #livros"
+    },
+    {
+      "slug": "lista-finais-tristes-russos",
+      "tipo": "reels",
+      "video": "out/lista-finais-tristes-russos.mp4",
+      "video_b": "out/lista-finais-tristes-russos-b.mp4",
+      "nota": "CANCELADO em 03/12: o formato \"lista e segredo\" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: POSTADO em 03/12 (versão 1, reprovada pelo Mestre). A versão 2 (5 finais, retrato em tela cheia, frase de por que dói) entra como post novo quando chegarem os retratos de Gógol, Turguêniev e Tolstói.",
+      "legenda": "Os 10 finais mais tristes da literatura russa, do décimo ao primeiro, sem contar o que acontece em nenhum deles.\nA ordem é nossa e é discutível de propósito: tem Tchékhov, Gógol, Leskov, Gontcharóv, Turguêniev, três de Dostoiévski e dois de Tolstói.\nTrocaria o primeiro lugar? E qual final russo te deixou um dia inteiro calado e não entrou na lista?\n#literaturarussa #dostoiévski #tolstói #clássicos #leitores",
+      "legenda_b": "Do 10 ao 1, os finais russos que mais doem (sem spoiler).\nFaltou algum que você leu e nunca esqueceu?\n#literaturarussa #clássicos #tchékhov #dostoiévski #tolstói",
+      "cancelado": true
+    },
+    {
+      "slug": "lista-classicos-numa-tarde",
+      "tipo": "reels",
+      "video": "out/lista-classicos-numa-tarde.mp4",
+      "video_b": "out/lista-classicos-numa-tarde-b.mp4",
+      "nota": "CANCELADO em 03/12: o formato \"lista e segredo\" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: NÃO POSTAR: versão 1 reprovada na revisão de 03/12 (mesmos defeitos do 51). A versão 2 (retratos em tela cheia, sem Bergkristall) aguarda os retratos de Gógol, Melville, Kafka, Machado e Tolstói; o MP4 desta pasta ainda é o antigo.",
+      "legenda": "Seis clássicos curtos, de ler numa tarde: Dostoiévski, Gógol, Melville, Kafka, Machado e Tolstói. Curtos no tamanho, nenhum leve.\nSe tivesse que tirar um da lista para pôr outro no lugar, qual sairia e qual entraria?\n#livroscurtos #clássicos #machadodeassis #kafka #dicadeleitura",
+      "legenda_b": "Curtos no tamanho, enormes no que deixam: seis clássicos que cabem numa tarde.\nQual curto você indicaria para quem diz que não tem tempo de ler?\n#livroscurtos #clássicos #dicadeleitura #leitores #literatura",
+      "cancelado": true
+    },
+    {
+      "slug": "segredo-caverna-azul",
+      "tipo": "reels",
+      "video": "out/lista-caverna-azul.mp4",
+      "video_b": "out/lista-caverna-azul-b.mp4",
+      "nota": "CANCELADO em 03/12: o formato \"lista e segredo\" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: lista e segredo, versão 2 (03/12: imagem em tela cheia em toda cena); abertura A recomendada (reels.mp4); B em reels_b.mp4; folha a cada 1 s em folha-1s.jpg; o documentário 50 (externo, outro chat) conta a mesma história em versão longa: se os dois forem aprovados, espaçar na agenda",
+      "legenda": "Em 8 de dezembro de 1842, o geólogo Friedrich Simony entrou por baixo de uma geleira do Dachstein, na Áustria, e avançou 57 metros quase sempre deitado. Lá dentro, a luz era azul.\nEle contou isso a Adalbert Stifter. E a caverna foi parar em Bergkristall, o conto de Natal em que duas crianças se perdem na montanha.\nVocê já leu um livro e depois descobriu que o lugar existia de verdade? Qual?\n#contodenatal #stifter #literaturaalemã #clássicos #curiosidadesliterarias",
+      "legenda_b": "Um homem rastejou 57 metros debaixo de uma geleira em 1842, e o que ele viu virou um conto de Natal.\nQual cenário de livro você queria visitar de verdade?\n#contodenatal #stifter #clássicos #curiosidadesliterarias #literatura",
+      "cancelado": true
+    },
+    {
+      "slug": "segredo-dostoievski-duplo",
+      "tipo": "reels",
+      "video": "out/lista-dostoievski-nao-deu-certo.mp4",
+      "video_b": "out/lista-dostoievski-nao-deu-certo-b.mp4",
+      "nota": "CANCELADO em 03/12: o formato \"lista e segredo\" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: lista e segredo, versão 2 (03/12: imagem em tela cheia em toda cena); abertura A recomendada (reels.mp4); B em reels_b.mp4; folha a cada 1 s em folha-1s.jpg",
+      "legenda": "O Duplo saiu em fevereiro de 1846, quando Dostoiévski tinha 24 anos. Bielínski, o crítico mais influente da época, achou que o autor ainda não tinha \"o tato da medida e da harmonia\". Anos depois, o próprio Dostoiévski escreveu que não teve êxito com a novela, mas que nunca tinha expressado nada mais sério do que aquela ideia.\nUm homem que encontra outro igual a ele, até no nome.\nVocê confia mais no que o autor diz da própria obra ou no que o leitor sente?\n#dostoiévski #literaturarussa #oduplo #clássicos #curiosidadesliterarias",
+      "legenda_b": "Aos 24 anos, Dostoiévski escreveu um livro que ele mesmo disse que falhou, e que ainda assim chamou de a ideia mais séria que já teve.\nTem livro que o autor criticou e você ama?\n#dostoiévski #literaturarussa #clássicos #oduplo #leitores",
+      "cancelado": true
+    },
+    {
+      "slug": "reels-duplo-mais-serio",
+      "tipo": "reels",
+      "video": "out/reel-duplo-mais-serio-a.mp4",
+      "video_b": "out/reel-duplo-mais-serio-b.mp4",
+      "nota": "07/12, lote narrado (prioridade O Duplo). Abertura A recomendada (reels.mp4); B em reels_b.mp4. Trilha: Chopin, noturno op. 62 nº 2.",
+      "legenda": "Anos depois de publicar O Duplo, Dostoiévski admitiu que errou na forma. Mas sobre a ideia, escreveu que nunca tinha expressado nada mais sério.\nUm funcionário de Petersburgo encontra, na própria repartição, um homem com o seu rosto e o seu nome. E aos poucos vai sendo substituído por si mesmo.\nVocê confia mais no que o autor diz da própria obra ou no que você sente lendo?\nComente DUPLO e eu te mando o link da amostra grátis no direct. Ou nº 01 no link da bio.\n#dostoiévski #literaturarussa #oduplo #clássicos #dicadeleitura",
+      "legenda_b": "Dostoiévski admitiu que errou neste livro. E mesmo assim disse que nunca expressou nada mais sério do que esta ideia: um homem substituído por si mesmo.\nO Duplo, em nova tradução direta do russo.\nComente DUPLO e eu te mando o link da amostra grátis no direct. Ou nº 01 no link da bio.\n#dostoiévski #literaturarussa #oduplo #clássicos #leitores"
+    },
+    {
+      "slug": "reels-se-gostou-saramago",
+      "tipo": "reels",
+      "video": "out/se-gostou_saramago_o-duplo.mp4",
+      "nota": "07/12, lote narrado (prioridade O Duplo). Formato 'Se gostou, leia' (o do post 6); trilha: Chopin, prelúdio op. 28 nº 13.",
+      "legenda": "Se você gostou de O Homem Duplicado, do Saramago, precisa conhecer o duplo de Dostoiévski.\nNo Saramago, um professor aluga um filme e vê um ator idêntico a ele. Cento e cinquenta e seis anos antes, em Petersburgo, um funcionário encontra na repartição um colega novo, idêntico a ele, até no nome. E ninguém acha isso estranho.\nQual dos dois você leu primeiro?\nLeia a amostra grátis: nº 01 no link da bio.\n#dostoiévski #saramago #oduplo #literaturarussa #dicadeleitura"
+    },
+    {
+      "slug": "doc-peregrino-estepe",
+      "tipo": "reels",
+      "video": "out/doc/doc-estepe-A.mp4",
+      "video_b": "out/doc/doc-estepe-B.mp4",
+      "nota": "SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário, teatro de papel, no embalo do 44). Abertura A recomendada (crina nas solas); B = dez anos e a caixa de fogos. Tudo tirado do livro (docs/fontes.md › Leskov). Trilha: Chopin, prelúdio op. 28 nº 24.",
+      "legenda": "Para ele não fugir, cortaram as solas dos pés dele e enfiaram crina de cavalo lá dentro. É um capítulo de O Peregrino Encantado, de Nikolai Leskov (literatura russa, 1873).\nIván passa dez anos preso entre os tártaros, andando de gatinhas. Até que dois forasteiros chegam ao acampamento com um deus que manda no fogo… e deixam para trás uma caixa.\nE você, teria descoberto o truque antes do Iván? Conta aqui.\nNova tradução direta do russo, de Otávio Serra. Comente PEREGRINO e eu te mando o link da amostra grátis · nº 02 no link da bio\n#leskov #literaturarussa #operegrinoencantado #clássicos #livros",
+      "legenda_b": "Ele passou dez anos preso na estepe. E fugiu com uma caixa de fogos de artifício. Um capítulo de O Peregrino Encantado, de Nikolai Leskov (literatura russa, 1873).\nCortaram as solas dos pés dele para ele não fugir. Mas uma noite o céu da estepe pegou fogo, e quem saiu dessa noite como deus foi ele.\nVocê conhecia o Leskov? Conta aqui.\nNova tradução direta do russo, de Otávio Serra. Comente PEREGRINO e eu te mando o link da amostra grátis · nº 02 no link da bio\n#leskov #literaturarussa #operegrinoencantado #clássicos #livros",
+      "cancelado": true
+    },
+    {
+      "slug": "doc-duplo-apagar",
+      "tipo": "reels",
+      "video": "out/doc/doc-apagar-A.mp4",
+      "video_b": "out/doc/doc-apagar-B.mp4",
+      "nota": "SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário). A palavra stuchevátsia (Diário de um Escritor, 1877). Abertura A recomendada; B = 'todos esqueceram, e ele merece'. Fontes em docs/fontes.md › Documentário 4. Trilha: Chopin, noturno op. 9 nº 1.",
+      "legenda": "Dostoiévski se gabava de ter posto uma palavra nova na língua russa. E ela nasceu numa aula de desenho, e estreou em O Duplo.\nNa Escola de Engenharia, os colegas dele diziam que quem sumia tinha se \"esbatido\", como a sombra a nanquim que vai do preto ao nada. Anos depois, ele pôs a palavra no livro, e Bielínski parou a leitura só para elogiá-la. O livro foi mal recebido. A palavra ficou.\nQual palavra você gostaria de ter inventado? Conta aqui.\nNa nossa nova tradução direta do russo, de Otávio Serra, ela virou \"apagar-se\". Comente DUPLO e eu te mando o link da amostra grátis · nº 01 no link da bio\n#dostoiévski #oduplo #literaturarussa #palavras #clássicos",
+      "legenda_b": "Do próprio livro, Dostoiévski escreveu: todos esqueceram, e ele merece. Mas uma palavra de O Duplo ficou na língua russa.\nNasceu como gíria de estudante de engenharia, do sombreado a nanquim: sumir aos poucos, como a sombra no desenho. Mais de trinta anos depois, ele a via em jornais, papéis oficiais e teses.\nVocê sabia que um escritor podia mudar a língua assim? Conta aqui.\nNova tradução direta do russo, de Otávio Serra. Comente DUPLO e eu te mando o link da amostra grátis · nº 01 no link da bio\n#dostoiévski #oduplo #literaturarussa #palavras #clássicos",
+      "cancelado": true
+    },
+    {
+      "slug": "doc-krakatit-po",
+      "tipo": "reels",
+      "video": "out/doc/doc-krakatit-A.mp4",
+      "video_b": "out/doc/doc-krakatit-B.mp4",
+      "nota": "SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário, no embalo do 44). Krakatit EM BREVE: CTA 'siga o perfil', nunca 'à venda'. Abertura A recomendada ('eu descobri as explosões atômicas', literal da nossa tradução, cap. III). Fontes em docs/fontes.md › Documentário 5. Trilha: Chopin, fantasia op. 49.",
+      "legenda": "Em 1924, um personagem de romance gritou: \"Eu descobri as explosões atômicas.\" O livro é Krakatit, de Karel Čapek, o autor de R.U.R.\nUm químico de Praga deixa um pouco de pó na mesa, e o pó explode sozinho. Ele dá ao explosivo o nome de um vulcão, Krakatoa. E ainda tem cento e cinquenta gramas num pote de porcelana.\nVocê leria um livro escrito vinte e um anos antes de Hiroshima? Conta aqui.\nEm breve no Escaravelho: Krakatit, em tradução direta do tcheco.\nSiga o perfil para saber quando ele chegar · nº 10 no link da bio\n#karelčapek #krakatit #literatura #ficçãocientífica #clássicos",
+      "legenda_b": "Um químico deixa um pouco de pó em cima da mesa. E o pó explode sozinho. É o começo de Krakatit, de Karel Čapek (1924).\nArdendo em febre, Prokop diz que quebra a matéria em pó, em moléculas, em átomos. E o pior: o pó pode explodir com ondas, como as do rádio.\nQual invenção da ficção você acha que chegou cedo demais? Conta aqui.\nEm breve no Escaravelho: Krakatit, em tradução direta do tcheco.\nSiga o perfil para saber quando ele chegar · nº 10 no link da bio\n#karelčapek #krakatit #literatura #ficçãocientífica #clássicos",
+      "cancelado": true
+    },
+    {
+      "slug": "doc-duplo-nabokov",
+      "tipo": "reels",
+      "video": "out/doc/doc-nabokov-A.mp4",
+      "video_b": "out/doc/doc-nabokov-B.mp4",
+      "nota": "SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário). Nabokov detestava Dostoiévski, mas chamou O Duplo de 'obra de arte perfeita' (Lectures on Russian Literature). Abertura A recomendada; B = 'lenga-lenga horrorosa'. Fontes em docs/fontes.md › Documentário 6. Trilha: Chopin, noturno op. 32 nº 2.",
+      "legenda": "Nabokov detestava Dostoiévski. Chamou Crime e Castigo de \"lenga-lenga horrorosa\" e disse que ele era \"um escritor bem medíocre\". Mas salvou um livro: O Duplo. \"É uma obra de arte perfeita.\"\nUm funcionário de Petersburgo encontra um homem idêntico a ele, que vai tomando o lugar dele no emprego. O próprio Dostoiévski achou o livro dez vezes melhor que Gente Pobre. Dois meses depois, escreveu: \"Peguei nojo do Goliádkin.\"\nQuem tinha razão, Nabokov ou os fãs de Dostoiévski? Conta aqui.\nNa nossa nova tradução direta do russo, de Otávio Serra. Comente DUPLO e eu te mando o link da amostra grátis · nº 01 no link da bio\n#dostoiévski #nabokov #oduplo #literaturarussa #clássicos",
+      "legenda_b": "Nabokov chamou Crime e Castigo de \"lenga-lenga horrorosa\". E salvou um único livro de Dostoiévski: O Duplo.\nNas aulas de literatura russa, disse que era a melhor coisa que ele escreveu, \"uma obra de arte perfeita\", e lamentou que os fãs do Dostoiévski profeta mal soubessem que ele existia.\nVocê já discordou de um crítico famoso sobre um livro? Conta aqui.\nNa nossa nova tradução direta do russo, de Otávio Serra. Comente DUPLO e eu te mando o link da amostra grátis · nº 01 no link da bio\n#dostoiévski #nabokov #oduplo #literaturarussa #clássicos",
+      "cancelado": true
     }
   ]
 }

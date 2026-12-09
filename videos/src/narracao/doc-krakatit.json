@@ -1,0 +1,1124 @@
+{
+ "arquivo": "audio/voz/doc-krakatit.mp3",
+ "duracao": 73.718,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "623aefb2f86e",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "praga",
+   "inicio": 0.0,
+   "fim": 7.36,
+   "palavras": [
+    0,
+    15
+   ]
+  },
+  {
+   "id": "po",
+   "inicio": 7.4,
+   "fim": 12.88,
+   "palavras": [
+    15,
+    32
+   ]
+  },
+  {
+   "id": "chao",
+   "inicio": 12.96,
+   "fim": 16.08,
+   "palavras": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "nome",
+   "inicio": 16.2,
+   "fim": 21.12,
+   "palavras": [
+    40,
+    50
+   ]
+  },
+  {
+   "id": "vulcao",
+   "inicio": 21.16,
+   "fim": 28.4,
+   "palavras": [
+    50,
+    72
+   ]
+  },
+  {
+   "id": "pote",
+   "inicio": 28.48,
+   "fim": 33.36,
+   "palavras": [
+    72,
+    85
+   ]
+  },
+  {
+   "id": "praga-inteira",
+   "inicio": 33.744,
+   "fim": 37.28,
+   "palavras": [
+    85,
+    92
+   ]
+  },
+  {
+   "id": "febre",
+   "inicio": 37.32,
+   "fim": 43.28,
+   "palavras": [
+    92,
+    108
+   ]
+  },
+  {
+   "id": "atomica",
+   "inicio": 43.333,
+   "fim": 46.6,
+   "palavras": [
+    108,
+    115
+   ]
+  },
+  {
+   "id": "ano",
+   "inicio": 46.933,
+   "fim": 51.8,
+   "palavras": [
+    115,
+    132
+   ]
+  },
+  {
+   "id": "ondas",
+   "inicio": 52.0,
+   "fim": 58.16,
+   "palavras": [
+    132,
+    150
+   ]
+  },
+  {
+   "id": "caca",
+   "inicio": 58.24,
+   "fim": 62.32,
+   "palavras": [
+    150,
+    160
+   ]
+  },
+  {
+   "id": "capek",
+   "inicio": 62.36,
+   "fim": 67.44,
+   "palavras": [
+    160,
+    177
+   ]
+  },
+  {
+   "id": "selo",
+   "inicio": 67.52,
+   "fim": 71.6,
+   "palavras": [
+    177,
+    186
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 71.653,
+   "fim": 73.76,
+   "palavras": [
+    186,
+    194
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Praga,",
+   "inicio": 0.0,
+   "fim": 0.72
+  },
+  {
+   "t": "anos",
+   "inicio": 0.88,
+   "fim": 1.04
+  },
+  {
+   "t": "vinte.",
+   "inicio": 1.08,
+   "fim": 1.92
+  },
+  {
+   "t": "O",
+   "inicio": 1.96,
+   "fim": 2.0
+  },
+  {
+   "t": "engenheiro",
+   "inicio": 2.08,
+   "fim": 2.4
+  },
+  {
+   "t": "químico",
+   "inicio": 2.48,
+   "fim": 2.88
+  },
+  {
+   "t": "Prokop",
+   "inicio": 3.0,
+   "fim": 3.36
+  },
+  {
+   "t": "trabalha",
+   "inicio": 3.44,
+   "fim": 3.84
+  },
+  {
+   "t": "sozinho,",
+   "inicio": 3.96,
+   "fim": 4.56
+  },
+  {
+   "t": "num",
+   "inicio": 4.64,
+   "fim": 4.72
+  },
+  {
+   "t": "barracão",
+   "inicio": 4.773,
+   "fim": 5.12
+  },
+  {
+   "t": "de",
+   "inicio": 5.16,
+   "fim": 5.2
+  },
+  {
+   "t": "laboratório,",
+   "inicio": 5.24,
+   "fim": 6.0
+  },
+  {
+   "t": "com",
+   "inicio": 6.08,
+   "fim": 6.16
+  },
+  {
+   "t": "explosivos.",
+   "inicio": 6.24,
+   "fim": 7.36
+  },
+  {
+   "t": "Uma",
+   "inicio": 7.4,
+   "fim": 7.52
+  },
+  {
+   "t": "noite,",
+   "inicio": 7.6,
+   "fim": 8.08
+  },
+  {
+   "t": "ele",
+   "inicio": 8.16,
+   "fim": 8.24
+  },
+  {
+   "t": "deixa",
+   "inicio": 8.32,
+   "fim": 8.48
+  },
+  {
+   "t": "um",
+   "inicio": 8.56,
+   "fim": 8.64
+  },
+  {
+   "t": "pouco",
+   "inicio": 8.68,
+   "fim": 8.88
+  },
+  {
+   "t": "de",
+   "inicio": 9.0,
+   "fim": 9.12
+  },
+  {
+   "t": "pó",
+   "inicio": 9.16,
+   "fim": 9.28
+  },
+  {
+   "t": "em",
+   "inicio": 9.36,
+   "fim": 9.44
+  },
+  {
+   "t": "cima",
+   "inicio": 9.48,
+   "fim": 9.68
+  },
+  {
+   "t": "da",
+   "inicio": 9.72,
+   "fim": 9.76
+  },
+  {
+   "t": "mesa…",
+   "inicio": 9.84,
+   "fim": 10.56
+  },
+  {
+   "t": "e",
+   "inicio": 10.6,
+   "fim": 10.64
+  },
+  {
+   "t": "o",
+   "inicio": 10.72,
+   "fim": 10.8
+  },
+  {
+   "t": "pó",
+   "inicio": 10.84,
+   "fim": 11.04
+  },
+  {
+   "t": "explode",
+   "inicio": 11.28,
+   "fim": 11.92
+  },
+  {
+   "t": "sozinho.",
+   "inicio": 12.0,
+   "fim": 12.88
+  },
+  {
+   "t": "Arrebenta",
+   "inicio": 12.96,
+   "fim": 13.52
+  },
+  {
+   "t": "as",
+   "inicio": 13.56,
+   "fim": 13.6
+  },
+  {
+   "t": "janelas.",
+   "inicio": 13.64,
+   "fim": 14.4
+  },
+  {
+   "t": "Prokop",
+   "inicio": 14.52,
+   "fim": 14.88
+  },
+  {
+   "t": "vai",
+   "inicio": 14.92,
+   "fim": 15.04
+  },
+  {
+   "t": "parar",
+   "inicio": 15.12,
+   "fim": 15.28
+  },
+  {
+   "t": "no",
+   "inicio": 15.36,
+   "fim": 15.52
+  },
+  {
+   "t": "chão.",
+   "inicio": 15.56,
+   "fim": 16.08
+  },
+  {
+   "t": "Caído,",
+   "inicio": 16.2,
+   "fim": 16.8
+  },
+  {
+   "t": "ele",
+   "inicio": 16.88,
+   "fim": 16.96
+  },
+  {
+   "t": "grita",
+   "inicio": 17.04,
+   "fim": 17.28
+  },
+  {
+   "t": "um",
+   "inicio": 17.32,
+   "fim": 17.36
+  },
+  {
+   "t": "nome:",
+   "inicio": 17.52,
+   "fim": 18.0
+  },
+  {
+   "t": "Krakatit.",
+   "inicio": 18.08,
+   "fim": 19.12
+  },
+  {
+   "t": "De",
+   "inicio": 19.2,
+   "fim": 19.28
+  },
+  {
+   "t": "Krakatoa,",
+   "inicio": 19.36,
+   "fim": 20.16
+  },
+  {
+   "t": "o",
+   "inicio": 20.2,
+   "fim": 20.24
+  },
+  {
+   "t": "vulcão.",
+   "inicio": 20.32,
+   "fim": 21.12
+  },
+  {
+   "t": "O",
+   "inicio": 21.16,
+   "fim": 21.2
+  },
+  {
+   "t": "vulcão",
+   "inicio": 21.24,
+   "fim": 21.6
+  },
+  {
+   "t": "que,",
+   "inicio": 21.68,
+   "fim": 21.893
+  },
+  {
+   "t": "em",
+   "inicio": 21.947,
+   "fim": 22.0
+  },
+  {
+   "t": "mil",
+   "inicio": 22.08,
+   "fim": 22.16
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 22.24,
+   "fim": 22.88
+  },
+  {
+   "t": "e",
+   "inicio": 22.92,
+   "fim": 22.96
+  },
+  {
+   "t": "oitenta",
+   "inicio": 23.0,
+   "fim": 23.28
+  },
+  {
+   "t": "e",
+   "inicio": 23.32,
+   "fim": 23.36
+  },
+  {
+   "t": "três,",
+   "inicio": 23.44,
+   "fim": 23.84
+  },
+  {
+   "t": "explodiu",
+   "inicio": 23.96,
+   "fim": 24.48
+  },
+  {
+   "t": "tão",
+   "inicio": 24.56,
+   "fim": 24.72
+  },
+  {
+   "t": "forte",
+   "inicio": 24.8,
+   "fim": 25.2
+  },
+  {
+   "t": "que",
+   "inicio": 25.28,
+   "fim": 25.36
+  },
+  {
+   "t": "foi",
+   "inicio": 25.44,
+   "fim": 25.56
+  },
+  {
+   "t": "ouvido",
+   "inicio": 25.6,
+   "fim": 25.84
+  },
+  {
+   "t": "a",
+   "inicio": 25.92,
+   "fim": 26.0
+  },
+  {
+   "t": "quatro",
+   "inicio": 26.08,
+   "fim": 26.32
+  },
+  {
+   "t": "mil",
+   "inicio": 26.48,
+   "fim": 26.64
+  },
+  {
+   "t": "e",
+   "inicio": 26.68,
+   "fim": 26.72
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 26.8,
+   "fim": 27.36
+  },
+  {
+   "t": "quilômetros.",
+   "inicio": 27.44,
+   "fim": 28.4
+  },
+  {
+   "t": "E",
+   "inicio": 28.48,
+   "fim": 28.56
+  },
+  {
+   "t": "Prokop",
+   "inicio": 28.68,
+   "fim": 29.04
+  },
+  {
+   "t": "fez",
+   "inicio": 29.12,
+   "fim": 29.28
+  },
+  {
+   "t": "mais.",
+   "inicio": 29.36,
+   "fim": 30.08
+  },
+  {
+   "t": "Cento",
+   "inicio": 30.12,
+   "fim": 30.32
+  },
+  {
+   "t": "e",
+   "inicio": 30.4,
+   "fim": 30.48
+  },
+  {
+   "t": "cinquenta",
+   "inicio": 30.56,
+   "fim": 30.8
+  },
+  {
+   "t": "gramas,",
+   "inicio": 30.96,
+   "fim": 31.52
+  },
+  {
+   "t": "guardados",
+   "inicio": 31.64,
+   "fim": 32.08
+  },
+  {
+   "t": "num",
+   "inicio": 32.2,
+   "fim": 32.32
+  },
+  {
+   "t": "pote",
+   "inicio": 32.36,
+   "fim": 32.56
+  },
+  {
+   "t": "de",
+   "inicio": 32.64,
+   "fim": 32.72
+  },
+  {
+   "t": "porcelana.",
+   "inicio": 32.8,
+   "fim": 33.36
+  },
+  {
+   "t": "Nas",
+   "inicio": 33.744,
+   "fim": 33.84
+  },
+  {
+   "t": "palavras",
+   "inicio": 33.92,
+   "fim": 34.32
+  },
+  {
+   "t": "dele:",
+   "inicio": 34.4,
+   "fim": 34.96
+  },
+  {
+   "t": "isso",
+   "inicio": 35.04,
+   "fim": 35.28
+  },
+  {
+   "t": "arrebenta",
+   "inicio": 35.36,
+   "fim": 35.92
+  },
+  {
+   "t": "Praga",
+   "inicio": 36.0,
+   "fim": 36.24
+  },
+  {
+   "t": "inteira.",
+   "inicio": 36.32,
+   "fim": 37.28
+  },
+  {
+   "t": "Ardendo",
+   "inicio": 37.32,
+   "fim": 37.68
+  },
+  {
+   "t": "em",
+   "inicio": 37.76,
+   "fim": 37.84
+  },
+  {
+   "t": "febre,",
+   "inicio": 37.92,
+   "fim": 38.4
+  },
+  {
+   "t": "ele",
+   "inicio": 38.48,
+   "fim": 38.56
+  },
+  {
+   "t": "diz",
+   "inicio": 38.64,
+   "fim": 38.72
+  },
+  {
+   "t": "que",
+   "inicio": 38.8,
+   "fim": 38.96
+  },
+  {
+   "t": "quebra",
+   "inicio": 39.04,
+   "fim": 39.28
+  },
+  {
+   "t": "a",
+   "inicio": 39.333,
+   "fim": 39.387
+  },
+  {
+   "t": "própria",
+   "inicio": 39.44,
+   "fim": 39.76
+  },
+  {
+   "t": "matéria.",
+   "inicio": 39.88,
+   "fim": 40.44
+  },
+  {
+   "t": "Em",
+   "inicio": 40.56,
+   "fim": 40.8
+  },
+  {
+   "t": "pó.",
+   "inicio": 40.84,
+   "fim": 41.36
+  },
+  {
+   "t": "Em",
+   "inicio": 41.4,
+   "fim": 41.44
+  },
+  {
+   "t": "moléculas.",
+   "inicio": 41.56,
+   "fim": 42.32
+  },
+  {
+   "t": "Em",
+   "inicio": 42.4,
+   "fim": 42.48
+  },
+  {
+   "t": "átomos.",
+   "inicio": 42.6,
+   "fim": 43.28
+  },
+  {
+   "t": "E",
+   "inicio": 43.333,
+   "fim": 43.387
+  },
+  {
+   "t": "solta:",
+   "inicio": 43.44,
+   "fim": 44.08
+  },
+  {
+   "t": "eu",
+   "inicio": 44.16,
+   "fim": 44.24
+  },
+  {
+   "t": "descobri",
+   "inicio": 44.32,
+   "fim": 44.8
+  },
+  {
+   "t": "as",
+   "inicio": 44.88,
+   "fim": 44.96
+  },
+  {
+   "t": "explosões",
+   "inicio": 45.08,
+   "fim": 45.6
+  },
+  {
+   "t": "atômicas.",
+   "inicio": 45.72,
+   "fim": 46.6
+  },
+  {
+   "t": "Isso",
+   "inicio": 46.933,
+   "fim": 47.04
+  },
+  {
+   "t": "foi",
+   "inicio": 47.12,
+   "fim": 47.2
+  },
+  {
+   "t": "escrito",
+   "inicio": 47.28,
+   "fim": 47.6
+  },
+  {
+   "t": "em",
+   "inicio": 47.68,
+   "fim": 47.76
+  },
+  {
+   "t": "mil",
+   "inicio": 47.84,
+   "fim": 47.92
+  },
+  {
+   "t": "novecentos",
+   "inicio": 48.0,
+   "fim": 48.56
+  },
+  {
+   "t": "e",
+   "inicio": 48.64,
+   "fim": 48.68
+  },
+  {
+   "t": "vinte",
+   "inicio": 48.72,
+   "fim": 48.8
+  },
+  {
+   "t": "e",
+   "inicio": 48.88,
+   "fim": 48.96
+  },
+  {
+   "t": "quatro.",
+   "inicio": 49.04,
+   "fim": 49.68
+  },
+  {
+   "t": "Vinte",
+   "inicio": 49.76,
+   "fim": 49.92
+  },
+  {
+   "t": "e",
+   "inicio": 50.0,
+   "fim": 50.04
+  },
+  {
+   "t": "um",
+   "inicio": 50.08,
+   "fim": 50.16
+  },
+  {
+   "t": "anos",
+   "inicio": 50.24,
+   "fim": 50.56
+  },
+  {
+   "t": "antes",
+   "inicio": 50.64,
+   "fim": 50.88
+  },
+  {
+   "t": "de",
+   "inicio": 50.92,
+   "fim": 50.96
+  },
+  {
+   "t": "Hiroshima.",
+   "inicio": 51.0,
+   "fim": 51.8
+  },
+  {
+   "t": "E",
+   "inicio": 52.0,
+   "fim": 52.08
+  },
+  {
+   "t": "tem",
+   "inicio": 52.16,
+   "fim": 52.24
+  },
+  {
+   "t": "pior:",
+   "inicio": 52.32,
+   "fim": 52.96
+  },
+  {
+   "t": "o",
+   "inicio": 53.0,
+   "fim": 53.04
+  },
+  {
+   "t": "pó",
+   "inicio": 53.2,
+   "fim": 53.44
+  },
+  {
+   "t": "não",
+   "inicio": 53.68,
+   "fim": 53.84
+  },
+  {
+   "t": "precisa",
+   "inicio": 53.92,
+   "fim": 54.32
+  },
+  {
+   "t": "de",
+   "inicio": 54.4,
+   "fim": 54.48
+  },
+  {
+   "t": "fogo.",
+   "inicio": 54.56,
+   "fim": 55.12
+  },
+  {
+   "t": "Pode",
+   "inicio": 55.16,
+   "fim": 55.28
+  },
+  {
+   "t": "explodir",
+   "inicio": 55.36,
+   "fim": 55.76
+  },
+  {
+   "t": "com",
+   "inicio": 55.84,
+   "fim": 55.92
+  },
+  {
+   "t": "ondas",
+   "inicio": 56.0,
+   "fim": 56.24
+  },
+  {
+   "t": "elétricas,",
+   "inicio": 56.32,
+   "fim": 57.04
+  },
+  {
+   "t": "como",
+   "inicio": 57.12,
+   "fim": 57.2
+  },
+  {
+   "t": "as",
+   "inicio": 57.24,
+   "fim": 57.28
+  },
+  {
+   "t": "do",
+   "inicio": 57.36,
+   "fim": 57.44
+  },
+  {
+   "t": "rádio.",
+   "inicio": 57.52,
+   "fim": 58.16
+  },
+  {
+   "t": "Logo,",
+   "inicio": 58.24,
+   "fim": 58.72
+  },
+  {
+   "t": "gente",
+   "inicio": 58.8,
+   "fim": 59.12
+  },
+  {
+   "t": "poderosa",
+   "inicio": 59.28,
+   "fim": 59.84
+  },
+  {
+   "t": "começa",
+   "inicio": 59.96,
+   "fim": 60.16
+  },
+  {
+   "t": "a",
+   "inicio": 60.2,
+   "fim": 60.24
+  },
+  {
+   "t": "caçar",
+   "inicio": 60.36,
+   "fim": 60.64
+  },
+  {
+   "t": "Prokop",
+   "inicio": 60.72,
+   "fim": 61.12
+  },
+  {
+   "t": "atrás",
+   "inicio": 61.24,
+   "fim": 61.44
+  },
+  {
+   "t": "da",
+   "inicio": 61.48,
+   "fim": 61.52
+  },
+  {
+   "t": "fórmula.",
+   "inicio": 61.68,
+   "fim": 62.32
+  },
+  {
+   "t": "Quem",
+   "inicio": 62.36,
+   "fim": 62.48
+  },
+  {
+   "t": "escreveu",
+   "inicio": 62.56,
+   "fim": 62.96
+  },
+  {
+   "t": "isso",
+   "inicio": 63.04,
+   "fim": 63.2
+  },
+  {
+   "t": "foi",
+   "inicio": 63.28,
+   "fim": 63.44
+  },
+  {
+   "t": "Karel",
+   "inicio": 63.52,
+   "fim": 63.76
+  },
+  {
+   "t": "Čapek,",
+   "inicio": 63.84,
+   "fim": 64.48
+  },
+  {
+   "t": "o",
+   "inicio": 64.507,
+   "fim": 64.533
+  },
+  {
+   "t": "autor",
+   "inicio": 64.56,
+   "fim": 64.88
+  },
+  {
+   "t": "da",
+   "inicio": 64.92,
+   "fim": 64.96
+  },
+  {
+   "t": "peça",
+   "inicio": 65.12,
+   "fim": 65.36
+  },
+  {
+   "t": "que",
+   "inicio": 65.44,
+   "fim": 65.52
+  },
+  {
+   "t": "deu",
+   "inicio": 65.6,
+   "fim": 65.72
+  },
+  {
+   "t": "ao",
+   "inicio": 65.76,
+   "fim": 65.84
+  },
+  {
+   "t": "mundo",
+   "inicio": 65.92,
+   "fim": 66.16
+  },
+  {
+   "t": "a",
+   "inicio": 66.2,
+   "fim": 66.24
+  },
+  {
+   "t": "palavra",
+   "inicio": 66.32,
+   "fim": 66.64
+  },
+  {
+   "t": "robô.",
+   "inicio": 66.72,
+   "fim": 67.44
+  },
+  {
+   "t": "Aqui",
+   "inicio": 67.52,
+   "fim": 67.68
+  },
+  {
+   "t": "no",
+   "inicio": 67.76,
+   "fim": 67.8
+  },
+  {
+   "t": "Escaravelho,",
+   "inicio": 67.84,
+   "fim": 68.56
+  },
+  {
+   "t": "estamos",
+   "inicio": 68.64,
+   "fim": 68.96
+  },
+  {
+   "t": "traduzindo",
+   "inicio": 69.08,
+   "fim": 69.44
+  },
+  {
+   "t": "Krakatit",
+   "inicio": 69.6,
+   "fim": 70.24
+  },
+  {
+   "t": "direto",
+   "inicio": 70.32,
+   "fim": 70.8
+  },
+  {
+   "t": "do",
+   "inicio": 70.84,
+   "fim": 70.88
+  },
+  {
+   "t": "tcheco.",
+   "inicio": 70.96,
+   "fim": 71.6
+  },
+  {
+   "t": "Siga",
+   "inicio": 71.653,
+   "fim": 71.76
+  },
+  {
+   "t": "o",
+   "inicio": 71.8,
+   "fim": 71.84
+  },
+  {
+   "t": "perfil",
+   "inicio": 72.04,
+   "fim": 72.24
+  },
+  {
+   "t": "para",
+   "inicio": 72.32,
+   "fim": 72.4
+  },
+  {
+   "t": "saber",
+   "inicio": 72.48,
+   "fim": 72.72
+  },
+  {
+   "t": "quando",
+   "inicio": 72.8,
+   "fim": 72.96
+  },
+  {
+   "t": "ele",
+   "inicio": 73.04,
+   "fim": 73.12
+  },
+  {
+   "t": "chegar.",
+   "inicio": 73.2,
+   "fim": 73.76
+  }
+ ],
+ "cortes": {
+  "po": 7.233,
+  "praga-inteira": 33.7,
+  "atomica": 43.133,
+  "ano": 46.633,
+  "selo": 67.433
+ }
+}

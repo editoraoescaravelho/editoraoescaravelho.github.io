@@ -1009,6 +1009,112 @@
      "palavra": "CRISTAL"
     }
    ]
+  },
+  {
+   "id": "duplo-mais-serio-a",
+   "livro": "01",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-noturno-op62-2.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "Dostoiévski disse que nunca escreveu nada mais sério do que esta ideia.",
+     "titulo": "Nada mais sério",
+     "sub": "Dostoiévski, sobre O Duplo"
+    },
+    {
+     "id": "enredo",
+     "tipo": "texto",
+     "fala": "Um funcionário de Petersburgo encontra, na própria repartição, um homem com o seu rosto… e o seu nome.",
+     "texto": "O seu rosto.\n*O seu nome.*"
+    },
+    {
+     "id": "substituido",
+     "tipo": "texto",
+     "fala": "E, aos poucos, vai sendo substituído por si mesmo.",
+     "texto": "Substituído\n*por si mesmo.*"
+    },
+    {
+     "id": "falhou",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "Anos depois, ele admitiu: na forma, o livro falhou.",
+     "texto": "“Na forma,\n*falhei.*”"
+    },
+    {
+     "id": "ideia",
+     "tipo": "texto",
+     "fala": "Mas sobre a ideia, escreveu: nunca expressei nada mais sério.",
+     "texto": "Nunca expressei\n*nada mais sério.*"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "O Duplo. Nova tradução, direto do russo."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link.",
+     "palavra": "DUPLO"
+    }
+   ]
+  },
+  {
+   "id": "duplo-mais-serio-b",
+   "livro": "01",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-noturno-op62-2.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "Dostoiévski admitiu que errou neste livro.",
+     "titulo": "“Falhei”",
+     "sub": "Dostoiévski, sobre O Duplo"
+    },
+    {
+     "id": "enredo",
+     "tipo": "texto",
+     "fala": "Um funcionário de Petersburgo encontra, na própria repartição, um homem com o seu rosto… e o seu nome.",
+     "texto": "O seu rosto.\n*O seu nome.*"
+    },
+    {
+     "id": "substituido",
+     "tipo": "texto",
+     "fala": "E, aos poucos, vai sendo substituído por si mesmo.",
+     "texto": "Substituído\n*por si mesmo.*"
+    },
+    {
+     "id": "ideia",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "Errou na forma, ele disse. Mas nunca expressou nada mais sério.",
+     "texto": "Errou na forma.\n*Nada mais sério.*"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "O Duplo. Nova tradução, direto do russo."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link.",
+     "palavra": "DUPLO"
+    }
+   ]
   }
  ]
 }

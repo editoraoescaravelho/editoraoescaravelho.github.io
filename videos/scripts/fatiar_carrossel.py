@@ -4,6 +4,7 @@
 Uso (de dentro de videos/): python3 scripts/fatiar_carrossel.py <id> [<id> ...] | --todos
                            python3 scripts/fatiar_carrossel.py --post <id> [<id> ...]   (carrosséis autorais, src/carrossel/posts)
 Precisa de um Chromium local: defina CHROMIUM=/caminho/do/chrome (ou deixe o Remotion achar o dele).
+Com --post, roda scripts/sobreposicao.py e falha se um ornamento cobrir texto (--sem-checagem pula).
 Grava out/carrosseis/<id>/01.jpg, 02.jpg… e out/carrosseis/<id>/painel.jpg (visão geral).
 """
 import json
@@ -13,6 +14,9 @@ import subprocess
 import sys
 
 from PIL import Image
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from sobreposicao import checar  # noqa: E402
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 dados = json.loads((raiz / "src" / "carrosseis.json").read_text())["carrosseis"]
@@ -34,3 +38,10 @@ for ident in ids:
     im.resize((im.width // 3, im.height // 3), Image.LANCZOS).save(pasta / "painel.jpg", quality=88)
     painel.unlink()
     print(ident, n, "slides")
+    # regra de 07/12: nenhum ornamento sobre texto (nem sobre o texto de fundo esmaecido)
+    if POST and "--sem-checagem" not in sys.argv:
+        achados = checar(ident)
+        for x in achados:
+            print(f"SOBREPOSIÇÃO  {ident}  slide {x['slide']:02d}  {x['pixels']} px  caixa {x['caixa']}  (mapa: out/sobreposicao/{ident}.png)")
+        if achados:
+            sys.exit(f"{ident}: ornamento em cima de texto; corrigir antes de dar como pronto")

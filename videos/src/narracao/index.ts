@@ -33,6 +33,21 @@ import docPelotaoA from "./doc-pelotao-abertura-a.json";
 import docPelotaoB from "./doc-pelotao-abertura-b.json";
 import docRoboA from "./doc-robo-abertura-a.json";
 import docRoboB from "./doc-robo-abertura-b.json";
+import docEstepe from "./doc-estepe.json";
+import docEstepeA from "./doc-estepe-abertura-a.json";
+import docEstepeB from "./doc-estepe-abertura-b.json";
+import docApagar from "./doc-apagar.json";
+import docApagarA from "./doc-apagar-abertura-a.json";
+import docApagarB from "./doc-apagar-abertura-b.json";
+import docKrakatit from "./doc-krakatit.json";
+import docKrakatitA from "./doc-krakatit-abertura-a.json";
+import docKrakatitB from "./doc-krakatit-abertura-b.json";
+import docNabokov from "./doc-nabokov.json";
+import docNabokovA from "./doc-nabokov-abertura-a.json";
+import docNabokovB from "./doc-nabokov-abertura-b.json";
+import duploMaisSerioA from "./duplo-mais-serio-a.json";
+import duploMaisSerioB from "./duplo-mais-serio-b.json";
+import saramagoODuplo from "./saramago-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
 
 // Índices de narração gerados por scripts/gerar_voz.py (pontes e Reels curtos).
@@ -56,6 +71,18 @@ export const NARRACOES: Record<string, Narracao> = {
   "doc-pelotao-abertura-b": docPelotaoB as Narracao,
   "doc-robo-abertura-a": docRoboA as Narracao,
   "doc-robo-abertura-b": docRoboB as Narracao,
+  "doc-estepe": docEstepe as Narracao,
+  "doc-estepe-abertura-a": docEstepeA as Narracao,
+  "doc-estepe-abertura-b": docEstepeB as Narracao,
+  "doc-apagar": docApagar as Narracao,
+  "doc-apagar-abertura-a": docApagarA as Narracao,
+  "doc-apagar-abertura-b": docApagarB as Narracao,
+  "doc-krakatit": docKrakatit as Narracao,
+  "doc-krakatit-abertura-a": docKrakatitA as Narracao,
+  "doc-krakatit-abertura-b": docKrakatitB as Narracao,
+  "doc-nabokov": docNabokov as Narracao,
+  "doc-nabokov-abertura-a": docNabokovA as Narracao,
+  "doc-nabokov-abertura-b": docNabokovB as Narracao,
   "bergkristall-73": bergkristall73 as Narracao,
   "odisseia-peregrino": odisseiaPeregrino as Narracao,
   "comeco-duplo": comecoDuplo as Narracao,
@@ -72,4 +99,7 @@ export const NARRACOES: Record<string, Narracao> = {
   "comeco-turmalin": comecoTurmalin,
   "comeco-bergkristall": comecoBergkristall,
   "dickens-bergkristall": dickensBergkristall,
+  "duplo-mais-serio-a": duploMaisSerioA as Narracao,
+  "duplo-mais-serio-b": duploMaisSerioB as Narracao,
+  "saramago-o-duplo": saramagoODuplo as Narracao,
 };

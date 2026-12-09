@@ -287,8 +287,8 @@ export const ClassicoAbandonado: React.FC = () => (
     </div>
     {/* a ponta dobrada */}
     <div style={{ position: "absolute", left: 90 + 765, top: 90 + 983, width: 135, height: 187, background: "linear-gradient(135deg, #CDBE98 0%, #E6D9B8 60%, #F3EAD2 100%)", clipPath: "polygon(0 0, 100% 0, 0 100%)", filter: "drop-shadow(-4px 4px 8px rgba(0,0,0,0.3))" }} />
-    {/* um raminho prensado, marcando a página */}
-    <Gravura nome="Granit_G05_ramo_resina" cor="#5B4630" estilo={{ position: "absolute", left: 640, top: 690, width: 380, height: 280, transform: "rotate(22deg)", opacity: 0.85 }} />
+    {/* um raminho prensado no pé da página (fora do texto: nenhum ornamento sobre texto) */}
+    <Gravura nome="Granit_G05_ramo_resina" cor="#5B4630" estilo={{ position: "absolute", left: 230, top: 1150, width: 400, height: 120, transform: "rotate(-4deg)", opacity: 0.85 }} />
     <Marca n={1} total={1} dica="" />
     <Grao forca={0.1} />
   </AbsoluteFill>

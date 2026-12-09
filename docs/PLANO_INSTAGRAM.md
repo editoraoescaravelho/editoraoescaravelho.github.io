@@ -79,6 +79,56 @@ Tipo a mais no calendário, sem substituir os outros: posts de interação, que 
 
 **Vale também para os posts de venda.** A pessoa salva o que é útil para ela: carrosséis com cara de lista ou guia (ex.: "o que O Duplo faz com quem lê") podem deixar o livro e a chamada só para o último slide.
 
+## Lista e segredo (formato de Reels, 03/12/2026)
+
+> **VETADO pelo Mestre em 03/12/2026** ("vídeos ruins sem voz"): o formato "lista e segredo" sem narração não é mais produzido. Os posts 51 a 54 estão cancelados na fila (histórico mantido, MP4 retirados). Os vídeos do selo têm narração com a voz do perfil (`videos/scripts/gerar_voz.py`). Formato novo só entra como proposta escrita, aprovada pelo Mestre antes de produzir.
+
+Formato a mais, que soma aos outros (não substitui os documentários, os trechos nem os começos): Reels curtos de texto na tela e música, sem narração, montados por `videos/src/listas/` a partir de `src/listas/listas.json` (composições `Lista-<id>` e `Lista-<id>-b`).
+
+**Estudo dos posts de sucesso do nicho (03/12).**
+- @abibliotecadedante (20 mil seguidores): "Os casais mais icônicos da literatura" teve 52,8 mil views, 104 comentários e 293 compartilhamentos, em contagem do 20º ao 1º, com legenda que provoca a discordância sobre o primeiro lugar; "Neste quadro existe uma frase escondida" (O Grito) teve 25,9 mil. Os dois estão em séries fixas do Instagram ("Top20 - listas literárias", "Obras de arte analisadas"). A maioria dos posts do perfil fica entre 500 e 3 mil.
+- @thayseadriana (35,7 mil): "O Brasil não cabe no quintal de ninguém!" (52 mil, 520 reposts), uma frase de livro ligada a um assunto do momento; a lista "livros para a estante de todo brasileiro" teve 20,1 mil. Música popular conhecida, sem narração.
+- @eu.poetizo (62 mil): uma frase de verdade emocional sobre "o último instante" teve 33 mil; colagens animadas de Noites Brancas e Clarice, 17 e 13 mil. Os fracos (1 mil) são só imagem com hashtag.
+
+**A fórmula.**
+1. Quadro 0 com UMA frase grande que promete: uma lista, um segredo ou uma verdade emocional.
+2. Contagem regressiva ou revelação guardada para o fim (a pessoa fica para ver o primeiro lugar ou o segredo).
+3. 10 a 30 s, texto na tela, música marcante desde o segundo 0, sem narração.
+4. Uma referência que todo mundo conhece como porta de entrada (Dostoiévski, Anna Kariênina, um conto de Natal).
+5. Legenda com pergunta de debate e uma isca para discordar (o primeiro lugar, quem ficou de fora).
+6. Identificação e orgulho geram compartilhamento ("isso sou eu", "todo mundo devia ler").
+7. Volume: muitos tiros, poucos estouros. É formato barato de produzir, então dá para postar mais.
+8. Séries fixas: cada mecânica vira série com nome (ex.: "Listas do Escaravelho", "O segredo do livro"), que o Instagram agrupa.
+
+**Regras nossas.**
+- Visual da casa: papel e ficha de biblioteca nas listas; fundo verde com as gravuras da edição nos segredos. Nada de forma geométrica no lugar de arte.
+- Trilha CC0 diferente em cada vídeo (`public/audio/LICENCAS.md`). Música do acervo do Instagram só entra pelo app, na hora de postar; aqui vai trilha própria com licença.
+- O nosso livro entra só se fizer parte natural da lista, nunca como anúncio: sem capa, sem "Comente PALAVRA", sem número na bio no vídeo.
+- Contagem sem spoiler pesado; as posições são opinião do selo e a legenda assume isso.
+- Segredos só com fato com fonte em `docs/fontes.md`. Se a fonte não sustenta o gancho, o gancho muda (ex.: "a crítica odiou" virou "o próprio autor disse que não deu certo", porque a recepção de O Duplo foi dividida).
+- Referência é o formato, não o texto: nada de repetir título, gancho ou pergunta dos posts estudados.
+- Fecho com a pergunta na tela, que manda de volta para o começo. Duas aberturas (A e B), como nos outros Reels.
+
+**Revisão de 03/12 (recado do Mestre sobre o 51 já postado: "baita potencial desperdiçado, formato horroroso").** O que estava errado e virou regra:
+1. Toda cena tem algo para ver em tela cheia: retrato do autor (`public/autores/hd/`), gravura da edição (`public/ilustracoes/bunte-steine/`), a assinatura da capa. Nada de ficha pequena sobre papel vazio; nada de tela só com fundo.
+2. Ranking com 5 itens (no máximo 6), 4 a 5 s cada, ritmo que cresce até o 1º; pausa antes do 1º, com a trilha baixando e voltando inteira com ele; o 1º fica mais tempo e entra diferente.
+3. O valor do item é UMA frase de por que aquele final dói (ou por que o livro vale), sem contar o que acontece. "Sem spoiler" não pode virar "sem conteúdo".
+4. Curadoria honesta: livro nosso só se ele estiver mesmo entre os melhores daquela lista; o que é discutível do jeito errado sai.
+5. Texto grande, legível no celular; nada de listinha acumulada nem cabeçalho miúdo fixo.
+6. Quadro 0 com imagem forte e o título grande (no ranking, faixas com o olhar de cada autor).
+7. Antes de entregar: assistir inteiro como espectador, folha a cada 1 s (`folha-1s.jpg` na pasta da fila) e dizer com honestidade se pararia o dedo.
+
+**Primeiro lote (posts 51 a 54):** os 10 finais mais tristes da literatura russa (contagem), 6 clássicos que cabem numa tarde (lista), a caverna de gelo de Bergkristall (segredo), o livro que o próprio Dostoiévski disse que não deu certo (segredo).
+
+## Nada sobre texto (Mestre, 07/12/2026)
+Nenhum ornamento, gravura, carimbo, retrato ou logo pode ficar em cima de texto, nem do texto de fundo esmaecido (o defeito do post 48: o ramo de pinheiro sobre o trecho de Granit). Checagem automática: `videos/scripts/sobreposicao.py` (roda sozinha no `fatiar_carrossel.py --post`, que falha se achar cruzamento; mapa em `out/sobreposicao/<id>.png`). Ornamentos novos usam `Gravura` (já marcada como ornamento) ou `data-ornamento`; fundos (papel, grão) levam `data-fundo`. E antes de dar qualquer post como pronto, abrir o JPG final e olhar.
+
+## Alcance (Business Suite, 28 dias até 07/12/2026)
+Quem dá alcance são os Reels: 51 lista dos finais tristes (106 contas, formato vetado), 18 Dostoiévski aos 24 (99), 32 O Médico e o Monstro / O Duplo (80), 40 trecho de Goliádkin (40), 43 documentário Dickens (27). Imagens e carrosséis ficam entre 2 e 5 contas. As hashtags são quase as mesmas nos bons e nos ruins; o que explica é formato Reels + tema Dostoiévski/O Duplo + gancho na primeira frase. Prioridade: Reels narrados com a voz do perfil, com O Duplo à frente.
+
+## Formatos novos: só com aprovação (Mestre, 03/12/2026)
+Nenhum formato novo começa por conta própria. Ideia de formato vem como proposta escrita (o que é, referência, exemplo de roteiro, custo) para o Mestre aprovar antes de produzir qualquer peça. Os formatos em uso seguem: documentários, começos e trechos narrados, carrosséis, conversa com o leitor (45 a 48) e Stories.
+
 ## Próximos passos
 1. Templates dos 5 formatos + versão curta da vinheta para fechamento.
 2. Calendário de 30 dias distribuindo livros e formatos (planilha ou `docs/calendario.md`).
