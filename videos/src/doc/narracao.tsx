@@ -86,12 +86,12 @@ export const Legenda: React.FC<{ narracao: Narracao; y?: number; ate?: number; o
           textShadow: "0 3px 22px rgba(0,0,0,0.95), 0 0 6px rgba(0,0,0,0.9), 0 0 2px #000",
         }}
       >
-        <span style={tarja ? { display: "inline-block", background: "rgba(4,21,15,0.78)", borderRadius: 18, padding: "6px 22px 12px", boxShadow: "0 8px 30px rgba(0,0,0,0.35)" } : undefined}>
+        <span style={tarja ? { display: "inline-block", background: "rgba(4,21,15,0.9)", borderRadius: 18, padding: "6px 22px 12px", boxShadow: "0 8px 30px rgba(0,0,0,0.35)" } : undefined}>
         {bloco.palavras.map((w, i) => {
           const dita = t >= w.inicio - 0.03;
           const agora = t >= w.inicio - 0.03 && t < w.fim + 0.08;
           return (
-            <span key={i} style={{ color: agora ? COR.dourado : dita ? COR.papel : "rgba(239,230,210,0.55)", display: "inline-block", margin: "0 0.14em" }}>
+            <span key={i} style={{ color: agora ? COR.dourado : dita ? COR.papel : "rgba(239,230,210,0.8)", display: "inline-block", margin: "0 0.14em" }}>
               {w.t}
             </span>
           );
