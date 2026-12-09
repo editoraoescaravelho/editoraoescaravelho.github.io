@@ -526,7 +526,7 @@ const CenaJornal: React.FC<PropsCena> = ({ dur, q }) => {
             const col = i % 6;
             const lin = Math.floor(i / 6);
             return (
-              <div key={i} style={{ position: "absolute", left: 96 + col * 150, top: 500 + lin * 290, width: 132, height: 260, transform: `translateY(${(1 - u) * 1500}px) rotate(${(random(`j${i}`) - 0.5) * 6}deg)`, boxShadow: "0 8px 18px rgba(0,0,0,0.5)" }}>
+              <div key={i} style={{ position: "absolute", left: 96 + col * 150, top: 500 + lin * 290, width: 132, height: 260, transform: `translateX(${(1 - u) * (col < 3 ? -900 : 900)}px) rotate(${(random(`j${i}`) - 0.5) * 6}deg)`, boxShadow: "0 8px 18px rgba(0,0,0,0.5)" }}>
                 <Folha style={{ inset: 0 }} cor="#E9E2D0" borda={0.2}>
                   <svg width="100%" height="100%" style={{ position: "absolute", inset: 0 }}>
                     {Array.from({ length: 13 }, (_, k) => (

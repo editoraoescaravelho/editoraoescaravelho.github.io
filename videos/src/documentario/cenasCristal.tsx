@@ -343,12 +343,12 @@ const CenaPergunta: React.FC<PropsCena> = ({ dur, q }) => {
       </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 300 }}>
         <Entra em={0} dur={10}>
-          <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 104, color: A.papel, textShadow: sombra }}>E a caverna azul?</div>
+          <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 96, color: A.papel, background: "rgba(8,18,31,0.9)", padding: "6px 36px 14px" }}>E a caverna azul?</div>
         </Entra>
       </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 1180 }}>
         <Entra em={q("Mas") - 2}>
-          <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 54, color: A.gelo, textAlign: "center", padding: "0 80px", textShadow: sombra }}>não é o que Stifter imaginou</div>
+          <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 54, color: A.gelo, textAlign: "center", background: "rgba(8,18,31,0.9)", padding: "10px 32px 16px" }}>não é o que Stifter imaginou</div>
         </Entra>
       </AbsoluteFill>
       <Som arquivo={SFX.soproLongo} em={0} volume={0.25} />
