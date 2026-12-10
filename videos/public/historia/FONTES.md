@@ -63,3 +63,15 @@ Fotografias de Friedrich Simony (1813–1896) publicadas no livro dele, *Das Dac
 | `bergkristall/stifter-retrato-hein-1904.jpg` | retrato de Adalbert Stifter com a assinatura dele (heliogravura, frontispício) | reprodução em A. R. Hein, *Adalbert Stifter. Sein Leben und seine Werke*, Praga, 1904 | 1904 | https://archive.org/details/adalbertstifters00hein (University of Toronto), página n5 | Domínio público (publicado em 1904; retrato do século 19). Recortado. |
 
 Ilustrações do miolo de Cristal de Rocha: `ilustracoes/bunte-steine/Bergkristall_B01…B10` (do próprio selo, ver `ilustracoes/LEIA.md`).
+
+## O novo Gógol: Gente Pobre e O Duplo (documentário de 10/12/2026)
+Retratos em cartão de visita do estúdio Wesenberg & Cia., São Petersburgo, por volta de 1880, na coleção da Library of Congress (Prints and Photographs, série PPMSC, retratos de escritores russos). Domínio público (fotografias publicadas no século 19). Recortados para tirar o cartão e o nome do estúdio.
+
+| Arquivo | Retratado | Origem |
+| --- | --- | --- |
+| `duplo/belinski.jpg` | Vissarion Bielínski (1811–1848), reprodução fotográfica de um retrato | https://www.loc.gov/item/99615581/ |
+| `duplo/nekrassov.jpg` | Nikolai Nekrássov (1821–1878) | https://www.loc.gov/item/99615565/ |
+| `duplo/turgueniev.jpg` | Ivan Turguêniev (1818–1883) | https://www.loc.gov/item/99615545/ |
+| `duplo/grigorovitch.jpg` | Dmítri Grigoróvitch (1822–1900) | https://www.loc.gov/item/99615555/ |
+
+As fotos de Nekrássov, Turguêniev e Grigoróvitch são de cerca de 1880, mais de trinta anos depois dos fatos: no vídeo, só o nome, sem data na tela. Dostoiévski em 1847: `autores/dostoievski.jpg` (K. Trutóvski).

@@ -1349,6 +1349,148 @@
      "volume": 0.92
     }
    ]
+  },
+  {
+   "id": "doc-gogol",
+   "livro": "01",
+   "titulo": "O novo Gógol",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/beethoven-quarteto6-malinconia.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "noite",
+     "tipo": "noite",
+     "fala": "Maio de mil oitocentos e quarenta e cinco, Petersburgo. Uma noite branca, clara como o dia. Dostoiévski, vinte e três anos, volta para casa às quatro da manhã."
+    },
+    {
+     "id": "campainha",
+     "tipo": "campainha",
+     "fala": "A campainha toca. São dois amigos, Grigoróvitch e Nekrássov. Passaram a noite lendo em voz alta o manuscrito dele, Gente Pobre. E o abraçam, quase chorando."
+    },
+    {
+     "id": "gogol",
+     "tipo": "gogol",
+     "fala": "No mesmo dia, Nekrássov leva o manuscrito ao crítico Vissarion Bielínski, gritando: um novo Gógol apareceu!"
+    },
+    {
+     "id": "cogumelos",
+     "tipo": "cogumelos",
+     "fala": "Bielínski responde, seco: com vocês, Gógols nascem como cogumelos. Mas fica com o manuscrito.",
+     "pausa": 0.3
+    },
+    {
+     "id": "entende",
+     "tipo": "entende",
+     "fala": "No terceiro dia, levam o rapaz até ele. E Bielínski repete, quase gritando: o senhor mesmo entende o que escreveu?"
+    },
+    {
+     "id": "minuto",
+     "tipo": "minuto",
+     "fala": "Dostoiévski diria: foi o minuto mais encantador de toda a minha vida."
+    },
+    {
+     "id": "laco",
+     "tipo": "laco",
+     "fala": "Um ano depois, o mesmo Bielínski estaria descontente com ele. O que aconteceu no meio do caminho?",
+     "pausa": 0.4
+    },
+    {
+     "id": "duplo",
+     "tipo": "duplo",
+     "fala": "Ele já escrevia o livro seguinte: um funcionário que encontra outro igual a ele, até no nome. O Duplo.",
+     "transicao": "pagina"
+    },
+    {
+     "id": "leitura",
+     "tipo": "leitura",
+     "fala": "Em dezembro, leu os primeiros capítulos na casa de Bielínski. Turguêniev ouviu metade… e foi embora, com pressa."
+    },
+    {
+     "id": "dez",
+     "tipo": "dez",
+     "fala": "Mesmo assim, escreveu ao irmão: é dez vezes melhor que Gente Pobre."
+    },
+    {
+     "id": "revista",
+     "tipo": "revista",
+     "fala": "O livro saiu em fevereiro de mil oitocentos e quarenta e seis."
+    },
+    {
+     "id": "abril",
+     "tipo": "abril",
+     "fala": "Em abril, outra carta: Bielínski e todos estão descontentes comigo. Peguei nojo do Goliádkin.",
+     "pausa": 0.4
+    },
+    {
+     "id": "critica",
+     "tipo": "critica",
+     "fala": "Bielínski escreveu que o autor ainda não tinha o tato da medida e da harmonia."
+    },
+    {
+     "id": "veredito",
+     "tipo": "veredito",
+     "fala": "Trinta anos depois, o próprio Dostoiévski julgou: a forma não deu certo. Mas nunca levei à literatura ideia mais séria.",
+     "pausa": 0.4,
+     "transicao": "dissolve"
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Aqui no Escaravelho, traduzimos O Duplo direto do russo, em tradução nova.",
+     "tag": "warmly",
+     "pausa": 0.4,
+     "transicao": "dissolve"
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link da amostra grátis.",
+     "palavra": "DUPLO"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Dostoiévski achava este livro dez vezes melhor que o primeiro. Dois meses depois, tinha nojo dele.",
+     "texto": "base",
+     "planos": [
+      {
+       "batida": "noite",
+       "quadro": 215,
+       "congelar": true
+      },
+      {
+       "batida": "dez",
+       "quadro": 125,
+       "congelar": true,
+       "palavra": "dez"
+      },
+      {
+       "batida": "abril",
+       "quadro": 182,
+       "congelar": true,
+       "palavra": "Dois"
+      }
+     ],
+     "volume": 0.94
+    },
+    {
+     "id": "b",
+     "fala": "O crítico mais influente da Rússia perguntou a Dostoiévski: o senhor mesmo entende o que escreveu?",
+     "texto": "base",
+     "planos": []
+    }
+   ]
   }
  ]
 }

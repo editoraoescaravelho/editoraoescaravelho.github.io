@@ -1,0 +1,101 @@
+{
+ "arquivo": "audio/voz/doc-gogol-abertura-a.mp3",
+ "duracao": 6.766,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "7daeb3471412",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.72,
+   "palavras": [
+    0,
+    16
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Dostoiévski",
+   "inicio": 0.0,
+   "fim": 0.72
+  },
+  {
+   "t": "achava",
+   "inicio": 0.84,
+   "fim": 1.12
+  },
+  {
+   "t": "este",
+   "inicio": 1.24,
+   "fim": 1.36
+  },
+  {
+   "t": "livro",
+   "inicio": 1.48,
+   "fim": 1.68
+  },
+  {
+   "t": "dez",
+   "inicio": 1.92,
+   "fim": 2.24
+  },
+  {
+   "t": "vezes",
+   "inicio": 2.32,
+   "fim": 2.56
+  },
+  {
+   "t": "melhor",
+   "inicio": 2.64,
+   "fim": 3.04
+  },
+  {
+   "t": "que",
+   "inicio": 3.12,
+   "fim": 3.2
+  },
+  {
+   "t": "o",
+   "inicio": 3.227,
+   "fim": 3.253
+  },
+  {
+   "t": "primeiro.",
+   "inicio": 3.28,
+   "fim": 3.76
+  },
+  {
+   "t": "Dois",
+   "inicio": 4.24,
+   "fim": 4.4
+  },
+  {
+   "t": "meses",
+   "inicio": 4.48,
+   "fim": 4.72
+  },
+  {
+   "t": "depois,",
+   "inicio": 4.8,
+   "fim": 5.4
+  },
+  {
+   "t": "tinha",
+   "inicio": 5.52,
+   "fim": 5.76
+  },
+  {
+   "t": "nojo",
+   "inicio": 5.92,
+   "fim": 6.24
+  },
+  {
+   "t": "dele.",
+   "inicio": 6.32,
+   "fim": 6.72
+  }
+ ]
+}

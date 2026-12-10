@@ -328,3 +328,23 @@ Tela só em português (regra do Mestre); as frases em russo ficam só aqui.
 - **Nomes dos personagens**: Iákov Petróvitch Goliádkin, Krestián Ivánovitch (o médico), Antón Antónovitch Sietótchkin e o criado Petruchka, em O Duplo; "Iván Severiánitch, senhor Fliáguin", em O Peregrino Encantado (texto das nossas edições, EPUBs enviados pelo Mestre em 30/11/2026).
 - **Der Nachsommer** (O Verão Tardio), romance de Stifter em três volumes, 1857, Heckenast: https://de.wikipedia.org/wiki/Der_Nachsommer — "Der Nachsommer. Eine Erzählung (1857) ist ein Roman in drei Bänden von Adalbert Stifter".
 - **Nietzsche sobre o Nachsommer** (Humano, demasiado humano, 1878, citado na mesma página): entre os poucos livros da prosa alemã que "mereceriam ser lidos e relidos" estão "o Nachsommer de Adalbert Stifter" e "a gente de Seldwyla, de Gottfried Keller" (tradução nossa).
+
+## Documentário: o novo Gógol (Gente Pobre e O Duplo, 10/12/2026)
+Fonte primária: Dostoiévski, *Diário de um Escritor*, janeiro de 1877, cap. II, IV ("Старые воспоминания"): https://azbyka.ru/fiction/dnevnik-pisatelya-1877-1880-1881/7/ ; novembro de 1877, cap. I, II: https://azbyka.ru/fiction/dnevnik-pisatelya-1877-1880-1881/81/ (reimpressão; conferir com a edição acadêmica). Cartas e leitura na casa de Bielínski: seções "doc-apagar" e "doc-nabokov" acima. Traduções nossas. Na tela, só português.
+
+| No vídeo | Fonte |
+| --- | --- |
+| maio de 1845, noite branca em Petersburgo, clara como o dia; ele volta para casa às quatro da manhã | «Был май месяц сорок пятого года»; «Воротился я домой уже в четыре часа, в белую, светлую как днем петербургскую ночь.» |
+| 23 anos | nasceu em 11/11/1821 (seção Dostoiévski acima) |
+| Grigoróvitch e Nekrássov passaram a noite lendo o manuscrito em voz alta, revezando | «просидели уже всю ночь до утра, читая вслух и чередуясь, когда один уставал» |
+| a campainha; os dois o abraçam, quase chorando | «Вдруг звонок, чрезвычайно меня удививший, и вот Григорович и Некрасов бросаются обнимать меня, в совершенном восторге, и оба чуть сами не плачут.» |
+| no mesmo dia, Nekrássov leva o manuscrito a Bielínski: "Um novo Gógol apareceu!" | «Некрасов снес рукопись Белинскому в тот же день»; «„Новый Гоголь явился!" — закричал Некрасов» |
+| "Com vocês, Gógols nascem como cogumelos." Mas ficou com o manuscrito | «„У вас Гоголи-то как грибы растут", — строго заметил ему Белинский, но рукопись взял.» |
+| no terceiro dia, levam o rapaz até ele: "O senhor mesmo entende o que escreveu?" | «это, стало быть, уже на третий день»; «Да вы понимаете ль сами-то […] что это вы такое написали!» |
+| "o minuto mais encantador de toda a minha vida" | «Это была самая восхитительная минута во всей моей жизни.» |
+| leitura de O Duplo na casa de Bielínski, dezembro de 1845; Turguêniev ouviu metade e saiu com pressa | seção doc-apagar acima (Diário, novembro de 1877) |
+| "dez vezes melhor que Gente Pobre" (carta de 1º/2/1846) | seção doc-nabokov acima |
+| O Duplo sai em fevereiro de 1846 | seção O Duplo acima (1º/2/1846, Otechestvennye Zapiski nº 2) |
+| abril de 1846: "Bielínski e todos estão descontentes comigo por causa do Goliádkin"; "Peguei nojo do Goliádkin" | carta de 1º/4/1846 (seções doc-apagar e doc-nabokov) |
+| Bielínski: "ainda não adquiriu o tato da medida e da harmonia" | resenha de 1846, citada por Alex Christofi (seção acima, linha "Bielínski sobre o autor") |
+| 1877: "A forma não deu certo. Mas nunca levei à literatura ideia mais séria." | «Но форма этой повести мне не удалась совершенно»; «но идея ее была довольно светлая, и серьезнее этой идеи я никогда ничего в литературе не проводил» |

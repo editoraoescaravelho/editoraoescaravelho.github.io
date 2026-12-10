@@ -1,0 +1,1493 @@
+{
+ "arquivo": "audio/voz/doc-gogol.mp3",
+ "duracao": 102.922,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "3286cd53e53a",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "noite",
+   "inicio": 0.0,
+   "fim": 10.32,
+   "palavras": [
+    0,
+    28
+   ]
+  },
+  {
+   "id": "campainha",
+   "inicio": 10.72,
+   "fim": 20.96,
+   "palavras": [
+    28,
+    54
+   ]
+  },
+  {
+   "id": "gogol",
+   "inicio": 21.2,
+   "fim": 27.92,
+   "palavras": [
+    54,
+    70
+   ]
+  },
+  {
+   "id": "cogumelos",
+   "inicio": 28.32,
+   "fim": 34.64,
+   "palavras": [
+    70,
+    84
+   ]
+  },
+  {
+   "id": "entende",
+   "inicio": 34.96,
+   "fim": 42.08,
+   "palavras": [
+    84,
+    104
+   ]
+  },
+  {
+   "id": "minuto",
+   "inicio": 42.56,
+   "fim": 47.32,
+   "palavras": [
+    104,
+    116
+   ]
+  },
+  {
+   "id": "laco",
+   "inicio": 47.6,
+   "fim": 52.96,
+   "palavras": [
+    116,
+    133
+   ]
+  },
+  {
+   "id": "duplo",
+   "inicio": 53.36,
+   "fim": 59.96,
+   "palavras": [
+    133,
+    152
+   ]
+  },
+  {
+   "id": "leitura",
+   "inicio": 60.16,
+   "fim": 67.04,
+   "palavras": [
+    152,
+    170
+   ]
+  },
+  {
+   "id": "dez",
+   "inicio": 67.44,
+   "fim": 71.88,
+   "palavras": [
+    170,
+    182
+   ]
+  },
+  {
+   "id": "revista",
+   "inicio": 72.08,
+   "fim": 75.68,
+   "palavras": [
+    182,
+    194
+   ]
+  },
+  {
+   "id": "abril",
+   "inicio": 75.72,
+   "fim": 81.96,
+   "palavras": [
+    194,
+    208
+   ]
+  },
+  {
+   "id": "critica",
+   "inicio": 82.16,
+   "fim": 86.44,
+   "palavras": [
+    208,
+    223
+   ]
+  },
+  {
+   "id": "veredito",
+   "inicio": 86.64,
+   "fim": 94.8,
+   "palavras": [
+    223,
+    243
+   ]
+  },
+  {
+   "id": "selo",
+   "inicio": 95.12,
+   "fim": 99.84,
+   "palavras": [
+    243,
+    255
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 99.92,
+   "fim": 102.96,
+   "palavras": [
+    255,
+    266
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Maio",
+   "inicio": 0.0,
+   "fim": 0.32
+  },
+  {
+   "t": "de",
+   "inicio": 0.36,
+   "fim": 0.4
+  },
+  {
+   "t": "mil",
+   "inicio": 0.56,
+   "fim": 0.64
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 0.72,
+   "fim": 1.28
+  },
+  {
+   "t": "e",
+   "inicio": 1.36,
+   "fim": 1.44
+  },
+  {
+   "t": "quarenta",
+   "inicio": 1.52,
+   "fim": 1.733
+  },
+  {
+   "t": "e",
+   "inicio": 1.787,
+   "fim": 1.84
+  },
+  {
+   "t": "cinco,",
+   "inicio": 1.92,
+   "fim": 2.48
+  },
+  {
+   "t": "Petersburgo.",
+   "inicio": 2.587,
+   "fim": 3.44
+  },
+  {
+   "t": "Uma",
+   "inicio": 3.68,
+   "fim": 3.76
+  },
+  {
+   "t": "noite",
+   "inicio": 3.84,
+   "fim": 4.08
+  },
+  {
+   "t": "branca,",
+   "inicio": 4.16,
+   "fim": 4.88
+  },
+  {
+   "t": "clara",
+   "inicio": 4.96,
+   "fim": 5.2
+  },
+  {
+   "t": "como",
+   "inicio": 5.28,
+   "fim": 5.44
+  },
+  {
+   "t": "o",
+   "inicio": 5.48,
+   "fim": 5.52
+  },
+  {
+   "t": "dia.",
+   "inicio": 5.6,
+   "fim": 6.2
+  },
+  {
+   "t": "Dostoiévski,",
+   "inicio": 6.48,
+   "fim": 7.36
+  },
+  {
+   "t": "vinte",
+   "inicio": 7.4,
+   "fim": 7.52
+  },
+  {
+   "t": "e",
+   "inicio": 7.6,
+   "fim": 7.68
+  },
+  {
+   "t": "três",
+   "inicio": 7.72,
+   "fim": 7.92
+  },
+  {
+   "t": "anos,",
+   "inicio": 8.0,
+   "fim": 8.4
+  },
+  {
+   "t": "volta",
+   "inicio": 8.48,
+   "fim": 8.72
+  },
+  {
+   "t": "para",
+   "inicio": 8.8,
+   "fim": 8.96
+  },
+  {
+   "t": "casa",
+   "inicio": 9.04,
+   "fim": 9.28
+  },
+  {
+   "t": "às",
+   "inicio": 9.32,
+   "fim": 9.44
+  },
+  {
+   "t": "quatro",
+   "inicio": 9.52,
+   "fim": 9.76
+  },
+  {
+   "t": "da",
+   "inicio": 9.84,
+   "fim": 9.92
+  },
+  {
+   "t": "manhã.",
+   "inicio": 10.0,
+   "fim": 10.32
+  },
+  {
+   "t": "A",
+   "inicio": 10.72,
+   "fim": 10.8
+  },
+  {
+   "t": "campainha",
+   "inicio": 10.88,
+   "fim": 11.28
+  },
+  {
+   "t": "toca.",
+   "inicio": 11.36,
+   "fim": 11.88
+  },
+  {
+   "t": "São",
+   "inicio": 12.08,
+   "fim": 12.24
+  },
+  {
+   "t": "dois",
+   "inicio": 12.28,
+   "fim": 12.4
+  },
+  {
+   "t": "amigos,",
+   "inicio": 12.48,
+   "fim": 13.12
+  },
+  {
+   "t": "Grigoróvitch",
+   "inicio": 13.16,
+   "fim": 13.84
+  },
+  {
+   "t": "e",
+   "inicio": 13.92,
+   "fim": 13.96
+  },
+  {
+   "t": "Nekrássov.",
+   "inicio": 14.0,
+   "fim": 14.8
+  },
+  {
+   "t": "Passaram",
+   "inicio": 14.96,
+   "fim": 15.28
+  },
+  {
+   "t": "a",
+   "inicio": 15.36,
+   "fim": 15.4
+  },
+  {
+   "t": "noite",
+   "inicio": 15.44,
+   "fim": 15.76
+  },
+  {
+   "t": "lendo",
+   "inicio": 15.8,
+   "fim": 16.0
+  },
+  {
+   "t": "em",
+   "inicio": 16.04,
+   "fim": 16.08
+  },
+  {
+   "t": "voz",
+   "inicio": 16.16,
+   "fim": 16.4
+  },
+  {
+   "t": "alta",
+   "inicio": 16.52,
+   "fim": 16.64
+  },
+  {
+   "t": "o",
+   "inicio": 16.68,
+   "fim": 16.72
+  },
+  {
+   "t": "manuscrito",
+   "inicio": 16.8,
+   "fim": 17.28
+  },
+  {
+   "t": "dele,",
+   "inicio": 17.36,
+   "fim": 17.84
+  },
+  {
+   "t": "Gente",
+   "inicio": 17.92,
+   "fim": 18.16
+  },
+  {
+   "t": "Pobre.",
+   "inicio": 18.32,
+   "fim": 18.8
+  },
+  {
+   "t": "E",
+   "inicio": 18.96,
+   "fim": 19.04
+  },
+  {
+   "t": "o",
+   "inicio": 19.08,
+   "fim": 19.12
+  },
+  {
+   "t": "abraçam,",
+   "inicio": 19.28,
+   "fim": 19.84
+  },
+  {
+   "t": "quase",
+   "inicio": 19.92,
+   "fim": 20.16
+  },
+  {
+   "t": "chorando.",
+   "inicio": 20.24,
+   "fim": 20.96
+  },
+  {
+   "t": "No",
+   "inicio": 21.2,
+   "fim": 21.28
+  },
+  {
+   "t": "mesmo",
+   "inicio": 21.36,
+   "fim": 21.6
+  },
+  {
+   "t": "dia,",
+   "inicio": 21.68,
+   "fim": 22.08
+  },
+  {
+   "t": "Nekrássov",
+   "inicio": 22.12,
+   "fim": 22.64
+  },
+  {
+   "t": "leva",
+   "inicio": 22.72,
+   "fim": 22.907
+  },
+  {
+   "t": "o",
+   "inicio": 22.933,
+   "fim": 22.96
+  },
+  {
+   "t": "manuscrito",
+   "inicio": 23.04,
+   "fim": 23.52
+  },
+  {
+   "t": "ao",
+   "inicio": 23.6,
+   "fim": 23.68
+  },
+  {
+   "t": "crítico",
+   "inicio": 23.72,
+   "fim": 24.08
+  },
+  {
+   "t": "Vissarion",
+   "inicio": 24.12,
+   "fim": 24.56
+  },
+  {
+   "t": "Bielínski,",
+   "inicio": 24.64,
+   "fim": 25.28
+  },
+  {
+   "t": "gritando:",
+   "inicio": 25.36,
+   "fim": 25.92
+  },
+  {
+   "t": "um",
+   "inicio": 26.16,
+   "fim": 26.32
+  },
+  {
+   "t": "novo",
+   "inicio": 26.4,
+   "fim": 26.64
+  },
+  {
+   "t": "Gógol",
+   "inicio": 26.8,
+   "fim": 27.12
+  },
+  {
+   "t": "apareceu!",
+   "inicio": 27.2,
+   "fim": 27.92
+  },
+  {
+   "t": "Bielínski",
+   "inicio": 28.32,
+   "fim": 28.8
+  },
+  {
+   "t": "responde,",
+   "inicio": 28.92,
+   "fim": 29.52
+  },
+  {
+   "t": "seco:",
+   "inicio": 29.6,
+   "fim": 30.0
+  },
+  {
+   "t": "com",
+   "inicio": 30.32,
+   "fim": 30.4
+  },
+  {
+   "t": "vocês,",
+   "inicio": 30.48,
+   "fim": 31.2
+  },
+  {
+   "t": "Gógols",
+   "inicio": 31.28,
+   "fim": 31.68
+  },
+  {
+   "t": "nascem",
+   "inicio": 31.72,
+   "fim": 32.0
+  },
+  {
+   "t": "como",
+   "inicio": 32.08,
+   "fim": 32.24
+  },
+  {
+   "t": "cogumelos.",
+   "inicio": 32.28,
+   "fim": 32.96
+  },
+  {
+   "t": "Mas",
+   "inicio": 33.36,
+   "fim": 33.52
+  },
+  {
+   "t": "fica",
+   "inicio": 33.6,
+   "fim": 33.76
+  },
+  {
+   "t": "com",
+   "inicio": 33.84,
+   "fim": 33.92
+  },
+  {
+   "t": "o",
+   "inicio": 33.947,
+   "fim": 33.973
+  },
+  {
+   "t": "manuscrito.",
+   "inicio": 34.0,
+   "fim": 34.64
+  },
+  {
+   "t": "No",
+   "inicio": 34.96,
+   "fim": 35.04
+  },
+  {
+   "t": "terceiro",
+   "inicio": 35.12,
+   "fim": 35.52
+  },
+  {
+   "t": "dia,",
+   "inicio": 35.6,
+   "fim": 36.0
+  },
+  {
+   "t": "levam",
+   "inicio": 36.08,
+   "fim": 36.32
+  },
+  {
+   "t": "o",
+   "inicio": 36.36,
+   "fim": 36.4
+  },
+  {
+   "t": "rapaz",
+   "inicio": 36.52,
+   "fim": 36.8
+  },
+  {
+   "t": "até",
+   "inicio": 36.92,
+   "fim": 37.12
+  },
+  {
+   "t": "ele.",
+   "inicio": 37.24,
+   "fim": 37.44
+  },
+  {
+   "t": "E",
+   "inicio": 37.6,
+   "fim": 37.68
+  },
+  {
+   "t": "Bielínski",
+   "inicio": 37.72,
+   "fim": 38.16
+  },
+  {
+   "t": "repete,",
+   "inicio": 38.24,
+   "fim": 38.88
+  },
+  {
+   "t": "quase",
+   "inicio": 38.92,
+   "fim": 39.2
+  },
+  {
+   "t": "gritando:",
+   "inicio": 39.24,
+   "fim": 39.92
+  },
+  {
+   "t": "o",
+   "inicio": 40.08,
+   "fim": 40.16
+  },
+  {
+   "t": "senhor",
+   "inicio": 40.24,
+   "fim": 40.56
+  },
+  {
+   "t": "mesmo",
+   "inicio": 40.64,
+   "fim": 40.96
+  },
+  {
+   "t": "entende",
+   "inicio": 41.08,
+   "fim": 41.36
+  },
+  {
+   "t": "o",
+   "inicio": 41.4,
+   "fim": 41.44
+  },
+  {
+   "t": "que",
+   "inicio": 41.467,
+   "fim": 41.493
+  },
+  {
+   "t": "escreveu?",
+   "inicio": 41.52,
+   "fim": 42.08
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 42.56,
+   "fim": 43.12
+  },
+  {
+   "t": "diria:",
+   "inicio": 43.2,
+   "fim": 43.8
+  },
+  {
+   "t": "foi",
+   "inicio": 44.0,
+   "fim": 44.16
+  },
+  {
+   "t": "o",
+   "inicio": 44.187,
+   "fim": 44.213
+  },
+  {
+   "t": "minuto",
+   "inicio": 44.24,
+   "fim": 44.64
+  },
+  {
+   "t": "mais",
+   "inicio": 44.8,
+   "fim": 45.04
+  },
+  {
+   "t": "encantador",
+   "inicio": 45.16,
+   "fim": 45.84
+  },
+  {
+   "t": "de",
+   "inicio": 45.92,
+   "fim": 46.0
+  },
+  {
+   "t": "toda",
+   "inicio": 46.16,
+   "fim": 46.4
+  },
+  {
+   "t": "a",
+   "inicio": 46.427,
+   "fim": 46.453
+  },
+  {
+   "t": "minha",
+   "inicio": 46.48,
+   "fim": 46.64
+  },
+  {
+   "t": "vida.",
+   "inicio": 46.8,
+   "fim": 47.32
+  },
+  {
+   "t": "Um",
+   "inicio": 47.6,
+   "fim": 47.68
+  },
+  {
+   "t": "ano",
+   "inicio": 47.76,
+   "fim": 47.92
+  },
+  {
+   "t": "depois,",
+   "inicio": 48.0,
+   "fim": 48.56
+  },
+  {
+   "t": "o",
+   "inicio": 48.64,
+   "fim": 48.72
+  },
+  {
+   "t": "mesmo",
+   "inicio": 48.8,
+   "fim": 49.04
+  },
+  {
+   "t": "Bielínski",
+   "inicio": 49.12,
+   "fim": 49.6
+  },
+  {
+   "t": "estaria",
+   "inicio": 49.68,
+   "fim": 49.92
+  },
+  {
+   "t": "descontente",
+   "inicio": 50.0,
+   "fim": 50.64
+  },
+  {
+   "t": "com",
+   "inicio": 50.72,
+   "fim": 50.8
+  },
+  {
+   "t": "ele.",
+   "inicio": 50.88,
+   "fim": 51.24
+  },
+  {
+   "t": "O",
+   "inicio": 51.44,
+   "fim": 51.48
+  },
+  {
+   "t": "que",
+   "inicio": 51.52,
+   "fim": 51.6
+  },
+  {
+   "t": "aconteceu",
+   "inicio": 51.68,
+   "fim": 52.16
+  },
+  {
+   "t": "no",
+   "inicio": 52.2,
+   "fim": 52.24
+  },
+  {
+   "t": "meio",
+   "inicio": 52.32,
+   "fim": 52.4
+  },
+  {
+   "t": "do",
+   "inicio": 52.48,
+   "fim": 52.52
+  },
+  {
+   "t": "caminho?",
+   "inicio": 52.56,
+   "fim": 52.96
+  },
+  {
+   "t": "Ele",
+   "inicio": 53.36,
+   "fim": 53.52
+  },
+  {
+   "t": "já",
+   "inicio": 53.6,
+   "fim": 53.653
+  },
+  {
+   "t": "escrevia",
+   "inicio": 53.68,
+   "fim": 54.08
+  },
+  {
+   "t": "o",
+   "inicio": 54.12,
+   "fim": 54.16
+  },
+  {
+   "t": "livro",
+   "inicio": 54.24,
+   "fim": 54.48
+  },
+  {
+   "t": "seguinte:",
+   "inicio": 54.56,
+   "fim": 55.28
+  },
+  {
+   "t": "um",
+   "inicio": 55.36,
+   "fim": 55.4
+  },
+  {
+   "t": "funcionário",
+   "inicio": 55.44,
+   "fim": 56.08
+  },
+  {
+   "t": "que",
+   "inicio": 56.16,
+   "fim": 56.24
+  },
+  {
+   "t": "encontra",
+   "inicio": 56.32,
+   "fim": 56.64
+  },
+  {
+   "t": "outro",
+   "inicio": 56.8,
+   "fim": 57.08
+  },
+  {
+   "t": "igual",
+   "inicio": 57.12,
+   "fim": 57.36
+  },
+  {
+   "t": "a",
+   "inicio": 57.44,
+   "fim": 57.48
+  },
+  {
+   "t": "ele,",
+   "inicio": 57.52,
+   "fim": 57.92
+  },
+  {
+   "t": "até",
+   "inicio": 58.04,
+   "fim": 58.24
+  },
+  {
+   "t": "no",
+   "inicio": 58.28,
+   "fim": 58.32
+  },
+  {
+   "t": "nome.",
+   "inicio": 58.4,
+   "fim": 58.92
+  },
+  {
+   "t": "O",
+   "inicio": 59.12,
+   "fim": 59.2
+  },
+  {
+   "t": "Duplo.",
+   "inicio": 59.36,
+   "fim": 59.96
+  },
+  {
+   "t": "Em",
+   "inicio": 60.16,
+   "fim": 60.24
+  },
+  {
+   "t": "dezembro,",
+   "inicio": 60.32,
+   "fim": 60.88
+  },
+  {
+   "t": "leu",
+   "inicio": 60.96,
+   "fim": 61.093
+  },
+  {
+   "t": "os",
+   "inicio": 61.147,
+   "fim": 61.2
+  },
+  {
+   "t": "primeiros",
+   "inicio": 61.28,
+   "fim": 61.68
+  },
+  {
+   "t": "capítulos",
+   "inicio": 61.76,
+   "fim": 62.24
+  },
+  {
+   "t": "na",
+   "inicio": 62.32,
+   "fim": 62.4
+  },
+  {
+   "t": "casa",
+   "inicio": 62.48,
+   "fim": 62.72
+  },
+  {
+   "t": "de",
+   "inicio": 62.76,
+   "fim": 62.8
+  },
+  {
+   "t": "Bielínski.",
+   "inicio": 62.88,
+   "fim": 63.6
+  },
+  {
+   "t": "Turguêniev",
+   "inicio": 63.76,
+   "fim": 64.4
+  },
+  {
+   "t": "ouviu",
+   "inicio": 64.48,
+   "fim": 64.68
+  },
+  {
+   "t": "metade…",
+   "inicio": 64.72,
+   "fim": 65.6
+  },
+  {
+   "t": "e",
+   "inicio": 65.64,
+   "fim": 65.68
+  },
+  {
+   "t": "foi",
+   "inicio": 65.76,
+   "fim": 65.893
+  },
+  {
+   "t": "embora,",
+   "inicio": 65.947,
+   "fim": 66.4
+  },
+  {
+   "t": "com",
+   "inicio": 66.48,
+   "fim": 66.56
+  },
+  {
+   "t": "pressa.",
+   "inicio": 66.64,
+   "fim": 67.04
+  },
+  {
+   "t": "Mesmo",
+   "inicio": 67.44,
+   "fim": 67.68
+  },
+  {
+   "t": "assim,",
+   "inicio": 67.76,
+   "fim": 68.08
+  },
+  {
+   "t": "escreveu",
+   "inicio": 68.16,
+   "fim": 68.6
+  },
+  {
+   "t": "ao",
+   "inicio": 68.64,
+   "fim": 68.72
+  },
+  {
+   "t": "irmão:",
+   "inicio": 68.84,
+   "fim": 69.12
+  },
+  {
+   "t": "é",
+   "inicio": 69.44,
+   "fim": 69.52
+  },
+  {
+   "t": "dez",
+   "inicio": 69.68,
+   "fim": 70.0
+  },
+  {
+   "t": "vezes",
+   "inicio": 70.16,
+   "fim": 70.4
+  },
+  {
+   "t": "melhor",
+   "inicio": 70.48,
+   "fim": 70.8
+  },
+  {
+   "t": "que",
+   "inicio": 70.88,
+   "fim": 70.96
+  },
+  {
+   "t": "Gente",
+   "inicio": 71.0,
+   "fim": 71.2
+  },
+  {
+   "t": "Pobre.",
+   "inicio": 71.36,
+   "fim": 71.88
+  },
+  {
+   "t": "O",
+   "inicio": 72.08,
+   "fim": 72.16
+  },
+  {
+   "t": "livro",
+   "inicio": 72.24,
+   "fim": 72.4
+  },
+  {
+   "t": "saiu",
+   "inicio": 72.48,
+   "fim": 72.76
+  },
+  {
+   "t": "em",
+   "inicio": 72.8,
+   "fim": 72.88
+  },
+  {
+   "t": "fevereiro",
+   "inicio": 72.96,
+   "fim": 73.44
+  },
+  {
+   "t": "de",
+   "inicio": 73.52,
+   "fim": 73.6
+  },
+  {
+   "t": "mil",
+   "inicio": 73.68,
+   "fim": 73.76
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 73.84,
+   "fim": 74.4
+  },
+  {
+   "t": "e",
+   "inicio": 74.48,
+   "fim": 74.52
+  },
+  {
+   "t": "quarenta",
+   "inicio": 74.56,
+   "fim": 74.84
+  },
+  {
+   "t": "e",
+   "inicio": 74.88,
+   "fim": 74.96
+  },
+  {
+   "t": "seis.",
+   "inicio": 75.04,
+   "fim": 75.68
+  },
+  {
+   "t": "Em",
+   "inicio": 75.72,
+   "fim": 75.76
+  },
+  {
+   "t": "abril,",
+   "inicio": 75.84,
+   "fim": 76.28
+  },
+  {
+   "t": "outra",
+   "inicio": 76.4,
+   "fim": 76.64
+  },
+  {
+   "t": "carta:",
+   "inicio": 76.72,
+   "fim": 77.44
+  },
+  {
+   "t": "Bielínski",
+   "inicio": 77.52,
+   "fim": 78.08
+  },
+  {
+   "t": "e",
+   "inicio": 78.16,
+   "fim": 78.24
+  },
+  {
+   "t": "todos",
+   "inicio": 78.32,
+   "fim": 78.56
+  },
+  {
+   "t": "estão",
+   "inicio": 78.64,
+   "fim": 78.88
+  },
+  {
+   "t": "descontentes",
+   "inicio": 78.96,
+   "fim": 79.6
+  },
+  {
+   "t": "comigo.",
+   "inicio": 79.68,
+   "fim": 80.08
+  },
+  {
+   "t": "Peguei",
+   "inicio": 80.32,
+   "fim": 80.56
+  },
+  {
+   "t": "nojo",
+   "inicio": 80.64,
+   "fim": 80.96
+  },
+  {
+   "t": "do",
+   "inicio": 81.04,
+   "fim": 81.08
+  },
+  {
+   "t": "Goliádkin.",
+   "inicio": 81.12,
+   "fim": 81.96
+  },
+  {
+   "t": "Bielínski",
+   "inicio": 82.16,
+   "fim": 82.56
+  },
+  {
+   "t": "escreveu",
+   "inicio": 82.64,
+   "fim": 83.12
+  },
+  {
+   "t": "que",
+   "inicio": 83.16,
+   "fim": 83.2
+  },
+  {
+   "t": "o",
+   "inicio": 83.28,
+   "fim": 83.32
+  },
+  {
+   "t": "autor",
+   "inicio": 83.36,
+   "fim": 83.68
+  },
+  {
+   "t": "ainda",
+   "inicio": 83.76,
+   "fim": 83.92
+  },
+  {
+   "t": "não",
+   "inicio": 84.0,
+   "fim": 84.08
+  },
+  {
+   "t": "tinha",
+   "inicio": 84.24,
+   "fim": 84.4
+  },
+  {
+   "t": "o",
+   "inicio": 84.44,
+   "fim": 84.48
+  },
+  {
+   "t": "tato",
+   "inicio": 84.64,
+   "fim": 84.88
+  },
+  {
+   "t": "da",
+   "inicio": 84.96,
+   "fim": 85.0
+  },
+  {
+   "t": "medida",
+   "inicio": 85.04,
+   "fim": 85.52
+  },
+  {
+   "t": "e",
+   "inicio": 85.56,
+   "fim": 85.6
+  },
+  {
+   "t": "da",
+   "inicio": 85.64,
+   "fim": 85.68
+  },
+  {
+   "t": "harmonia.",
+   "inicio": 85.76,
+   "fim": 86.44
+  },
+  {
+   "t": "Trinta",
+   "inicio": 86.64,
+   "fim": 86.96
+  },
+  {
+   "t": "anos",
+   "inicio": 87.04,
+   "fim": 87.2
+  },
+  {
+   "t": "depois,",
+   "inicio": 87.28,
+   "fim": 87.84
+  },
+  {
+   "t": "o",
+   "inicio": 87.92,
+   "fim": 88.08
+  },
+  {
+   "t": "próprio",
+   "inicio": 88.12,
+   "fim": 88.4
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 88.48,
+   "fim": 89.12
+  },
+  {
+   "t": "julgou:",
+   "inicio": 89.16,
+   "fim": 89.6
+  },
+  {
+   "t": "a",
+   "inicio": 89.92,
+   "fim": 90.0
+  },
+  {
+   "t": "forma",
+   "inicio": 90.16,
+   "fim": 90.48
+  },
+  {
+   "t": "não",
+   "inicio": 90.64,
+   "fim": 90.72
+  },
+  {
+   "t": "deu",
+   "inicio": 90.8,
+   "fim": 90.96
+  },
+  {
+   "t": "certo.",
+   "inicio": 91.04,
+   "fim": 91.56
+  },
+  {
+   "t": "Mas",
+   "inicio": 91.68,
+   "fim": 91.92
+  },
+  {
+   "t": "nunca",
+   "inicio": 92.08,
+   "fim": 92.32
+  },
+  {
+   "t": "levei",
+   "inicio": 92.4,
+   "fim": 92.64
+  },
+  {
+   "t": "à",
+   "inicio": 92.68,
+   "fim": 92.72
+  },
+  {
+   "t": "literatura",
+   "inicio": 92.84,
+   "fim": 93.36
+  },
+  {
+   "t": "ideia",
+   "inicio": 93.48,
+   "fim": 93.84
+  },
+  {
+   "t": "mais",
+   "inicio": 93.88,
+   "fim": 94.16
+  },
+  {
+   "t": "séria.",
+   "inicio": 94.2,
+   "fim": 94.8
+  },
+  {
+   "t": "Aqui",
+   "inicio": 95.12,
+   "fim": 95.36
+  },
+  {
+   "t": "no",
+   "inicio": 95.44,
+   "fim": 95.48
+  },
+  {
+   "t": "Escaravelho,",
+   "inicio": 95.52,
+   "fim": 96.24
+  },
+  {
+   "t": "traduzimos",
+   "inicio": 96.36,
+   "fim": 96.8
+  },
+  {
+   "t": "O",
+   "inicio": 96.88,
+   "fim": 96.96
+  },
+  {
+   "t": "Duplo",
+   "inicio": 97.04,
+   "fim": 97.36
+  },
+  {
+   "t": "direto",
+   "inicio": 97.52,
+   "fim": 97.84
+  },
+  {
+   "t": "do",
+   "inicio": 97.88,
+   "fim": 97.92
+  },
+  {
+   "t": "russo,",
+   "inicio": 98.0,
+   "fim": 98.48
+  },
+  {
+   "t": "em",
+   "inicio": 98.56,
+   "fim": 98.64
+  },
+  {
+   "t": "tradução",
+   "inicio": 98.76,
+   "fim": 99.12
+  },
+  {
+   "t": "nova.",
+   "inicio": 99.2,
+   "fim": 99.84
+  },
+  {
+   "t": "Comente",
+   "inicio": 99.92,
+   "fim": 100.24
+  },
+  {
+   "t": "duplo,",
+   "inicio": 100.32,
+   "fim": 100.8
+  },
+  {
+   "t": "e",
+   "inicio": 100.84,
+   "fim": 100.88
+  },
+  {
+   "t": "eu",
+   "inicio": 100.92,
+   "fim": 100.96
+  },
+  {
+   "t": "te",
+   "inicio": 101.04,
+   "fim": 101.12
+  },
+  {
+   "t": "mando",
+   "inicio": 101.2,
+   "fim": 101.36
+  },
+  {
+   "t": "o",
+   "inicio": 101.4,
+   "fim": 101.44
+  },
+  {
+   "t": "link",
+   "inicio": 101.56,
+   "fim": 101.68
+  },
+  {
+   "t": "da",
+   "inicio": 101.72,
+   "fim": 101.76
+  },
+  {
+   "t": "amostra",
+   "inicio": 101.84,
+   "fim": 102.16
+  },
+  {
+   "t": "grátis.",
+   "inicio": 102.24,
+   "fim": 102.96
+  }
+ ],
+ "cortes": {
+  "cogumelos": 28.267,
+  "laco": 47.567,
+  "abril": 75.633,
+  "veredito": 86.567,
+  "selo": 95.033
+ }
+}
