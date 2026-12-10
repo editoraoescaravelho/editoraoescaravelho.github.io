@@ -39,6 +39,16 @@ const Rico: React.FC<{ t: string }> = ({ t }) => <>{t.split("*").map((x, i) => (
 
 type P = { b: Batida; livro?: Livro; nar?: Narracao; idx?: number; inicio?: number; reel?: Reel };
 
+const limpaPal = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+/** Quadro (relativo à cena) em que a palavra `troca` é dita: a segunda metade da cena entra aí (quebra no meio de um trecho longo). */
+const quadroTroca = (p: P): number | undefined => {
+  const alvo = typeof p.b.troca === "string" ? limpaPal(p.b.troca) : "";
+  if (!alvo || !p.nar || p.idx === undefined || p.inicio === undefined) return undefined;
+  const bat = p.nar.batidas[p.idx];
+  const w = p.nar.palavras.slice(bat.palavras[0], bat.palavras[1]).find((x) => limpaPal(x.t).startsWith(alvo));
+  return w ? Math.round(w.inicio * FPS) - p.inicio - 3 : undefined;
+};
+
 const Fundo: React.FC<{ tom?: string }> = ({ tom = COR.verdeMedio }) => {
   const f = useCurrentFrame();
   return (
@@ -64,8 +74,11 @@ const Agua: React.FC<{ y?: number; cor?: string }> = ({ y = 1300, cor = COR.dour
   );
 };
 
-const CenaAbre: React.FC<P> = ({ b, livro, reel }) => {
+const CenaAbre: React.FC<P> = (props) => {
+  const { b, livro, reel } = props;
   const f = useCurrentFrame();
+  const tq = b.titulo2 ? quadroTroca(props) : undefined;
+  const sai1 = tq === undefined ? 0 : interpolate(f, [tq - 4, tq + 4], [0, 1], clamp);
   const direto = !!reel?.direto;
   const { durationInFrames: dur } = useVideoConfig();
   return (
@@ -79,7 +92,16 @@ const CenaAbre: React.FC<P> = ({ b, livro, reel }) => {
       ) : null}
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(4,21,15,0.2) 20%, ${COR.verdeFundo} 75%)` }} />
       {b.semRetrato ? <Poeira n={120} semente="neve-abre" cor="#F4F7F8" /> : <Agua y={1380} />}
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 820 }}>
+      {/* sem retrato do autor: uma gravura da edição no alto, terminando acima do título (nada sobre texto) */}
+      {b.semRetrato && b.gravura ? (
+        <div style={{ position: "absolute", left: 120, right: 120, top: 190, height: 590, background: COR.douradoClaro, WebkitMaskImage: `url(${staticFile(`ilustracoes/mascaras/${s(b.gravura)}.webp`)})`, maskImage: `url(${staticFile(`ilustracoes/mascaras/${s(b.gravura)}.webp`)})`, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center bottom", maskPosition: "center bottom", opacity: 0.9, transform: `scale(${interpolate(f, [0, dur], [1.0, 1.05])})`, transformOrigin: "50% 100%", filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
+      ) : null}
+      {tq !== undefined ? (
+        <AbsoluteFill style={{ alignItems: "center", paddingTop: 820 }}>
+          <TituloFenda texto={s(b.titulo2)} inicio={tq} tamanho={s(b.titulo2).length > 14 ? 104 : 150} cor={COR.dourado} passo={1.6} />
+        </AbsoluteFill>
+      ) : null}
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 820, opacity: 1 - sai1, transform: `translateY(${-60 * sai1}px)` }}>
         <TituloFenda texto={s(b.titulo)} inicio={direto ? -90 : 4} tamanho={s(b.titulo).length > 14 ? 104 : s(b.titulo).length > 6 ? 150 : 300} cor={COR.dourado} passo={s(b.titulo).length > 6 ? 1.6 : 3} />
         <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 54, color: COR.papel, opacity: direto ? 1 : interpolate(f, [20, 34], [0, 1], clamp), marginTop: 10, textAlign: "center", padding: "0 80px" }}>{s(b.sub)}</div>
       </AbsoluteFill>
@@ -125,18 +147,32 @@ const CenaMapa: React.FC<P> = () => {
 };
 
 /** Gravura do livro sendo revelada (máscara que sobe), com o texto ao lado. */
-const CenaGravura: React.FC<P> = ({ b }) => {
+const CenaGravura: React.FC<P> = (props) => {
+  const tq = props.b.gravura2 ? quadroTroca(props) : undefined;
   const f = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
+  if (tq !== undefined) {
+    // duas gravuras na mesma batida: corte seco para a segunda na palavra marcada
+    const b2 = { ...props.b, gravura: props.b.gravura2, texto: props.b.texto2 ?? props.b.texto, gravura2: undefined };
+    return f < tq ? <CenaGravura {...props} b={{ ...props.b, gravura2: undefined }} /> : (
+      <Sequence from={tq} layout="none">
+        <CenaGravura {...props} b={b2} />
+      </Sequence>
+    );
+  }
+  const { b } = props;
   const nome = s(b.gravura);
   const url = `url(${staticFile(`ilustracoes/mascaras/${nome}.webp`)})`;
   const revela = interpolate(f, [0, 22], [0, 100], { ...clamp, easing: mola });
   const linhas = s(b.texto).split("\n");
+  // a gravura termina acima do texto (nada sobre texto): o bloco de texto sobe ~100 px por linha a partir de y 1280,
+  // e o aumento lento de 6% cresce ~25 px para cada lado
+  const altura = Math.min(820, 1280 - linhas.length * 100 - 70 - 260);
   return (
     <AbsoluteFill style={{ background: "#0B1822" }}>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 55% at 50% 40%, #1E3546, #0A141C 80%)" }} />
       <Img src={staticFile(`ilustracoes/mascaras/${nome}.webp`)} style={{ position: "absolute", width: 1, height: 1, opacity: 0 }} />
-      <div style={{ position: "absolute", left: 90, right: 90, top: 260, height: 820, background: COR.douradoClaro, WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center", maskPosition: "center", clipPath: `inset(${100 - revela}% 0 0 0)`, transform: `scale(${interpolate(f, [0, dur], [1.0, 1.06])})`, filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
+      <div style={{ position: "absolute", left: 90, right: 90, top: 260, height: altura, background: COR.douradoClaro, WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center", maskPosition: "center", clipPath: `inset(${100 - revela}% 0 0 0)`, transform: `scale(${interpolate(f, [0, dur], [1.0, 1.06])})`, filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
       <AbsoluteFill style={{ justifyContent: "flex-end", padding: "0 90px", paddingBottom: 640 }}>
         {linhas.map((l, k) => {
           const u = interpolate(f, [8 + k * 10, 22 + k * 10], [0, 1], { ...clamp, easing: mola });
@@ -168,14 +204,27 @@ const CenaNumero: React.FC<P> = ({ b }) => {
   );
 };
 
-const CenaTexto: React.FC<P> = ({ b, reel }) => {
-  const f = useCurrentFrame();
+const CenaTexto: React.FC<P> = (props) => {
+  const { reel } = props;
+  const tq = props.b.texto2 ? quadroTroca(props) : undefined;
+  const f0 = useCurrentFrame();
+  if (tq !== undefined) {
+    // duas telas na mesma batida: corte seco para a segunda (com outro tom de fundo) na palavra marcada
+    const b2 = { ...props.b, texto: props.b.texto2, tom: props.b.tom2 ?? "#3A2A14", texto2: undefined };
+    return f0 < tq ? <CenaTexto {...props} b={{ ...props.b, texto2: undefined }} /> : (
+      <Sequence from={tq} layout="none">
+        <CenaTexto {...props} b={b2} />
+      </Sequence>
+    );
+  }
+  const { b } = props;
+  const f = f0;
   const passo = reel?.direto ? 7 : 16;
   const atraso = reel?.direto ? 0 : 4;
   const linhas = s(b.texto).split("\n");
   return (
     <AbsoluteFill>
-      <Fundo tom="#123E30" />
+      <Fundo tom={typeof b.tom === "string" ? b.tom : "#123E30"} />
       <AbsoluteFill style={{ justifyContent: "center", padding: "0 90px", paddingBottom: 300 }}>
         {linhas.map((l, k) => {
           const u = interpolate(f, [atraso + k * passo, atraso + 12 + k * passo], [0, 1], { ...clamp, easing: mola });
