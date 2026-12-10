@@ -1123,7 +1123,7 @@
     "id": "09A6pRiVqoyvb0aGCjup",
     "modelo": "eleven_v4"
    },
-   "trilha": "audio/musica/brahms-sinfonia3-poco-allegretto.mp3",
+   "trilha": "audio/musica/chopin-noturno-op9-1.mp3",
    "direto": true,
    "roteiro": [
     {
@@ -1307,6 +1307,212 @@
      "tipo": "chamada",
      "fala": "Comente turmalina, e eu te mando o link.",
      "palavra": "TURMALINA"
+    }
+   ]
+  },
+  {
+   "id": "duplo-dez-vezes",
+   "livro": "01",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-noturno-op27-1.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "No dia em que este livro saiu, Dostoiévski escreveu ao irmão: é dez vezes melhor que o meu primeiro.",
+     "titulo": "Dez vezes melhor",
+     "sub": "Dostoiévski ao irmão, 1º de fevereiro de 1846"
+    },
+    {
+     "id": "enredo",
+     "tipo": "texto",
+     "fala": "Em Petersburgo, um funcionário encontra na repartição um colega novo… idêntico a ele, até no nome. E ninguém acha estranho.",
+     "texto": "Um colega novo.",
+     "texto2": "Idêntico a ele.\n*Até no nome.*",
+     "troca": "idêntico"
+    },
+    {
+     "id": "abril",
+     "tipo": "texto",
+     "fala": "Dois meses depois, outra carta: todos estão descontentes comigo. Acharam o livro arrastado, impossível de ler.",
+     "texto": "1º de abril de 1846.",
+     "texto2": "“Todos estão\n*descontentes comigo.*”",
+     "troca": "todos",
+     "tom2": "#3A2A14"
+    },
+    {
+     "id": "aversao",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "E ele confessou: tomei aversão a Golyádkin.",
+     "texto": "“Tomei aversão\n*a Golyádkin.*”",
+     "tom": "#2A1E12"
+    },
+    {
+     "id": "releem",
+     "tipo": "texto",
+     "fala": "Mas anotou o mais cômico: todos reclamavam… e todos liam e reliam.",
+     "texto": "Todos reclamavam.",
+     "texto2": "“Todos leem\n*e releem.*”",
+     "troca": "liam"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "O Duplo, de Dostoiévski. Nova tradução, direto do russo."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente duplo, e eu te mando o link.",
+     "palavra": "DUPLO"
+    }
+   ]
+  },
+  {
+   "id": "bergkristall-estrelas",
+   "livro": "06",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-noturno-op32-2.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "Um poeta zombou de Stifter: vocês acertam nos besouros e nas flores porque não veem as estrelas.",
+     "titulo": "Não veem as estrelas",
+     "sub": "Friedrich Hebbel, sobre Stifter",
+     "semRetrato": true,
+     "gravura": "Bergkristall_B01_montanha"
+    },
+    {
+     "id": "resposta",
+     "tipo": "texto",
+     "fala": "Stifter respondeu: o cintilar dos astros, isso eu considero grande.",
+     "texto": "“O cintilar dos astros\n*eu considero grande.*”"
+    },
+    {
+     "id": "natal",
+     "tipo": "gravura",
+     "fala": "Na mesma coletânea, um conto de Natal: dois irmãos atravessam a montanha na véspera, e a neve apaga o caminho.",
+     "gravura": "Bergkristall_B03_irmaos_caminho",
+     "texto": "Véspera de Natal.",
+     "gravura2": "Bergkristall_B06_irmaos_neve",
+     "texto2": "A neve\n*apaga o caminho.*",
+     "troca": "neve"
+    },
+    {
+     "id": "gelo",
+     "tipo": "gravura",
+     "fala": "Perdidos no gelo, passam a noite acordados: na montanha, não se pode dormir.",
+     "gravura": "Bergkristall_B07_gelo",
+     "texto": "No gelo.",
+     "gravura2": "Bergkristall_B08_abrigo_rocha",
+     "texto2": "A noite inteira\n*acordados.*",
+     "troca": "noite"
+    },
+    {
+     "id": "ceu",
+     "tipo": "texto",
+     "tag": "softly",
+     "fala": "E, no meio das estrelas, o céu se acende. As estrelas que ele, segundo o poeta, não via.",
+     "texto": "*O céu se acende.*",
+     "texto2": "As estrelas\n*que ele não via.*",
+     "troca": "segundo",
+     "tom2": "#3A2A14"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "Bergkristall, O Cristal de Rocha, de Adalbert Stifter. Tradução direta do alemão."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente cristal, e eu te mando o link.",
+     "palavra": "CRISTAL"
+    }
+   ]
+  },
+  {
+   "id": "katzensilber-menina",
+   "livro": "07",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-fantasia-op49.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "Quando menino, eu trazia para casa toda sorte de pedras, escreveu Stifter. Cada conto ganhou o nome de uma.",
+     "titulo": "Toda sorte de pedras",
+     "sub": "Adalbert Stifter, Bunte Steine",
+     "semRetrato": true,
+     "gravura": "Katzensilber_S03_raiz_aveleira",
+     "titulo2": "Uma delas: a mica",
+     "troca": "cada"
+    },
+    {
+     "id": "riacho",
+     "tipo": "gravura",
+     "fala": "Neste, três irmãos acham mica no riacho… até que surge, das aveleiras, uma menina que ninguém conhece.",
+     "gravura": "Katzensilber_S04_avo_criancas",
+     "texto": "Três irmãos.",
+     "gravura2": "Katzensilber_S05_menina_morena",
+     "texto2": "Uma menina\n*que ninguém conhece.*",
+     "troca": "surge"
+    },
+    {
+     "id": "sinal",
+     "tipo": "texto",
+     "fala": "Ela não fala a língua deles. Fecha a mão, deixa cair sobre a outra, e aponta as nuvens.",
+     "texto": "Ela não fala\n*a língua deles.*",
+     "texto2": "Uma mão fechada\n*cai sobre a outra.*",
+     "troca": "fecha"
+    },
+    {
+     "id": "granizo",
+     "tipo": "gravura",
+     "fala": "Era granizo. Ela esconde todos debaixo de feixes de ramos.",
+     "gravura": "Katzensilber_S07_ramo_granizo",
+     "texto": "*Granizo.*",
+     "gravura2": "Katzensilber_S06_abrigo_ramos",
+     "texto2": "Debaixo\n*dos ramos.*",
+     "troca": "esconde"
+    },
+    {
+     "id": "fogo",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "Depois, a casa pega fogo. E ninguém sabe onde está Sigismund.",
+     "texto": "*Fogo.*",
+     "tom": "#3A1A10",
+     "texto2": "Onde está\n*Sigismund?*",
+     "troca": "ninguém"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "Katzensilber, A Mica Prateada, de Adalbert Stifter. Tradução direta do alemão."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente mica, e eu te mando o link.",
+     "palavra": "MICA"
     }
    ]
   }

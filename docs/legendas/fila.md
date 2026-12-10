@@ -69,6 +69,7 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 61 | `61-reels-peregrino-recusado` | reels | MP4, 40 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, mazurca op. 50 nº 3. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
 | 62 | `62-reels-kalkstein-nove-censuram` | reels | MP4, 40 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Brahms, Sinfonia nº 3, poco allegretto. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
 | 63 | `63-reels-turmalin-muito-escuro` | reels | MP4, 30 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, sonata para violoncelo, largo. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
+| 64 | `64-reels-duplo-dez-vezes` | reels | MP4, 39 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, noturno op. 27 nº 1 (inédita nos Reels). Fontes em docs/fontes.md (lote 2). Ângulo diferente do 55: as cartas de 1846, não o Diário de 1877. |
 
 ## Legendas
 
@@ -603,4 +604,13 @@ Em Viena, um homem que o prédio chama de Senhor Rentista toca piano, pinta a ó
 Você continua lendo depois de um aviso desses?
 Comente TURMALINA e eu te mando o link da amostra grátis no direct. Ou nº 05 no link da bio.
 #stifter #literaturaalemã #clássicos #livroscurtos #dicadeleitura
+
+### 64 · reels-duplo-dez-vezes
+
+No dia em que O Duplo saiu, 1º de fevereiro de 1846, Dostoiévski escreveu ao irmão: “Golyádkin está dez vezes acima de Gente Pobre.”
+Dois meses depois, outra carta: “todos estão descontentes comigo”. Acharam o livro arrastado. Ele confessou que tomou aversão ao herói, e anotou o mais cômico: todos reclamavam, e todos liam e reliam.
+Em Petersburgo, um funcionário encontra na repartição um colega novo, idêntico a ele, até no nome. E ninguém acha estranho.
+Quem tinha razão: o Dostoiévski de fevereiro ou o de abril?
+Comente DUPLO e eu te mando o link da amostra grátis no direct. Ou nº 01 no link da bio.
+#dostoiévski #literaturarussa #oduplo #clássicos #dicadeleitura
 
