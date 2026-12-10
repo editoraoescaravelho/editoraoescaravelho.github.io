@@ -67,9 +67,10 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 59 | `59-doc-krakatit-po` | reels | MP4, 86 s | SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário, no embalo do 44). Krakatit EM BREVE: CTA 'siga o perfil', nunca 'à venda'. Abertura A recomendada ('eu descobri as explosões atômicas', literal da nossa tradução, cap. III). Fontes em docs/fontes.md › Documentário 5. Trilha: Chopin, fantasia op. 49. |
 | 60 | `60-doc-duplo-nabokov` | reels | MP4, 81 s | SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário). Nabokov detestava Dostoiévski, mas chamou O Duplo de 'obra de arte perfeita' (Lectures on Russian Literature). Abertura A recomendada; B = 'lenga-lenga horrorosa'. Fontes em docs/fontes.md › Documentário 6. Trilha: Chopin, noturno op. 32 nº 2. |
 | 61 | `61-reels-peregrino-recusado` | reels | MP4, 40 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, mazurca op. 50 nº 3. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
-| 62 | `62-reels-kalkstein-nove-censuram` | reels | MP4, 40 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Brahms, Sinfonia nº 3, poco allegretto. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
+| 62 | `62-reels-kalkstein-nove-censuram` | reels | MP4, 40 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, noturno op. 9 nº 1 (trocada em 10/12: o Brahms é a trilha do 50). Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
 | 63 | `63-reels-turmalin-muito-escuro` | reels | MP4, 30 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, sonata para violoncelo, largo. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
 | 64 | `64-reels-duplo-dez-vezes` | reels | MP4, 39 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, noturno op. 27 nº 1 (inédita nos Reels). Fontes em docs/fontes.md (lote 2). Ângulo diferente do 55: as cartas de 1846, não o Diário de 1877. |
+| 65 | `65-reels-katzensilber-menina` | reels | MP4, 38 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta), primeiro Reels do nº 07 (à venda, B0HTK7R1BQ). Voz do perfil. Trilha: Chopin, Fantasia op. 49. Só gravuras da edição. Fontes em docs/fontes.md (lote 2). Sem o desfecho. |
 
 ## Legendas
 
@@ -613,4 +614,13 @@ Em Petersburgo, um funcionário encontra na repartição um colega novo, idênti
 Quem tinha razão: o Dostoiévski de fevereiro ou o de abril?
 Comente DUPLO e eu te mando o link da amostra grátis no direct. Ou nº 01 no link da bio.
 #dostoiévski #literaturarussa #oduplo #clássicos #dicadeleitura
+
+### 65 · reels-katzensilber-menina
+
+“Quando menino, eu trazia para casa […] toda sorte de pedras”, escreveu Adalbert Stifter. Cada conto de Bunte Steine tem o nome de uma pedra. Este é o da mica, as lâminas que brilham como prata na areia do riacho.
+Três irmãos e a avó vão colher avelãs no morro. Do meio das aveleiras surge uma menina morena que ninguém conhece e que não fala a língua deles. Um dia, ela fecha a mão, deixa cair sobre a outra e aponta as nuvens. Era granizo.
+Depois, a casa pega fogo. E ninguém sabe onde está Sigismund.
+Quem é a menina?
+Comente MICA e eu te mando o link da amostra grátis no direct. Ou nº 07 no link da bio.
+#stifter #literaturaalemã #katzensilber #clássicos #dicadeleitura
 

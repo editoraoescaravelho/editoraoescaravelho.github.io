@@ -167,7 +167,7 @@ export const StoryPost: React.FC<{ n: number; tipo: string }> = ({ n, tipo }) =>
       <div style={{ position: "absolute", left: W / 2 - cw / 2, top: topo, width: cw, height: ch, boxShadow: "0 30px 60px rgba(0,0,0,0.6), 0 0 0 1px rgba(215,165,91,0.35)", overflow: "hidden", borderRadius: reels ? 14 : 3 }}>
         <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         {reels ? (
-          <div style={{ position: "absolute", left: "50%", top: "50%", width: 120, height: 120, marginLeft: -60, marginTop: -60, borderRadius: "50%", background: "rgba(4,21,15,0.55)", border: `3px solid ${COR.douradoClaro}` }}>
+          <div style={{ position: "absolute", left: "50%", top: "89%", width: 120, height: 120, marginLeft: -60, marginTop: -60, borderRadius: "50%", background: "rgba(4,21,15,0.55)", border: `3px solid ${COR.douradoClaro}` }}>
             <div style={{ position: "absolute", left: 46, top: 34, width: 0, height: 0, borderTop: "26px solid transparent", borderBottom: "26px solid transparent", borderLeft: `40px solid ${COR.douradoClaro}` }} />
           </div>
         ) : null}
