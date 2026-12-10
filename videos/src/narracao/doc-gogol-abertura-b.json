@@ -1,0 +1,116 @@
+{
+ "arquivo": "audio/voz/doc-gogol-abertura-b.mp3",
+ "duracao": 6.113,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "9e1d7a7b4670",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.08,
+   "palavras": [
+    0,
+    19
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Um",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "crítico",
+   "inicio": 0.24,
+   "fim": 0.64
+  },
+  {
+   "t": "leu",
+   "inicio": 0.72,
+   "fim": 0.853
+  },
+  {
+   "t": "o",
+   "inicio": 0.907,
+   "fim": 0.96
+  },
+  {
+   "t": "primeiro",
+   "inicio": 1.08,
+   "fim": 1.36
+  },
+  {
+   "t": "livro",
+   "inicio": 1.44,
+   "fim": 1.68
+  },
+  {
+   "t": "de",
+   "inicio": 1.76,
+   "fim": 1.84
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 1.88,
+   "fim": 2.72
+  },
+  {
+   "t": "e",
+   "inicio": 2.8,
+   "fim": 2.88
+  },
+  {
+   "t": "perguntou",
+   "inicio": 2.96,
+   "fim": 3.36
+  },
+  {
+   "t": "a",
+   "inicio": 3.4,
+   "fim": 3.44
+  },
+  {
+   "t": "ele:",
+   "inicio": 3.56,
+   "fim": 3.76
+  },
+  {
+   "t": "o",
+   "inicio": 4.16,
+   "fim": 4.2
+  },
+  {
+   "t": "senhor",
+   "inicio": 4.24,
+   "fim": 4.48
+  },
+  {
+   "t": "mesmo",
+   "inicio": 4.56,
+   "fim": 4.8
+  },
+  {
+   "t": "entende",
+   "inicio": 4.88,
+   "fim": 5.28
+  },
+  {
+   "t": "o",
+   "inicio": 5.307,
+   "fim": 5.333
+  },
+  {
+   "t": "que",
+   "inicio": 5.36,
+   "fim": 5.413
+  },
+  {
+   "t": "escreveu?",
+   "inicio": 5.467,
+   "fim": 6.08
+  }
+ ]
+}

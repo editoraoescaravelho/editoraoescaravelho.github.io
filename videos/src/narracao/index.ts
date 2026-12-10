@@ -29,6 +29,7 @@ import docGogol from "./doc-gogol.json";
 import docKrakatoa from "./doc-krakatoa.json";
 import docKrakatoaA from "./doc-krakatoa-abertura-a.json";
 import docGogolA from "./doc-gogol-abertura-a.json";
+import docGogolB from "./doc-gogol-abertura-b.json";
 import docCristalA from "./doc-cristal-abertura-a.json";
 import docCristalB from "./doc-cristal-abertura-b.json";
 import docPeregrinoA from "./doc-peregrino-abertura-a.json";
@@ -77,6 +78,7 @@ export const NARRACOES: Record<string, Narracao> = {
   "doc-krakatoa": docKrakatoa as Narracao,
   "doc-krakatoa-abertura-a": docKrakatoaA as Narracao,
   "doc-gogol-abertura-a": docGogolA as Narracao,
+  "doc-gogol-abertura-b": docGogolB as Narracao,
   "doc-cristal-abertura-a": docCristalA as Narracao,
   "doc-cristal-abertura-b": docCristalB as Narracao,
   "doc-peregrino-abertura-a": docPeregrinoA as Narracao,

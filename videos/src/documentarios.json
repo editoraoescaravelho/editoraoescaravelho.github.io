@@ -1460,7 +1460,7 @@
    "aberturas": [
     {
      "id": "a",
-     "recomendada": true,
+     "recomendada": false,
      "fala": "Dostoiévski achava este livro dez vezes melhor que o primeiro. Dois meses depois, tinha nojo dele.",
      "texto": "base",
      "planos": [
@@ -1486,9 +1486,29 @@
     },
     {
      "id": "b",
-     "fala": "O crítico mais influente da Rússia perguntou a Dostoiévski: o senhor mesmo entende o que escreveu?",
+     "fala": "Um crítico leu o primeiro livro de Dostoiévski e perguntou a ele: o senhor mesmo entende o que escreveu?",
      "texto": "base",
-     "planos": []
+     "planos": [
+      {
+       "batida": "entende",
+       "quadro": 95,
+       "congelar": true
+      },
+      {
+       "batida": "campainha",
+       "quadro": 60,
+       "congelar": true,
+       "palavra": "primeiro"
+      },
+      {
+       "batida": "noite",
+       "quadro": 215,
+       "congelar": true,
+       "palavra": "perguntou"
+      }
+     ],
+     "recomendada": true,
+     "volume": 0.89
     }
    ]
   },
