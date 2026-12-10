@@ -43,7 +43,7 @@ export type SeGostouLeiaProps = { ponte: string; chamada?: string; rodape?: stri
 
 const PAPEL = "#EFE6D2";
 const TINTA = "#1B1A16";
-const CARIMBO = "#9C2B1F";
+const CARIMBO = "#D2513F"; // tinta do carimbo (vermelho que aparece sobre a madeira escura)
 const mola = Easing.bezier(0.16, 1, 0.3, 1);
 const VINHETA = Math.round(VINHETA_CURTA_S * FPS);
 const RESPIRO_FINAL = 18;
@@ -349,11 +349,14 @@ const CenaFicha: React.FC<CenaProps> = ({ b, nar, inicio }) => {
       {/* veio da madeira */}
       <AbsoluteFill style={{ opacity: 0.35, background: "repeating-linear-gradient(92deg, rgba(0,0,0,0.5) 0 3px, rgba(120,80,40,0.25) 3px 22px, rgba(0,0,0,0.3) 22px 26px)" }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 55% 40% at 62% 30%, rgba(255,200,120,0.35), rgba(0,0,0,0) 70%)", mixBlendMode: "screen", opacity: 0.7 + 0.15 * Math.sin(frame / 3.1) * Math.sin(frame / 7.3) }} />
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 520, transformStyle: "preserve-3d", transform: `rotateX(${22 - cam * 12}deg) rotateZ(${-5 + cam * 3}deg) scale(${1.12 + cam * 0.14})` }}>
-        <div style={{ position: "absolute", top: 520, transform: `translate(${sai * 90}px, ${sai * 330}px) rotate(${sai * 5}deg)` }}>
-          <Ficha nome={str(b.nome)} cargo={str(b.cargo)} inicioTexto={tNovo + 10} rotulo="Nº 2" />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 520, transformStyle: "preserve-3d", transform: `rotateX(${22 - cam * 12}deg) rotateZ(${-5 + cam * 3}deg) scale(${0.92 + cam * 0.06})` }}>
+        {/* a ficha nº 2 sai inteira de baixo da nº 1 (que sobe) antes de o nome ser datilografado: nada sobre texto */}
+        <div style={{ position: "absolute", top: 520, transform: `translate(${sai * 40}px, ${sai * 300}px) rotate(${sai * 3}deg)` }}>
+          <Ficha nome={str(b.nome)} cargo={str(b.cargo)} inicioTexto={tNovo + 20} rotulo="Nº 2" />
         </div>
-        <Ficha nome={str(b.nome)} cargo={str(b.cargo)} inicioTexto={8} />
+        <div style={{ transform: `translateY(${sai * -240}px)` }}>
+          <Ficha nome={str(b.nome)} cargo={str(b.cargo)} inicioTexto={8} />
+        </div>
       </AbsoluteFill>
       <Poeira n={30} semente="mesa" forca={0.6} />
       <Clarao forca={0.2} />
@@ -371,33 +374,34 @@ const CenaIdentico: React.FC<CenaProps> = ({ b, nar, inicio }) => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 60% at 50% 45%, #2a1d12, #120c07 80%)", transform: tremida(frame, bate, 22) }}>
       <AbsoluteFill style={{ opacity: 0.35, background: "repeating-linear-gradient(92deg, rgba(0,0,0,0.5) 0 3px, rgba(120,80,40,0.25) 3px 22px, rgba(0,0,0,0.3) 22px 26px)" }} />
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 300, gap: 60, transform: `scale(${interpolate(frame, [0, 80], [1.13, 1.2])})` }}>
+      {/* as duas fichas com o carimbo no vão entre elas (nada sobre texto: o carimbo não cobre nenhuma linha das fichas) */}
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingBottom: 240, transform: `scale(${interpolate(frame, [0, 80], [0.8, 0.85])})` }}>
         <Ficha nome={str(b.nomeFicha, "Iákov Petróvitch Golyádkin")} cargo={str(b.cargoFicha, "Conselheiro titular")} inicioTexto={-200} estilo={{ transform: "rotate(-2deg)" }} destaque={destaque} />
+        <div style={{ height: 330, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <div
+              style={{
+                padding: "14px 44px",
+                border: `9px double ${CARIMBO}`,
+                borderRadius: 14,
+                fontFamily: TITULO,
+                fontWeight: 700,
+                fontSize: 100,
+                letterSpacing: "0.12em",
+                textTransform: "uppercase",
+                opacity: u * 0.92,
+                transform: `rotate(-4deg) scale(${interpolate(u, [0, 1], [1.5, 1])})`,
+                color: CARIMBO,
+                background: "rgba(156,43,31,0.12)",
+                textShadow: "0 0 18px rgba(210,81,63,0.25)",
+                filter: "url(#tinta-carimbo)",
+              }}
+            >
+              {str(b.carimbo, "Idêntico")}
+            </div>
+        </div>
         <Ficha nome={str(b.nomeFicha, "Iákov Petróvitch Golyádkin")} cargo={str(b.cargoFicha, "Conselheiro titular")} inicioTexto={-200} rotulo="Nº 2" estilo={{ transform: "rotate(1.5deg)" }} destaque={destaque} />
       </AbsoluteFill>
-      {/* carimbo */}
-      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
-        <div
-          style={{
-            marginTop: -230,
-            padding: "14px 44px",
-            border: `9px double ${CARIMBO}`,
-            borderRadius: 14,
-            color: CARIMBO,
-            fontFamily: TITULO,
-            fontWeight: 700,
-            fontSize: 124,
-            letterSpacing: "0.12em",
-            textTransform: "uppercase",
-            opacity: u * 0.92,
-            transform: `rotate(-9deg) scale(${interpolate(u, [0, 1], [3.2, 1])})`,
-            mixBlendMode: "multiply",
-            background: "rgba(156,43,31,0.06)",
-            filter: "url(#tinta-carimbo)",
-          }}
-        >
-          {str(b.carimbo, "Idêntico")}
-        </div>
+      <AbsoluteFill>
         <svg width={0} height={0}>
           <filter id="tinta-carimbo">
             <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={9} result="r" />

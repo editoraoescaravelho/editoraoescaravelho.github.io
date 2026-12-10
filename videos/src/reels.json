@@ -1115,6 +1115,186 @@
      "palavra": "DUPLO"
     }
    ]
+  },
+  {
+   "id": "kalkstein-nove-censuram",
+   "livro": "04",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/brahms-sinfonia3-poco-allegretto.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "De dez ouvintes, nove vão censurar o homem desta história. O décimo vai pensar nele com frequência.",
+     "titulo": "Nove vão censurar",
+     "sub": "Stifter, na primeira página de A Pedra Calcária",
+     "semRetrato": true,
+     "gravura": "Kalkstein_K08_paroco_criancas"
+    },
+    {
+     "id": "paroco",
+     "tipo": "gravura",
+     "fala": "Um agrimensor vai medir terras numa região de pedra calcária, e se hospeda com o pároco: o homem mais pobre que ele já viu.",
+     "gravura": "Kalkstein_K03_paroco",
+     "texto": "O homem\n*mais pobre.*"
+    },
+    {
+     "id": "linho",
+     "tipo": "gravura",
+     "fala": "O pároco anda de batina remendada… mas guarda uma roupa branca, de linho fino.",
+     "gravura": "Kalkstein_K09_lencois",
+     "texto": "Batina remendada.\n*Linho fino.*"
+    },
+    {
+     "id": "riacho",
+     "tipo": "gravura",
+     "tag": "softly",
+     "fala": "E, nos dias de chuva forte, fica na beira do riacho, esperando as crianças que voltam da escola.",
+     "gravura": "Kalkstein_K07_passarela",
+     "texto": "Na chuva,\n*à beira do riacho.*"
+    },
+    {
+     "id": "pergunta",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "E você? Vai ser um dos nove… ou o décimo?",
+     "texto": "Um dos nove,\n*ou o décimo?*"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "A Pedra Calcária, de Adalbert Stifter. Tradução direta do alemão."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente pedra, e eu te mando o link.",
+     "palavra": "PEDRA"
+    }
+   ]
+  },
+  {
+   "id": "peregrino-recusado",
+   "livro": "02",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-mazurca-op50-3.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "Uma revista recusou este livro. Disse que publicar seria inconveniente.",
+     "titulo": "Recusado",
+     "sub": "O Mensageiro Russo, maio de 1873"
+    },
+    {
+     "id": "homem",
+     "tipo": "texto",
+     "fala": "Num barco, no lago Ládoga, um homem enorme, de hábito de monge e bigode de hussardo, conta a própria vida.",
+     "texto": "Hábito de monge.\n*Bigode de hussardo.*"
+    },
+    {
+     "id": "monge",
+     "tipo": "texto",
+     "fala": "Nasceu servo. Aos onze anos, matou um monge sem querer… e o morto voltou em sonho para avisar:",
+     "texto": "Onze anos.\n*Um monge morto.*"
+    },
+    {
+     "id": "profecia",
+     "tipo": "texto",
+     "tag": "whispers",
+     "fala": "Você vai perecer muitas vezes, e nunca vai perecer.",
+     "texto": "“Você vai perecer\nmuitas vezes\n*e nunca vai perecer.*”"
+    },
+    {
+     "id": "risca",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "O aviso se cumpre à risca. E o livro recusado saiu num jornal, em partes, naquele mesmo ano.",
+     "texto": "Recusado.\n*Publicado.*"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "O Peregrino Encantado, de Nikolai Leskov. Nova tradução, direto do russo."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente peregrino, e eu te mando o link.",
+     "palavra": "PEREGRINO"
+    }
+   ]
+  },
+  {
+   "id": "turmalin-muito-escuro",
+   "livro": "05",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": "audio/musica/chopin-sonata-violoncelo-largo.mp3",
+   "direto": true,
+   "roteiro": [
+    {
+     "id": "abre",
+     "tipo": "abre",
+     "fala": "A turmalina é escura, e o que aqui se conta é muito escuro.",
+     "titulo": "Muito escuro",
+     "sub": "a primeira linha de A Turmalina, de Stifter",
+     "semRetrato": true,
+     "gravura": "Turmalin_T01_portao"
+    },
+    {
+     "id": "rentista",
+     "tipo": "gravura",
+     "fala": "Em Viena, um homem que o prédio chama de Senhor Rentista toca piano e pinta a óleo.",
+     "gravura": "Turmalin_T03_piano_partitura",
+     "texto": "Piano.\n*Tinta a óleo.*"
+    },
+    {
+     "id": "retratos",
+     "tipo": "gravura",
+     "fala": "Passa os dias num quarto coberto de retratos de homens célebres.",
+     "gravura": "Turmalin_T02_retratos_escada",
+     "texto": "Um quarto\n*de retratos.*"
+    },
+    {
+     "id": "ator",
+     "tipo": "texto",
+     "tag": "serious",
+     "fala": "Até que um ator famoso começa a frequentar a casa.",
+     "texto": "Um ator\n*famoso.*"
+    },
+    {
+     "id": "aviso",
+     "tipo": "texto",
+     "tag": "softly",
+     "fala": "O que vem depois… Stifter já avisou, na primeira linha.",
+     "texto": "*Muito escuro.*"
+    },
+    {
+     "id": "livro",
+     "tipo": "livro",
+     "tag": "warmly",
+     "fala": "A Turmalina, de Adalbert Stifter. Tradução direta do alemão."
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Comente turmalina, e eu te mando o link.",
+     "palavra": "TURMALINA"
+    }
+   ]
   }
  ]
 }

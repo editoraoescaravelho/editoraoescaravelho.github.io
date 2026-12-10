@@ -117,6 +117,12 @@ Verificado em 29/11/2026 (salvo indicação).
 - A frase do gancho e a admissão "na forma, falhei" vêm da seção "Lista e segredo" acima (Diário de um Escritor, 1877, citado em https://en.wikipedia.org/wiki/The_Double_(Dostoevsky_novel)): "I have never expressed in my writings anything more serious" / "as far as form was concerned, I failed utterly". Tradução nossa.
 - "Substituído por si mesmo": sinopse do nº 01 (livros.json).
 
+## Reels "frase do autor + enredo" (10/12/2026): Kalkstein, Peregrino recusado, Turmalin
+
+- **Kalkstein, "De dez ouvintes, nove vão censurar o homem…"**: primeiro parágrafo do conto na tradução de Teodoro Schmidt, `docs/textos_traducao_stifter.md` (seção 04): "De dez ouvintes, nove vão censurar o homem que aparece na história; o décimo vai pensar nele com frequência." Na fala, "o homem desta história" (paráfrase falada; na tela só o trecho literal "Nove vão censurar"). Enredo (agrimensor, o pároco mais pobre, batina remendada, roupa branca de linho fino, a beira do riacho nos dias de chuva, as crianças que voltam da escola): sinopse do nº 04 em `livros.json`.
+- **Peregrino, a recusa**: seção "Documentário 4: como nasceu O Peregrino Encantado" acima (carta de Liubímov, 8/5/1873: «печатать эту вещь будет неудобно»; publicação no Russkii Mir de 15/10 a 23/11/1873). Hábito de monge, bigode de hussardo, servo, o monge morto aos onze anos, o aviso em sonho e "você vai perecer muitas vezes e nunca vai perecer" (nossa tradução): sinopse e chamada do nº 02 em `livros.json`.
+- **Turmalin, "A turmalina é escura, e o que aqui se conta é muito escuro."**: primeira frase do conto na tradução de Teodoro Schmidt (`docs/textos_traducao_stifter.md`, seção 05; conferida pelo Mestre em 30/11/2026). Enredo (Viena, o Senhor Rentista, piano, pintura a óleo, o quarto de retratos de homens célebres, o ator famoso): sinopse do nº 05 em `livros.json`. Nada além da sinopse (sem spoiler).
+
 ## Lista e segredo (Reels sem narração, 03/12/2026)
 
 **"O livro que o próprio Dostoiévski disse que não deu certo" (O Duplo)**

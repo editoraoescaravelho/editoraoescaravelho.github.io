@@ -1,0 +1,580 @@
+{
+ "arquivo": "audio/voz/kalkstein-nove-censuram.mp3",
+ "duracao": 36.754,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "8b8b828ee565",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "abre",
+   "inicio": 0.0,
+   "fim": 6.88,
+   "palavras": [
+    0,
+    17
+   ]
+  },
+  {
+   "id": "paroco",
+   "inicio": 7.2,
+   "fim": 14.48,
+   "palavras": [
+    17,
+    41
+   ]
+  },
+  {
+   "id": "linho",
+   "inicio": 14.96,
+   "fim": 20.08,
+   "palavras": [
+    41,
+    55
+   ]
+  },
+  {
+   "id": "riacho",
+   "inicio": 20.4,
+   "fim": 26.36,
+   "palavras": [
+    55,
+    73
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 26.704,
+   "fim": 29.6,
+   "palavras": [
+    73,
+    83
+   ]
+  },
+  {
+   "id": "livro",
+   "inicio": 30.227,
+   "fim": 34.64,
+   "palavras": [
+    83,
+    93
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 34.72,
+   "fim": 36.8,
+   "palavras": [
+    93,
+    101
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "De",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "dez",
+   "inicio": 0.24,
+   "fim": 0.32
+  },
+  {
+   "t": "ouvintes,",
+   "inicio": 0.44,
+   "fim": 1.2
+  },
+  {
+   "t": "nove",
+   "inicio": 1.36,
+   "fim": 1.68
+  },
+  {
+   "t": "vão",
+   "inicio": 1.76,
+   "fim": 1.92
+  },
+  {
+   "t": "censurar",
+   "inicio": 1.96,
+   "fim": 2.48
+  },
+  {
+   "t": "o",
+   "inicio": 2.52,
+   "fim": 2.56
+  },
+  {
+   "t": "homem",
+   "inicio": 2.64,
+   "fim": 2.88
+  },
+  {
+   "t": "desta",
+   "inicio": 3.0,
+   "fim": 3.2
+  },
+  {
+   "t": "história.",
+   "inicio": 3.28,
+   "fim": 3.8
+  },
+  {
+   "t": "O",
+   "inicio": 4.0,
+   "fim": 4.08
+  },
+  {
+   "t": "décimo",
+   "inicio": 4.16,
+   "fim": 4.64
+  },
+  {
+   "t": "vai",
+   "inicio": 4.8,
+   "fim": 4.88
+  },
+  {
+   "t": "pensar",
+   "inicio": 4.96,
+   "fim": 5.28
+  },
+  {
+   "t": "nele",
+   "inicio": 5.36,
+   "fim": 5.52
+  },
+  {
+   "t": "com",
+   "inicio": 5.68,
+   "fim": 5.84
+  },
+  {
+   "t": "frequência.",
+   "inicio": 5.92,
+   "fim": 6.88
+  },
+  {
+   "t": "Um",
+   "inicio": 7.2,
+   "fim": 7.28
+  },
+  {
+   "t": "agrimensor",
+   "inicio": 7.36,
+   "fim": 8.0
+  },
+  {
+   "t": "vai",
+   "inicio": 8.08,
+   "fim": 8.16
+  },
+  {
+   "t": "medir",
+   "inicio": 8.24,
+   "fim": 8.48
+  },
+  {
+   "t": "terras",
+   "inicio": 8.56,
+   "fim": 8.96
+  },
+  {
+   "t": "numa",
+   "inicio": 9.04,
+   "fim": 9.16
+  },
+  {
+   "t": "região",
+   "inicio": 9.2,
+   "fim": 9.52
+  },
+  {
+   "t": "de",
+   "inicio": 9.6,
+   "fim": 9.68
+  },
+  {
+   "t": "pedra",
+   "inicio": 9.76,
+   "fim": 10.0
+  },
+  {
+   "t": "calcária,",
+   "inicio": 10.08,
+   "fim": 10.76
+  },
+  {
+   "t": "e",
+   "inicio": 10.88,
+   "fim": 10.96
+  },
+  {
+   "t": "se",
+   "inicio": 11.0,
+   "fim": 11.04
+  },
+  {
+   "t": "hospeda",
+   "inicio": 11.08,
+   "fim": 11.44
+  },
+  {
+   "t": "com",
+   "inicio": 11.52,
+   "fim": 11.6
+  },
+  {
+   "t": "o",
+   "inicio": 11.64,
+   "fim": 11.68
+  },
+  {
+   "t": "pároco:",
+   "inicio": 11.76,
+   "fim": 12.48
+  },
+  {
+   "t": "o",
+   "inicio": 12.52,
+   "fim": 12.56
+  },
+  {
+   "t": "homem",
+   "inicio": 12.64,
+   "fim": 12.88
+  },
+  {
+   "t": "mais",
+   "inicio": 13.04,
+   "fim": 13.28
+  },
+  {
+   "t": "pobre",
+   "inicio": 13.44,
+   "fim": 13.76
+  },
+  {
+   "t": "que",
+   "inicio": 13.8,
+   "fim": 13.84
+  },
+  {
+   "t": "ele",
+   "inicio": 13.92,
+   "fim": 14.0
+  },
+  {
+   "t": "já",
+   "inicio": 14.04,
+   "fim": 14.16
+  },
+  {
+   "t": "viu.",
+   "inicio": 14.24,
+   "fim": 14.48
+  },
+  {
+   "t": "O",
+   "inicio": 14.96,
+   "fim": 15.04
+  },
+  {
+   "t": "pároco",
+   "inicio": 15.12,
+   "fim": 15.52
+  },
+  {
+   "t": "anda",
+   "inicio": 15.6,
+   "fim": 15.68
+  },
+  {
+   "t": "de",
+   "inicio": 15.76,
+   "fim": 15.8
+  },
+  {
+   "t": "batina",
+   "inicio": 15.84,
+   "fim": 16.24
+  },
+  {
+   "t": "remendada…",
+   "inicio": 16.32,
+   "fim": 17.36
+  },
+  {
+   "t": "mas",
+   "inicio": 17.44,
+   "fim": 17.52
+  },
+  {
+   "t": "guarda",
+   "inicio": 17.6,
+   "fim": 17.88
+  },
+  {
+   "t": "uma",
+   "inicio": 17.92,
+   "fim": 18.0
+  },
+  {
+   "t": "roupa",
+   "inicio": 18.08,
+   "fim": 18.32
+  },
+  {
+   "t": "branca,",
+   "inicio": 18.4,
+   "fim": 19.04
+  },
+  {
+   "t": "de",
+   "inicio": 19.12,
+   "fim": 19.2
+  },
+  {
+   "t": "linho",
+   "inicio": 19.28,
+   "fim": 19.44
+  },
+  {
+   "t": "fino.",
+   "inicio": 19.52,
+   "fim": 20.08
+  },
+  {
+   "t": "E,",
+   "inicio": 20.4,
+   "fim": 20.8
+  },
+  {
+   "t": "nos",
+   "inicio": 20.88,
+   "fim": 21.04
+  },
+  {
+   "t": "dias",
+   "inicio": 21.12,
+   "fim": 21.28
+  },
+  {
+   "t": "de",
+   "inicio": 21.36,
+   "fim": 21.44
+  },
+  {
+   "t": "chuva",
+   "inicio": 21.52,
+   "fim": 21.76
+  },
+  {
+   "t": "forte,",
+   "inicio": 21.84,
+   "fim": 22.56
+  },
+  {
+   "t": "fica",
+   "inicio": 22.64,
+   "fim": 22.8
+  },
+  {
+   "t": "na",
+   "inicio": 22.88,
+   "fim": 22.96
+  },
+  {
+   "t": "beira",
+   "inicio": 23.04,
+   "fim": 23.2
+  },
+  {
+   "t": "do",
+   "inicio": 23.28,
+   "fim": 23.36
+  },
+  {
+   "t": "riacho,",
+   "inicio": 23.44,
+   "fim": 24.08
+  },
+  {
+   "t": "esperando",
+   "inicio": 24.24,
+   "fim": 24.48
+  },
+  {
+   "t": "as",
+   "inicio": 24.56,
+   "fim": 24.64
+  },
+  {
+   "t": "crianças",
+   "inicio": 24.72,
+   "fim": 25.12
+  },
+  {
+   "t": "que",
+   "inicio": 25.16,
+   "fim": 25.2
+  },
+  {
+   "t": "voltam",
+   "inicio": 25.28,
+   "fim": 25.52
+  },
+  {
+   "t": "da",
+   "inicio": 25.6,
+   "fim": 25.64
+  },
+  {
+   "t": "escola.",
+   "inicio": 25.68,
+   "fim": 26.36
+  },
+  {
+   "t": "E",
+   "inicio": 26.704,
+   "fim": 26.72
+  },
+  {
+   "t": "você?",
+   "inicio": 26.76,
+   "fim": 27.32
+  },
+  {
+   "t": "Vai",
+   "inicio": 27.52,
+   "fim": 27.6
+  },
+  {
+   "t": "ser",
+   "inicio": 27.68,
+   "fim": 27.76
+  },
+  {
+   "t": "um",
+   "inicio": 27.84,
+   "fim": 27.88
+  },
+  {
+   "t": "dos",
+   "inicio": 27.92,
+   "fim": 28.08
+  },
+  {
+   "t": "nove…",
+   "inicio": 28.16,
+   "fim": 28.88
+  },
+  {
+   "t": "ou",
+   "inicio": 28.92,
+   "fim": 28.96
+  },
+  {
+   "t": "o",
+   "inicio": 29.0,
+   "fim": 29.04
+  },
+  {
+   "t": "décimo?",
+   "inicio": 29.12,
+   "fim": 29.6
+  },
+  {
+   "t": "A",
+   "inicio": 30.227,
+   "fim": 30.24
+  },
+  {
+   "t": "Pedra",
+   "inicio": 30.4,
+   "fim": 30.64
+  },
+  {
+   "t": "Calcária,",
+   "inicio": 30.72,
+   "fim": 31.44
+  },
+  {
+   "t": "de",
+   "inicio": 31.52,
+   "fim": 31.6
+  },
+  {
+   "t": "Adalbert",
+   "inicio": 31.68,
+   "fim": 32.16
+  },
+  {
+   "t": "Stifter.",
+   "inicio": 32.24,
+   "fim": 32.96
+  },
+  {
+   "t": "Tradução",
+   "inicio": 33.04,
+   "fim": 33.36
+  },
+  {
+   "t": "direta",
+   "inicio": 33.44,
+   "fim": 33.84
+  },
+  {
+   "t": "do",
+   "inicio": 33.88,
+   "fim": 33.92
+  },
+  {
+   "t": "alemão.",
+   "inicio": 34.04,
+   "fim": 34.64
+  },
+  {
+   "t": "Comente",
+   "inicio": 34.72,
+   "fim": 35.04
+  },
+  {
+   "t": "pedra,",
+   "inicio": 35.12,
+   "fim": 35.68
+  },
+  {
+   "t": "e",
+   "inicio": 35.72,
+   "fim": 35.76
+  },
+  {
+   "t": "eu",
+   "inicio": 35.8,
+   "fim": 35.84
+  },
+  {
+   "t": "te",
+   "inicio": 35.92,
+   "fim": 36.0
+  },
+  {
+   "t": "mando",
+   "inicio": 36.08,
+   "fim": 36.16
+  },
+  {
+   "t": "o",
+   "inicio": 36.2,
+   "fim": 36.24
+  },
+  {
+   "t": "link.",
+   "inicio": 36.4,
+   "fim": 36.8
+  }
+ ]
+}

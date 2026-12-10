@@ -46,6 +46,9 @@ import docNabokov from "./doc-nabokov.json";
 import docNabokovA from "./doc-nabokov-abertura-a.json";
 import docNabokovB from "./doc-nabokov-abertura-b.json";
 import duploMaisSerioA from "./duplo-mais-serio-a.json";
+import turmalinMuitoEscuro from "./turmalin-muito-escuro.json";
+import peregrinoRecusado from "./peregrino-recusado.json";
+import kalksteinNoveCensuram from "./kalkstein-nove-censuram.json";
 import duploMaisSerioB from "./duplo-mais-serio-b.json";
 import saramagoODuplo from "./saramago-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
@@ -100,6 +103,9 @@ export const NARRACOES: Record<string, Narracao> = {
   "comeco-bergkristall": comecoBergkristall,
   "dickens-bergkristall": dickensBergkristall,
   "duplo-mais-serio-a": duploMaisSerioA as Narracao,
+  "turmalin-muito-escuro": turmalinMuitoEscuro as Narracao,
+  "peregrino-recusado": peregrinoRecusado as Narracao,
+  "kalkstein-nove-censuram": kalksteinNoveCensuram as Narracao,
   "duplo-mais-serio-b": duploMaisSerioB as Narracao,
   "saramago-o-duplo": saramagoODuplo as Narracao,
 };

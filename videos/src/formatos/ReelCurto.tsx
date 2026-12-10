@@ -79,6 +79,10 @@ const CenaAbre: React.FC<P> = ({ b, livro, reel }) => {
       ) : null}
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(4,21,15,0.2) 20%, ${COR.verdeFundo} 75%)` }} />
       {b.semRetrato ? <Poeira n={120} semente="neve-abre" cor="#F4F7F8" /> : <Agua y={1380} />}
+      {/* sem retrato do autor: uma gravura da edição no alto, terminando acima do título (nada sobre texto) */}
+      {b.semRetrato && b.gravura ? (
+        <div style={{ position: "absolute", left: 120, right: 120, top: 190, height: 590, background: COR.douradoClaro, WebkitMaskImage: `url(${staticFile(`ilustracoes/mascaras/${s(b.gravura)}.webp`)})`, maskImage: `url(${staticFile(`ilustracoes/mascaras/${s(b.gravura)}.webp`)})`, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center bottom", maskPosition: "center bottom", opacity: 0.9, transform: `scale(${interpolate(f, [0, dur], [1.0, 1.05])})`, transformOrigin: "50% 100%", filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
+      ) : null}
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 820 }}>
         <TituloFenda texto={s(b.titulo)} inicio={direto ? -90 : 4} tamanho={s(b.titulo).length > 14 ? 104 : s(b.titulo).length > 6 ? 150 : 300} cor={COR.dourado} passo={s(b.titulo).length > 6 ? 1.6 : 3} />
         <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 54, color: COR.papel, opacity: direto ? 1 : interpolate(f, [20, 34], [0, 1], clamp), marginTop: 10, textAlign: "center", padding: "0 80px" }}>{s(b.sub)}</div>
@@ -132,11 +136,14 @@ const CenaGravura: React.FC<P> = ({ b }) => {
   const url = `url(${staticFile(`ilustracoes/mascaras/${nome}.webp`)})`;
   const revela = interpolate(f, [0, 22], [0, 100], { ...clamp, easing: mola });
   const linhas = s(b.texto).split("\n");
+  // a gravura termina acima do texto (nada sobre texto): o bloco de texto sobe ~100 px por linha a partir de y 1280,
+  // e o aumento lento de 6% cresce ~25 px para cada lado
+  const altura = Math.min(820, 1280 - linhas.length * 100 - 70 - 260);
   return (
     <AbsoluteFill style={{ background: "#0B1822" }}>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 55% at 50% 40%, #1E3546, #0A141C 80%)" }} />
       <Img src={staticFile(`ilustracoes/mascaras/${nome}.webp`)} style={{ position: "absolute", width: 1, height: 1, opacity: 0 }} />
-      <div style={{ position: "absolute", left: 90, right: 90, top: 260, height: 820, background: COR.douradoClaro, WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center", maskPosition: "center", clipPath: `inset(${100 - revela}% 0 0 0)`, transform: `scale(${interpolate(f, [0, dur], [1.0, 1.06])})`, filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
+      <div style={{ position: "absolute", left: 90, right: 90, top: 260, height: altura, background: COR.douradoClaro, WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center", maskPosition: "center", clipPath: `inset(${100 - revela}% 0 0 0)`, transform: `scale(${interpolate(f, [0, dur], [1.0, 1.06])})`, filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
       <AbsoluteFill style={{ justifyContent: "flex-end", padding: "0 90px", paddingBottom: 640 }}>
         {linhas.map((l, k) => {
           const u = interpolate(f, [8 + k * 10, 22 + k * 10], [0, 1], { ...clamp, easing: mola });

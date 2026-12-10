@@ -1,0 +1,465 @@
+{
+ "arquivo": "audio/voz/turmalin-muito-escuro.mp3",
+ "duracao": 27.481,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "9eed4444d795",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "abre",
+   "inicio": 0.0,
+   "fim": 4.2,
+   "palavras": [
+    0,
+    13
+   ]
+  },
+  {
+   "id": "rentista",
+   "inicio": 4.48,
+   "fim": 10.08,
+   "palavras": [
+    13,
+    30
+   ]
+  },
+  {
+   "id": "retratos",
+   "inicio": 10.16,
+   "fim": 13.68,
+   "palavras": [
+    30,
+    41
+   ]
+  },
+  {
+   "id": "ator",
+   "inicio": 14.112,
+   "fim": 16.92,
+   "palavras": [
+    41,
+    51
+   ]
+  },
+  {
+   "id": "aviso",
+   "inicio": 17.2,
+   "fim": 20.64,
+   "palavras": [
+    51,
+    61
+   ]
+  },
+  {
+   "id": "livro",
+   "inicio": 21.107,
+   "fim": 24.96,
+   "palavras": [
+    61,
+    70
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 25.12,
+   "fim": 27.52,
+   "palavras": [
+    70,
+    78
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "A",
+   "inicio": 0.0,
+   "fim": 0.08
+  },
+  {
+   "t": "turmalina",
+   "inicio": 0.16,
+   "fim": 0.72
+  },
+  {
+   "t": "é",
+   "inicio": 0.76,
+   "fim": 0.8
+  },
+  {
+   "t": "escura,",
+   "inicio": 0.92,
+   "fim": 1.68
+  },
+  {
+   "t": "e",
+   "inicio": 1.72,
+   "fim": 1.76
+  },
+  {
+   "t": "o",
+   "inicio": 1.8,
+   "fim": 1.84
+  },
+  {
+   "t": "que",
+   "inicio": 1.88,
+   "fim": 1.92
+  },
+  {
+   "t": "aqui",
+   "inicio": 1.96,
+   "fim": 2.16
+  },
+  {
+   "t": "se",
+   "inicio": 2.24,
+   "fim": 2.32
+  },
+  {
+   "t": "conta",
+   "inicio": 2.48,
+   "fim": 2.72
+  },
+  {
+   "t": "é",
+   "inicio": 2.96,
+   "fim": 3.12
+  },
+  {
+   "t": "muito",
+   "inicio": 3.2,
+   "fim": 3.52
+  },
+  {
+   "t": "escuro.",
+   "inicio": 3.6,
+   "fim": 4.2
+  },
+  {
+   "t": "Em",
+   "inicio": 4.48,
+   "fim": 4.64
+  },
+  {
+   "t": "Viena,",
+   "inicio": 4.8,
+   "fim": 5.28
+  },
+  {
+   "t": "um",
+   "inicio": 5.32,
+   "fim": 5.36
+  },
+  {
+   "t": "homem",
+   "inicio": 5.44,
+   "fim": 5.68
+  },
+  {
+   "t": "que",
+   "inicio": 5.72,
+   "fim": 5.76
+  },
+  {
+   "t": "o",
+   "inicio": 5.8,
+   "fim": 5.84
+  },
+  {
+   "t": "prédio",
+   "inicio": 5.92,
+   "fim": 6.24
+  },
+  {
+   "t": "chama",
+   "inicio": 6.28,
+   "fim": 6.48
+  },
+  {
+   "t": "de",
+   "inicio": 6.56,
+   "fim": 6.72
+  },
+  {
+   "t": "Senhor",
+   "inicio": 6.88,
+   "fim": 7.2
+  },
+  {
+   "t": "Rentista",
+   "inicio": 7.36,
+   "fim": 7.84
+  },
+  {
+   "t": "toca",
+   "inicio": 8.08,
+   "fim": 8.32
+  },
+  {
+   "t": "piano",
+   "inicio": 8.4,
+   "fim": 8.8
+  },
+  {
+   "t": "e",
+   "inicio": 8.88,
+   "fim": 9.04
+  },
+  {
+   "t": "pinta",
+   "inicio": 9.12,
+   "fim": 9.28
+  },
+  {
+   "t": "a",
+   "inicio": 9.32,
+   "fim": 9.36
+  },
+  {
+   "t": "óleo.",
+   "inicio": 9.44,
+   "fim": 10.08
+  },
+  {
+   "t": "Passa",
+   "inicio": 10.16,
+   "fim": 10.32
+  },
+  {
+   "t": "os",
+   "inicio": 10.36,
+   "fim": 10.4
+  },
+  {
+   "t": "dias",
+   "inicio": 10.48,
+   "fim": 10.72
+  },
+  {
+   "t": "num",
+   "inicio": 10.8,
+   "fim": 10.88
+  },
+  {
+   "t": "quarto",
+   "inicio": 10.92,
+   "fim": 11.2
+  },
+  {
+   "t": "coberto",
+   "inicio": 11.32,
+   "fim": 11.76
+  },
+  {
+   "t": "de",
+   "inicio": 11.8,
+   "fim": 11.84
+  },
+  {
+   "t": "retratos",
+   "inicio": 11.92,
+   "fim": 12.4
+  },
+  {
+   "t": "de",
+   "inicio": 12.48,
+   "fim": 12.52
+  },
+  {
+   "t": "homens",
+   "inicio": 12.56,
+   "fim": 12.8
+  },
+  {
+   "t": "célebres.",
+   "inicio": 12.88,
+   "fim": 13.68
+  },
+  {
+   "t": "Até",
+   "inicio": 14.112,
+   "fim": 14.2
+  },
+  {
+   "t": "que",
+   "inicio": 14.24,
+   "fim": 14.32
+  },
+  {
+   "t": "um",
+   "inicio": 14.36,
+   "fim": 14.4
+  },
+  {
+   "t": "ator",
+   "inicio": 14.52,
+   "fim": 14.64
+  },
+  {
+   "t": "famoso",
+   "inicio": 14.72,
+   "fim": 15.2
+  },
+  {
+   "t": "começa",
+   "inicio": 15.36,
+   "fim": 15.6
+  },
+  {
+   "t": "a",
+   "inicio": 15.64,
+   "fim": 15.68
+  },
+  {
+   "t": "frequentar",
+   "inicio": 15.72,
+   "fim": 16.16
+  },
+  {
+   "t": "a",
+   "inicio": 16.2,
+   "fim": 16.24
+  },
+  {
+   "t": "casa.",
+   "inicio": 16.32,
+   "fim": 16.92
+  },
+  {
+   "t": "O",
+   "inicio": 17.2,
+   "fim": 17.24
+  },
+  {
+   "t": "que",
+   "inicio": 17.28,
+   "fim": 17.36
+  },
+  {
+   "t": "vem",
+   "inicio": 17.4,
+   "fim": 17.52
+  },
+  {
+   "t": "depois…",
+   "inicio": 17.6,
+   "fim": 18.4
+  },
+  {
+   "t": "Stifter",
+   "inicio": 18.64,
+   "fim": 19.04
+  },
+  {
+   "t": "já",
+   "inicio": 19.12,
+   "fim": 19.2
+  },
+  {
+   "t": "avisou,",
+   "inicio": 19.32,
+   "fim": 19.84
+  },
+  {
+   "t": "na",
+   "inicio": 19.88,
+   "fim": 19.92
+  },
+  {
+   "t": "primeira",
+   "inicio": 20.0,
+   "fim": 20.24
+  },
+  {
+   "t": "linha.",
+   "inicio": 20.32,
+   "fim": 20.64
+  },
+  {
+   "t": "A",
+   "inicio": 21.107,
+   "fim": 21.12
+  },
+  {
+   "t": "Turmalina,",
+   "inicio": 21.2,
+   "fim": 21.88
+  },
+  {
+   "t": "de",
+   "inicio": 22.0,
+   "fim": 22.08
+  },
+  {
+   "t": "Adalbert",
+   "inicio": 22.16,
+   "fim": 22.64
+  },
+  {
+   "t": "Stifter.",
+   "inicio": 22.72,
+   "fim": 23.2
+  },
+  {
+   "t": "Tradução",
+   "inicio": 23.44,
+   "fim": 23.84
+  },
+  {
+   "t": "direta",
+   "inicio": 23.92,
+   "fim": 24.32
+  },
+  {
+   "t": "do",
+   "inicio": 24.36,
+   "fim": 24.4
+  },
+  {
+   "t": "alemão.",
+   "inicio": 24.52,
+   "fim": 24.96
+  },
+  {
+   "t": "Comente",
+   "inicio": 25.12,
+   "fim": 25.44
+  },
+  {
+   "t": "turmalina,",
+   "inicio": 25.6,
+   "fim": 26.4
+  },
+  {
+   "t": "e",
+   "inicio": 26.44,
+   "fim": 26.48
+  },
+  {
+   "t": "eu",
+   "inicio": 26.52,
+   "fim": 26.56
+  },
+  {
+   "t": "te",
+   "inicio": 26.64,
+   "fim": 26.72
+  },
+  {
+   "t": "mando",
+   "inicio": 26.8,
+   "fim": 26.88
+  },
+  {
+   "t": "o",
+   "inicio": 26.96,
+   "fim": 27.067
+  },
+  {
+   "t": "link.",
+   "inicio": 27.173,
+   "fim": 27.52
+  }
+ ]
+}
