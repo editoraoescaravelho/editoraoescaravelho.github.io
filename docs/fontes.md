@@ -123,6 +123,24 @@ Verificado em 29/11/2026 (salvo indicação).
 - **Peregrino, a recusa**: seção "Documentário 4: como nasceu O Peregrino Encantado" acima (carta de Liubímov, 8/5/1873: «печатать эту вещь будет неудобно»; publicação no Russkii Mir de 15/10 a 23/11/1873). Hábito de monge, bigode de hussardo, servo, o monge morto aos onze anos, o aviso em sonho e "você vai perecer muitas vezes e nunca vai perecer" (nossa tradução): sinopse e chamada do nº 02 em `livros.json`.
 - **Turmalin, "A turmalina é escura, e o que aqui se conta é muito escuro."**: primeira frase do conto na tradução de Teodoro Schmidt (`docs/textos_traducao_stifter.md`, seção 05; conferida pelo Mestre em 30/11/2026). Enredo (Viena, o Senhor Rentista, piano, pintura a óleo, o quarto de retratos de homens célebres, o ator famoso): sinopse do nº 05 em `livros.json`. Nada além da sinopse (sem spoiler).
 
+## Reels "frase do autor + enredo", lote 2 (10/12/2026): Duplo, Bergkristall, Katzensilber
+
+**O Duplo, "dez vezes melhor" (duplo-dez-vezes)**: cartas de Dostoiévski ao irmão Mikhail citadas no comentário da edição acadêmica (Собр. соч. в 15 тт., Наука), https://rvb.ru/dostoevski/02comm/02.htm
+- 1º/2/1846, dia em que a revista saiu: «Сегодня выходит Голядкин. […] Голядкин в 10 раз выше „Бедных людей“.» → "Golyádkin é dez vezes melhor que Gente Pobre" (o primeiro livro dele; na fala, "dez vezes melhor que o meu primeiro").
+- 1º/4/1846: «свои, наши, Белинский и все, мною недовольны за Голядкина» → "todos estão descontentes comigo"; «нашли, что до того Голядкин скучен и вял, до того растянут, что читать нет возможности» → "arrastado, impossível de ler"; «что всего комичнее, […] все сердятся на меня за растянутость и все до одного читают напропалую и перечитывают напропалую» → "o mais cômico: todos reclamam, e todos leem e releem"; «Мне Голядкин опротивел» → "tomei aversão a Golyádkin". Tradução nossa.
+- Enredo (colega novo idêntico, até no nome; ninguém acha estranho): sinopse do nº 01 em `livros.json`.
+
+**Bergkristall, "não veem as estrelas" (bergkristall-estrelas)**
+- Epigrama de Friedrich Hebbel, "Die alten Naturdichter und die neuen (Brockes und Geßner, Stifter, Kompert usw.)": „Wißt ihr, warum euch die Käfer, die Butterblumen so glücken? Weil ihr die Menschen nicht kennt, weil ihr die Sterne nicht seht!“ https://projekt-gutenberg.org/authors/christian-friedrich-hebbel/books/friedrich-hebbel-gedichte/chapter/270/ Tradução nossa ("vocês acertam nos besouros e nas flores porque não veem as estrelas"; Butterblumen = botões-de-ouro, dito "flores").
+- O prefácio de Bunte Steine responde a esse epigrama: https://de.wikipedia.org/wiki/Bunte_Steine — „Die bekannte Vorrede ist eine Antwort auf Friedrich Hebbels Spott“.
+- Resposta de Stifter no prefácio (assinado no outono de 1852): „das Glänzen des Himmels, das Schimmern der Gestirne halte ich für groß“ https://projekt-gutenberg.org/authors/adalbert-stifter/books/bunte-steine/chapter/2 → "o cintilar dos astros eu considero grande" (tradução nossa).
+- Bergkristall está na mesma coletânea (seção Stifter acima). Enredo (véspera de Natal, dois irmãos atravessam a montanha, a neve apaga o caminho, perdidos no gelo, acordados a noite toda porque na montanha não se pode dormir, a luz que se acende no céu no meio das estrelas): seção "Documentário 5" acima ([G]: «erblühte am Himmel vor ihnen ein bleiches Licht mitten unter den Sternen»; «Sanna, du mußt nicht schlafen»). Sem o desfecho.
+
+**Katzensilber, "toda sorte de pedras" (katzensilber-menina)**
+- "Quando menino, eu trazia para casa […] toda sorte de pedras": primeiro parágrafo da Introdução na tradução de Teodoro Schmidt, `docs/textos_traducao_stifter.md` (na fala, a frase encurtada). Cada conto de Bunte Steine tem nome de pedra (seção Stifter acima).
+- Enredo, conferido no original (https://projekt-gutenberg.org/authors/adalbert-stifter/books/bunte-steine/chapter/8): as crianças acham Katzensilber na areia do riacho («so waren die Blättchen Katzensilber»); a avó e as crianças (Emma, Clementia e Sigismund) no morro das aveleiras, onde aparece o "braune Mädchen", de cabelo preto curto, que foge sem responder; ela não sabe dizer com palavras («weil es die Sache nicht mit Worten sagen konnte») e faz o sinal: «hielt die linke Hand flach auf, hob die rechte hoch, machte eine Faust und ließ dieselbe auf die geöffnete Hand niederfallen. Dann […] zeigte auf die Wolken»; «Heiliger Himmel, Hagel!»; todos sob os feixes de ramos («Reisigbündel»); depois o incêndio que vai do celeiro à casa e a pergunta «Wo ist Sigismund?». Sem o desfecho.
+- ASIN do nº 07 informado pelo Mestre em 10/12/2026 (B0HTK7R1BQ ou B0HTZR6DVJ, Katzensilber e Bergmilch "já à venda").
+
 ## Lista e segredo (Reels sem narração, 03/12/2026)
 
 **"O livro que o próprio Dostoiévski disse que não deu certo" (O Duplo)**
