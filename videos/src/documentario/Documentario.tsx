@@ -10,6 +10,8 @@ import { COR, FPS, TITULO, clamp, livroPorNumero, type Livro } from "../doc/tema
 import { NARRACOES } from "../narracao";
 import { CENAS_DICKENS } from "./dickens";
 import { CENAS_ROBO } from "./cenasRobo";
+import { CENAS_PEREGRINO } from "./cenasPeregrino";
+import { CENAS_CRISTAL } from "./cenasCristal";
 import { CENAS_ESTEPE } from "./cenasEstepe";
 import { CENAS_APAGAR } from "./cenasApagar";
 import { CENAS_KRAKATIT } from "./cenasKrakatit";
@@ -19,7 +21,7 @@ import { DURACAO_TRANSICAO, Entrada, type TipoTransicao } from "./transicao";
 import { SFX } from "../doc/som";
 import { CENAS_PELOTAO } from "./pelotao";
 
-const CENAS_POR_DOC: Record<string, Record<string, React.FC<PropsCena>>> = { "doc-pelotao": CENAS_PELOTAO, "doc-dickens": CENAS_DICKENS, "doc-robo": CENAS_ROBO, "doc-estepe": CENAS_ESTEPE, "doc-apagar": CENAS_APAGAR, "doc-krakatit": CENAS_KRAKATIT, "doc-nabokov": CENAS_NABOKOV };
+const CENAS_POR_DOC: Record<string, Record<string, React.FC<PropsCena>>> = { "doc-pelotao": CENAS_PELOTAO, "doc-dickens": CENAS_DICKENS, "doc-robo": CENAS_ROBO, "doc-estepe": CENAS_ESTEPE, "doc-apagar": CENAS_APAGAR, "doc-krakatit": CENAS_KRAKATIT, "doc-nabokov": CENAS_NABOKOV , "doc-peregrino": CENAS_PEREGRINO, "doc-cristal": CENAS_CRISTAL };
 
 // Documentários do selo (src/documentarios.json). Mesma gramática dos Reels:
 // narração numa tomada só, corte seco no começo da fala de cada batida, legenda
@@ -183,7 +185,7 @@ const Gancho: React.FC<{
         );
       })}
       {/* a frase fica onde a imagem tem céu ou chão vazio: no topo ou na base (abertura › texto) */}
-      <AbsoluteFill style={{ background: topo ? "linear-gradient(0deg, rgba(5,12,10,0) 56%, rgba(5,12,10,0.78) 70%, rgba(5,12,10,0.9) 86%, rgba(5,12,10,0.94) 100%)" : "linear-gradient(180deg, rgba(5,12,10,0) 42%, rgba(5,12,10,0.78) 58%, rgba(5,12,10,0.88) 76%, rgba(5,12,10,0.94) 100%)" }} />
+      <AbsoluteFill style={{ background: topo ? "linear-gradient(0deg, rgba(5,12,10,0) 56%, rgba(5,12,10,0.97) 63%, rgba(5,12,10,0.97) 100%)" : "linear-gradient(180deg, rgba(5,12,10,0) 40%, rgba(5,12,10,0.97) 47%, rgba(5,12,10,0.97) 100%)" }} />
       <div style={{ position: "absolute", left: 64, right: 64, ...(topo ? { top: 250 } : { bottom: 1920 - 1390 }), textAlign: "center", fontFamily: TITULO, fontWeight: 700, fontSize: 86, lineHeight: 1.06, color: COR.papel, textShadow: "0 3px 18px rgba(0,0,0,0.9)" }}>
         {ws.map((w, j) => (
           <span key={j} style={{ color: j === agora ? COR.dourado : COR.papel }}>

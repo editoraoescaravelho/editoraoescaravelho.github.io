@@ -38,3 +38,28 @@ As oito ilustrações de John Leech (1817–1864) da 1ª edição de *A Christma
 | `rur/capa-josef-capek-1920.jpg` | capa da 1ª edição de R.U.R. (Aventinum, Praga) | Josef Čapek (1887–1945) | 1920 | https://archive.org/details/rurrossumsuniver00apekuoft (Robarts, University of Toronto), página n2 | Domínio público (autor morto há mais de 70 anos; publicada em 1920). Página inteira, sem alteração. |
 | `rur/folha-de-rosto-1920.jpg` | folha de rosto da mesma edição, com o emblema RUR | Josef Čapek (projeto gráfico) | 1920 | idem, página n6 | Domínio público. |
 | `rur/ny1922-ato1.jpg`, `rur/ny1922-ato2.jpg`, `rur/ny1922-ato3.jpg` | fotografias da montagem do Theatre Guild (Garrick Theatre, Nova York, 1922), cenário de Lee Simonson | Francis Bruguière (1879–1945) | 1922 (publicadas em 1923) | *R.U.R.*, Doubleday, Page & Co., 1923: https://archive.org/details/capekselverrur (Public Domain Mark 1.0), páginas n19, n82 e n9 | Domínio público (publicadas nos EUA em 1923; fotógrafo morto há mais de 70 anos). Recortadas para tirar a margem e a legenda. |
+
+## Lago Ládoga e Valaam (episódio 4)
+| Arquivo | Obra | Autor | Ano | Origem | Situação |
+| --- | --- | --- | --- | --- | --- |
+| `ladoga/valaam-1864-sul.jpg` | "Mosteiro de Valaam visto do sul" (litografia, com um vapor no cais) | anônimo | 1864 | *Валаамский монастырь*, São Petersburgo, 1864: https://archive.org/details/valaamskijmonastyr91 , página n249 | Domínio público (publicação russa de 1864). Recortada para tirar margem e legenda. |
+| `ladoga/valaam-1864-skit-sao-nicolau.jpg` | "Skit de São Nicolau" (litografia) | anônimo | 1864 | idem, página n285 | Domínio público. |
+| `ladoga/valaam-1889-horizonte.jpg` | "Vista geral de Valaam pelo norte" (xilogravura: o lago e a ilha no horizonte) | anônimo | 1889 | *Валаамский монастырь и его подвижники*, 2ª ed., 1889: https://archive.org/details/valaamskijmonastyriegopodvizhniki4 , página n21 | Domínio público (publicação russa de 1889). |
+| `ladoga/valaam-1889-sul.jpg` | "Vista geral do mosteiro pelo sul" (xilogravura) | anônimo | 1889 | idem, página n197 | Domínio público. |
+
+Também usado: `autores/leskov.jpg` (fotografia de 1875; ver `autores/FONTES.md`).
+
+## Cristal de Rocha (episódio 5)
+Fotografias de Friedrich Simony (1813–1896) publicadas no livro dele, *Das Dachsteingebiet* (Viena, Hölzel, 1889–1895), exemplar da Bayerische Staatsbibliothek digitalizado no Internet Archive: https://archive.org/details/11454282bsb . Domínio público (autor morto há mais de 120 anos; publicadas antes de 1900). Recortadas para tirar margem e legenda.
+
+| Arquivo | Imagem | Página do scan |
+| --- | --- | --- |
+| `bergkristall/simony-1884-karls-eisfeld-auslauf.jpg` | Textbild 82: a ponta do Karls-Eisfeld em setembro de 1884 (assinada "F. Sy 84") | n156 |
+| `bergkristall/simony-1886-karls-eisfeld-abfall.jpg` | Textbild 84: a queda do Karls-Eisfeld para o degrau mais baixo, outubro de 1886, com o Hoher Gjaidstein ao fundo (assinada "F. Sy 86") | n158 |
+| `bergkristall/simony-karls-eisfeld-simonyhuette.jpg` | o abrigo junto ao Karls-Eisfeld (Simonyhütte) depois da ampliação | n20 |
+
+| Arquivo | Obra | Autor | Ano | Origem | Situação |
+| --- | --- | --- | --- | --- | --- |
+| `bergkristall/stifter-retrato-hein-1904.jpg` | retrato de Adalbert Stifter com a assinatura dele (heliogravura, frontispício) | reprodução em A. R. Hein, *Adalbert Stifter. Sein Leben und seine Werke*, Praga, 1904 | 1904 | https://archive.org/details/adalbertstifters00hein (University of Toronto), página n5 | Domínio público (publicado em 1904; retrato do século 19). Recortado. |
+
+Ilustrações do miolo de Cristal de Rocha: `ilustracoes/bunte-steine/Bergkristall_B01…B10` (do próprio selo, ver `ilustracoes/LEIA.md`).
