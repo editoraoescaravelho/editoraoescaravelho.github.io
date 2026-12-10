@@ -71,6 +71,7 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 63 | `63-reels-turmalin-muito-escuro` | reels | MP4, 30 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, sonata para violoncelo, largo. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
 | 64 | `64-reels-duplo-dez-vezes` | reels | MP4, 39 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, noturno op. 27 nº 1 (inédita nos Reels). Fontes em docs/fontes.md (lote 2). Ângulo diferente do 55: as cartas de 1846, não o Diário de 1877. |
 | 65 | `65-reels-katzensilber-menina` | reels | MP4, 38 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta), primeiro Reels do nº 07 (à venda, B0HTK7R1BQ). Voz do perfil. Trilha: Chopin, Fantasia op. 49. Só gravuras da edição. Fontes em docs/fontes.md (lote 2). Sem o desfecho. |
+| 66 | `66-reels-bergkristall-estrelas` | reels | MP4, 42 s | 10/12, Reels narrado no formato do 55 (frase no quadro 0 + enredo + pergunta), Natal. Ângulo novo: o epigrama de Hebbel e a resposta de Stifter no prefácio (não repete a caverna azul do 50). Voz do perfil. Trilha: Chopin, noturno op. 32 nº 2. Só gravuras da edição. Fontes em docs/fontes.md (lote 2). Sem o desfecho. |
 
 ## Legendas
 
@@ -623,4 +624,12 @@ Depois, a casa pega fogo. E ninguém sabe onde está Sigismund.
 Quem é a menina?
 Comente MICA e eu te mando o link da amostra grátis no direct. Ou nº 07 no link da bio.
 #stifter #literaturaalemã #katzensilber #clássicos #dicadeleitura
+
+### 66 · reels-bergkristall-estrelas
+
+“Sabem por que os besouros e as flores lhes saem tão bem? Porque vocês não conhecem as pessoas, porque não veem as estrelas!” Assim o poeta Friedrich Hebbel zombou de Adalbert Stifter. A resposta veio no prefácio de Bunte Steine: “o brilho do céu, o cintilar dos astros, eu considero grande”.
+Na mesma coletânea, um conto de Natal: dois irmãos atravessam a montanha na véspera, e a neve apaga o caminho. Perdidos no gelo, passam a noite acordados, porque na montanha não se pode dormir. E, no meio das estrelas, o céu se acende.
+Quem tinha razão, o poeta ou Stifter?
+Comente CRISTAL e eu te mando o link da amostra grátis no direct. Ou nº 06 no link da bio.
+#stifter #contodenatal #bergkristall #clássicos #dicadeleitura
 
