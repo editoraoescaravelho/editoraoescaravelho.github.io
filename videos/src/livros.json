@@ -110,9 +110,15 @@
       "tradutor": "Teodoro Schmidt",
       "idioma_original": "alemão",
       "serie": "Bunte Steine, livro 5",
-      "status": "em_breve",
       "capa_local": "capas/originais_kdp/07-katzensilber.jpg",
-      "capa": "capas/07-katzensilber.jpg"
+      "capa": "capas/07-katzensilber.jpg",
+      "ano_original": "1853",
+      "paginas": 81,
+      "asin": "B0HTK7R1BQ",
+      "capa_amazon": "https://m.media-amazon.com/images/I/81zZPBMADxL.jpg",
+      "chamada": "Nas pedras, lâminas que cintilam como prata.",
+      "sinopse": "Numa propriedade sobre uma colina, numa região alta de colinas e florestas, vive uma família com a avó, companheira de brincadeiras das crianças. Ela conta histórias de duendes, de cabreiros e de casas antigas enquanto todos caminham até o morro das aveleiras. Nas pedras e na areia do riacho, lâminas que cintilam como prata são a mica que dá nome à narrativa. E, do meio das aveleiras, aparece uma menina morena que ninguém conhece.",
+      "status": "a_venda"
     },
     {
       "numero": "08",
@@ -122,9 +128,15 @@
       "tradutor": "Teodoro Schmidt",
       "idioma_original": "alemão",
       "serie": "Bunte Steine, livro 6",
-      "status": "em_breve",
       "capa_local": "capas/originais_kdp/08-bergmilch.jpg",
-      "capa": "capas/08-bergmilch.jpg"
+      "capa": "capas/08-bergmilch.jpg",
+      "ano_original": "1853",
+      "paginas": 47,
+      "asin": "B0HTZR6DVJ",
+      "capa_amazon": "https://m.media-amazon.com/images/I/815T9JNccFL.jpg",
+      "chamada": "Um castelo cercado de água, e um senhor que procura um herdeiro.",
+      "sinopse": "O castelo de Ax fica numa planície, cercado por um largo fosso de água, como uma ilha num lago. Ali vive um homem solitário, o último dono da propriedade, chamado desde a juventude de o Pequeno. Sem parentes vivos, ele se põe a buscar um herdeiro no livro genealógico da família, enquanto as crianças do administrador crescem entre a água, os muros e os campos.",
+      "status": "a_venda"
     },
     {
       "numero": "09",
