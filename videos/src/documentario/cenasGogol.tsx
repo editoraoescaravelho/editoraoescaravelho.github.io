@@ -213,7 +213,7 @@ const CenaGogol: React.FC<PropsCena> = ({ dur, q }) => (
 const CenaCogumelos: React.FC<PropsCena> = ({ dur, q }) => (
   <AbsoluteFill>
     <Fundo />
-    <Retrato r="belinski" dur={dur} h={760} cy={660} de={1.08} ate={1.16} />
+    <Retrato r="belinski" dur={dur} h={720} cy={640} de={1.0} ate={1.06} />
     <Citacao em={q("com") - 4} texto="“Com vocês, Gógols nascem como cogumelos.”" autor="BIELÍNSKI" y={1060} tamanho={56} />
   </AbsoluteFill>
 );
@@ -230,7 +230,7 @@ const CenaEntende: React.FC<PropsCena> = ({ dur, q }) => {
       </Trecho>
       <Trecho de={t1} ate={dur}>
         <Fundo />
-        <Retrato r="belinski" dur={dur - t1} h={700} cy={640} de={1.04} ate={1.12} />
+        <Retrato r="belinski" dur={dur - t1} h={700} cy={640} de={1.0} ate={1.07} />
         <Citacao em={q("senhor") - t1 - 4} texto="“O senhor mesmo entende o que escreveu?”" autor="BIELÍNSKI" y={1030} tamanho={58} />
       </Trecho>
     </AbsoluteFill>
@@ -241,7 +241,7 @@ const CenaEntende: React.FC<PropsCena> = ({ dur, q }) => {
 const CenaMinuto: React.FC<PropsCena> = ({ dur, q }) => (
   <AbsoluteFill>
     <Fundo tipo="branca" />
-    <Retrato r="dostoievski" dur={dur} h={780} cy={660} de={1.05} ate={1.14} />
+    <Retrato r="dostoievski" dur={dur} h={740} cy={640} de={1.0} ate={1.06} />
     <Citacao em={q("foi") - 4} texto="“o minuto mais encantador de toda a minha vida”" autor="DOSTOIÉVSKI, 1877" y={1060} tamanho={54} />
   </AbsoluteFill>
 );
@@ -305,7 +305,7 @@ const CenaLeitura: React.FC<PropsCena> = ({ dur, q }) => {
 
 // ================================================================ 10. a carta de fevereiro
 const CenaDez: React.FC<PropsCena> = ({ dur, q }) => (
-  <Carta dur={dur} cabecalho="AO IRMÃO, 1º DE FEVEREIRO DE 1846" linhas={["“…é dez vezes", "melhor que", "Gente Pobre.”"]} inicio={Math.max(2, q("dez") - 10)} fim={dur - 8} rodape="DOSTOIÉVSKI · TRADUÇÃO NOSSA" />
+  <Carta dur={dur} cabecalho="AO IRMÃO, 1º DE FEVEREIRO DE 1846" linhas={["“…é dez vezes", "melhor que", "Gente Pobre.”"]} inicio={2} fim={dur - 8} rodape="DOSTOIÉVSKI · TRADUÇÃO NOSSA" />
 );
 
 // ================================================================ 11. a revista
@@ -334,7 +334,7 @@ const CenaRevista: React.FC<PropsCena> = ({ dur }) => {
 
 // ================================================================ 12. a carta de abril (gancho de 2/3)
 const CenaAbril: React.FC<PropsCena> = ({ dur, q }) => (
-  <Carta dur={dur} cabecalho="AO IRMÃO, 1º DE ABRIL DE 1846" linhas={["“Bielínski e todos", "estão descontentes", "comigo.”"]} vermelho={["“Peguei nojo", "do Goliádkin.”"]} inicio={Math.max(2, q("Bielínski") - 8)} fim={q("Peguei") - 4} inicioV={q("Peguei") - 6} rodape="DOSTOIÉVSKI · TRADUÇÃO NOSSA" />
+  <Carta dur={dur} cabecalho="AO IRMÃO, 1º DE ABRIL DE 1846" linhas={["“Bielínski e todos", "estão descontentes", "comigo.”"]} vermelho={["“Peguei nojo", "do Goliádkin.”"]} inicio={2} fim={q("Peguei") - 8} inicioV={q("Peguei") - 6} rodape="DOSTOIÉVSKI · TRADUÇÃO NOSSA" />
 );
 
 // ================================================================ 13. a crítica
