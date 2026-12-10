@@ -1133,14 +1133,19 @@
      "titulo": "Nove vão censurar",
      "sub": "Stifter, na primeira página de A Pedra Calcária",
      "semRetrato": true,
-     "gravura": "Kalkstein_K08_paroco_criancas"
+     "gravura": "Kalkstein_K08_paroco_criancas",
+     "titulo2": "O décimo vai pensar nele",
+     "troca": "décimo"
     },
     {
      "id": "paroco",
      "tipo": "gravura",
      "fala": "Um agrimensor vai medir terras numa região de pedra calcária, e se hospeda com o pároco: o homem mais pobre que ele já viu.",
-     "gravura": "Kalkstein_K03_paroco",
-     "texto": "O homem\n*mais pobre.*"
+     "gravura": "Kalkstein_K02_instrumento_medicao",
+     "texto": "Um agrimensor.",
+     "gravura2": "Kalkstein_K03_paroco",
+     "texto2": "O homem\n*mais pobre.*",
+     "troca": "pároco"
     },
     {
      "id": "linho",
@@ -1154,8 +1159,11 @@
      "tipo": "gravura",
      "tag": "softly",
      "fala": "E, nos dias de chuva forte, fica na beira do riacho, esperando as crianças que voltam da escola.",
-     "gravura": "Kalkstein_K07_passarela",
-     "texto": "Na chuva,\n*à beira do riacho.*"
+     "gravura": "Kalkstein_K06_janela_tempestade",
+     "texto": "Chuva forte.",
+     "gravura2": "Kalkstein_K07_passarela",
+     "texto2": "À beira\n*do riacho.*",
+     "troca": "beira"
     },
     {
      "id": "pergunta",
@@ -1199,13 +1207,17 @@
      "id": "homem",
      "tipo": "texto",
      "fala": "Num barco, no lago Ládoga, um homem enorme, de hábito de monge e bigode de hussardo, conta a própria vida.",
-     "texto": "Hábito de monge.\n*Bigode de hussardo.*"
+     "texto": "Lago Ládoga.",
+     "texto2": "Hábito de monge.\n*Bigode de hussardo.*",
+     "troca": "homem"
     },
     {
      "id": "monge",
      "tipo": "texto",
      "fala": "Nasceu servo. Aos onze anos, matou um monge sem querer… e o morto voltou em sonho para avisar:",
-     "texto": "Onze anos.\n*Um monge morto.*"
+     "texto": "Nasceu servo.",
+     "texto2": "Onze anos.\n*Um monge morto.*",
+     "troca": "onze"
     },
     {
      "id": "profecia",
@@ -1219,7 +1231,9 @@
      "tipo": "texto",
      "tag": "serious",
      "fala": "O aviso se cumpre à risca. E o livro recusado saiu num jornal, em partes, naquele mesmo ano.",
-     "texto": "Recusado.\n*Publicado.*"
+     "texto": "*À risca.*",
+     "texto2": "Recusado.\n*Publicado.*",
+     "troca": "livro"
     },
     {
      "id": "livro",

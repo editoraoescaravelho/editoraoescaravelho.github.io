@@ -54,18 +54,21 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 46 | `46-conversa-cinco-coisas-dostoievski` | carrossel | 7 imagens | conversa com o leitor (sem venda) |
 | 47 | `47-conversa-por-onde-comecar-stifter` | carrossel | 6 imagens | conversa com o leitor (sem venda) |
 | 48 | `48-conversa-classico-abandonado` | imagem | 1 imagem | conversa com o leitor (sem venda) |
-| 49 | `49-doc-peregrino-ladoga` | reels | 1 imagem | documentário (feito no chat de documentários; a pasta é mantida por lá); aguardando aprovação do Mestre |
-| 50 | `50-doc-cristal-caverna-azul` | reels | 1 imagem | documentário (feito no chat de documentários; a pasta é mantida por lá); aguardando aprovação do Mestre |
+| 49 | `49-doc-peregrino-ladoga` | reels | MP4, 110 s | documentário (feito no chat de documentários; a pasta é mantida por lá); aprovado pelo Mestre em 08/12/2026 |
+| 50 | `50-doc-cristal-caverna-azul` | reels | MP4, 141 s | documentário (feito no chat de documentários; a pasta é mantida por lá); aprovado pelo Mestre em 08/12/2026 |
 | 51 | `51-lista-finais-tristes-russos` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: POSTADO em 03/12 (versão 1, reprovada pelo Mestre). A versão 2 (5 finais, retrato em tela cheia, frase de por que dói) entra como post novo quando chegarem os retratos de Gógol, Turguêniev e Tolstói. |
 | 52 | `52-lista-classicos-numa-tarde` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: NÃO POSTAR: versão 1 reprovada na revisão de 03/12 (mesmos defeitos do 51). A versão 2 (retratos em tela cheia, sem Bergkristall) aguarda os retratos de Gógol, Melville, Kafka, Machado e Tolstói; o MP4 desta pasta ainda é o antigo. |
 | 53 | `53-segredo-caverna-azul` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: lista e segredo, versão 2 (03/12: imagem em tela cheia em toda cena); abertura A recomendada (reels.mp4); B em reels_b.mp4; folha a cada 1 s em folha-1s.jpg; o documentário 50 (externo, outro chat) conta a mesma história em versão longa: se os dois forem aprovados, espaçar na agenda |
 | 54 | `54-segredo-dostoievski-duplo` | reels | 1 imagem | CANCELADO em 03/12: o formato "lista e segredo" (sem narração) foi vetado pelo Mestre. Não postar. Histórico: lista e segredo, versão 2 (03/12: imagem em tela cheia em toda cena); abertura A recomendada (reels.mp4); B em reels_b.mp4; folha a cada 1 s em folha-1s.jpg |
 | 55 | `55-reels-duplo-mais-serio` | reels | MP4, 32 s | 07/12, lote narrado (prioridade O Duplo). Abertura A recomendada (reels.mp4); B em reels_b.mp4. Trilha: Chopin, noturno op. 62 nº 2. |
 | 56 | `56-reels-se-gostou-saramago` | reels | MP4, 38 s | 07/12, lote narrado (prioridade O Duplo). Formato 'Se gostou, leia' (o do post 6); trilha: Chopin, prelúdio op. 28 nº 13. |
-| 57 | `57-doc-peregrino-estepe` | reels | MP4, 111 s | 08/12, lote novo (documentário, teatro de papel, no embalo do 44). Abertura A recomendada (crina nas solas); B = dez anos e a caixa de fogos. Tudo tirado do livro (docs/fontes.md › Leskov). Trilha: Chopin, prelúdio op. 28 nº 24. |
-| 58 | `58-doc-duplo-apagar` | reels | MP4, 100 s | 08/12, lote novo (documentário). A palavra stuchevátsia (Diário de um Escritor, 1877). Abertura A recomendada; B = 'todos esqueceram, e ele merece'. Fontes em docs/fontes.md › Documentário 4. Trilha: Chopin, noturno op. 9 nº 1. |
-| 59 | `59-doc-krakatit-po` | reels | MP4, 86 s | 08/12, lote novo (documentário, no embalo do 44). Krakatit EM BREVE: CTA 'siga o perfil', nunca 'à venda'. Abertura A recomendada ('eu descobri as explosões atômicas', literal da nossa tradução, cap. III). Fontes em docs/fontes.md › Documentário 5. Trilha: Chopin, fantasia op. 49. |
-| 60 | `60-doc-duplo-nabokov` | reels | MP4, 81 s | 08/12, lote novo (documentário). Nabokov detestava Dostoiévski, mas chamou O Duplo de 'obra de arte perfeita' (Lectures on Russian Literature). Abertura A recomendada; B = 'lenga-lenga horrorosa'. Fontes em docs/fontes.md › Documentário 6. Trilha: Chopin, noturno op. 32 nº 2. |
+| 57 | `57-doc-peregrino-estepe` | reels | MP4, 111 s | SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário, teatro de papel, no embalo do 44). Abertura A recomendada (crina nas solas); B = dez anos e a caixa de fogos. Tudo tirado do livro (docs/fontes.md › Leskov). Trilha: Chopin, prelúdio op. 28 nº 24. |
+| 58 | `58-doc-duplo-apagar` | reels | MP4, 100 s | SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário). A palavra stuchevátsia (Diário de um Escritor, 1877). Abertura A recomendada; B = 'todos esqueceram, e ele merece'. Fontes em docs/fontes.md › Documentário 4. Trilha: Chopin, noturno op. 9 nº 1. |
+| 59 | `59-doc-krakatit-po` | reels | MP4, 86 s | SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário, no embalo do 44). Krakatit EM BREVE: CTA 'siga o perfil', nunca 'à venda'. Abertura A recomendada ('eu descobri as explosões atômicas', literal da nossa tradução, cap. III). Fontes em docs/fontes.md › Documentário 5. Trilha: Chopin, fantasia op. 49. |
+| 60 | `60-doc-duplo-nabokov` | reels | MP4, 81 s | SUSPENSO em 09/12: não postar. O Mestre reprovou a animação e a modelagem (figuras de formas simples). Vai ser refeito em 3D, com gravuras da edição, e volta ao mesmo número quando estiver pronto. 08/12, lote novo (documentário). Nabokov detestava Dostoiévski, mas chamou O Duplo de 'obra de arte perfeita' (Lectures on Russian Literature). Abertura A recomendada; B = 'lenga-lenga horrorosa'. Fontes em docs/fontes.md › Documentário 6. Trilha: Chopin, noturno op. 32 nº 2. |
+| 61 | `61-reels-peregrino-recusado` | reels | 1 imagem | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, mazurca op. 50 nº 3. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
+| 62 | `62-reels-kalkstein-nove-censuram` | reels | 1 imagem | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Brahms, Sinfonia nº 3, poco allegretto. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
+| 63 | `63-reels-turmalin-muito-escuro` | reels | 1 imagem | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, sonata para violoncelo, largo. Fontes em docs/fontes.md (Reels "frase do autor + enredo"). |
 
 ## Legendas
 
@@ -576,4 +579,28 @@ Nas aulas de literatura russa, disse que era a melhor coisa que ele escreveu, "u
 Você já discordou de um crítico famoso sobre um livro? Conta aqui.
 Na nossa nova tradução direta do russo, de Otávio Serra. Comente DUPLO e eu te mando o link da amostra grátis · nº 01 no link da bio
 #dostoiévski #nabokov #oduplo #literaturarussa #clássicos
+
+### 61 · reels-peregrino-recusado
+
+Em 1873, uma revista recusou este livro: publicar seria inconveniente. Saiu num jornal, em partes, naquele mesmo ano.
+Num barco no lago Ládoga, um homem enorme, de hábito de monge e bigode de hussardo, conta a própria vida. Nasceu servo, matou um monge sem querer aos onze anos, e o morto voltou em sonho para avisar: você vai perecer muitas vezes e nunca vai perecer.
+Você publicaria ou recusaria?
+Comente PEREGRINO e eu te mando o link da amostra grátis no direct. Ou nº 02 no link da bio.
+#leskov #literaturarussa #operegrinoencantado #clássicos #dicadeleitura
+
+### 62 · reels-kalkstein-nove-censuram
+
+"De dez ouvintes, nove vão censurar o homem que aparece na história; o décimo vai pensar nele com frequência." Assim Stifter abre A Pedra Calcária.
+O homem é um pároco de aldeia, o mais pobre que o agrimensor já viu: batina remendada, uma roupa branca de linho fino guardada, e as tardes de chuva na beira do riacho, esperando as crianças que voltam da escola.
+Você acha que seria um dos nove ou o décimo?
+Comente PEDRA e eu te mando o link da amostra grátis no direct. Ou nº 04 no link da bio.
+#stifter #literaturaalemã #clássicos #livroscurtos #dicadeleitura
+
+### 63 · reels-turmalin-muito-escuro
+
+"A turmalina é escura, e o que aqui se conta é muito escuro." É a primeira linha de A Turmalina, de Adalbert Stifter.
+Em Viena, um homem que o prédio chama de Senhor Rentista toca piano, pinta a óleo e passa os dias num quarto coberto de retratos de homens célebres. Até que um ator famoso começa a frequentar a casa.
+Você continua lendo depois de um aviso desses?
+Comente TURMALINA e eu te mando o link da amostra grátis no direct. Ou nº 05 no link da bio.
+#stifter #literaturaalemã #clássicos #livroscurtos #dicadeleitura
 
