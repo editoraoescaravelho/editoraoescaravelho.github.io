@@ -170,9 +170,11 @@ const CenaCampainha: React.FC<PropsCena> = ({ dur, q }) => {
       </Trecho>
       <Trecho de={t2} ate={dur}>
         <Fundo />
-        <Retrato r="grigorovitch" dur={dur - t2} h={560} cx={300} cy={760} de={1.06} ate={1.12} dx={30} />
-        <Retrato r="dostoievski" dur={dur - t2} h={700} cx={540} cy={700} de={1.0} ate={1.06} />
-        <Retrato r="nekrassov" dur={dur - t2} h={560} cx={780} cy={760} de={1.06} ate={1.12} dx={-30} />
+        {/* os três lado a lado, sem um retrato por cima do outro */}
+        <Retrato r="grigorovitch" dur={dur - t2} h={440} cx={190} cy={760} de={1.0} ate={1.04} />
+        <Retrato r="dostoievski" dur={dur - t2} h={560} cx={540} cy={720} de={1.0} ate={1.05} />
+        <Retrato r="nekrassov" dur={dur - t2} h={440} cx={890} cy={760} de={1.0} ate={1.04} />
+        <Rotulo texto="QUASE CHORANDO" em={2} />
       </Trecho>
     </AbsoluteFill>
   );

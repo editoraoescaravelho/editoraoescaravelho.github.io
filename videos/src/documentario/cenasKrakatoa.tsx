@@ -70,7 +70,7 @@ const Imagem: React.FC<{ img: keyof typeof IMG; dur: number; largura?: number; c
       <div style={{ position: "absolute", left: (W - largura) / 2 + dx * (u - 0.5), top: cy - alt / 2 + dy * (u - 0.5), width: largura, height: alt, transform: `scale(${de + (ate - de) * u})`, transformOrigin: "50% 50%" }}>
         <Img src={staticFile(arq)} style={{ width: "100%", height: "100%" }} />
       </div>
-      <AbsoluteFill style={{ background: `linear-gradient(180deg, ${K.noite} 0%, rgba(18,12,10,0) 12%, rgba(18,12,10,0) 66%, ${K.noite} 76%)` }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, ${K.noite} 0%, ${K.noite} 7%, rgba(18,12,10,0) 15%, rgba(18,12,10,0) 66%, ${K.noite} 76%)` }} />
     </AbsoluteFill>
   );
 };
@@ -111,9 +111,9 @@ const Pagina: React.FC<{ dur: number; cabecalho: string; linhas: string[]; verme
 // ================================================================ 1. o vulcão
 const CenaVulcao: React.FC<PropsCena> = ({ dur }) => (
   <AbsoluteFill>
-    <Imagem img="vulcao" dur={dur} largura={1080} cy={860} de={1.0} ate={1.08} dy={-80} />
+    <Imagem img="vulcao" dur={dur} largura={1080} cy={390} de={1.0} ate={1.06} dy={-20} />
     <Rotulo texto="KRAKATOA · INDONÉSIA" em={2} />
-    <AbsoluteFill style={{ alignItems: "center", paddingTop: 1300 }}>
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: 1150 }}>
       <Entra em={8}>
         <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 28, color: "#D9CDB8", background: "rgba(14,9,7,0.85)", padding: "4px 16px 6px" }}>o vulcão em maio de 1883, antes da grande explosão (litografia)</div>
       </Entra>
@@ -258,7 +258,7 @@ const CenaGramas: React.FC<PropsCena> = ({ dur, q }) => {
 
 // ================================================================ 11. em átomos (gancho de 2/3)
 const CenaFebre: React.FC<PropsCena> = ({ dur, q }) => (
-  <Pagina dur={dur} cabecalho="KRAKATIT · CAPÍTULO III" linhas={["“Em pó.", "Em moléculas.", "Em átomos.”"]} vermelho={["“Eu descobri", "as explosões atômicas.”"]} inicio={Math.max(2, q("pó") - 8)} fim={q("átomos") + 10} inicioV={q("eu") - 4} tamanho={64} />
+  <Pagina dur={dur} cabecalho="KRAKATIT · CAPÍTULO III" linhas={["“Em pó.", "Em moléculas.", "Em átomos.”"]} vermelho={["“Eu descobri", "as explosões atômicas.”"]} inicio={2} fim={q("átomos") + 10} inicioV={q("eu") - 4} tamanho={64} />
 );
 
 // ================================================================ 12. 1924 → 1945
