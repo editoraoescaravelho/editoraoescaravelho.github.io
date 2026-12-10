@@ -348,3 +348,17 @@ Fonte primária: Dostoiévski, *Diário de um Escritor*, janeiro de 1877, cap. I
 | abril de 1846: "Bielínski e todos estão descontentes comigo por causa do Goliádkin"; "Peguei nojo do Goliádkin" | carta de 1º/4/1846 (seções doc-apagar e doc-nabokov) |
 | Bielínski: "ainda não adquiriu o tato da medida e da harmonia" | resenha de 1846, citada por Alex Christofi (seção acima, linha "Bielínski sobre o autor") |
 | 1877: "A forma não deu certo. Mas nunca levei à literatura ideia mais séria." | «Но форма этой повести мне не удалась совершенно»; «но идея ее была довольно светлая, и серьезнее этой идеи я никогда ничего в литературе не проводил» |
+
+## Documentário: Krakatit, o nome do vulcão (10/12/2026)
+Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: Krakatit" acima (capítulos da nossa tradução). [K] https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa ; [C] https://cs.wikipedia.org/wiki/Krakatit ; [R] Royal Society, *The Eruption of Krakatoa, and Subsequent Phenomena*, 1888 (legendas das pranchas).
+
+| No vídeo | Fonte |
+| --- | --- |
+| 27 de agosto de 1883, o Krakatoa explode | [K] «On 27 August, eleven enormous explosions occurred, which marked the climax of the eruption.» |
+| ouvido a 4.800 km | [K] «…and Rodrigues near Mauritius, 4,800 kilometres (3,000 mi) away.» |
+| as cinzas deram a volta ao mundo; meses de poentes vermelhos | [K] «transported by high-level winds all over the planet»; «produced spectacular sunsets worldwide for many months» |
+| nos EUA, bombeiros saíram para apagar um incêndio que era o céu | [K] «such vivid red sunsets that fire engines were called out in New York, Poughkeepsie and New Haven to quench the apparent conflagration» |
+| em Londres, um pintor registrou o céu de novembro de 1883 | [R] prancha «Twilight and afterglow effects at Chelsea, London, Nov. 26th 1883»; [K] «British artist William Ascroft made thousands of colour sketches of the red sunsets» |
+| Čapek batizou o explosivo com o nome do vulcão | [C] «Čapek jej nazval podle indonéské sopky Krakatoa, která s děsivými následky vybuchla v roce 1883» |
+| publicado em 1924; Prokop, engenheiro químico | [C] «v roce 1924 byl vydán knižně»; «Hlavním hrdinou je chemik inženýr Prokop» |
+| o pó na mesa explode sozinho; arrebenta as janelas; ele cai e grita "Krakatit"; 150 gramas num pote de porcelana, "isso arrebenta Praga inteira"; "em pó, em moléculas, em átomos"; "Eu descobri as explosões atômicas"; 21 anos antes de Hiroshima; gente poderosa caça Prokop | seção "Documentário 5: Krakatit" acima (nossa tradução e fontes ali) |

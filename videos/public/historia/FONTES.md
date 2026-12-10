@@ -75,3 +75,11 @@ Retratos em cartão de visita do estúdio Wesenberg & Cia., São Petersburgo, po
 | `duplo/grigorovitch.jpg` | Dmítri Grigoróvitch (1822–1900) | https://www.loc.gov/item/99615555/ |
 
 As fotos de Nekrássov, Turguêniev e Grigoróvitch são de cerca de 1880, mais de trinta anos depois dos fatos: no vídeo, só o nome, sem data na tela. Dostoiévski em 1847: `autores/dostoievski.jpg` (K. Trutóvski).
+
+## Krakatit: o nome do vulcão (documentário de 10/12/2026)
+Pranchas de *The Eruption of Krakatoa, and Subsequent Phenomena* (Relatório do Comitê do Krakatoa da Royal Society, Londres, 1888), exemplar digitalizado no Internet Archive: https://archive.org/details/eruptionofkrakat00roya . Domínio público (publicado em 1888). Recortadas para tirar margem e legenda.
+
+| Arquivo | Imagem | Página do scan |
+| --- | --- | --- |
+| `krakatit/krakatoa-27-maio-1883.jpg` | Prancha 1: "View of Krakatoa during the earlier stage of the eruption, from a photograph taken on Sunday the 27th of May, 1883" (litografia) | n29 |
+| `krakatit/poente-chelsea-1883-1.jpg`, `-2`, `-4`, `-5`, `-6` | "Twilight and afterglow effects at Chelsea, London, Nov. 26th 1883": esboços em cor de William Ascroft, nºs 1, 2, 4, 5 e 6 (cromolitografia) | n9 e n10 |

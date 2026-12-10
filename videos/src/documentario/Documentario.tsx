@@ -13,6 +13,7 @@ import { CENAS_ROBO } from "./cenasRobo";
 import { CENAS_PEREGRINO } from "./cenasPeregrino";
 import { CENAS_CRISTAL } from "./cenasCristal";
 import { CENAS_GOGOL } from "./cenasGogol";
+import { CENAS_KRAKATOA } from "./cenasKrakatoa";
 import { CENAS_ESTEPE } from "./cenasEstepe";
 import { CENAS_APAGAR } from "./cenasApagar";
 import { CENAS_KRAKATIT } from "./cenasKrakatit";
@@ -22,7 +23,7 @@ import { DURACAO_TRANSICAO, Entrada, type TipoTransicao } from "./transicao";
 import { SFX } from "../doc/som";
 import { CENAS_PELOTAO } from "./pelotao";
 
-const CENAS_POR_DOC: Record<string, Record<string, React.FC<PropsCena>>> = { "doc-pelotao": CENAS_PELOTAO, "doc-dickens": CENAS_DICKENS, "doc-robo": CENAS_ROBO, "doc-estepe": CENAS_ESTEPE, "doc-apagar": CENAS_APAGAR, "doc-krakatit": CENAS_KRAKATIT, "doc-nabokov": CENAS_NABOKOV , "doc-peregrino": CENAS_PEREGRINO, "doc-cristal": CENAS_CRISTAL, "doc-gogol": CENAS_GOGOL };
+const CENAS_POR_DOC: Record<string, Record<string, React.FC<PropsCena>>> = { "doc-pelotao": CENAS_PELOTAO, "doc-dickens": CENAS_DICKENS, "doc-robo": CENAS_ROBO, "doc-estepe": CENAS_ESTEPE, "doc-apagar": CENAS_APAGAR, "doc-krakatit": CENAS_KRAKATIT, "doc-nabokov": CENAS_NABOKOV , "doc-peregrino": CENAS_PEREGRINO, "doc-cristal": CENAS_CRISTAL, "doc-gogol": CENAS_GOGOL, "doc-krakatoa": CENAS_KRAKATOA };
 
 // Documentários do selo (src/documentarios.json). Mesma gramática dos Reels:
 // narração numa tomada só, corte seco no começo da fala de cada batida, legenda

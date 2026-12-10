@@ -1491,6 +1491,136 @@
      "planos": []
     }
    ]
+  },
+  {
+   "id": "doc-krakatoa",
+   "livro": "10",
+   "titulo": "O nome do vulcão",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "modelo": "eleven_v4"
+   },
+   "trilha": [
+    {
+     "arquivo": "audio/musica/smetana-vltava.mp3",
+     "de": "inicio",
+     "ate": "fim"
+    }
+   ],
+   "roteiro": [
+    {
+     "id": "vulcao",
+     "tipo": "vulcao",
+     "fala": "Vinte e sete de agosto de mil oitocentos e oitenta e três. Na Indonésia, o vulcão Krakatoa explode."
+    },
+    {
+     "id": "ouvido",
+     "tipo": "ouvido",
+     "fala": "O estrondo foi ouvido a quatro mil e oitocentos quilômetros de distância."
+    },
+    {
+     "id": "ceu",
+     "tipo": "ceu",
+     "fala": "E as cinzas deram a volta ao mundo. Durante meses, o pôr do sol ficou vermelho. Nos Estados Unidos, chamaram os bombeiros para apagar um incêndio… que era o céu.",
+     "transicao": "dissolve"
+    },
+    {
+     "id": "londres",
+     "tipo": "londres",
+     "fala": "Em Londres, em novembro, um pintor registrou o céu assim."
+    },
+    {
+     "id": "nome",
+     "tipo": "nome",
+     "fala": "Quarenta anos depois, em Praga, Karel Čapek deu o nome desse vulcão a um explosivo: Krakatit.",
+     "pausa": 0.4
+    },
+    {
+     "id": "laco",
+     "tipo": "laco",
+     "fala": "E o que ele descreveu nesse livro, em mil novecentos e vinte e quatro, ainda dá frio na espinha."
+    },
+    {
+     "id": "prokop",
+     "tipo": "prokop",
+     "fala": "O engenheiro químico Prokop trabalha com explosivos num barracão de laboratório.",
+     "transicao": "pagina"
+    },
+    {
+     "id": "sozinho",
+     "tipo": "sozinho",
+     "fala": "Um dia, deixa o pó na mesa… e aquilo explode sozinho. Arrebenta as janelas.",
+     "pausa": 0.3
+    },
+    {
+     "id": "grita",
+     "tipo": "grita",
+     "fala": "Do chão, ele grita o nome: Krakatit."
+    },
+    {
+     "id": "gramas",
+     "tipo": "gramas",
+     "fala": "Sobraram uns cento e cinquenta gramas num pote de porcelana. Isso arrebenta Praga inteira."
+    },
+    {
+     "id": "febre",
+     "tipo": "febre",
+     "fala": "Em febre, ele conta o que fez: quebrou a matéria em pó, em moléculas, em átomos. E diz: eu descobri as explosões atômicas.",
+     "pausa": 0.4
+    },
+    {
+     "id": "ano",
+     "tipo": "ano",
+     "fala": "Čapek publicou isso em mil novecentos e vinte e quatro. Vinte e um anos antes de Hiroshima."
+    },
+    {
+     "id": "cacada",
+     "tipo": "cacada",
+     "fala": "E logo, gente poderosa começa a caçar Prokop, atrás da fórmula."
+    },
+    {
+     "id": "selo",
+     "tipo": "livro",
+     "fala": "Aqui no Escaravelho, estamos traduzindo Krakatit direto do tcheco.",
+     "tag": "warmly",
+     "pausa": 0.4,
+     "transicao": "dissolve"
+    },
+    {
+     "id": "chamada",
+     "tipo": "chamada",
+     "fala": "Siga o perfil para saber quando ele chegar.",
+     "palavra": "EM BREVE"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "a",
+     "recomendada": true,
+     "fala": "Em mil novecentos e vinte e quatro, um personagem de romance diz: eu descobri as explosões atômicas.",
+     "texto": "base",
+     "planos": [
+      {
+       "batida": "vulcao",
+       "quadro": 60,
+       "congelar": true
+      },
+      {
+       "batida": "febre",
+       "quadro": 253,
+       "congelar": true,
+       "palavra": "personagem"
+      },
+      {
+       "batida": "ano",
+       "quadro": 152,
+       "congelar": true,
+       "palavra": "descobri"
+      }
+     ],
+     "volume": 0.93
+    }
+   ]
   }
  ]
 }

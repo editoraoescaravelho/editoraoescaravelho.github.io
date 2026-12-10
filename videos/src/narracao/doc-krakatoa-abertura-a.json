@@ -1,0 +1,106 @@
+{
+ "arquivo": "audio/voz/doc-krakatoa-abertura-a.mp3",
+ "duracao": 6.531,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "b381883767f4",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.48,
+   "palavras": [
+    0,
+    17
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Em",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "mil",
+   "inicio": 0.24,
+   "fim": 0.32
+  },
+  {
+   "t": "novecentos",
+   "inicio": 0.4,
+   "fim": 0.88
+  },
+  {
+   "t": "e",
+   "inicio": 0.96,
+   "fim": 1.0
+  },
+  {
+   "t": "vinte",
+   "inicio": 1.04,
+   "fim": 1.12
+  },
+  {
+   "t": "e",
+   "inicio": 1.2,
+   "fim": 1.28
+  },
+  {
+   "t": "quatro,",
+   "inicio": 1.32,
+   "fim": 1.84
+  },
+  {
+   "t": "um",
+   "inicio": 1.88,
+   "fim": 1.92
+  },
+  {
+   "t": "personagem",
+   "inicio": 2.0,
+   "fim": 2.56
+  },
+  {
+   "t": "de",
+   "inicio": 2.6,
+   "fim": 2.64
+  },
+  {
+   "t": "romance",
+   "inicio": 2.76,
+   "fim": 3.2
+  },
+  {
+   "t": "diz:",
+   "inicio": 3.24,
+   "fim": 3.8
+  },
+  {
+   "t": "eu",
+   "inicio": 4.0,
+   "fim": 4.08
+  },
+  {
+   "t": "descobri",
+   "inicio": 4.16,
+   "fim": 4.72
+  },
+  {
+   "t": "as",
+   "inicio": 4.76,
+   "fim": 4.8
+  },
+  {
+   "t": "explosões",
+   "inicio": 4.88,
+   "fim": 5.44
+  },
+  {
+   "t": "atômicas.",
+   "inicio": 5.52,
+   "fim": 6.48
+  }
+ ]
+}
