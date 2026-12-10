@@ -1,0 +1,4 @@
+Story "post novo" do post 61 da fila (reels-peregrino-recusado, reels).
+Chamada no story: Uma revista recusou este livro em 1873.
+Figurinha de LINK (colar na faixa livre do terço de baixo): link: post do feed
+(depois de postar, copie o link do post: ··· › Copiar link). Publicar no mesmo dia do post.
