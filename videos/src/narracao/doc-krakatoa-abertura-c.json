@@ -1,0 +1,116 @@
+{
+ "arquivo": "audio/voz/doc-krakatoa-abertura-c.mp3",
+ "duracao": 6.687,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "f1d868990655",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.64,
+   "palavras": [
+    0,
+    19
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Esta",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "explosão",
+   "inicio": 0.36,
+   "fim": 0.88
+  },
+  {
+   "t": "foi",
+   "inicio": 0.96,
+   "fim": 1.08
+  },
+  {
+   "t": "ouvida",
+   "inicio": 1.12,
+   "fim": 1.52
+  },
+  {
+   "t": "a",
+   "inicio": 1.6,
+   "fim": 1.68
+  },
+  {
+   "t": "quatro",
+   "inicio": 1.76,
+   "fim": 2.0
+  },
+  {
+   "t": "mil",
+   "inicio": 2.16,
+   "fim": 2.32
+  },
+  {
+   "t": "e",
+   "inicio": 2.4,
+   "fim": 2.44
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 2.48,
+   "fim": 3.04
+  },
+  {
+   "t": "quilômetros.",
+   "inicio": 3.12,
+   "fim": 4.0
+  },
+  {
+   "t": "E",
+   "inicio": 4.04,
+   "fim": 4.08
+  },
+  {
+   "t": "virou",
+   "inicio": 4.16,
+   "fim": 4.4
+  },
+  {
+   "t": "o",
+   "inicio": 4.427,
+   "fim": 4.453
+  },
+  {
+   "t": "nome",
+   "inicio": 4.48,
+   "fim": 4.8
+  },
+  {
+   "t": "de",
+   "inicio": 4.84,
+   "fim": 4.88
+  },
+  {
+   "t": "um",
+   "inicio": 4.96,
+   "fim": 5.0
+  },
+  {
+   "t": "explosivo",
+   "inicio": 5.04,
+   "fim": 5.68
+  },
+  {
+   "t": "de",
+   "inicio": 5.76,
+   "fim": 5.8
+  },
+  {
+   "t": "romance.",
+   "inicio": 5.84,
+   "fim": 6.64
+  }
+ ]
+}

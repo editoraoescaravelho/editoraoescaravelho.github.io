@@ -1,0 +1,111 @@
+{
+ "arquivo": "audio/voz/doc-gogol-abertura-c.mp3",
+ "duracao": 5.799,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "f58f9ca7e0f6",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 5.76,
+   "palavras": [
+    0,
+    18
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "O",
+   "inicio": 0.0,
+   "fim": 0.08
+  },
+  {
+   "t": "senhor",
+   "inicio": 0.16,
+   "fim": 0.4
+  },
+  {
+   "t": "mesmo",
+   "inicio": 0.48,
+   "fim": 0.8
+  },
+  {
+   "t": "entende",
+   "inicio": 0.92,
+   "fim": 1.2
+  },
+  {
+   "t": "o",
+   "inicio": 1.24,
+   "fim": 1.28
+  },
+  {
+   "t": "que",
+   "inicio": 1.307,
+   "fim": 1.333
+  },
+  {
+   "t": "escreveu?",
+   "inicio": 1.36,
+   "fim": 2.08
+  },
+  {
+   "t": "Um",
+   "inicio": 2.32,
+   "fim": 2.4
+  },
+  {
+   "t": "crítico",
+   "inicio": 2.48,
+   "fim": 2.88
+  },
+  {
+   "t": "disse",
+   "inicio": 2.96,
+   "fim": 3.12
+  },
+  {
+   "t": "isso",
+   "inicio": 3.2,
+   "fim": 3.44
+  },
+  {
+   "t": "a",
+   "inicio": 3.467,
+   "fim": 3.493
+  },
+  {
+   "t": "um",
+   "inicio": 3.52,
+   "fim": 3.6
+  },
+  {
+   "t": "estreante.",
+   "inicio": 3.76,
+   "fim": 4.4
+  },
+  {
+   "t": "E",
+   "inicio": 4.56,
+   "fim": 4.72
+  },
+  {
+   "t": "era",
+   "inicio": 4.8,
+   "fim": 4.88
+  },
+  {
+   "t": "um",
+   "inicio": 4.92,
+   "fim": 4.96
+  },
+  {
+   "t": "elogio.",
+   "inicio": 5.12,
+   "fim": 5.76
+  }
+ ]
+}

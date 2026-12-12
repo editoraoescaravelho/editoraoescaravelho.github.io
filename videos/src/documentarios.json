@@ -1558,8 +1558,48 @@
        "palavra": "perguntou"
       }
      ],
-     "recomendada": true,
+     "recomendada": false,
      "volume": 0.89
+    },
+    {
+     "id": "c",
+     "recomendada": true,
+     "fala": "O senhor mesmo entende o que escreveu? Um crítico disse isso a um estreante. E era um elogio.",
+     "texto": "base",
+     "volume": 0.9,
+     "planos": [
+      {
+       "batida": "entende",
+       "quadro": 95,
+       "congelar": true
+      },
+      {
+       "batida": "noite",
+       "quadro": 215,
+       "congelar": true,
+       "palavra": "disse"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "recomendada": false,
+     "fala": "Quatro da manhã. A campainha toca, e dois homens abraçam o dono da casa, quase chorando.",
+     "texto": "base",
+     "volume": 0.9,
+     "planos": [
+      {
+       "batida": "noite",
+       "quadro": 215,
+       "congelar": true
+      },
+      {
+       "batida": "campainha",
+       "quadro": 60,
+       "congelar": true,
+       "palavra": "campainha"
+      }
+     ]
     }
    ]
   },
@@ -1667,7 +1707,7 @@
    "aberturas": [
     {
      "id": "a",
-     "recomendada": true,
+     "recomendada": false,
      "fala": "Em mil novecentos e vinte e quatro, um personagem de romance diz: eu descobri as explosões atômicas.",
      "texto": "base",
      "planos": [
@@ -1690,6 +1730,52 @@
       }
      ],
      "volume": 0.93
+    },
+    {
+     "id": "b",
+     "recomendada": true,
+     "fala": "Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol.",
+     "texto": "base",
+     "volume": 0.93,
+     "planos": [
+      {
+       "batida": "vulcao",
+       "quadro": 60,
+       "congelar": true
+      },
+      {
+       "batida": "ceu",
+       "quadro": 185,
+       "congelar": true,
+       "palavra": "incêndio."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "recomendada": false,
+     "fala": "Esta explosão foi ouvida a quatro mil e oitocentos quilômetros. E virou o nome de um explosivo de romance.",
+     "texto": "base",
+     "volume": 0.93,
+     "planos": [
+      {
+       "batida": "vulcao",
+       "quadro": 60,
+       "congelar": true
+      },
+      {
+       "batida": "ouvido",
+       "quadro": 90,
+       "congelar": true,
+       "palavra": "quatro"
+      },
+      {
+       "batida": "ceu",
+       "quadro": 185,
+       "congelar": true,
+       "palavra": "virou"
+      }
+     ]
     }
    ]
   }

@@ -62,6 +62,14 @@ Dados do Instagram em 12/12/2026: o Reels 55 "Nada mais sério", que abre com um
 - **Duração abaixo de 3 minutos** (faixa em que o Instagram recomenda o Reel a quem não segue o perfil); cada trecho a mais precisa abrir e pagar um laço próprio.
 - **Duas aberturas por episódio**, com a recomendada marcada. No código: `documentarios.json › aberturas` (lista com `id`, `fala`, `recomendada`, `texto` "topo" ou "base" e `planos`, que são trechos de cenas do próprio episódio vistos a partir de um `quadro`, cada um entrando numa `palavra`; `congelar` para a cena ficar parada e não trazer texto dela por baixo da frase). Cada gancho é gravado à parte com `python3 scripts/gerar_voz.py <id> --abertura <a>`, e a narração principal fica intacta. `Doc-<id>` usa a recomendada; `Doc-<id>-abertura-<a>` renderiza cada uma. A frase inteira fica na tela desde o quadro 0, com a palavra dita acesa em dourado; a legenda de baixo some durante o gancho. Escolher `texto` pelo lado da imagem com céu ou chão vazio. `volume` iguala a altura do gancho à da narração (medir com `ffmpeg -af ebur128`). Na fila: `reels.mp4` (recomendada) e `reels_abertura_b.mp4`.
 
+### 2c. Documentários: como aplicar a seção 2-0 (12/12/2026)
+- Mesmos números da 2-0 (55 = 493 views; 44 doc Čapek = 151; docs "Como nasceu…" = 22 e 8; 14 Bergkristall = 16). O gancho do episódio é a `abertura` recomendada em `documentarios.json`; o corpo não muda, e a regravação é só da abertura (`gerar_voz.py <id> --abertura <a>`).
+- **Teste dos 2 segundos**: leia só as palavras ditas até 2 s (`src/narracao/<id>-abertura-<a>.json`). Se elas não criam uma pergunta, reescreva. Ex. 67: "Um crítico leu o primeiro livro de Dostoiévski e perguntou…" → "O senhor mesmo entende o que escreveu? Um crítico disse isso a um estreante. E era um elogio."; 68: "Em mil novecentos e vinte e quatro, um personagem…" → "Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol."
+- Fato continua só com fonte em `docs/fontes.md`: o gancho pode ser estranho, nunca inventado nem exagerado.
+- Não repetir o gancho de outro post da fila (conferir `instagram/fila/*/legenda.txt` e as `aberturas` dos outros docs; o 68 antigo repetia o do 59).
+- A primeira linha da `legenda.txt` segue a mesma regra: começa pelo gancho, e as palavras de busca (autor, livro, tema) vêm depois.
+- Entregar 2 opções de gancho por episódio, com a escolhida e o porquê.
+
 ## 3. Câmera, composição, montagem
 - **Nenhum plano parado; todo movimento com motivo**: push-in (aproximar) para tensão e revelação, pull-out para contexto e fecho, pan lateral para acompanhar a leitura, tilt para descer do céu à água (o reflexo, o "duplo").
 - **Parallax em camadas** sempre: céu quase parado, horizonte, fachadas, água, primeiro plano rápido e desfocado (`Petersburgo.tsx` mostra o padrão: cada camada recebe uma fração do movimento).
@@ -132,6 +140,7 @@ Transições (`documentario/transicao.tsx`: tinta, fenda, clarão, página) só 
 
 ## 8. Checklist antes de entregar
 - [ ] **Os 2 primeiros segundos (12/12):** a 1ª fala é gancho (afirmação estranha, conflito ou pergunta), sem cenário, título, autor ou ano? O quadro 0 tem texto que se entende sem som? O título do livro só entra depois? (55 abriu assim: 493 views; aberturas de contexto: 22, 16 e 8.)
+- [ ] Primeira linha da `legenda.txt` também é gancho? O gancho não repete o de outro post da fila? (seção 2c)
 - [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Voz desde o segundo 0?
 - [ ] Mudança visual a cada 2 a 3 s nos primeiros 6 s?
 - [ ] Documentário: a frase mais forte (revelação ou paradoxo) no segundo 0? Gancho novo perto de 1/3 e de 2/3?

@@ -1,0 +1,101 @@
+{
+ "arquivo": "audio/voz/doc-gogol-abertura-d.mp3",
+ "duracao": 6.034,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "3d562c135fa6",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.0,
+   "palavras": [
+    0,
+    16
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Quatro",
+   "inicio": 0.0,
+   "fim": 0.4
+  },
+  {
+   "t": "da",
+   "inicio": 0.44,
+   "fim": 0.48
+  },
+  {
+   "t": "manhã.",
+   "inicio": 0.56,
+   "fim": 0.96
+  },
+  {
+   "t": "A",
+   "inicio": 1.36,
+   "fim": 1.4
+  },
+  {
+   "t": "campainha",
+   "inicio": 1.44,
+   "fim": 1.92
+  },
+  {
+   "t": "toca,",
+   "inicio": 2.0,
+   "fim": 2.56
+  },
+  {
+   "t": "e",
+   "inicio": 2.6,
+   "fim": 2.64
+  },
+  {
+   "t": "dois",
+   "inicio": 2.72,
+   "fim": 2.88
+  },
+  {
+   "t": "homens",
+   "inicio": 2.96,
+   "fim": 3.28
+  },
+  {
+   "t": "abraçam",
+   "inicio": 3.36,
+   "fim": 3.84
+  },
+  {
+   "t": "o",
+   "inicio": 3.88,
+   "fim": 3.92
+  },
+  {
+   "t": "dono",
+   "inicio": 4.0,
+   "fim": 4.16
+  },
+  {
+   "t": "da",
+   "inicio": 4.24,
+   "fim": 4.32
+  },
+  {
+   "t": "casa,",
+   "inicio": 4.4,
+   "fim": 4.88
+  },
+  {
+   "t": "quase",
+   "inicio": 4.92,
+   "fim": 5.2
+  },
+  {
+   "t": "chorando.",
+   "inicio": 5.28,
+   "fim": 6.0
+  }
+ ]
+}

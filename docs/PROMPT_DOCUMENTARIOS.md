@@ -16,6 +16,14 @@ O público de teste do Instagram, que não conhece a conta, passa no primeiro se
 5. Por volta de 1/3 e 2/3 do vídeo, um novo gancho (pergunta aberta ou "mas o que ninguém sabia...").
 6. Duas aberturas por episódio; marcar a recomendada (`documentarios.json › aberturas`, detalhes na skill, seção 2a).
 
+### A primeira fala é gancho (regra do Mestre, 12/12/2026)
+Dado do Instagram em 12/12/2026 (visualizações dos Reels): 55 "Nada mais sério" = 493; 44 doc Čapek = 151; 49 doc "Como nasceu O Peregrino" = 22; 14 Bergkristall de Natal = 16; 50 doc "Como nasceu Bergkristall" = 8. Os fracos abrem com contexto ou apresentação; os fortes, com uma frase que prende. O problema está nos 2 primeiros segundos. Por isso:
+- A primeira fala de todo episódio é gancho: uma afirmação estranha, um conflito ou uma pergunta que o espectador precisa ver respondida. Nunca "Como nasceu...", nem título, autor ou ano.
+- O título do livro e o autor entram depois do gancho.
+- O quadro 0 tem texto na tela que funciona sem som.
+- Fato continua só com fonte.
+- Cada episódio entrega 2 opções de gancho, com a escolhida e o porquê. O Mestre pediu que a gente se auto-aprimore sempre: quando chegar número novo do Instagram, comparar os fortes e os fracos e atualizar esta regra e a skill (seção 2c).
+
 ## Padrão de qualidade
 Motion e edição de alto nível, detalhado e cuidadoso: gravuras e fotos de época recortadas em camadas com parallax 2.5D e câmera com motivo; mapas animados; tipografia cinética; película e papel; transições motivadas; legenda palavra a palavra (`src/doc/narracao.tsx`); desenho de som (ambiência, efeito em cada ação, silêncio antes da revelação, trilha que abaixa sob a voz); identidade da marca e vinheta curta no fim. Revisar com `scripts/medir_ritmo.py`, `scripts/folha_de_quadros.py` e o checklist da skill. Mostrar a folha de quadros ao Mestre antes do render final.
 
