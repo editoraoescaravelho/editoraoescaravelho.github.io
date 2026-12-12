@@ -32,7 +32,8 @@ roteiro = ponte["roteiro"]
 proxima = None
 if "--abertura" in args:
     ab = next(a for a in ponte["aberturas"] if a["id"] == args[args.index("--abertura") + 1])
-    proxima = roteiro[0]["fala"]
+    # "substitui": o gancho troca a 1ª batida do roteiro (Reels), então a fala seguinte é a 2ª
+    proxima = roteiro[1 if ab.get("substitui") else 0]["fala"]
     roteiro = [{"id": "gancho", "fala": ab["fala"], **({"tag": ab["tag"]} if ab.get("tag") else {})}]
     ident = f"{ident}-abertura-{ab['id']}"
 # tags de entrega do eleven_v4/v3 (pontes.json › roteiro › tag): valem até a próxima, então só onde a entrega muda

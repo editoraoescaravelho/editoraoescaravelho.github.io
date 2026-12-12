@@ -1131,7 +1131,7 @@
      "tipo": "abre",
      "fala": "De dez ouvintes, nove vão censurar o homem desta história. O décimo vai pensar nele com frequência.",
      "titulo": "Nove vão censurar",
-     "sub": "Stifter, na primeira página de A Pedra Calcária",
+     "sub": "de dez ouvintes, sobre o homem desta história",
      "semRetrato": true,
      "gravura": "Kalkstein_K08_paroco_criancas",
      "titulo2": "O décimo vai pensar nele",
@@ -1201,7 +1201,7 @@
      "tipo": "abre",
      "fala": "Uma revista recusou este livro. Disse que publicar seria inconveniente.",
      "titulo": "Recusado",
-     "sub": "O Mensageiro Russo, maio de 1873"
+     "sub": "uma revista recusou este livro"
     },
     {
      "id": "homem",
@@ -1262,9 +1262,9 @@
     {
      "id": "abre",
      "tipo": "abre",
-     "fala": "A turmalina é escura, e o que aqui se conta é muito escuro.",
+     "fala": "O que aqui se conta é muito escuro. É o aviso deste livro, logo na primeira linha.",
      "titulo": "Muito escuro",
-     "sub": "a primeira linha de A Turmalina, de Stifter",
+     "sub": "o aviso na primeira linha deste livro",
      "semRetrato": true,
      "gravura": "Turmalin_T01_portao"
     },
@@ -1308,6 +1308,15 @@
      "fala": "Comente turmalina, e eu te mando o link.",
      "palavra": "TURMALINA"
     }
+   ],
+   "aberturas": [
+    {
+     "id": "gancho2",
+     "fala": "O que aqui se conta é muito escuro. É o aviso deste livro, logo na primeira linha.",
+     "substitui": true,
+     "_antes": "A turmalina é escura, e o que aqui se conta é muito escuro.",
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): só a abertura regravada e emendada na narração"
+    }
    ]
   },
   {
@@ -1323,9 +1332,9 @@
     {
      "id": "abre",
      "tipo": "abre",
-     "fala": "No dia em que este livro saiu, Dostoiévski escreveu ao irmão: é dez vezes melhor que o meu primeiro.",
+     "fala": "Dez vezes melhor que o meu primeiro livro. Foi o que Dostoiévski escreveu ao irmão, no dia em que este saiu.",
      "titulo": "Dez vezes melhor",
-     "sub": "Dostoiévski ao irmão, 1º de fevereiro de 1846"
+     "sub": "escreveu o autor, no dia em que este livro saiu"
     },
     {
      "id": "enredo",
@@ -1372,6 +1381,15 @@
      "fala": "Comente duplo, e eu te mando o link.",
      "palavra": "DUPLO"
     }
+   ],
+   "aberturas": [
+    {
+     "id": "gancho2",
+     "fala": "Dez vezes melhor que o meu primeiro livro. Foi o que Dostoiévski escreveu ao irmão, no dia em que este saiu.",
+     "substitui": true,
+     "_antes": "No dia em que este livro saiu, Dostoiévski escreveu ao irmão: é dez vezes melhor que o meu primeiro.",
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): só a abertura regravada e emendada na narração"
+    }
    ]
   },
   {
@@ -1387,9 +1405,9 @@
     {
      "id": "abre",
      "tipo": "abre",
-     "fala": "Um poeta zombou de Stifter: vocês acertam nos besouros e nas flores porque não veem as estrelas.",
+     "fala": "Vocês só acertam nos besouros e nas flores porque não veem as estrelas. Foi assim que um poeta zombou do autor deste livro.",
      "titulo": "Não veem as estrelas",
-     "sub": "Friedrich Hebbel, sobre Stifter",
+     "sub": "um poeta, zombando do autor deste livro",
      "semRetrato": true,
      "gravura": "Bergkristall_B01_montanha"
     },
@@ -1441,6 +1459,15 @@
      "fala": "Comente cristal, e eu te mando o link.",
      "palavra": "CRISTAL"
     }
+   ],
+   "aberturas": [
+    {
+     "id": "gancho2",
+     "fala": "Vocês só acertam nos besouros e nas flores porque não veem as estrelas. Foi assim que um poeta zombou do autor deste livro.",
+     "substitui": true,
+     "_antes": "Um poeta zombou de Stifter: vocês acertam nos besouros e nas flores porque não veem as estrelas.",
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): só a abertura regravada e emendada na narração"
+    }
    ]
   },
   {
@@ -1456,13 +1483,13 @@
     {
      "id": "abre",
      "tipo": "abre",
-     "fala": "Quando menino, eu trazia para casa toda sorte de pedras, escreveu Stifter. Cada conto ganhou o nome de uma.",
-     "titulo": "Toda sorte de pedras",
-     "sub": "Adalbert Stifter, Bunte Steine",
+     "fala": "Ela sabe, antes de todos, o que vai cair do céu. Stifter deu a este conto o nome de uma pedra.",
+     "titulo": "Ela sabe antes de todos",
+     "sub": "o que vai cair do céu",
      "semRetrato": true,
-     "gravura": "Katzensilber_S03_raiz_aveleira",
-     "titulo2": "Uma delas: a mica",
-     "troca": "cada"
+     "gravura": "Katzensilber_S02_aveleira",
+     "titulo2": "Um conto com nome de pedra",
+     "troca": "Stifter"
     },
     {
      "id": "riacho",
@@ -1513,6 +1540,15 @@
      "tipo": "chamada",
      "fala": "Comente mica, e eu te mando o link.",
      "palavra": "MICA"
+    }
+   ],
+   "aberturas": [
+    {
+     "id": "gancho2",
+     "fala": "Ela sabe, antes de todos, o que vai cair do céu. Stifter deu a este conto o nome de uma pedra.",
+     "substitui": true,
+     "_antes": "Quando menino, eu trazia para casa toda sorte de pedras, escreveu Stifter. Cada conto ganhou o nome de uma.",
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): só a abertura regravada e emendada na narração"
     }
    ]
   }

@@ -1,0 +1,111 @@
+{
+ "arquivo": "audio/voz/doc-krakatit-abertura-c.mp3",
+ "duracao": 6.034,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "3d2ecabacc20",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.0,
+   "palavras": [
+    0,
+    18
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Eu",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "descobri",
+   "inicio": 0.28,
+   "fim": 0.56
+  },
+  {
+   "t": "as",
+   "inicio": 0.64,
+   "fim": 0.72
+  },
+  {
+   "t": "explosões",
+   "inicio": 0.8,
+   "fim": 1.2
+  },
+  {
+   "t": "atômicas,",
+   "inicio": 1.32,
+   "fim": 2.16
+  },
+  {
+   "t": "grita",
+   "inicio": 2.24,
+   "fim": 2.48
+  },
+  {
+   "t": "um",
+   "inicio": 2.52,
+   "fim": 2.56
+  },
+  {
+   "t": "personagem.",
+   "inicio": 2.72,
+   "fim": 3.44
+  },
+  {
+   "t": "E",
+   "inicio": 3.6,
+   "fim": 3.68
+  },
+  {
+   "t": "o",
+   "inicio": 3.72,
+   "fim": 3.76
+  },
+  {
+   "t": "livro",
+   "inicio": 3.84,
+   "fim": 4.08
+  },
+  {
+   "t": "é",
+   "inicio": 4.12,
+   "fim": 4.16
+  },
+  {
+   "t": "de",
+   "inicio": 4.2,
+   "fim": 4.24
+  },
+  {
+   "t": "mais",
+   "inicio": 4.32,
+   "fim": 4.48
+  },
+  {
+   "t": "de",
+   "inicio": 4.6,
+   "fim": 4.72
+  },
+  {
+   "t": "cem",
+   "inicio": 4.84,
+   "fim": 4.96
+  },
+  {
+   "t": "anos",
+   "inicio": 5.04,
+   "fim": 5.28
+  },
+  {
+   "t": "atrás.",
+   "inicio": 5.44,
+   "fim": 6.0
+  }
+ ]
+}

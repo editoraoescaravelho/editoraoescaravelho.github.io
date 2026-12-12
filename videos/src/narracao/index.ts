@@ -47,6 +47,9 @@ import docEstepeA from "./doc-estepe-abertura-a.json";
 import docEstepeB from "./doc-estepe-abertura-b.json";
 import docApagar from "./doc-apagar.json";
 import docApagarA from "./doc-apagar-abertura-a.json";
+import docApagarC from "./doc-apagar-abertura-c.json";
+import docKrakatitC from "./doc-krakatit-abertura-c.json";
+import docNabokovC from "./doc-nabokov-abertura-c.json";
 import docApagarB from "./doc-apagar-abertura-b.json";
 import docKrakatit from "./doc-krakatit.json";
 import docKrakatitA from "./doc-krakatit-abertura-a.json";
@@ -100,6 +103,9 @@ export const NARRACOES: Record<string, Narracao> = {
   "doc-estepe-abertura-b": docEstepeB as Narracao,
   "doc-apagar": docApagar as Narracao,
   "doc-apagar-abertura-a": docApagarA as Narracao,
+  "doc-apagar-abertura-c": docApagarC as Narracao,
+  "doc-krakatit-abertura-c": docKrakatitC as Narracao,
+  "doc-nabokov-abertura-c": docNabokovC as Narracao,
   "doc-apagar-abertura-b": docApagarB as Narracao,
   "doc-krakatit": docKrakatit as Narracao,
   "doc-krakatit-abertura-a": docKrakatitA as Narracao,

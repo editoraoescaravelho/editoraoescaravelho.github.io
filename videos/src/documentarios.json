@@ -640,7 +640,6 @@
    "aberturas": [
     {
      "id": "a",
-     "recomendada": true,
      "fala": "Dostoiévski se gabava de ter posto uma palavra nova na língua russa. E ela nasceu numa aula de desenho.",
      "texto": "topo",
      "planos": [
@@ -670,6 +669,24 @@
        "palavra": "palavra"
       }
      ]
+    },
+    {
+     "id": "c",
+     "recomendada": true,
+     "fala": "Uma gíria de estudantes, nascida numa aula de desenho, entrou na língua russa por este livro.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "esbater",
+       "quadro": 120
+      },
+      {
+       "batida": "giria",
+       "quadro": 30,
+       "palavra": "nasceu"
+      }
+     ],
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): sem autor, título, cenário ou ano na 1ª frase"
     }
    ],
    "roteiro": [
@@ -770,7 +787,6 @@
    "aberturas": [
     {
      "id": "a",
-     "recomendada": true,
      "fala": "Num romance de mais de cem anos, um personagem grita: eu descobri as explosões atômicas.",
      "texto": "topo",
      "planos": [
@@ -800,6 +816,24 @@
        "palavra": "explode"
       }
      ]
+    },
+    {
+     "id": "c",
+     "recomendada": true,
+     "fala": "Eu descobri as explosões atômicas, grita um personagem. E o livro é de mais de cem anos atrás.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "febre",
+       "quadro": 175
+      },
+      {
+       "batida": "vulcao",
+       "quadro": 60,
+       "palavra": "personagem"
+      }
+     ],
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): sem autor, título, cenário ou ano na 1ª frase"
     }
    ],
    "roteiro": [
@@ -910,7 +944,6 @@
    "aberturas": [
     {
      "id": "a",
-     "recomendada": true,
      "fala": "Nabokov detestava Dostoiévski. Mas disse que um livro dele era uma obra de arte perfeita.",
      "texto": "topo",
      "planos": [
@@ -940,6 +973,24 @@
        "palavra": "salvou"
       }
      ]
+    },
+    {
+     "id": "c",
+     "recomendada": true,
+     "fala": "Ele chamou um clássico russo de lenga-lenga horrorosa. Mas disse que este livro era uma obra de arte perfeita.",
+     "texto": "topo",
+     "planos": [
+      {
+       "batida": "duplo",
+       "quadro": 40
+      },
+      {
+       "batida": "perfeita",
+       "quadro": 20,
+       "palavra": "mas"
+      }
+     ],
+     "_nota": "regra dos 2 primeiros segundos (12/12/2026): sem autor, título, cenário ou ano na 1ª frase"
     }
    ],
    "roteiro": [

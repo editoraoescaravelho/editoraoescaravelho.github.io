@@ -48,21 +48,27 @@ Regras de 01/12/2026, depois que os Reels caíram de 124 e 92 visualizações pa
 - **CTA concreto e curto**: "Comente X" ou "nº XX no link da bio". Nunca Kindle Unlimited; nunca "inédito"/"primeira tradução" (ver CLAUDE.md).
 - Revisão do gancho: `scripts/folha_gancho.py` (quadro 0 e quadro de 1,5 s de cada Reels, lado a lado).
 
+### 2-0. Os 2 primeiros segundos decidem (regra permanente, Mestre, 12/12/2026)
+Dados do Instagram em 12/12/2026: o Reels 55 "Nada mais sério", que abre com uma afirmação forte e estranha, teve **493** visualizações; os documentários que abrem com contexto ("Como nasceu…") tiveram **22** e **8**; o Reels 14 de Bergkristall, que abre com cenário ("Véspera de Natal, nos Alpes"), teve **16**. O que decide são os dois primeiros segundos.
+- **A primeira fala é gancho**: afirmação estranha, conflito ou pergunta. **Nunca** cenário ("Véspera de Natal, nos Alpes", "Rússia, século dezenove"), título do livro, nome do autor ou ano. Teste: se a 1ª frase pudesse abrir uma enciclopédia, ela está errada.
+- **O primeiro quadro tem texto na tela que funciona sem som** (a maioria vê no mudo): só com o quadro 0, título e subtítulo, a pessoa entende o conflito. O subtítulo do quadro 0 também não leva título do livro, data ou nome de revista.
+- **O título do livro entra depois**, na fala e na tela.
+- Exemplos refeitos em 12/12 (antes → depois): 64 "No dia em que este livro saiu, Dostoiévski escreveu…" → "Dez vezes melhor que o meu primeiro livro."; 63 "A turmalina é escura, e o que aqui se conta é muito escuro." → "O que aqui se conta é muito escuro."; 66 "Um poeta zombou de Stifter: …" → "Vocês só acertam nos besouros e nas flores porque não veem as estrelas."; 65 "Quando menino, eu trazia para casa toda sorte de pedras" → "Ela sabe, antes de todos, o que vai cair do céu."; documentários: "Nabokov detestava Dostoiévski…" → "Ele chamou um clássico russo de lenga-lenga horrorosa…".
+- **Para trocar só a abertura de um Reels já narrado**: `aberturas` com `"substitui": true` em `src/reels.json`, `python3 scripts/gerar_voz.py <id> --abertura <a>` e `python3 scripts/emendar_abertura.py <id> <a>` (emenda por cópia de quadros MP3, sem recomprimir, e desloca batidas e palavras; a sincronia impressa deve dar 0 ms). Nos documentários, `aberturas` com a nova `recomendada`.
+
 ### 2a. Nos documentários (mesmas regras, mais estas; Mestre, 01/12/2026)
 - **A frase mais forte do episódio no segundo 0**, de preferência a revelação ou o paradoxo ("Dostoiévski esperava a vez de ser fuzilado: faltava um minuto. E um dos presos sabia que ninguém ia morrer."), dita até 1,5 s.
 - **Por volta de 1/3 e de 2/3 do vídeo, um gancho novo** (pergunta aberta ou "mas o que ninguém sabia...") para segurar quem já está vendo.
 - **Duração abaixo de 3 minutos** (faixa em que o Instagram recomenda o Reel a quem não segue o perfil); cada trecho a mais precisa abrir e pagar um laço próprio.
 - **Duas aberturas por episódio**, com a recomendada marcada. No código: `documentarios.json › aberturas` (lista com `id`, `fala`, `recomendada`, `texto` "topo" ou "base" e `planos`, que são trechos de cenas do próprio episódio vistos a partir de um `quadro`, cada um entrando numa `palavra`; `congelar` para a cena ficar parada e não trazer texto dela por baixo da frase). Cada gancho é gravado à parte com `python3 scripts/gerar_voz.py <id> --abertura <a>`, e a narração principal fica intacta. `Doc-<id>` usa a recomendada; `Doc-<id>-abertura-<a>` renderiza cada uma. A frase inteira fica na tela desde o quadro 0, com a palavra dita acesa em dourado; a legenda de baixo some durante o gancho. Escolher `texto` pelo lado da imagem com céu ou chão vazio. `volume` iguala a altura do gancho à da narração (medir com `ffmpeg -af ebur128`). Na fila: `reels.mp4` (recomendada) e `reels_abertura_b.mp4`.
 
-### 2c. A primeira fala é gancho, sempre (Mestre, 12/12/2026: "se auto-aprimorar sempre")
-Visualizações dos Reels em 12/12/2026: 55 "Nada mais sério" = 493; 44 doc Čapek = 151; 49 doc "Como nasceu O Peregrino" = 22; 14 Bergkristall de Natal = 16; 50 doc "Como nasceu Bergkristall" = 8. Os fracos abrem com contexto ou apresentação; os fortes abrem com uma frase que prende. O problema está nos 2 primeiros segundos.
-- **A primeira fala de todo episódio é gancho**: uma afirmação estranha, um conflito ou uma pergunta que o espectador precisa ver respondida. Nunca "Como nasceu...", nunca título, autor ou ano na abertura ("Em 1924...", "Um crítico leu o primeiro livro de Dostoiévski..." são contexto).
-- **Título do livro e autor entram depois do gancho**, no corpo.
-- **O quadro 0 tem texto na tela que funciona sem som** (a frase do gancho inteira, legível, sobre faixa escura): quem rola o feed sem áudio precisa entender o conflito só lendo.
-- **Teste dos 2 segundos**: leia só as palavras ditas até 2 s. Se elas não criam uma pergunta, reescreva.
-- **Fato continua só com fonte** em `docs/fontes.md`: o gancho pode ser estranho, nunca inventado nem exagerado.
-- Não repetir o gancho de outro post da fila (conferir `instagram/fila/*/legenda.txt` e `documentarios.json › aberturas`).
+### 2c. Documentários: como aplicar a seção 2-0 (12/12/2026)
+- Mesmos números da 2-0 (55 = 493 views; 44 doc Čapek = 151; docs "Como nasceu…" = 22 e 8; 14 Bergkristall = 16). O gancho do episódio é a `abertura` recomendada em `documentarios.json`; o corpo não muda, e a regravação é só da abertura (`gerar_voz.py <id> --abertura <a>`).
+- **Teste dos 2 segundos**: leia só as palavras ditas até 2 s (`src/narracao/<id>-abertura-<a>.json`). Se elas não criam uma pergunta, reescreva. Ex. 67: "Um crítico leu o primeiro livro de Dostoiévski e perguntou…" → "O senhor mesmo entende o que escreveu? Um crítico disse isso a um estreante. E era um elogio."; 68: "Em mil novecentos e vinte e quatro, um personagem…" → "Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol."
+- Fato continua só com fonte em `docs/fontes.md`: o gancho pode ser estranho, nunca inventado nem exagerado.
+- Não repetir o gancho de outro post da fila (conferir `instagram/fila/*/legenda.txt` e as `aberturas` dos outros docs; o 68 antigo repetia o do 59).
 - A primeira linha da `legenda.txt` segue a mesma regra: começa pelo gancho, e as palavras de busca (autor, livro, tema) vêm depois.
+- Entregar 2 opções de gancho por episódio, com a escolhida e o porquê.
 
 ## 3. Câmera, composição, montagem
 - **Nenhum plano parado; todo movimento com motivo**: push-in (aproximar) para tensão e revelação, pull-out para contexto e fecho, pan lateral para acompanhar a leitura, tilt para descer do céu à água (o reflexo, o "duplo").
@@ -133,8 +139,8 @@ O que já passou e não pode passar de novo:
 Transições (`documentario/transicao.tsx`: tinta, fenda, clarão, página) só nas trocas de mundo; o resto é corte seco.
 
 ## 8. Checklist antes de entregar
-- [ ] A primeira fala é gancho (afirmação estranha, conflito ou pergunta), sem "Como nasceu...", título, autor ou ano? As palavras ditas até 2 s já criam uma pergunta? (seção 2c)
-- [ ] O quadro 0 tem texto que funciona sem som? Título e autor só depois do gancho? Primeira linha da legenda também é gancho?
+- [ ] **Os 2 primeiros segundos (12/12):** a 1ª fala é gancho (afirmação estranha, conflito ou pergunta), sem cenário, título, autor ou ano? O quadro 0 tem texto que se entende sem som? O título do livro só entra depois? (55 abriu assim: 493 views; aberturas de contexto: 22, 16 e 8.)
+- [ ] Primeira linha da `legenda.txt` também é gancho? O gancho não repete o de outro post da fila? (seção 2c)
 - [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Voz desde o segundo 0?
 - [ ] Mudança visual a cada 2 a 3 s nos primeiros 6 s?
 - [ ] Documentário: a frase mais forte (revelação ou paradoxo) no segundo 0? Gancho novo perto de 1/3 e de 2/3?

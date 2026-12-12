@@ -1,0 +1,116 @@
+{
+ "arquivo": "audio/voz/doc-nabokov-abertura-c.mp3",
+ "duracao": 7.471,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "792d216a9e99",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 7.44,
+   "palavras": [
+    0,
+    19
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Ele",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "chamou",
+   "inicio": 0.32,
+   "fim": 0.56
+  },
+  {
+   "t": "um",
+   "inicio": 0.64,
+   "fim": 0.72
+  },
+  {
+   "t": "clássico",
+   "inicio": 0.8,
+   "fim": 1.2
+  },
+  {
+   "t": "russo",
+   "inicio": 1.28,
+   "fim": 1.6
+  },
+  {
+   "t": "de",
+   "inicio": 1.68,
+   "fim": 1.76
+  },
+  {
+   "t": "lenga-lenga",
+   "inicio": 1.92,
+   "fim": 2.64
+  },
+  {
+   "t": "horrorosa.",
+   "inicio": 2.72,
+   "fim": 3.76
+  },
+  {
+   "t": "Mas",
+   "inicio": 4.0,
+   "fim": 4.16
+  },
+  {
+   "t": "disse",
+   "inicio": 4.24,
+   "fim": 4.48
+  },
+  {
+   "t": "que",
+   "inicio": 4.56,
+   "fim": 4.64
+  },
+  {
+   "t": "este",
+   "inicio": 4.76,
+   "fim": 4.88
+  },
+  {
+   "t": "livro",
+   "inicio": 4.96,
+   "fim": 5.36
+  },
+  {
+   "t": "era",
+   "inicio": 5.44,
+   "fim": 5.52
+  },
+  {
+   "t": "uma",
+   "inicio": 5.6,
+   "fim": 5.76
+  },
+  {
+   "t": "obra",
+   "inicio": 5.88,
+   "fim": 6.0
+  },
+  {
+   "t": "de",
+   "inicio": 6.08,
+   "fim": 6.16
+  },
+  {
+   "t": "arte",
+   "inicio": 6.24,
+   "fim": 6.48
+  },
+  {
+   "t": "perfeita.",
+   "inicio": 6.64,
+   "fim": 7.44
+  }
+ ]
+}
