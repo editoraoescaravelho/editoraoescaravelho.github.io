@@ -1,0 +1,96 @@
+{
+ "arquivo": "audio/voz/doc-krakatoa-abertura-b.mp3",
+ "duracao": 4.989,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "0511088c690f",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 4.96,
+   "palavras": [
+    0,
+    15
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Em",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "Nova",
+   "inicio": 0.36,
+   "fim": 0.48
+  },
+  {
+   "t": "York,",
+   "inicio": 0.56,
+   "fim": 1.12
+  },
+  {
+   "t": "os",
+   "inicio": 1.2,
+   "fim": 1.28
+  },
+  {
+   "t": "bombeiros",
+   "inicio": 1.32,
+   "fim": 1.84
+  },
+  {
+   "t": "saíram",
+   "inicio": 1.92,
+   "fim": 2.24
+  },
+  {
+   "t": "para",
+   "inicio": 2.32,
+   "fim": 2.4
+  },
+  {
+   "t": "apagar",
+   "inicio": 2.48,
+   "fim": 2.8
+  },
+  {
+   "t": "um",
+   "inicio": 2.84,
+   "fim": 2.88
+  },
+  {
+   "t": "incêndio.",
+   "inicio": 3.0,
+   "fim": 3.76
+  },
+  {
+   "t": "Era",
+   "inicio": 3.8,
+   "fim": 3.92
+  },
+  {
+   "t": "o",
+   "inicio": 4.0,
+   "fim": 4.08
+  },
+  {
+   "t": "pôr",
+   "inicio": 4.107,
+   "fim": 4.24
+  },
+  {
+   "t": "do",
+   "inicio": 4.32,
+   "fim": 4.48
+  },
+  {
+   "t": "sol.",
+   "inicio": 4.64,
+   "fim": 4.96
+  }
+ ]
+}

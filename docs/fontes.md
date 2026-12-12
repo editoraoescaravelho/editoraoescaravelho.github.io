@@ -359,6 +359,7 @@ Fonte primária: Dostoiévski, *Diário de um Escritor*, janeiro de 1877, cap. I
 | no mesmo dia, Nekrássov leva o manuscrito a Bielínski: "Um novo Gógol apareceu!" | «Некрасов снес рукопись Белинскому в тот же день»; «„Новый Гоголь явился!" — закричал Некрасов» |
 | "Com vocês, Gógols nascem como cogumelos." Mas ficou com o manuscrito | «„У вас Гоголи-то как грибы растут", — строго заметил ему Белинский, но рукопись взял.» |
 | no terceiro dia, levam o rapaz até ele: "O senhor mesmo entende o que escreveu?" | «это, стало быть, уже на третий день»; «Да вы понимаете ль сами-то […] что это вы такое написали!» |
+| gancho (12/12/2026): a pergunta "o senhor mesmo entende o que escreveu?" era um elogio | mesmo trecho do Diário (janeiro de 1877, azbyka.ru /7/): ele falava «пламенно, с горящими глазами» e continuou: «Вы только непосредственным чутьем, как художник, это могли написать»; «цените же ваш дар и оставайтесь верным и будете великим писателем» |
 | "o minuto mais encantador de toda a minha vida" | «Это была самая восхитительная минута во всей моей жизни.» |
 | leitura de O Duplo na casa de Bielínski, dezembro de 1845; Turguêniev ouviu metade e saiu com pressa | seção doc-apagar acima (Diário, novembro de 1877) |
 | "dez vezes melhor que Gente Pobre" (carta de 1º/2/1846) | seção doc-nabokov acima |
