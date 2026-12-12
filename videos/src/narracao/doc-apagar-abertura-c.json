@@ -1,0 +1,101 @@
+{
+ "arquivo": "audio/voz/doc-apagar-abertura-c.mp3",
+ "duracao": 5.642,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "d2ea9ce3f292",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 5.6,
+   "palavras": [
+    0,
+    16
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Uma",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "gíria",
+   "inicio": 0.32,
+   "fim": 0.56
+  },
+  {
+   "t": "de",
+   "inicio": 0.64,
+   "fim": 0.68
+  },
+  {
+   "t": "estudantes,",
+   "inicio": 0.72,
+   "fim": 1.52
+  },
+  {
+   "t": "nascida",
+   "inicio": 1.6,
+   "fim": 2.0
+  },
+  {
+   "t": "numa",
+   "inicio": 2.08,
+   "fim": 2.24
+  },
+  {
+   "t": "aula",
+   "inicio": 2.32,
+   "fim": 2.44
+  },
+  {
+   "t": "de",
+   "inicio": 2.48,
+   "fim": 2.56
+  },
+  {
+   "t": "desenho,",
+   "inicio": 2.68,
+   "fim": 3.28
+  },
+  {
+   "t": "entrou",
+   "inicio": 3.4,
+   "fim": 3.68
+  },
+  {
+   "t": "na",
+   "inicio": 3.72,
+   "fim": 3.76
+  },
+  {
+   "t": "língua",
+   "inicio": 3.84,
+   "fim": 4.08
+  },
+  {
+   "t": "russa",
+   "inicio": 4.16,
+   "fim": 4.48
+  },
+  {
+   "t": "por",
+   "inicio": 4.56,
+   "fim": 4.72
+  },
+  {
+   "t": "este",
+   "inicio": 4.84,
+   "fim": 4.96
+  },
+  {
+   "t": "livro.",
+   "inicio": 5.04,
+   "fim": 5.6
+  }
+ ]
+}

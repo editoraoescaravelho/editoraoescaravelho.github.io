@@ -48,6 +48,14 @@ Regras de 01/12/2026, depois que os Reels caíram de 124 e 92 visualizações pa
 - **CTA concreto e curto**: "Comente X" ou "nº XX no link da bio". Nunca Kindle Unlimited; nunca "inédito"/"primeira tradução" (ver CLAUDE.md).
 - Revisão do gancho: `scripts/folha_gancho.py` (quadro 0 e quadro de 1,5 s de cada Reels, lado a lado).
 
+### 2-0. Os 2 primeiros segundos decidem (regra permanente, Mestre, 12/12/2026)
+Dados do Instagram em 12/12/2026: o Reels 55 "Nada mais sério", que abre com uma afirmação forte e estranha, teve **493** visualizações; os documentários que abrem com contexto ("Como nasceu…") tiveram **22** e **8**; o Reels 14 de Bergkristall, que abre com cenário ("Véspera de Natal, nos Alpes"), teve **16**. O que decide são os dois primeiros segundos.
+- **A primeira fala é gancho**: afirmação estranha, conflito ou pergunta. **Nunca** cenário ("Véspera de Natal, nos Alpes", "Rússia, século dezenove"), título do livro, nome do autor ou ano. Teste: se a 1ª frase pudesse abrir uma enciclopédia, ela está errada.
+- **O primeiro quadro tem texto na tela que funciona sem som** (a maioria vê no mudo): só com o quadro 0, título e subtítulo, a pessoa entende o conflito. O subtítulo do quadro 0 também não leva título do livro, data ou nome de revista.
+- **O título do livro entra depois**, na fala e na tela.
+- Exemplos refeitos em 12/12 (antes → depois): 64 "No dia em que este livro saiu, Dostoiévski escreveu…" → "Dez vezes melhor que o meu primeiro livro."; 63 "A turmalina é escura, e o que aqui se conta é muito escuro." → "O que aqui se conta é muito escuro."; 66 "Um poeta zombou de Stifter: …" → "Vocês só acertam nos besouros e nas flores porque não veem as estrelas."; 65 "Quando menino, eu trazia para casa toda sorte de pedras" → "Ela sabe, antes de todos, o que vai cair do céu."; documentários: "Nabokov detestava Dostoiévski…" → "Ele chamou um clássico russo de lenga-lenga horrorosa…".
+- **Para trocar só a abertura de um Reels já narrado**: `aberturas` com `"substitui": true` em `src/reels.json`, `python3 scripts/gerar_voz.py <id> --abertura <a>` e `python3 scripts/emendar_abertura.py <id> <a>` (emenda por cópia de quadros MP3, sem recomprimir, e desloca batidas e palavras; a sincronia impressa deve dar 0 ms). Nos documentários, `aberturas` com a nova `recomendada`.
+
 ### 2a. Nos documentários (mesmas regras, mais estas; Mestre, 01/12/2026)
 - **A frase mais forte do episódio no segundo 0**, de preferência a revelação ou o paradoxo ("Dostoiévski esperava a vez de ser fuzilado: faltava um minuto. E um dos presos sabia que ninguém ia morrer."), dita até 1,5 s.
 - **Por volta de 1/3 e de 2/3 do vídeo, um gancho novo** (pergunta aberta ou "mas o que ninguém sabia...") para segurar quem já está vendo.
@@ -123,6 +131,7 @@ O que já passou e não pode passar de novo:
 Transições (`documentario/transicao.tsx`: tinta, fenda, clarão, página) só nas trocas de mundo; o resto é corte seco.
 
 ## 8. Checklist antes de entregar
+- [ ] **Os 2 primeiros segundos (12/12):** a 1ª fala é gancho (afirmação estranha, conflito ou pergunta), sem cenário, título, autor ou ano? O quadro 0 tem texto que se entende sem som? O título do livro só entra depois? (55 abriu assim: 493 views; aberturas de contexto: 22, 16 e 8.)
 - [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Voz desde o segundo 0?
 - [ ] Mudança visual a cada 2 a 3 s nos primeiros 6 s?
 - [ ] Documentário: a frase mais forte (revelação ou paradoxo) no segundo 0? Gancho novo perto de 1/3 e de 2/3?
