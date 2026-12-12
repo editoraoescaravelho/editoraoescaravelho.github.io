@@ -1,545 +1,560 @@
 {
  "arquivo": "audio/voz/katzensilber-menina.mp3",
- "duracao": 35.239,
+ "duracao": 35.161,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "03997691c9c8",
+ "marca": "c4bce65dad8e",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "abre",
    "inicio": 0.0,
-   "fim": 6.64,
+   "fim": 6.72,
    "palavras": [
     0,
-    19
+    21
    ]
   },
   {
    "id": "riacho",
-   "inicio": 7.04,
-   "fim": 13.52,
+   "inicio": 6.962,
+   "fim": 13.442,
    "palavras": [
-    19,
-    36
+    21,
+    38
    ]
   },
   {
    "id": "sinal",
-   "inicio": 13.68,
-   "fim": 19.04,
+   "inicio": 13.602,
+   "fim": 18.962,
    "palavras": [
-    36,
-    54
+    38,
+    56
    ]
   },
   {
    "id": "granizo",
-   "inicio": 19.2,
-   "fim": 22.88,
+   "inicio": 19.122,
+   "fim": 22.802,
    "palavras": [
-    54,
-    64
+    56,
+    66
    ]
   },
   {
    "id": "fogo",
-   "inicio": 23.472,
-   "fim": 27.64,
+   "inicio": 23.394,
+   "fim": 27.562,
    "palavras": [
-    64,
-    75
+    66,
+    77
    ]
   },
   {
    "id": "livro",
-   "inicio": 28.04,
-   "fim": 33.2,
+   "inicio": 27.962,
+   "fim": 33.122,
    "palavras": [
-    75,
-    86
+    77,
+    88
    ]
   },
   {
    "id": "chamada",
-   "inicio": 33.28,
-   "fim": 35.28,
+   "inicio": 33.202,
+   "fim": 35.202,
    "palavras": [
-    86,
-    94
+    88,
+    96
    ]
   }
  ],
  "palavras": [
   {
-   "t": "Quando",
+   "t": "Ela",
    "inicio": 0.0,
    "fim": 0.24
   },
   {
-   "t": "menino,",
-   "inicio": 0.36,
-   "fim": 0.88
-  },
-  {
-   "t": "eu",
-   "inicio": 0.92,
+   "t": "sabe,",
+   "inicio": 0.32,
    "fim": 0.96
   },
   {
-   "t": "trazia",
-   "inicio": 1.04,
+   "t": "antes",
+   "inicio": 1.12,
+   "fim": 1.28
+  },
+  {
+   "t": "de",
+   "inicio": 1.32,
    "fim": 1.36
   },
   {
-   "t": "para",
-   "inicio": 1.44,
-   "fim": 1.52
+   "t": "todos,",
+   "inicio": 1.52,
+   "fim": 2.08
   },
   {
-   "t": "casa",
-   "inicio": 1.6,
-   "fim": 1.84
+   "t": "o",
+   "inicio": 2.12,
+   "fim": 2.16
   },
   {
-   "t": "toda",
-   "inicio": 2.08,
+   "t": "que",
+   "inicio": 2.24,
    "fim": 2.32
   },
   {
-   "t": "sorte",
-   "inicio": 2.48,
-   "fim": 2.76
-  },
-  {
-   "t": "de",
-   "inicio": 2.8,
-   "fim": 2.96
-  },
-  {
-   "t": "pedras,",
-   "inicio": 3.08,
-   "fim": 3.6
-  },
-  {
-   "t": "escreveu",
-   "inicio": 3.68,
-   "fim": 4.0
-  },
-  {
-   "t": "Stifter.",
-   "inicio": 4.08,
-   "fim": 4.68
-  },
-  {
-   "t": "Cada",
-   "inicio": 4.88,
-   "fim": 5.12
-  },
-  {
-   "t": "conto",
-   "inicio": 5.2,
-   "fim": 5.52
-  },
-  {
-   "t": "ganhou",
-   "inicio": 5.6,
-   "fim": 5.84
-  },
-  {
-   "t": "o",
-   "inicio": 5.88,
-   "fim": 5.92
-  },
-  {
-   "t": "nome",
-   "inicio": 6.04,
-   "fim": 6.16
-  },
-  {
-   "t": "de",
-   "inicio": 6.24,
-   "fim": 6.32
-  },
-  {
-   "t": "uma.",
-   "inicio": 6.4,
-   "fim": 6.64
-  },
-  {
-   "t": "Neste,",
-   "inicio": 7.04,
-   "fim": 7.6
-  },
-  {
-   "t": "três",
-   "inicio": 7.68,
-   "fim": 7.84
-  },
-  {
-   "t": "irmãos",
-   "inicio": 7.92,
-   "fim": 8.24
-  },
-  {
-   "t": "acham",
-   "inicio": 8.32,
-   "fim": 8.64
-  },
-  {
-   "t": "mica",
-   "inicio": 8.68,
-   "fim": 8.96
-  },
-  {
-   "t": "no",
-   "inicio": 9.0,
-   "fim": 9.04
-  },
-  {
-   "t": "riacho…",
-   "inicio": 9.12,
-   "fim": 9.84
-  },
-  {
-   "t": "até",
-   "inicio": 9.92,
-   "fim": 10.08
-  },
-  {
-   "t": "que",
-   "inicio": 10.12,
-   "fim": 10.16
-  },
-  {
-   "t": "surge,",
-   "inicio": 10.32,
-   "fim": 10.8
-  },
-  {
-   "t": "das",
-   "inicio": 10.88,
-   "fim": 10.96
-  },
-  {
-   "t": "aveleiras,",
-   "inicio": 11.04,
-   "fim": 11.68
-  },
-  {
-   "t": "uma",
-   "inicio": 11.76,
-   "fim": 11.84
-  },
-  {
-   "t": "menina",
-   "inicio": 11.92,
-   "fim": 12.24
-  },
-  {
-   "t": "que",
-   "inicio": 12.32,
-   "fim": 12.4
-  },
-  {
-   "t": "ninguém",
-   "inicio": 12.52,
-   "fim": 12.8
-  },
-  {
-   "t": "conhece.",
-   "inicio": 12.92,
-   "fim": 13.52
-  },
-  {
-   "t": "Ela",
-   "inicio": 13.68,
-   "fim": 13.84
-  },
-  {
-   "t": "não",
-   "inicio": 13.92,
-   "fim": 14.08
-  },
-  {
-   "t": "fala",
-   "inicio": 14.12,
-   "fim": 14.32
-  },
-  {
-   "t": "a",
-   "inicio": 14.36,
-   "fim": 14.4
-  },
-  {
-   "t": "língua",
-   "inicio": 14.44,
-   "fim": 14.64
-  },
-  {
-   "t": "deles.",
-   "inicio": 14.72,
-   "fim": 15.12
-  },
-  {
-   "t": "Fecha",
-   "inicio": 15.44,
-   "fim": 15.68
-  },
-  {
-   "t": "a",
-   "inicio": 15.72,
-   "fim": 15.76
-  },
-  {
-   "t": "mão,",
-   "inicio": 15.84,
-   "fim": 16.32
-  },
-  {
-   "t": "deixa",
-   "inicio": 16.36,
-   "fim": 16.56
+   "t": "vai",
+   "inicio": 2.4,
+   "fim": 2.56
   },
   {
    "t": "cair",
-   "inicio": 16.64,
-   "fim": 16.88
-  },
-  {
-   "t": "sobre",
-   "inicio": 16.92,
-   "fim": 17.12
-  },
-  {
-   "t": "a",
-   "inicio": 17.16,
-   "fim": 17.2
-  },
-  {
-   "t": "outra,",
-   "inicio": 17.28,
-   "fim": 17.76
-  },
-  {
-   "t": "e",
-   "inicio": 17.8,
-   "fim": 17.84
-  },
-  {
-   "t": "aponta",
-   "inicio": 17.96,
-   "fim": 18.24
-  },
-  {
-   "t": "as",
-   "inicio": 18.32,
-   "fim": 18.4
-  },
-  {
-   "t": "nuvens.",
-   "inicio": 18.48,
-   "fim": 19.04
-  },
-  {
-   "t": "Era",
-   "inicio": 19.2,
-   "fim": 19.36
-  },
-  {
-   "t": "granizo.",
-   "inicio": 19.44,
-   "fim": 20.16
-  },
-  {
-   "t": "Ela",
-   "inicio": 20.32,
-   "fim": 20.48
-  },
-  {
-   "t": "esconde",
-   "inicio": 20.52,
-   "fim": 20.88
-  },
-  {
-   "t": "todos",
-   "inicio": 20.96,
-   "fim": 21.28
-  },
-  {
-   "t": "debaixo",
-   "inicio": 21.36,
-   "fim": 21.68
-  },
-  {
-   "t": "de",
-   "inicio": 21.72,
-   "fim": 21.76
-  },
-  {
-   "t": "feixes",
-   "inicio": 21.92,
-   "fim": 22.24
-  },
-  {
-   "t": "de",
-   "inicio": 22.32,
-   "fim": 22.4
-  },
-  {
-   "t": "ramos.",
-   "inicio": 22.52,
-   "fim": 22.88
-  },
-  {
-   "t": "Depois,",
-   "inicio": 23.472,
-   "fim": 23.92
-  },
-  {
-   "t": "a",
-   "inicio": 24.08,
-   "fim": 24.16
-  },
-  {
-   "t": "casa",
-   "inicio": 24.24,
-   "fim": 24.48
-  },
-  {
-   "t": "pega",
-   "inicio": 24.56,
-   "fim": 24.72
-  },
-  {
-   "t": "fogo.",
-   "inicio": 24.88,
-   "fim": 25.52
-  },
-  {
-   "t": "E",
-   "inicio": 25.56,
-   "fim": 25.6
-  },
-  {
-   "t": "ninguém",
-   "inicio": 25.68,
-   "fim": 26.0
-  },
-  {
-   "t": "sabe",
-   "inicio": 26.16,
-   "fim": 26.4
-  },
-  {
-   "t": "onde",
-   "inicio": 26.48,
-   "fim": 26.56
-  },
-  {
-   "t": "está",
-   "inicio": 26.64,
-   "fim": 26.76
-  },
-  {
-   "t": "Sigismund.",
-   "inicio": 26.8,
-   "fim": 27.64
-  },
-  {
-   "t": "Katzensilber,",
-   "inicio": 28.04,
-   "fim": 28.88
-  },
-  {
-   "t": "A",
-   "inicio": 28.92,
-   "fim": 28.96
-  },
-  {
-   "t": "Mica",
-   "inicio": 29.04,
-   "fim": 29.28
-  },
-  {
-   "t": "Prateada,",
-   "inicio": 29.36,
-   "fim": 30.08
-  },
-  {
-   "t": "de",
-   "inicio": 30.16,
-   "fim": 30.24
-  },
-  {
-   "t": "Adalbert",
-   "inicio": 30.32,
-   "fim": 30.8
-  },
-  {
-   "t": "Stifter.",
-   "inicio": 30.88,
-   "fim": 31.52
-  },
-  {
-   "t": "Tradução",
-   "inicio": 31.64,
-   "fim": 32.0
-  },
-  {
-   "t": "direta",
-   "inicio": 32.08,
-   "fim": 32.4
+   "inicio": 2.64,
+   "fim": 2.88
   },
   {
    "t": "do",
-   "inicio": 32.48,
-   "fim": 32.56
+   "inicio": 2.96,
+   "fim": 3.04
   },
   {
-   "t": "alemão.",
-   "inicio": 32.68,
-   "fim": 33.2
+   "t": "céu.",
+   "inicio": 3.12,
+   "fim": 3.64
   },
   {
-   "t": "Comente",
-   "inicio": 33.28,
-   "fim": 33.6
+   "t": "Stifter",
+   "inicio": 3.92,
+   "fim": 4.4
   },
   {
-   "t": "mica,",
-   "inicio": 33.68,
-   "fim": 34.16
+   "t": "deu",
+   "inicio": 4.48,
+   "fim": 4.64
   },
   {
-   "t": "e",
-   "inicio": 34.2,
-   "fim": 34.24
+   "t": "a",
+   "inicio": 4.667,
+   "fim": 4.693
   },
   {
-   "t": "eu",
-   "inicio": 34.28,
-   "fim": 34.32
+   "t": "este",
+   "inicio": 4.72,
+   "fim": 4.96
   },
   {
-   "t": "te",
-   "inicio": 34.4,
-   "fim": 34.48
-  },
-  {
-   "t": "mando",
-   "inicio": 34.56,
-   "fim": 34.64
+   "t": "conto",
+   "inicio": 5.04,
+   "fim": 5.36
   },
   {
    "t": "o",
-   "inicio": 34.68,
-   "fim": 34.72
+   "inicio": 5.44,
+   "fim": 5.52
+  },
+  {
+   "t": "nome",
+   "inicio": 5.6,
+   "fim": 5.76
+  },
+  {
+   "t": "de",
+   "inicio": 5.84,
+   "fim": 5.92
+  },
+  {
+   "t": "uma",
+   "inicio": 6.0,
+   "fim": 6.08
+  },
+  {
+   "t": "pedra.",
+   "inicio": 6.16,
+   "fim": 6.72
+  },
+  {
+   "t": "Neste,",
+   "inicio": 6.962,
+   "fim": 7.522
+  },
+  {
+   "t": "três",
+   "inicio": 7.602,
+   "fim": 7.762
+  },
+  {
+   "t": "irmãos",
+   "inicio": 7.842,
+   "fim": 8.162
+  },
+  {
+   "t": "acham",
+   "inicio": 8.242,
+   "fim": 8.562
+  },
+  {
+   "t": "mica",
+   "inicio": 8.602,
+   "fim": 8.882
+  },
+  {
+   "t": "no",
+   "inicio": 8.922,
+   "fim": 8.962
+  },
+  {
+   "t": "riacho…",
+   "inicio": 9.042,
+   "fim": 9.762
+  },
+  {
+   "t": "até",
+   "inicio": 9.842,
+   "fim": 10.002
+  },
+  {
+   "t": "que",
+   "inicio": 10.042,
+   "fim": 10.082
+  },
+  {
+   "t": "surge,",
+   "inicio": 10.242,
+   "fim": 10.722
+  },
+  {
+   "t": "das",
+   "inicio": 10.802,
+   "fim": 10.882
+  },
+  {
+   "t": "aveleiras,",
+   "inicio": 10.962,
+   "fim": 11.602
+  },
+  {
+   "t": "uma",
+   "inicio": 11.682,
+   "fim": 11.762
+  },
+  {
+   "t": "menina",
+   "inicio": 11.842,
+   "fim": 12.162
+  },
+  {
+   "t": "que",
+   "inicio": 12.242,
+   "fim": 12.322
+  },
+  {
+   "t": "ninguém",
+   "inicio": 12.442,
+   "fim": 12.722
+  },
+  {
+   "t": "conhece.",
+   "inicio": 12.842,
+   "fim": 13.442
+  },
+  {
+   "t": "Ela",
+   "inicio": 13.602,
+   "fim": 13.762
+  },
+  {
+   "t": "não",
+   "inicio": 13.842,
+   "fim": 14.002
+  },
+  {
+   "t": "fala",
+   "inicio": 14.042,
+   "fim": 14.242
+  },
+  {
+   "t": "a",
+   "inicio": 14.282,
+   "fim": 14.322
+  },
+  {
+   "t": "língua",
+   "inicio": 14.362,
+   "fim": 14.562
+  },
+  {
+   "t": "deles.",
+   "inicio": 14.642,
+   "fim": 15.042
+  },
+  {
+   "t": "Fecha",
+   "inicio": 15.362,
+   "fim": 15.602
+  },
+  {
+   "t": "a",
+   "inicio": 15.642,
+   "fim": 15.682
+  },
+  {
+   "t": "mão,",
+   "inicio": 15.762,
+   "fim": 16.242
+  },
+  {
+   "t": "deixa",
+   "inicio": 16.282,
+   "fim": 16.482
+  },
+  {
+   "t": "cair",
+   "inicio": 16.562,
+   "fim": 16.802
+  },
+  {
+   "t": "sobre",
+   "inicio": 16.842,
+   "fim": 17.042
+  },
+  {
+   "t": "a",
+   "inicio": 17.082,
+   "fim": 17.122
+  },
+  {
+   "t": "outra,",
+   "inicio": 17.202,
+   "fim": 17.682
+  },
+  {
+   "t": "e",
+   "inicio": 17.722,
+   "fim": 17.762
+  },
+  {
+   "t": "aponta",
+   "inicio": 17.882,
+   "fim": 18.162
+  },
+  {
+   "t": "as",
+   "inicio": 18.242,
+   "fim": 18.322
+  },
+  {
+   "t": "nuvens.",
+   "inicio": 18.402,
+   "fim": 18.962
+  },
+  {
+   "t": "Era",
+   "inicio": 19.122,
+   "fim": 19.282
+  },
+  {
+   "t": "granizo.",
+   "inicio": 19.362,
+   "fim": 20.082
+  },
+  {
+   "t": "Ela",
+   "inicio": 20.242,
+   "fim": 20.402
+  },
+  {
+   "t": "esconde",
+   "inicio": 20.442,
+   "fim": 20.802
+  },
+  {
+   "t": "todos",
+   "inicio": 20.882,
+   "fim": 21.202
+  },
+  {
+   "t": "debaixo",
+   "inicio": 21.282,
+   "fim": 21.602
+  },
+  {
+   "t": "de",
+   "inicio": 21.642,
+   "fim": 21.682
+  },
+  {
+   "t": "feixes",
+   "inicio": 21.842,
+   "fim": 22.162
+  },
+  {
+   "t": "de",
+   "inicio": 22.242,
+   "fim": 22.322
+  },
+  {
+   "t": "ramos.",
+   "inicio": 22.442,
+   "fim": 22.802
+  },
+  {
+   "t": "Depois,",
+   "inicio": 23.394,
+   "fim": 23.842
+  },
+  {
+   "t": "a",
+   "inicio": 24.002,
+   "fim": 24.082
+  },
+  {
+   "t": "casa",
+   "inicio": 24.162,
+   "fim": 24.402
+  },
+  {
+   "t": "pega",
+   "inicio": 24.482,
+   "fim": 24.642
+  },
+  {
+   "t": "fogo.",
+   "inicio": 24.802,
+   "fim": 25.442
+  },
+  {
+   "t": "E",
+   "inicio": 25.482,
+   "fim": 25.522
+  },
+  {
+   "t": "ninguém",
+   "inicio": 25.602,
+   "fim": 25.922
+  },
+  {
+   "t": "sabe",
+   "inicio": 26.082,
+   "fim": 26.322
+  },
+  {
+   "t": "onde",
+   "inicio": 26.402,
+   "fim": 26.482
+  },
+  {
+   "t": "está",
+   "inicio": 26.562,
+   "fim": 26.682
+  },
+  {
+   "t": "Sigismund.",
+   "inicio": 26.722,
+   "fim": 27.562
+  },
+  {
+   "t": "Katzensilber,",
+   "inicio": 27.962,
+   "fim": 28.802
+  },
+  {
+   "t": "A",
+   "inicio": 28.842,
+   "fim": 28.882
+  },
+  {
+   "t": "Mica",
+   "inicio": 28.962,
+   "fim": 29.202
+  },
+  {
+   "t": "Prateada,",
+   "inicio": 29.282,
+   "fim": 30.002
+  },
+  {
+   "t": "de",
+   "inicio": 30.082,
+   "fim": 30.162
+  },
+  {
+   "t": "Adalbert",
+   "inicio": 30.242,
+   "fim": 30.722
+  },
+  {
+   "t": "Stifter.",
+   "inicio": 30.802,
+   "fim": 31.442
+  },
+  {
+   "t": "Tradução",
+   "inicio": 31.562,
+   "fim": 31.922
+  },
+  {
+   "t": "direta",
+   "inicio": 32.002,
+   "fim": 32.322
+  },
+  {
+   "t": "do",
+   "inicio": 32.402,
+   "fim": 32.482
+  },
+  {
+   "t": "alemão.",
+   "inicio": 32.602,
+   "fim": 33.122
+  },
+  {
+   "t": "Comente",
+   "inicio": 33.202,
+   "fim": 33.522
+  },
+  {
+   "t": "mica,",
+   "inicio": 33.602,
+   "fim": 34.082
+  },
+  {
+   "t": "e",
+   "inicio": 34.122,
+   "fim": 34.162
+  },
+  {
+   "t": "eu",
+   "inicio": 34.202,
+   "fim": 34.242
+  },
+  {
+   "t": "te",
+   "inicio": 34.322,
+   "fim": 34.402
+  },
+  {
+   "t": "mando",
+   "inicio": 34.482,
+   "fim": 34.562
+  },
+  {
+   "t": "o",
+   "inicio": 34.602,
+   "fim": 34.642
   },
   {
    "t": "link.",
-   "inicio": 34.8,
-   "fim": 35.28
+   "inicio": 34.722,
+   "fim": 35.202
   }
- ]
+ ],
+ "emenda": {
+  "gancho": "gancho2",
+  "delta": -0.078,
+  "corte_original": 6.844
+ }
 }

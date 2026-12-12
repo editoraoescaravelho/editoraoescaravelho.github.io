@@ -54,6 +54,23 @@ Estudo completo (com fontes): https://claude.ai/artifact/Ry2iDL3AtcFSFc3GNJAA1C
 
 Revisão: `videos/scripts/folha_gancho.py` monta a folha com o quadro 0 e o quadro de 1,5 s de cada Reels. Os Reels 28, 35 e 41 foram refeitos por estas regras; os já postados (09, 18, 22, 23, 26, 29, 32, 40, 43) ficam como estão. Os documentários seguem as mesmas regras no chat de documentários.
 
+## Os 2 primeiros segundos (regra permanente, Mestre, 12/12/2026)
+
+**Dados (visualizações em 12/12/2026):**
+
+| Post | Como abre | Views |
+| --- | --- | --- |
+| 55 "Nada mais sério" (O Duplo) | afirmação forte e estranha, frase do autor sobre a obra | **493** |
+| Documentários "Como nasceu…" | contexto | **22** e **8** |
+| 14 Bergkristall de Natal | cenário: "Véspera de Natal, nos Alpes" | **16** |
+
+Conclusão: o que decide são os dois primeiros segundos. Regra para **todo Reels daqui para frente** (Reels curtos e documentários):
+1. **A primeira fala é gancho**: afirmação estranha, conflito ou pergunta. Nunca cenário, título do livro, nome do autor ou ano.
+2. **O primeiro quadro tem texto na tela que funciona sem som**: título e subtítulo do quadro 0 já dizem o conflito (subtítulo sem título do livro, data ou revista).
+3. **O título do livro entra depois.**
+
+Aplicado em 12/12: aberturas regravadas (só o gancho, emendado na narração original) nos Reels 63, 64, 65 e 66; texto do quadro 0 trocado nos 61 e 62, que já abriam com gancho na fala; ganchos novos nos documentários 58 (palavra do Duplo), 59 (Krakatit) e 60 (Nabokov), e o 57 (estepe) já abria certo. Como fazer: skill `documentario-literario`, seção 2-0, e `videos/scripts/emendar_abertura.py`.
+
 ## Conversa com o leitor (tipo de post, 02/12/2026)
 
 Tipo a mais no calendário, sem substituir os outros: posts de interação, que não vendem nada, para fidelizar e movimentar o perfil.
