@@ -587,7 +587,7 @@ const CenaLivro: React.FC<CenaProps> = ({ p, livro }) => {
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 150 }}>
         <TituloFenda texto={livro.titulo} inicio={2} tamanho={190} passo={1.6} />
       </AbsoluteFill>
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 440, transform: `scale(${interpolate(frame, [0, dur], [1.0, 1.07])})` }}>
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 490, transform: `scale(${interpolate(frame, [0, dur], [1.0, 1.07])})` }}>
         <Livro3D livro={livro} src={capaLocal(livro)} largura={520} inicio={0} />
       </AbsoluteFill>
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 1300 }}>
@@ -763,8 +763,10 @@ const CenaVersus: React.FC<CenaProps> = ({ b, p, livro, nar, inicio }) => {
   const palavra = str(b.palavra2);
   const t2 = palavra ? quadroDaPalavra(nar, palavra, inicio / FPS) - inicio - 6 : 16;
   const corte = interpolate(frame, [0, 14], [0, 1], { ...clamp, easing: mola });
-  const yE = 960 + (1 - corte) * 900;
-  const yD = 870 + (1 - corte) * 900;
+  // na virada, a lâmina sobe e o verde toma dois terços da tela; o papel encolhe para cima
+  const sobe = interpolate(frame, [t2 - 6, t2 + 10], [0, 1], { ...clamp, easing: mola });
+  const yE = 960 + (1 - corte) * 900 - sobe * 300;
+  const yD = 870 + (1 - corte) * 900 - sobe * 300;
   const u1 = interpolate(frame, [0, 10], [0, 1], { ...clamp, easing: mola });
   const u2 = interpolate(frame, [t2, t2 + 12], [0, 1], { ...clamp, easing: mola });
   const deriva = interpolate(frame, [0, dur], [0, 1]);
@@ -779,7 +781,7 @@ const CenaVersus: React.FC<CenaProps> = ({ b, p, livro, nar, inicio }) => {
         <line x1={0} y1={yE} x2={1080} y2={yD} stroke={COR.douradoClaro} strokeWidth={5} style={{ filter: `drop-shadow(0 0 14px ${COR.dourado})` }} />
       </svg>
       {/* a obra famosa */}
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 230, transform: `translateX(${-deriva * 16}px)` }}>
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 230, transformOrigin: "50% 20%", transform: `translateX(${-deriva * 16}px) translateY(${-sobe * 10}px) scale(${1.04 - deriva * 0.04 - sobe * 0.26})` }}>
         <Rotulo texto={str(b.rotulo1, p.de.titulo)} inicio={-30} cor="#5A3E12" tamanho={30} />
         <div style={{ height: 380, display: "flex", alignItems: "center", padding: "0 80px" }}>
           <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: Number(b.tam1 ?? 90), lineHeight: 1.06, textAlign: "center", color: TINTA, opacity: u1, transform: `translateX(${(1 - u1) * -100}px)`, filter: `blur(${(1 - u1) * 8}px)` }}>
@@ -788,7 +790,7 @@ const CenaVersus: React.FC<CenaProps> = ({ b, p, livro, nar, inicio }) => {
         </div>
       </AbsoluteFill>
       {/* o nosso livro */}
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1000, transform: `translateX(${deriva * 16}px)` }}>
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1000, transform: `translateX(${deriva * 16}px) translateY(${-sobe * 250}px) scale(${1 + sobe * 0.05 + deriva * 0.03})` }}>
         <div style={{ opacity: interpolate(frame, [t2 - 4, t2 + 6], [0, 1], clamp) }}>
           <Rotulo texto={str(b.rotulo2, livro.titulo)} inicio={t2 - 4} cor={COR.dourado} tamanho={30} />
         </div>
@@ -812,7 +814,7 @@ const CenaGravura: React.FC<CenaProps> = ({ b }) => {
   const tam = Number(b.tamanho ?? 92);
   // o texto termina em y 1360 (a legenda começa em 1400); a imagem fica inteira acima dele (nada sobre texto)
   const altura = 1360 - linhas.length * tam * 1.06 - 70 - 210;
-  const zoom = interpolate(f, [0, dur], [1.0, 1.06]);
+  const zoom = interpolate(f, [0, dur], [1.0, 1.12]);
   const imagem = str(b.imagem);
   const nome = str(b.gravura);
   const url = `url(${staticFile(`ilustracoes/mascaras/${nome}.webp`)})`;
@@ -846,9 +848,23 @@ const CenaGravura: React.FC<CenaProps> = ({ b }) => {
 };
 
 /** Cartela: só a frase, grande; claro (papel) ou escuro (noite). Um fio dourado se traça embaixo. */
-const CenaCartela: React.FC<CenaProps> = ({ b }) => {
+const CenaCartela: React.FC<CenaProps> = (props) => {
+  const { b, nar, inicio } = props;
   const f = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
+  if (b.inunda && b.tom === "claro") {
+    // começa no papel; na palavra marcada, a tinta toma a tela a partir do centro e a frase reaparece clara
+    const tI = quadroDaPalavra(nar, str(b.inunda), inicio / FPS) - inicio;
+    const u = interpolate(f, [tI - 2, tI + 12], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+    return (
+      <AbsoluteFill style={{ transform: tremida(f, tI + 2, 8) }}>
+        <CenaCartela {...props} b={{ ...b, inunda: undefined }} />
+        <AbsoluteFill style={{ clipPath: `circle(${u * 120}% at 50% 40%)` }}>
+          <CenaCartela {...props} b={{ ...b, inunda: undefined, tom: "escuro" }} />
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
   const claro = b.tom === "claro";
   const linhas = str(b.texto, b.fala).split("\n");
   const tam = Number(b.tamanho ?? 112);

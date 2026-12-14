@@ -318,7 +318,9 @@
           "tipo": "cartela",
           "fala": "E é aí que a história começa a ficar escura.",
           "texto": "E aí começa\no *escuro*",
-          "tag": "whispers"
+          "tag": "whispers",
+          "tom": "claro",
+          "inunda": "escura"
         },
         {
           "id": "aviso",
