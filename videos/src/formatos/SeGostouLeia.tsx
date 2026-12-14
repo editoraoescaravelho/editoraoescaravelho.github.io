@@ -580,18 +580,34 @@ const CenaRosto: React.FC<CenaProps> = ({ b, livro }) => {
 const CenaLivro: React.FC<CenaProps> = ({ p, livro }) => {
   const frame = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
+  // título longo em duas linhas, quebrado no espaço mais perto do meio; o livro desce para não encostar nele
+  const t = livro.titulo;
+  let linhas = [t];
+  if (t.length > 14 && t.includes(" ")) {
+    const meio = t.length / 2;
+    const esp = [...t].map((c, i) => (c === " " ? i : -1)).filter((i) => i > 0);
+    const k = esp.reduce((m, i) => (Math.abs(i - meio) < Math.abs(m - meio) ? i : m), esp[0]);
+    linhas = [t.slice(0, k), t.slice(k + 1)];
+  }
+  const tam = Math.min(190, Math.floor(920 / (0.56 * Math.max(...linhas.map((l) => l.length)))));
+  const topoLivro = Math.max(490, Math.round(150 + tam * (1.25 + (linhas.length - 1) * 1.03) + 95));
+  const largura = linhas.length > 1 ? 420 : 490;
   return (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 46%, ${COR.verdeMedio}, ${COR.verdeFundo} 70%)` }}>
       <Feixes forca={0.38} angulo={10} x={55} />
       <Poeira n={90} semente="livro" forca={1.2} deriva={frame * 3} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 150 }}>
-        <TituloFenda texto={livro.titulo} inicio={2} tamanho={190} passo={1.6} />
+        {linhas.map((l, i) => (
+          <div key={i} style={{ marginTop: i ? -tam * 0.22 : 0 }}>
+            <TituloFenda texto={l} inicio={2 + i * 8} tamanho={tam} passo={1.6} />
+          </div>
+        ))}
       </AbsoluteFill>
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 490, transform: `scale(${interpolate(frame, [0, dur], [1.0, 1.07])})` }}>
-        <Livro3D livro={livro} src={capaLocal(livro)} largura={520} inicio={0} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: topoLivro, transform: `scale(${interpolate(frame, [0, dur], [1.0, 1.05])})`, transformOrigin: "50% 40%" }}>
+        <Livro3D livro={livro} src={capaLocal(livro)} largura={largura} inicio={0} />
       </AbsoluteFill>
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1300 }}>
-        <Rotulo texto={p.selo} inicio={30} tamanho={32} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1335 }}>
+        <Rotulo texto={p.selo} inicio={30} tamanho={30} />
       </AbsoluteFill>
       <Clarao forca={0.45} />
     </AbsoluteFill>
@@ -698,8 +714,23 @@ const CenaGanchoLivre: React.FC<CenaProps> = ({ p }) => {
 };
 
 /** Contagem: o ano da obra famosa rola até o ano do nosso livro (ou, se for o mesmo, o carimbo bate). */
-const CenaContagem: React.FC<CenaProps> = ({ b }) => {
+const CenaContagem: React.FC<CenaProps> = (props) => {
+  const { b, nar, inicio } = props;
   const frame = useCurrentFrame();
+  if (b.de === b.para && b.inunda) {
+    const tI = quadroDaPalavra(nar, str(b.inunda), inicio / FPS) - inicio;
+    const u = interpolate(frame, [tI - 2, tI + 12], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+    return (
+      <AbsoluteFill>
+        <CenaContagem {...props} b={{ ...b, inunda: undefined, carimbo: "", rotulo_para: b.rotulo_de }} />
+        <AbsoluteFill style={{ clipPath: `circle(${u * 120}% at 50% 30%)` }}>
+          <Sequence from={tI} layout="none">
+            <CenaContagem {...props} b={{ ...b, inunda: undefined, tom: "escuro" }} />
+          </Sequence>
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
   const { durationInFrames: dur } = useVideoConfig();
   const de = Number(b.de);
   const para = Number(b.para);
@@ -717,7 +748,7 @@ const CenaContagem: React.FC<CenaProps> = ({ b }) => {
       <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 330, lineHeight: 1, marginTop: 50, color: chegou && !mesmo ? "#8A5A16" : tinta, fontVariantNumeric: "lining-nums tabular-nums", filter: `blur(${Math.sin(u * Math.PI) * 5}px)`, letterSpacing: "-0.02em" }}>
         {mesmo ? de : n}
       </div>
-      {mesmo ? (
+      {mesmo && str(b.carimbo, "o mesmo ano") === "" ? null : mesmo ? (
         <div
           style={{
             marginTop: 30,

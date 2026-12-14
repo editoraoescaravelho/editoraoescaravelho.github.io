@@ -376,8 +376,10 @@
           "fala": "saiba que no mesmo ano, mil oitocentos e quarenta e cinco, Stifter deixou duas crianças sozinhas na neve.",
           "de": "1845",
           "para": "1845",
-          "rotulo_para": "Andersen · Stifter",
-          "carimbo": "O mesmo ano"
+          "rotulo_para": "Stifter",
+          "carimbo": "O mesmo ano",
+          "rotulo_de": "Andersen",
+          "inunda": "Stifter"
         },
         {
           "id": "noite",
@@ -426,9 +428,9 @@
           "tipo": "cartela",
           "fala": "Todo mundo sabe como termina a história de Andersen.",
           "texto": "Todo mundo sabe\ncomo termina *Andersen*",
-          "neve": true,
-          "fundo": "radial-gradient(ellipse at 50% 35%, #23384A, #050B10 75%)",
-          "tag": "serious"
+          "tag": "serious",
+          "tom": "claro",
+          "inunda": "termina"
         },
         {
           "id": "ler",
@@ -531,7 +533,7 @@
           "tipo": "cartela",
           "fala": "Você vai perecer muitas vezes... e nunca vai perecer.",
           "texto": "“Você vai perecer muitas vezes\ne *nunca vai perecer*”",
-          "tamanho": 92,
+          "tamanho": 84,
           "tag": "whispers"
         },
         {
