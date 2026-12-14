@@ -77,6 +77,7 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 69 | `69-reels-se-gostou-dom-casmurro` | reels | MP4, 57 s | 14/12, formato prioritário SeGostouLeia (o 56 fez 1.182 views). Ponte Dom Casmurro → Turmalin (nº 05). Gancho nomeia a obra em 1,2 s. Medalhões de César, Augusto, Nero e Massinissa (cap. II) × o quarto de retratos de homens célebres; Escobar × Dall; a dúvida de Capitu × a mulher que conta tudo. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Beethoven, quarteto op. 18 nº 6, La Malinconia. Sem o que acontece depois da confissão. |
 | 70 | `70-reels-se-gostou-vendedora-fosforos` | reels | MP4, 55 s | 14/12, formato prioritário SeGostouLeia. Ponte A Pequena Vendedora de Fósforos (Andersen) → Bergkristall (nº 06). Gancho nomeia a obra em 1,1 s. O mesmo ano, 1845; a rua no Ano-Novo × a montanha no Natal; os fósforos × o café da avó; a luz entre as estrelas. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Schubert, sonata D 664, andante. Sem o desfecho de Stifter. |
 | 71 | `71-reels-se-gostou-grande-sertao` | reels | MP4, 60 s | 14/12, formato prioritário SeGostouLeia. Ponte Grande Sertão: Veredas → O Peregrino Encantado (nº 02). Gancho nomeia a obra em 1,0 s. A vida inteira contada a quem ouve; jagunço × cativo na estepe; a encruzilhada × o monge morto e a profecia; retrato de Leskov e a litografia de Valaam (1864). Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Dvořák, quarteto Americano, lento. |
+| 72 | `72-catalogo-nove-livros` | carrossel | 5 imagens | Post para FIXAR no topo do perfil, no lugar do nº 01 (que só listava 01 a 06). Lista os nove livros à venda (01 a 09; o 09, coletânea Bunte Steine, entrou à venda em 14/12/2026). Krakatit (10) só como "em breve", sem data. A 1ª lâmina funciona sozinha. |
 
 ## Legendas
 
@@ -682,4 +683,11 @@ E o aviso se cumpre, à risca.
 Qual dos dois narradores você ouviria a noite inteira?
 Leia a amostra grátis: nº 02 no link da bio.
 #grandesertaoveredas #guimaraesrosa #leskov #literaturarussa #dicadeleitura
+
+### 72 · catalogo-nove-livros
+
+Viu um livro nos nossos vídeos? Procure pelo número: 01 O Duplo · 02 O Peregrino Encantado · 03 Granit · 04 Kalkstein · 05 Turmalin · 06 Bergkristall · 07 Katzensilber · 08 Bergmilch · 09 Bunte Steine (as seis narrativas num volume).
+Clássicos em novas traduções, direto do russo e do alemão. Todos com amostra grátis. Em breve, o nº 10: Krakatit, do tcheco.
+Comente o número e eu te mando o link no direct. Ou procure pelo número no link da bio.
+#literaturaclassica #clássicos #dostoiévski #stifter #livros
 
