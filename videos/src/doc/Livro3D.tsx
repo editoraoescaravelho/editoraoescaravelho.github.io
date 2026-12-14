@@ -100,7 +100,9 @@ export const Livro3D: React.FC<Props> = ({ livro, src, largura = 500, inicio = 0
           }}
         >
           {espessura > 22 ? (
+            // o título da lombada é parte do objeto livro: a checagem de sobreposição o conta como ornamento
             <div
+              data-ornamento
               style={{
                 transform: "rotate(90deg)",
                 whiteSpace: "nowrap",

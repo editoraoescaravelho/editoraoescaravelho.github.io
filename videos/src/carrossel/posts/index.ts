@@ -13,9 +13,10 @@ import { DOIS_DOSTOIEVSKIS } from "./DoisDostoievskis";
 import { LEI_SUAVE } from "./LeiSuave";
 import { OUTRO_VOCE } from "./OutroVoce";
 import { QUAL_PEDRA } from "./QualPedra";
+import { CATALOGO_NOVE } from "./CatalogoNove";
 
 // Carrosséis autorais: cada um tem direção de arte própria (um arquivo por post).
 // Composição "Post-<id>", painel de slides × 1080 por 1350; fatiar com
 // python3 scripts/fatiar_carrossel.py --post <id>
 export type Post = { id: string; slides: number; componente: React.FC; largura: number; altura: number };
-export const POSTS: Post[] = [OUTRO_VOCE, DOIS_DOSTOIEVSKIS, CRISTAL_NATAL, DIARIO_DE_BORDO, QUAL_PEDRA, LEI_SUAVE, ...BLOCO1, ...BLOCO2, ...BLOCO3, ...BLOCO4, ...BLOCO5, ...BLOCO6, ...BLOCO7, ...BLOCO8];
+export const POSTS: Post[] = [OUTRO_VOCE, DOIS_DOSTOIEVSKIS, CRISTAL_NATAL, DIARIO_DE_BORDO, QUAL_PEDRA, LEI_SUAVE, ...BLOCO1, ...BLOCO2, ...BLOCO3, ...BLOCO4, ...BLOCO5, ...BLOCO6, ...BLOCO7, ...BLOCO8, CATALOGO_NOVE];
