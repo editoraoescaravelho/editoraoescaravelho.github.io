@@ -381,3 +381,29 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 | Čapek batizou o explosivo com o nome do vulcão | [C] «Čapek jej nazval podle indonéské sopky Krakatoa, která s děsivými následky vybuchla v roce 1883» |
 | publicado em 1924; Prokop, engenheiro químico | [C] «v roce 1924 byl vydán knižně»; «Hlavním hrdinou je chemik inženýr Prokop» |
 | o pó na mesa explode sozinho; arrebenta as janelas; ele cai e grita "Krakatit"; 150 gramas num pote de porcelana, "isso arrebenta Praga inteira"; "em pó, em moléculas, em átomos"; "Eu descobri as explosões atômicas"; 21 anos antes de Hiroshima; gente poderosa caça Prokop | seção "Documentário 5: Krakatit" acima (nossa tradução e fontes ali) |
+
+## Pontes SeGostouLeia de 14/12/2026 (Dom Casmurro, A Pequena Vendedora de Fósforos, Grande Sertão)
+
+**Dom Casmurro → Turmalin (ponte `machado-dom-casmurro`)**
+- *Dom Casmurro*, de Machado de Assis, publicado em 1899 pela Livraria Garnier: https://pt.wikipedia.org/wiki/Dom_Casmurro ("publicado em 1899 pela Livraria Garnier"; o livro saiu em 1900 com data de 1899). Turmalin: 1853, em Bunte Steine (seção Stifter acima). 1899 − 1853 = 46 anos ("quase meio século").
+- Os medalhões: Dom Casmurro, cap. II, texto do Projeto Gutenberg (https://www.gutenberg.org/cache/epub/55752/pg55752.txt): "ao centro das paredes os medalhões de Cesar, Augusto, Nero e Massinissa, com os nomes por baixo". Na fala, "Bentinho tem na parede da sala" (a sala principal da casa que ele reproduziu).
+- O quarto do Rentista: Turmalin no original, https://projekt-gutenberg.org/authors/adalbert-stifter/books/bunte-steine/chapter/6 : „In dem Zimmer waren alle Wände ganz vollständig mit Blättern von Bildnissen berühmter Männer beklebt. Es war kein Stückchen auch nur handgroß, das von der ursprünglichen Wand zu sehen gewesen wäre.“ → "não sobrava um pedaço de parede do tamanho de uma mão" (tradução nossa; na tela, "Nem um palmo de parede", sem aspas).
+- Escobar, o melhor amigo de Bentinho: https://pt.wikipedia.org/wiki/Dom_Casmurro ("No seminário, Bentinho conhece seu melhor amigo, Ezequiel de Sousa Escobar"). A dúvida sobre Capitu: mesma página ("o possível adultério de Capitu"; "a veracidade do adultério").
+- Dall, o ator: mesma página do Turmalin: „Er war ein glänzender Künstler, ein Schauspieler, und bildete damals das Entzücken der Welt“ (em Viena) → "o ator que encantava Viena". Amigo do Rentista e levado por ele à casa: „warum habe er ihn ins Haus geführt“ e „das Verhältnis mit seinem Freunde“.
+- A mulher conta ao marido: „Endlich fing Dall ein Liebesverhältnis mit der Frau des Rentherrn an […] Die Frau selber sagte es endlich in ihrer Angst dem Manne.“ É o começo da história (o vídeo não diz o que vem depois: o sumiço da mulher e o resto ficam de fora).
+- "A turmalina é escura, e o que aqui se conta é muito escuro": seção "Reels frase do autor + enredo" acima (tradução de Teodoro Schmidt).
+
+**A Pequena Vendedora de Fósforos → Bergkristall (ponte `andersen-fosforos`)**
+- Andersen escreveu o conto em 1845: https://de.wikipedia.org/wiki/Das_kleine_M%C3%A4dchen_mit_den_Schwefelh%C3%B6lzern — „Er hat es im Jahre 1845 während eines neuntägigen Aufenthalts auf dem Schloss Gravenstein […] geschrieben“. Bergkristall saiu primeiro em 1845, como "Der heilige Abend" (seção Documentário 5 acima). Daí "no mesmo ano, 1845".
+- A menina na rua na noite de Ano-Novo e os fósforos para se aquecer: mesma página — „Ein kleines Mädchen sitzt am Silvesterabend auf der Straße“; „Verzweifelt vor Kälte zündet das Mädchen eines der Streichhölzchen an“. O final (a menina morre de frio) é conhecido; o vídeo só diz "todo mundo sabe como termina".
+- Konrad e Sanna, véspera de Natal, a neve, o caminho que some, o gelo, o café da avó, "na montanha não se pode dormir", a luz pálida entre as estrelas: seção "Documentário 5" acima ([G] e [W]). Sem o desfecho de Stifter.
+
+**Grande Sertão: Veredas → O Peregrino Encantado (ponte `rosa-grande-sertao`)**
+- *Grande Sertão: Veredas*, de João Guimarães Rosa, José Olympio, 1956: https://pt.wikipedia.org/wiki/Grande_Sert%C3%A3o:_Veredas . O Peregrino Encantado: 1873 (seção Leskov acima). 1956 − 1873 = 83 anos.
+- Riobaldo conta a vida a quem nunca responde: mesma página — "O narrador conta a história a um interlocutor desconhecido, que nunca se pronuncia, a quem ele chama 'Senhor', 'Moço' ou 'Doutor'"; "Riobaldo tece a história de sua vida".
+- Riobaldo jagunço: mesma página ("A história gira em torno do jagunço Riobaldo").
+- A encruzilhada: mesma página — "Em uma noite escura, o narrador vai, então, a uma encruzilhada. Chama o demônio pelo nome e não recebe qualquer tipo de resposta." (Na fala, "vai a uma encruzilhada, de noite, chamar o diabo"; o vídeo não diz se o pacto houve.)
+- Iván conta a vida a desconhecidos num barco no lago Ládoga; hábito de monge, bigode de hussardo; matou um monge sem querer aos onze anos; o morto volta em sonho com a profecia; "o aviso se cumpre à risca": sinopse do nº 02 em `livros.json` e seção Leskov acima (cap. 1).
+- Dez anos cativo na estepe: seção Leskov acima (doc-estepe: "Dez anos inteiros").
+- "Você vai perecer muitas vezes e nunca vai perecer": chamada do nº 02 (nossa tradução; [C] cap. 2 no Documentário 4).
+- Leskov escreveu depois de navegar pelo mesmo lago: viagem de 1872 ao Ládoga e a Valaam, primeira versão enviada em janeiro de 1873 (Documentário 4 acima). Imagem: `historia/ladoga/valaam-1864-sul.jpg` (litografia de 1864, domínio público, `public/historia/FONTES.md`).

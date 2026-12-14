@@ -66,6 +66,9 @@ import peregrinoRecusado from "./peregrino-recusado.json";
 import kalksteinNoveCensuram from "./kalkstein-nove-censuram.json";
 import duploMaisSerioB from "./duplo-mais-serio-b.json";
 import saramagoODuplo from "./saramago-o-duplo.json";
+import machadoDomCasmurro from "./machado-dom-casmurro.json";
+import andersenFosforos from "./andersen-fosforos.json";
+import rosaGrandeSertao from "./rosa-grande-sertao.json";
 import type { Narracao } from "../doc/narracao";
 
 // Índices de narração gerados por scripts/gerar_voz.py (pontes e Reels curtos).
@@ -138,4 +141,7 @@ export const NARRACOES: Record<string, Narracao> = {
   "kalkstein-nove-censuram": kalksteinNoveCensuram as Narracao,
   "duplo-mais-serio-b": duploMaisSerioB as Narracao,
   "saramago-o-duplo": saramagoODuplo as Narracao,
+  "machado-dom-casmurro": machadoDomCasmurro as Narracao,
+  "andersen-fosforos": andersenFosforos as Narracao,
+  "rosa-grande-sertao": rosaGrandeSertao as Narracao,
 };

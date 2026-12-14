@@ -236,6 +236,329 @@
           "fala": "Leia a amostra grátis: número zero um, no link da bio."
         }
       ]
+    },
+    {
+      "id": "machado-dom-casmurro",
+      "gancho": "Se você gostou de",
+      "direto": true,
+      "cenario": "papel",
+      "de": {
+        "titulo": "Dom Casmurro",
+        "autor": "Machado de Assis",
+        "assinatura": "Machado de Assis",
+        "ano": "1899",
+        "fonte": "fontes.md › Dom Casmurro e Turmalin"
+      },
+      "para": "05",
+      "selo": "Nova tradução direta do alemão",
+      "trilha": "audio/musica/beethoven-quarteto6-malinconia.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Se você gostou de Dom Casmurro,"
+        },
+        {
+          "id": "anos",
+          "tipo": "contagem",
+          "fala": "precisa ler o Turmalin, de Stifter, escrito quase meio século antes.",
+          "de": "1899",
+          "para": "1853",
+          "rotulo_de": "Dom Casmurro",
+          "rotulo_para": "Turmalin",
+          "texto": "46 anos antes",
+          "tom": "escuro"
+        },
+        {
+          "id": "parede",
+          "tipo": "versus",
+          "fala": "Bentinho tem na parede da sala César, Augusto, Nero e Massinissa. O Rentista de Stifter cobriu as paredes inteiras com retratos de homens célebres.",
+          "linha1": "César, Augusto, Nero e *Massinissa*",
+          "linha2": "Paredes inteiras de *homens célebres*",
+          "palavra2": "Rentista"
+        },
+        {
+          "id": "palmo",
+          "tipo": "gravura",
+          "fala": "Não sobrava um pedaço de parede do tamanho de uma mão.",
+          "gravura": "Turmalin_T02_retratos_escada",
+          "texto": "Nem um palmo\nde *parede*"
+        },
+        {
+          "id": "amigo",
+          "tipo": "versus",
+          "fala": "Bentinho tem um melhor amigo, Escobar. O Rentista também: Dall, o ator que encantava Viena.",
+          "linha1": "O melhor amigo: *Escobar*",
+          "linha2": "O melhor amigo: *Dall*, o ator",
+          "palavra2": "Rentista"
+        },
+        {
+          "id": "porta",
+          "tipo": "gravura",
+          "fala": "E é o próprio marido quem o põe dentro de casa.",
+          "gravura": "Turmalin_T01_portao",
+          "texto": "Quem abre a porta\né o *marido*",
+          "fundo": "#14100A"
+        },
+        {
+          "id": "duvida",
+          "tipo": "versus",
+          "fala": "Em Dom Casmurro, a dúvida nunca acaba: Capitu traiu ou não traiu? Em Turmalin, não há dúvida: a própria mulher conta tudo ao marido.",
+          "linha1": "Capitu traiu *ou não?*",
+          "linha2": "A mulher *conta tudo*",
+          "palavra2": "Turmalin"
+        },
+        {
+          "id": "escuro",
+          "tipo": "cartela",
+          "fala": "E é aí que a história começa a ficar escura.",
+          "texto": "E aí começa\no *escuro*",
+          "tag": "whispers"
+        },
+        {
+          "id": "aviso",
+          "tipo": "gravura",
+          "fala": "A turmalina é escura, avisa o narrador na primeira linha, e o que aqui se conta é muito escuro.",
+          "gravura": "Turmalin_T08_aposento_subterraneo",
+          "texto": "“o que aqui se conta\né *muito escuro*”",
+          "tamanho": 84,
+          "tag": "serious"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "Turmalin, de Adalbert Stifter, em nova tradução direta do alemão.",
+          "tag": "warmly"
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero cinco, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "andersen-fosforos",
+      "gancho": "Se você chorou com",
+      "direto": true,
+      "cenario": "neve",
+      "de": {
+        "titulo": "A Pequena Vendedora de Fósforos",
+        "tituloTela": "A Pequena Vendedora\nde Fósforos",
+        "autor": "Hans Christian Andersen",
+        "ano": "1845",
+        "fonte": "fontes.md › Andersen e Bergkristall"
+      },
+      "para": "06",
+      "selo": "Nova tradução direta do alemão",
+      "trilha": "audio/musica/schubert-d664-andante.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Se você chorou com A Pequena Vendedora de Fósforos,"
+        },
+        {
+          "id": "ano",
+          "tipo": "contagem",
+          "fala": "saiba que no mesmo ano, mil oitocentos e quarenta e cinco, Stifter deixou duas crianças sozinhas na neve.",
+          "de": "1845",
+          "para": "1845",
+          "rotulo_para": "Andersen · Stifter",
+          "carimbo": "O mesmo ano"
+        },
+        {
+          "id": "noite",
+          "tipo": "versus",
+          "fala": "A menina de Andersen está numa rua da cidade, na noite de Ano-Novo. Konrad e a irmãzinha, Sanna, estão no alto da montanha, na véspera de Natal.",
+          "rotulo2": "Bergkristall",
+          "linha1": "Uma rua, na noite de *Ano-Novo*",
+          "linha2": "A montanha, na véspera de *Natal*",
+          "palavra2": "Konrad"
+        },
+        {
+          "id": "neve",
+          "tipo": "gravura",
+          "fala": "Começa a nevar, o caminho some, e os dois sobem até o gelo.",
+          "gravura": "Bergkristall_B05_marco_neve",
+          "texto": "O caminho *some*",
+          "neve": true
+        },
+        {
+          "id": "fogo",
+          "tipo": "versus",
+          "fala": "Ela acende os fósforos para se aquecer. Ele tem só um vidrinho de café da avó... e não deixa a irmã dormir.",
+          "rotulo2": "Bergkristall",
+          "linha1": "Os *fósforos*",
+          "linha2": "O café da avó, e *nada de dormir*",
+          "palavra2": "tem"
+        },
+        {
+          "id": "dormir",
+          "tipo": "gravura",
+          "fala": "Porque o pai dizia: na montanha, não se pode dormir.",
+          "gravura": "Bergkristall_B08_abrigo_rocha",
+          "texto": "Na montanha,\n*não se pode dormir*"
+        },
+        {
+          "id": "luz",
+          "tipo": "gravura",
+          "fala": "E então, no meio das estrelas, uma luz pálida se acende no céu.",
+          "gravura": "Bergkristall_B07_gelo",
+          "texto": "Uma luz no meio\ndas *estrelas*",
+          "fundo": "#081420",
+          "tag": "whispers"
+        },
+        {
+          "id": "fim",
+          "tipo": "cartela",
+          "fala": "Todo mundo sabe como termina a história de Andersen.",
+          "texto": "Todo mundo sabe\ncomo termina *Andersen*",
+          "neve": true,
+          "fundo": "radial-gradient(ellipse at 50% 35%, #23384A, #050B10 75%)",
+          "tag": "serious"
+        },
+        {
+          "id": "ler",
+          "tipo": "cartela",
+          "fala": "A de Stifter... você vai ter que ler.",
+          "texto": "A de Stifter...\n*você vai ter que ler*",
+          "tom": "claro"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "Bergkristall, de Adalbert Stifter, em nova tradução direta do alemão.",
+          "tag": "warmly"
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero seis, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "rosa-grande-sertao",
+      "gancho": "Se você gostou de",
+      "direto": true,
+      "cenario": "papel",
+      "de": {
+        "titulo": "Grande Sertão: Veredas",
+        "tituloTela": "Grande Sertão:\nVeredas",
+        "autor": "João Guimarães Rosa",
+        "assinatura": "Guimarães Rosa",
+        "ano": "1956",
+        "fonte": "fontes.md › Grande Sertão e O Peregrino Encantado"
+      },
+      "para": "02",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/dvorak-americano-lento.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Se você gostou de Grande Sertão: Veredas,"
+        },
+        {
+          "id": "anos",
+          "tipo": "contagem",
+          "fala": "precisa conhecer o peregrino de Leskov, oitenta e três anos mais velho.",
+          "de": "1956",
+          "para": "1873",
+          "rotulo_de": "Grande Sertão",
+          "rotulo_para": "O Peregrino Encantado",
+          "texto": "83 anos antes",
+          "tom": "escuro"
+        },
+        {
+          "id": "conta",
+          "tipo": "versus",
+          "fala": "Riobaldo conta a vida inteira a um senhor que nunca responde. Iván Severiánitch conta a vida inteira a desconhecidos, num barco, no lago Ládoga.",
+          "rotulo1": "Grande Sertão",
+          "rotulo2": "O Peregrino Encantado",
+          "linha1": "A vida inteira, para *um senhor*",
+          "linha2": "A vida inteira, *num barco*",
+          "palavra2": "Ivan"
+        },
+        {
+          "id": "homem",
+          "tipo": "gravura",
+          "fala": "Um homem enorme, de hábito de monge e bigode de hussardo.",
+          "imagem": "historia/ladoga/valaam-1864-sul.jpg",
+          "texto": "Hábito de monge,\nbigode de *hussardo*"
+        },
+        {
+          "id": "jaguno",
+          "tipo": "versus",
+          "fala": "Riobaldo foi jagunço. Iván matou um monge sem querer, aos onze anos... e passou dez anos cativo na estepe.",
+          "rotulo1": "Grande Sertão",
+          "rotulo2": "O Peregrino Encantado",
+          "linha1": "*Jagunço*",
+          "linha2": "Dez anos *cativo na estepe*",
+          "palavra2": "Ivan",
+          "tam1": 120
+        },
+        {
+          "id": "pacto",
+          "tipo": "versus",
+          "fala": "Riobaldo vai a uma encruzilhada, de noite, chamar o diabo. Para Iván, quem volta é o monge morto... com uma profecia.",
+          "rotulo1": "Grande Sertão",
+          "rotulo2": "O Peregrino Encantado",
+          "linha1": "Uma *encruzilhada*, de noite",
+          "linha2": "O monge *morto* volta",
+          "palavra2": "Ivan"
+        },
+        {
+          "id": "profecia",
+          "tipo": "cartela",
+          "fala": "Você vai perecer muitas vezes... e nunca vai perecer.",
+          "texto": "“Você vai perecer muitas vezes\ne *nunca vai perecer*”",
+          "tamanho": 92,
+          "tag": "whispers"
+        },
+        {
+          "id": "risca",
+          "tipo": "cartela",
+          "fala": "E o aviso se cumpre, à risca.",
+          "texto": "O aviso se cumpre\n*à risca*",
+          "tom": "claro",
+          "tag": "serious"
+        },
+        {
+          "id": "autor",
+          "tipo": "retrato",
+          "fala": "Leskov escreveu isso em mil oitocentos e setenta e três, depois de navegar pelo mesmo lago.",
+          "nome": "Leskov",
+          "texto": "1873 · lago Ládoga"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Peregrino Encantado, de Nikolai Leskov, em nova tradução direta do russo.",
+          "tag": "warmly"
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero dois, no link da bio."
+        }
+      ]
     }
   ]
 }
