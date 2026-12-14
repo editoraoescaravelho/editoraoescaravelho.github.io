@@ -1,0 +1,856 @@
+{
+ "arquivo": "audio/voz/rosa-grande-sertao.mp3",
+ "duracao": 56.921,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "0cfbc0d24d52",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.4,
+   "palavras": [
+    0,
+    7
+   ]
+  },
+  {
+   "id": "anos",
+   "inicio": 2.52,
+   "fim": 6.8,
+   "palavras": [
+    7,
+    19
+   ]
+  },
+  {
+   "id": "conta",
+   "inicio": 7.04,
+   "fim": 15.6,
+   "palavras": [
+    19,
+    43
+   ]
+  },
+  {
+   "id": "homem",
+   "inicio": 15.92,
+   "fim": 19.76,
+   "palavras": [
+    43,
+    54
+   ]
+  },
+  {
+   "id": "jaguno",
+   "inicio": 20.0,
+   "fim": 27.32,
+   "palavras": [
+    54,
+    73
+   ]
+  },
+  {
+   "id": "pacto",
+   "inicio": 27.52,
+   "fim": 35.52,
+   "palavras": [
+    73,
+    94
+   ]
+  },
+  {
+   "id": "profecia",
+   "inicio": 36.0,
+   "fim": 39.92,
+   "palavras": [
+    94,
+    103
+   ]
+  },
+  {
+   "id": "risca",
+   "inicio": 40.384,
+   "fim": 42.72,
+   "palavras": [
+    103,
+    110
+   ]
+  },
+  {
+   "id": "autor",
+   "inicio": 42.96,
+   "fim": 48.4,
+   "palavras": [
+    110,
+    126
+   ]
+  },
+  {
+   "id": "livro",
+   "inicio": 48.469,
+   "fim": 53.36,
+   "palavras": [
+    126,
+    138
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 53.44,
+   "fim": 56.96,
+   "palavras": [
+    138,
+    149
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Se",
+   "inicio": 0.0,
+   "fim": 0.08
+  },
+  {
+   "t": "você",
+   "inicio": 0.16,
+   "fim": 0.32
+  },
+  {
+   "t": "gostou",
+   "inicio": 0.4,
+   "fim": 0.72
+  },
+  {
+   "t": "de",
+   "inicio": 0.8,
+   "fim": 0.96
+  },
+  {
+   "t": "Grande",
+   "inicio": 1.0,
+   "fim": 1.2
+  },
+  {
+   "t": "Sertão:",
+   "inicio": 1.28,
+   "fim": 1.76
+  },
+  {
+   "t": "Veredas,",
+   "inicio": 1.84,
+   "fim": 2.4
+  },
+  {
+   "t": "precisa",
+   "inicio": 2.52,
+   "fim": 2.88
+  },
+  {
+   "t": "conhecer",
+   "inicio": 2.96,
+   "fim": 3.36
+  },
+  {
+   "t": "o",
+   "inicio": 3.413,
+   "fim": 3.467
+  },
+  {
+   "t": "peregrino",
+   "inicio": 3.52,
+   "fim": 4.0
+  },
+  {
+   "t": "de",
+   "inicio": 4.08,
+   "fim": 4.16
+  },
+  {
+   "t": "Leskov,",
+   "inicio": 4.28,
+   "fim": 4.88
+  },
+  {
+   "t": "oitenta",
+   "inicio": 4.96,
+   "fim": 5.36
+  },
+  {
+   "t": "e",
+   "inicio": 5.44,
+   "fim": 5.52
+  },
+  {
+   "t": "três",
+   "inicio": 5.56,
+   "fim": 5.68
+  },
+  {
+   "t": "anos",
+   "inicio": 5.84,
+   "fim": 6.0
+  },
+  {
+   "t": "mais",
+   "inicio": 6.08,
+   "fim": 6.24
+  },
+  {
+   "t": "velho.",
+   "inicio": 6.36,
+   "fim": 6.8
+  },
+  {
+   "t": "Riobaldo",
+   "inicio": 7.04,
+   "fim": 7.6
+  },
+  {
+   "t": "conta",
+   "inicio": 7.68,
+   "fim": 7.867
+  },
+  {
+   "t": "a",
+   "inicio": 7.893,
+   "fim": 7.92
+  },
+  {
+   "t": "vida",
+   "inicio": 8.0,
+   "fim": 8.16
+  },
+  {
+   "t": "inteira",
+   "inicio": 8.32,
+   "fim": 8.56
+  },
+  {
+   "t": "a",
+   "inicio": 8.6,
+   "fim": 8.64
+  },
+  {
+   "t": "um",
+   "inicio": 8.68,
+   "fim": 8.72
+  },
+  {
+   "t": "senhor",
+   "inicio": 8.8,
+   "fim": 9.12
+  },
+  {
+   "t": "que",
+   "inicio": 9.2,
+   "fim": 9.28
+  },
+  {
+   "t": "nunca",
+   "inicio": 9.44,
+   "fim": 9.6
+  },
+  {
+   "t": "responde.",
+   "inicio": 9.68,
+   "fim": 10.44
+  },
+  {
+   "t": "Iván",
+   "inicio": 10.64,
+   "fim": 10.96
+  },
+  {
+   "t": "Severiánitch",
+   "inicio": 11.04,
+   "fim": 11.76
+  },
+  {
+   "t": "conta",
+   "inicio": 11.88,
+   "fim": 12.027
+  },
+  {
+   "t": "a",
+   "inicio": 12.053,
+   "fim": 12.08
+  },
+  {
+   "t": "vida",
+   "inicio": 12.16,
+   "fim": 12.32
+  },
+  {
+   "t": "inteira",
+   "inicio": 12.48,
+   "fim": 12.72
+  },
+  {
+   "t": "a",
+   "inicio": 12.76,
+   "fim": 12.8
+  },
+  {
+   "t": "desconhecidos,",
+   "inicio": 12.88,
+   "fim": 13.84
+  },
+  {
+   "t": "num",
+   "inicio": 13.92,
+   "fim": 14.08
+  },
+  {
+   "t": "barco,",
+   "inicio": 14.2,
+   "fim": 14.64
+  },
+  {
+   "t": "no",
+   "inicio": 14.68,
+   "fim": 14.72
+  },
+  {
+   "t": "lago",
+   "inicio": 14.8,
+   "fim": 15.04
+  },
+  {
+   "t": "Ládoga.",
+   "inicio": 15.12,
+   "fim": 15.6
+  },
+  {
+   "t": "Um",
+   "inicio": 15.92,
+   "fim": 16.0
+  },
+  {
+   "t": "homem",
+   "inicio": 16.08,
+   "fim": 16.32
+  },
+  {
+   "t": "enorme,",
+   "inicio": 16.44,
+   "fim": 17.12
+  },
+  {
+   "t": "de",
+   "inicio": 17.2,
+   "fim": 17.28
+  },
+  {
+   "t": "hábito",
+   "inicio": 17.307,
+   "fim": 17.6
+  },
+  {
+   "t": "de",
+   "inicio": 17.64,
+   "fim": 17.68
+  },
+  {
+   "t": "monge",
+   "inicio": 17.76,
+   "fim": 18.16
+  },
+  {
+   "t": "e",
+   "inicio": 18.32,
+   "fim": 18.36
+  },
+  {
+   "t": "bigode",
+   "inicio": 18.4,
+   "fim": 18.88
+  },
+  {
+   "t": "de",
+   "inicio": 18.92,
+   "fim": 18.96
+  },
+  {
+   "t": "hussardo.",
+   "inicio": 19.04,
+   "fim": 19.76
+  },
+  {
+   "t": "Riobaldo",
+   "inicio": 20.0,
+   "fim": 20.56
+  },
+  {
+   "t": "foi",
+   "inicio": 20.6,
+   "fim": 20.72
+  },
+  {
+   "t": "jagunço.",
+   "inicio": 20.76,
+   "fim": 21.52
+  },
+  {
+   "t": "Iván",
+   "inicio": 21.68,
+   "fim": 22.0
+  },
+  {
+   "t": "matou",
+   "inicio": 22.08,
+   "fim": 22.4
+  },
+  {
+   "t": "um",
+   "inicio": 22.44,
+   "fim": 22.48
+  },
+  {
+   "t": "monge",
+   "inicio": 22.56,
+   "fim": 22.88
+  },
+  {
+   "t": "sem",
+   "inicio": 22.96,
+   "fim": 23.12
+  },
+  {
+   "t": "querer,",
+   "inicio": 23.24,
+   "fim": 23.68
+  },
+  {
+   "t": "aos",
+   "inicio": 23.8,
+   "fim": 23.92
+  },
+  {
+   "t": "onze",
+   "inicio": 24.0,
+   "fim": 24.16
+  },
+  {
+   "t": "anos...",
+   "inicio": 24.32,
+   "fim": 24.96
+  },
+  {
+   "t": "e",
+   "inicio": 25.0,
+   "fim": 25.04
+  },
+  {
+   "t": "passou",
+   "inicio": 25.12,
+   "fim": 25.44
+  },
+  {
+   "t": "dez",
+   "inicio": 25.6,
+   "fim": 25.76
+  },
+  {
+   "t": "anos",
+   "inicio": 25.84,
+   "fim": 26.0
+  },
+  {
+   "t": "cativo",
+   "inicio": 26.08,
+   "fim": 26.48
+  },
+  {
+   "t": "na",
+   "inicio": 26.56,
+   "fim": 26.64
+  },
+  {
+   "t": "estepe.",
+   "inicio": 26.76,
+   "fim": 27.32
+  },
+  {
+   "t": "Riobaldo",
+   "inicio": 27.52,
+   "fim": 28.08
+  },
+  {
+   "t": "vai",
+   "inicio": 28.12,
+   "fim": 28.24
+  },
+  {
+   "t": "a",
+   "inicio": 28.28,
+   "fim": 28.32
+  },
+  {
+   "t": "uma",
+   "inicio": 28.36,
+   "fim": 28.4
+  },
+  {
+   "t": "encruzilhada,",
+   "inicio": 28.48,
+   "fim": 29.36
+  },
+  {
+   "t": "de",
+   "inicio": 29.44,
+   "fim": 29.52
+  },
+  {
+   "t": "noite,",
+   "inicio": 29.6,
+   "fim": 30.08
+  },
+  {
+   "t": "chamar",
+   "inicio": 30.16,
+   "fim": 30.48
+  },
+  {
+   "t": "o",
+   "inicio": 30.52,
+   "fim": 30.56
+  },
+  {
+   "t": "diabo.",
+   "inicio": 30.64,
+   "fim": 31.2
+  },
+  {
+   "t": "Para",
+   "inicio": 31.36,
+   "fim": 31.52
+  },
+  {
+   "t": "Iván,",
+   "inicio": 31.6,
+   "fim": 32.16
+  },
+  {
+   "t": "quem",
+   "inicio": 32.2,
+   "fim": 32.32
+  },
+  {
+   "t": "volta",
+   "inicio": 32.48,
+   "fim": 32.88
+  },
+  {
+   "t": "é",
+   "inicio": 33.04,
+   "fim": 33.12
+  },
+  {
+   "t": "o",
+   "inicio": 33.147,
+   "fim": 33.173
+  },
+  {
+   "t": "monge",
+   "inicio": 33.2,
+   "fim": 33.52
+  },
+  {
+   "t": "morto...",
+   "inicio": 33.68,
+   "fim": 34.4
+  },
+  {
+   "t": "com",
+   "inicio": 34.48,
+   "fim": 34.56
+  },
+  {
+   "t": "uma",
+   "inicio": 34.64,
+   "fim": 34.72
+  },
+  {
+   "t": "profecia.",
+   "inicio": 34.8,
+   "fim": 35.52
+  },
+  {
+   "t": "Você",
+   "inicio": 36.0,
+   "fim": 36.24
+  },
+  {
+   "t": "vai",
+   "inicio": 36.32,
+   "fim": 36.4
+  },
+  {
+   "t": "perecer",
+   "inicio": 36.48,
+   "fim": 36.96
+  },
+  {
+   "t": "muitas",
+   "inicio": 37.12,
+   "fim": 37.6
+  },
+  {
+   "t": "vezes...",
+   "inicio": 37.68,
+   "fim": 38.48
+  },
+  {
+   "t": "e",
+   "inicio": 38.52,
+   "fim": 38.56
+  },
+  {
+   "t": "nunca",
+   "inicio": 38.8,
+   "fim": 39.12
+  },
+  {
+   "t": "vai",
+   "inicio": 39.2,
+   "fim": 39.28
+  },
+  {
+   "t": "perecer.",
+   "inicio": 39.36,
+   "fim": 39.92
+  },
+  {
+   "t": "E",
+   "inicio": 40.384,
+   "fim": 40.4
+  },
+  {
+   "t": "o",
+   "inicio": 40.44,
+   "fim": 40.48
+  },
+  {
+   "t": "aviso",
+   "inicio": 40.56,
+   "fim": 40.96
+  },
+  {
+   "t": "se",
+   "inicio": 41.08,
+   "fim": 41.2
+  },
+  {
+   "t": "cumpre,",
+   "inicio": 41.24,
+   "fim": 41.84
+  },
+  {
+   "t": "à",
+   "inicio": 41.88,
+   "fim": 41.92
+  },
+  {
+   "t": "risca.",
+   "inicio": 42.0,
+   "fim": 42.72
+  },
+  {
+   "t": "Leskov",
+   "inicio": 42.96,
+   "fim": 43.44
+  },
+  {
+   "t": "escreveu",
+   "inicio": 43.48,
+   "fim": 43.84
+  },
+  {
+   "t": "isso",
+   "inicio": 43.92,
+   "fim": 44.08
+  },
+  {
+   "t": "em",
+   "inicio": 44.16,
+   "fim": 44.24
+  },
+  {
+   "t": "mil",
+   "inicio": 44.32,
+   "fim": 44.4
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 44.48,
+   "fim": 45.04
+  },
+  {
+   "t": "e",
+   "inicio": 45.08,
+   "fim": 45.12
+  },
+  {
+   "t": "setenta",
+   "inicio": 45.2,
+   "fim": 45.44
+  },
+  {
+   "t": "e",
+   "inicio": 45.52,
+   "fim": 45.6
+  },
+  {
+   "t": "três,",
+   "inicio": 45.68,
+   "fim": 46.08
+  },
+  {
+   "t": "depois",
+   "inicio": 46.16,
+   "fim": 46.48
+  },
+  {
+   "t": "de",
+   "inicio": 46.56,
+   "fim": 46.6
+  },
+  {
+   "t": "navegar",
+   "inicio": 46.64,
+   "fim": 47.04
+  },
+  {
+   "t": "pelo",
+   "inicio": 47.12,
+   "fim": 47.28
+  },
+  {
+   "t": "mesmo",
+   "inicio": 47.36,
+   "fim": 47.68
+  },
+  {
+   "t": "lago.",
+   "inicio": 47.72,
+   "fim": 48.4
+  },
+  {
+   "t": "O",
+   "inicio": 48.469,
+   "fim": 48.48
+  },
+  {
+   "t": "Peregrino",
+   "inicio": 48.56,
+   "fim": 49.04
+  },
+  {
+   "t": "Encantado,",
+   "inicio": 49.12,
+   "fim": 49.84
+  },
+  {
+   "t": "de",
+   "inicio": 49.92,
+   "fim": 49.96
+  },
+  {
+   "t": "Nikolai",
+   "inicio": 50.0,
+   "fim": 50.4
+  },
+  {
+   "t": "Leskov,",
+   "inicio": 50.48,
+   "fim": 51.2
+  },
+  {
+   "t": "em",
+   "inicio": 51.28,
+   "fim": 51.36
+  },
+  {
+   "t": "nova",
+   "inicio": 51.48,
+   "fim": 51.6
+  },
+  {
+   "t": "tradução",
+   "inicio": 51.68,
+   "fim": 52.08
+  },
+  {
+   "t": "direta",
+   "inicio": 52.16,
+   "fim": 52.56
+  },
+  {
+   "t": "do",
+   "inicio": 52.64,
+   "fim": 52.72
+  },
+  {
+   "t": "russo.",
+   "inicio": 52.84,
+   "fim": 53.36
+  },
+  {
+   "t": "Leia",
+   "inicio": 53.44,
+   "fim": 53.6
+  },
+  {
+   "t": "a",
+   "inicio": 53.653,
+   "fim": 53.707
+  },
+  {
+   "t": "amostra",
+   "inicio": 53.76,
+   "fim": 54.08
+  },
+  {
+   "t": "grátis:",
+   "inicio": 54.16,
+   "fim": 54.8
+  },
+  {
+   "t": "número",
+   "inicio": 54.907,
+   "fim": 55.12
+  },
+  {
+   "t": "zero",
+   "inicio": 55.2,
+   "fim": 55.36
+  },
+  {
+   "t": "dois,",
+   "inicio": 55.44,
+   "fim": 55.92
+  },
+  {
+   "t": "no",
+   "inicio": 55.96,
+   "fim": 56.0
+  },
+  {
+   "t": "link",
+   "inicio": 56.08,
+   "fim": 56.24
+  },
+  {
+   "t": "da",
+   "inicio": 56.32,
+   "fim": 56.4
+  },
+  {
+   "t": "bio.",
+   "inicio": 56.48,
+   "fim": 56.96
+  }
+ ]
+}

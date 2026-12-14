@@ -21,7 +21,9 @@ import { NARRACOES } from "../narracao";
 type BatidaRoteiro = { id: string; tipo: string; fala: string; fonte?: string } & Record<string, unknown>;
 type Ponte = {
   id: string;
-  de: { titulo: string; autor: string; ano: string; subtitulo?: string };
+  de: { titulo: string; autor: string; ano: string; subtitulo?: string; /** título na tela, com \n para quebrar */ tituloTela?: string; /** assinatura na tela, se o sobrenome não basta */ assinatura?: string };
+  /** fundo do gancho: Petersburgo (padrão), "papel" ou "neve" */
+  cenario?: string;
   para: string;
   gancho?: string;
   /** regras do gancho: título já na tela no quadro 0 */
@@ -135,9 +137,13 @@ const Foto: React.FC<{ autor: string; zoom?: [number, number]; desvio?: [number,
 
 // ---------------------------------------------------------------- cenas
 /** 1. Gancho: o mundo de X, câmera avançando rápido, título do livro em alta. */
-const CenaGancho: React.FC<CenaProps> = ({ p }) => {
+const CenaGancho: React.FC<CenaProps> = (props) => {
+  const { p } = props;
   const frame = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
+  if (p.cenario === "papel" || p.cenario === "neve") {
+    return <CenaGanchoLivre {...props} />;
+  }
   return (
     <AbsoluteFill>
       <Petersburgo paleta="noiteBranca" zoom={[1.45, 1.05]} pan={[-160, 40]} tilt={[120, -30]} acesas={0.08} lampiaoPerto={false} />
@@ -574,18 +580,34 @@ const CenaRosto: React.FC<CenaProps> = ({ b, livro }) => {
 const CenaLivro: React.FC<CenaProps> = ({ p, livro }) => {
   const frame = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
+  // título longo em duas linhas, quebrado no espaço mais perto do meio; o livro desce para não encostar nele
+  const t = livro.titulo;
+  let linhas = [t];
+  if (t.length > 14 && t.includes(" ")) {
+    const meio = t.length / 2;
+    const esp = [...t].map((c, i) => (c === " " ? i : -1)).filter((i) => i > 0);
+    const k = esp.reduce((m, i) => (Math.abs(i - meio) < Math.abs(m - meio) ? i : m), esp[0]);
+    linhas = [t.slice(0, k), t.slice(k + 1)];
+  }
+  const tam = Math.min(190, Math.floor(920 / (0.56 * Math.max(...linhas.map((l) => l.length)))));
+  const topoLivro = Math.max(490, Math.round(150 + tam * (1.25 + (linhas.length - 1) * 1.03) + 95));
+  const largura = linhas.length > 1 ? 420 : 490;
   return (
     <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 46%, ${COR.verdeMedio}, ${COR.verdeFundo} 70%)` }}>
       <Feixes forca={0.38} angulo={10} x={55} />
       <Poeira n={90} semente="livro" forca={1.2} deriva={frame * 3} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 150 }}>
-        <TituloFenda texto={livro.titulo} inicio={2} tamanho={190} passo={1.6} />
+        {linhas.map((l, i) => (
+          <div key={i} style={{ marginTop: i ? -tam * 0.22 : 0 }}>
+            <TituloFenda texto={l} inicio={2 + i * 8} tamanho={tam} passo={1.6} />
+          </div>
+        ))}
       </AbsoluteFill>
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 440, transform: `scale(${interpolate(frame, [0, dur], [1.0, 1.07])})` }}>
-        <Livro3D livro={livro} src={capaLocal(livro)} largura={520} inicio={0} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: topoLivro, transform: `scale(${interpolate(frame, [0, dur], [1.0, 1.05])})`, transformOrigin: "50% 40%" }}>
+        <Livro3D livro={livro} src={capaLocal(livro)} largura={largura} inicio={0} />
       </AbsoluteFill>
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1300 }}>
-        <Rotulo texto={p.selo} inicio={30} tamanho={32} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1335 }}>
+        <Rotulo texto={p.selo} inicio={30} tamanho={30} />
       </AbsoluteFill>
       <Clarao forca={0.45} />
     </AbsoluteFill>
@@ -615,7 +637,314 @@ const CenaChamada: React.FC<CenaProps & { chamada: string; rodape: string }> = (
   );
 };
 
+// ---------------------------------------------------------------- cenas genéricas (pontes fora de Petersburgo, 14/12/2026)
+// Para pontes com livros de Stifter e Leskov: o mundo da obra famosa é só tipografia (nunca a capa ou imagem dela);
+// o nosso livro entra pelas gravuras da edição (máscara dourada) ou por imagens de época de public/historia.
+// Faixa da legenda (y 1400–1560) fica livre em todas.
+
+const tamanhoTitulo = (linhas: string[]) => {
+  // Cormorant em caixa mista: ~0,55 em por letra; o título cabe em 920 px
+  const n = Math.max(...linhas.map((l) => l.length));
+  return Math.min(172, Math.floor(920 / (0.56 * n)));
+};
+
+/** Floco de neve que cai devagar (posições fixas por semente, sem sorteio por quadro). */
+const Neve: React.FC<{ n?: number; vel?: number }> = ({ n = 90, vel = 1 }) => {
+  const frame = useCurrentFrame();
+  const flocos = React.useMemo(
+    () =>
+      Array.from({ length: n }, (_, i) => {
+        const r = (k: number) => {
+          const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453;
+          return x - Math.floor(x);
+        };
+        return { x: r(1) * 1080, y: r(2) * 1920, t: 3 + r(3) * 9, v: 1.2 + r(4) * 2.6, f: r(5) * 6.28, o: 0.35 + r(6) * 0.6 };
+      }),
+    [n],
+  );
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {flocos.map((f, i) => {
+        const y = (f.y + frame * f.v * vel) % 1960 - 20;
+        const x = f.x + Math.sin(frame / 22 + f.f) * 18;
+        return <div key={i} style={{ position: "absolute", left: x, top: y, width: f.t, height: f.t, borderRadius: "50%", background: "#F4F1E8", opacity: f.o, filter: `blur(${f.t > 9 ? 2.2 : 0.6}px)` }} />;
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Gancho sem Petersburgo: papel claro ("papel") ou noite com neve ("neve"). Título já inteiro no quadro 0. */
+const CenaGanchoLivre: React.FC<CenaProps> = ({ p }) => {
+  const frame = useCurrentFrame();
+  const { durationInFrames: dur } = useVideoConfig();
+  const claro = p.cenario === "papel";
+  const tinta = claro ? TINTA : COR.papel;
+  const linhas = (p.de.tituloTela ?? p.de.titulo).split("\n");
+  const tam = tamanhoTitulo(linhas);
+  const conteudo = (
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: 360, transform: `scale(${interpolate(frame, [0, dur], [1.1, 1.0])}) translateX(${interpolate(frame, [0, dur], [-24, 10])}px)` }}>
+      <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 64, color: claro ? "#5A3E12" : COR.douradoClaro, letterSpacing: `${interpolate(frame, [0, dur], [0, 0.05])}em` }}>{p.gancho ?? "Se você gostou de"}</div>
+      <div style={{ height: 14 }} />
+      {linhas.map((l, i) => (
+        <TituloFenda key={i} texto={l} inicio={-90} tamanho={tam} cor={tinta} passo={1.3} brilho={!claro} />
+      ))}
+      <div style={{ width: interpolate(frame, [0, 24], [120, 520], { ...clamp, easing: mola }), height: 2, background: claro ? "#8A5A16" : COR.dourado, margin: "22px 0 18px" }} />
+      <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 32, letterSpacing: "0.3em", marginRight: "-0.3em", textTransform: "uppercase", color: claro ? "#4A3A22" : COR.dourado }}>
+        {p.de.assinatura ?? sobrenome(p.de.autor)} · {p.de.ano}
+      </div>
+    </AbsoluteFill>
+  );
+  if (claro) {
+    return (
+      <AbsoluteFill>
+        <FundoPapel>{conteudo}</FundoPapel>
+        <VazamentoDeLuz inicio={0} duracao={50} cor="#F6D9A0" semente="gp" />
+      </AbsoluteFill>
+    );
+  }
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 60% at 50% 30%, #23384A, #0B1822 60%, #050B10 100%)" }}>
+      {/* janela iluminada ao longe: o calor que a menina não alcança */}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 30% 14% at 72% 88%, rgba(246,200,120,0.35), rgba(0,0,0,0) 70%)" }} />
+      <Neve n={70} vel={0.8} />
+      {conteudo}
+      <Neve n={24} vel={2.2} />
+    </AbsoluteFill>
+  );
+};
+
+/** Contagem: o ano da obra famosa rola até o ano do nosso livro (ou, se for o mesmo, o carimbo bate). */
+const CenaContagem: React.FC<CenaProps> = (props) => {
+  const { b, nar, inicio } = props;
+  const frame = useCurrentFrame();
+  if (b.de === b.para && b.inunda) {
+    const tI = quadroDaPalavra(nar, str(b.inunda), inicio / FPS) - inicio;
+    const u = interpolate(frame, [tI - 2, tI + 12], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+    return (
+      <AbsoluteFill>
+        <CenaContagem {...props} b={{ ...b, inunda: undefined, carimbo: "", rotulo_para: b.rotulo_de }} />
+        <AbsoluteFill style={{ clipPath: `circle(${u * 120}% at 50% 30%)` }}>
+          <Sequence from={tI} layout="none">
+            <CenaContagem {...props} b={{ ...b, inunda: undefined, tom: "escuro" }} />
+          </Sequence>
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+  const { durationInFrames: dur } = useVideoConfig();
+  const de = Number(b.de);
+  const para = Number(b.para);
+  const t0 = 4;
+  const t1 = 30;
+  const u = interpolate(frame, [t0, t1], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const n = Math.round(de + (para - de) * u);
+  const chegou = frame >= t1;
+  const mesmo = de === para;
+  const claro = b.tom !== "escuro";
+  const tinta = claro ? TINTA : COR.papel;
+  const corpo = (
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: 330, transform: `${tremida(frame, mesmo ? 12 : t1, 10)} scale(${interpolate(frame, [0, dur], [1.0, 1.07])})` }}>
+      <Rotulo texto={chegou || mesmo ? str(b.rotulo_para) : str(b.rotulo_de)} inicio={chegou ? t1 : 0} cor={claro ? TINTA : COR.dourado} tamanho={34} />
+      <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 330, lineHeight: 1, marginTop: 50, color: chegou && !mesmo ? "#8A5A16" : tinta, fontVariantNumeric: "lining-nums tabular-nums", filter: `blur(${Math.sin(u * Math.PI) * 5}px)`, letterSpacing: "-0.02em" }}>
+        {mesmo ? de : n}
+      </div>
+      {mesmo && str(b.carimbo, "o mesmo ano") === "" ? null : mesmo ? (
+        <div
+          style={{
+            marginTop: 30,
+            padding: "10px 40px",
+            border: `8px double ${CARIMBO}`,
+            borderRadius: 12,
+            fontFamily: TITULO,
+            fontWeight: 700,
+            fontSize: 76,
+            letterSpacing: "0.1em",
+            textTransform: "uppercase",
+            color: CARIMBO,
+            opacity: interpolate(frame, [7, 12], [0, 0.95], clamp),
+            transform: `rotate(-4deg) scale(${interpolate(frame, [7, 12], [1.6, 1], { ...clamp, easing: Easing.in(Easing.cubic) })})`,
+          }}
+        >
+          {str(b.carimbo, "o mesmo ano")}
+        </div>
+      ) : (
+        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 66, color: tinta, marginTop: 30, opacity: interpolate(frame, [t1 - 4, t1 + 8], [0, 1], clamp) }}>{str(b.texto)}</div>
+      )}
+    </AbsoluteFill>
+  );
+  return claro ? (
+    <FundoPapel>{corpo}</FundoPapel>
+  ) : (
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 38%, ${COR.verdeMedio}, ${COR.verdeFundo} 72%)` }}>
+      <Feixes forca={0.2} angulo={12} x={58} />
+      <Poeira n={40} semente={`cont-${b.id}`} />
+      {corpo}
+    </AbsoluteFill>
+  );
+};
+
+const Rico2: React.FC<{ t: string; cor: string }> = ({ t, cor }) => (
+  <>{t.split("*").map((x, i) => (i % 2 ? <i key={i} style={{ color: cor }}>{x}</i> : <React.Fragment key={i}>{x}</React.Fragment>))}</>
+);
+
+/** Versus: em cima, no papel, a obra famosa; embaixo, no verde, o nosso livro. Uma lâmina dourada separa os dois mundos. */
+const CenaVersus: React.FC<CenaProps> = ({ b, p, livro, nar, inicio }) => {
+  const frame = useCurrentFrame();
+  const { durationInFrames: dur } = useVideoConfig();
+  const palavra = str(b.palavra2);
+  const t2 = palavra ? quadroDaPalavra(nar, palavra, inicio / FPS) - inicio - 6 : 16;
+  const corte = interpolate(frame, [0, 14], [0, 1], { ...clamp, easing: mola });
+  // na virada, a lâmina sobe e o verde toma dois terços da tela; o papel encolhe para cima
+  const sobe = interpolate(frame, [t2 - 6, t2 + 10], [0, 1], { ...clamp, easing: mola });
+  const yE = 960 + (1 - corte) * 900 - sobe * 300;
+  const yD = 870 + (1 - corte) * 900 - sobe * 300;
+  const u1 = interpolate(frame, [0, 10], [0, 1], { ...clamp, easing: mola });
+  const u2 = interpolate(frame, [t2, t2 + 12], [0, 1], { ...clamp, easing: mola });
+  const deriva = interpolate(frame, [0, dur], [0, 1]);
+  return (
+    <AbsoluteFill>
+      <FundoPapel />
+      <AbsoluteFill style={{ clipPath: `polygon(0 ${yE}px, 100% ${yD}px, 100% 100%, 0 100%)`, background: `radial-gradient(ellipse at 50% 75%, ${COR.verdeMedio}, ${COR.verdeFundo} 70%)` }}>
+        <Feixes forca={0.2} angulo={-10} x={40} />
+        <Poeira n={36} semente={`vs-${b.id}`} />
+      </AbsoluteFill>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        <line x1={0} y1={yE} x2={1080} y2={yD} stroke={COR.douradoClaro} strokeWidth={5} style={{ filter: `drop-shadow(0 0 14px ${COR.dourado})` }} />
+      </svg>
+      {/* a obra famosa */}
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 230, transformOrigin: "50% 20%", transform: `translateX(${-deriva * 16}px) translateY(${-sobe * 10}px) scale(${1.04 - deriva * 0.04 - sobe * 0.26})` }}>
+        <Rotulo texto={str(b.rotulo1, p.de.titulo)} inicio={-30} cor="#5A3E12" tamanho={30} />
+        <div style={{ height: 380, display: "flex", alignItems: "center", padding: "0 80px" }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: Number(b.tam1 ?? 90), lineHeight: 1.06, textAlign: "center", color: TINTA, opacity: u1, transform: `translateX(${(1 - u1) * -100}px)`, filter: `blur(${(1 - u1) * 8}px)` }}>
+            <Rico2 t={str(b.linha1)} cor="#8A5A16" />
+          </div>
+        </div>
+      </AbsoluteFill>
+      {/* o nosso livro */}
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1000, transform: `translateX(${deriva * 16}px) translateY(${-sobe * 250}px) scale(${1 + sobe * 0.05 + deriva * 0.03})` }}>
+        <div style={{ opacity: interpolate(frame, [t2 - 4, t2 + 6], [0, 1], clamp) }}>
+          <Rotulo texto={str(b.rotulo2, livro.titulo)} inicio={t2 - 4} cor={COR.dourado} tamanho={30} />
+        </div>
+        <div style={{ height: 300, display: "flex", alignItems: "center", padding: "0 80px" }}>
+          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: Number(b.tam2 ?? 86), lineHeight: 1.06, textAlign: "center", color: COR.papel, opacity: u2, transform: `translateX(${(1 - u2) * 100}px)`, filter: `blur(${(1 - u2) * 8}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>
+            <Rico2 t={str(b.linha2)} cor={COR.dourado} />
+          </div>
+        </div>
+      </AbsoluteFill>
+      <Clarao forca={0.18} />
+    </AbsoluteFill>
+  );
+};
+
+/** Gravura da edição (máscara pintada de dourado) ou imagem de época, revelada de baixo para cima; o texto embaixo dela. */
+const CenaGravura: React.FC<CenaProps> = ({ b }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: dur } = useVideoConfig();
+  const linhas = str(b.texto).split("\n").filter(Boolean);
+  const revela = interpolate(f, [0, 18], [0, 100], { ...clamp, easing: mola });
+  const tam = Number(b.tamanho ?? 92);
+  // o texto termina em y 1360 (a legenda começa em 1400); a imagem fica inteira acima dele (nada sobre texto)
+  const altura = 1360 - linhas.length * tam * 1.06 - 70 - 210;
+  const zoom = interpolate(f, [0, dur], [1.0, 1.12]);
+  const imagem = str(b.imagem);
+  const nome = str(b.gravura);
+  const url = `url(${staticFile(`ilustracoes/mascaras/${nome}.webp`)})`;
+  return (
+    <AbsoluteFill style={{ background: str(b.fundo, "#0B1822") }}>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 55% at 50% 38%, rgba(255,255,255,0.09), rgba(0,0,0,0.5) 85%)" }} />
+      {imagem ? (
+        <div style={{ position: "absolute", left: 70, right: 70, top: 200, height: altura, overflow: "hidden", clipPath: `inset(${100 - revela}% 0 0 0)`, boxShadow: "0 30px 80px rgba(0,0,0,0.7)", border: `2px solid ${COR.dourado}` }}>
+          <Img src={staticFile(imagem)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: str(b.foco, "50% 50%"), transform: `scale(${zoom * 1.04}) translateX(${interpolate(f, [0, dur], [-1.2, 1.2])}%)`, filter: "grayscale(1) sepia(0.55) contrast(1.15) brightness(0.95)" }} />
+          <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)" }} />
+        </div>
+      ) : (
+        <>
+          <Img src={staticFile(`ilustracoes/mascaras/${nome}.webp`)} style={{ position: "absolute", width: 1, height: 1, opacity: 0 }} />
+          <div style={{ position: "absolute", left: 80, right: 80, top: 200, height: altura, background: COR.douradoClaro, WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat", WebkitMaskPosition: "center", maskPosition: "center", clipPath: `inset(${100 - revela}% 0 0 0)`, transform: `scale(${zoom})`, filter: "drop-shadow(0 0 16px rgba(241,215,166,0.3))" }} />
+        </>
+      )}
+      {b.neve ? <Neve n={50} vel={1.1} /> : <Poeira n={30} semente={`gv-${b.id}`} />}
+      <AbsoluteFill style={{ justifyContent: "flex-end", padding: "0 80px", paddingBottom: 1920 - 1360 }}>
+        {linhas.map((l, k) => {
+          const u = interpolate(f, [6 + k * 8, 18 + k * 8], [0, 1], { ...clamp, easing: mola });
+          return (
+            <div key={k} style={{ fontFamily: TITULO, fontWeight: 600, fontSize: tam, lineHeight: 1.06, textAlign: "center", color: "#F4F1E8", opacity: u, transform: `translateY(${(1 - u) * 30}px)`, textShadow: "0 3px 20px rgba(0,0,0,0.8)" }}>
+              <Rico2 t={l} cor={COR.dourado} />
+            </div>
+          );
+        })}
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+/** Cartela: só a frase, grande; claro (papel) ou escuro (noite). Um fio dourado se traça embaixo. */
+const CenaCartela: React.FC<CenaProps> = (props) => {
+  const { b, nar, inicio } = props;
+  const f = useCurrentFrame();
+  const { durationInFrames: dur } = useVideoConfig();
+  if (b.inunda && b.tom === "claro") {
+    // começa no papel; na palavra marcada, a tinta toma a tela a partir do centro e a frase reaparece clara
+    const tI = quadroDaPalavra(nar, str(b.inunda), inicio / FPS) - inicio;
+    const u = interpolate(f, [tI - 2, tI + 12], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+    return (
+      <AbsoluteFill style={{ transform: tremida(f, tI + 2, 8) }}>
+        <CenaCartela {...props} b={{ ...b, inunda: undefined }} />
+        <AbsoluteFill style={{ clipPath: `circle(${u * 120}% at 50% 40%)` }}>
+          <CenaCartela {...props} b={{ ...b, inunda: undefined, tom: "escuro" }} />
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+  const claro = b.tom === "claro";
+  const linhas = str(b.texto, b.fala).split("\n");
+  const tam = Number(b.tamanho ?? 112);
+  const corpo = (
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", padding: "0 80px", paddingBottom: 620, paddingTop: 200, transform: `scale(${interpolate(f, [0, dur], [1.08, 1.0])})` }}>
+      {linhas.map((l, k) => {
+        const u = interpolate(f, [k * 7, 12 + k * 7], [0, 1], { ...clamp, easing: mola });
+        return (
+          <div key={k} style={{ fontFamily: TITULO, fontWeight: 600, fontSize: tam, lineHeight: 1.06, textAlign: "center", color: claro ? TINTA : COR.papel, opacity: u, transform: `translateX(${(1 - u) * (k % 2 ? 110 : -110)}px)`, filter: `blur(${(1 - u) * 10}px)` }}>
+            <Rico2 t={l} cor={claro ? "#8A5A16" : COR.dourado} />
+          </div>
+        );
+      })}
+      <div style={{ width: interpolate(f, [10, 34], [0, 420], { ...clamp, easing: mola }), height: 2, marginTop: 34, background: claro ? "#8A5A16" : COR.dourado }} />
+    </AbsoluteFill>
+  );
+  return claro ? (
+    <FundoPapel>{corpo}</FundoPapel>
+  ) : (
+    <AbsoluteFill style={{ background: str(b.fundo) || `radial-gradient(ellipse at 50% 40%, ${COR.verdeMedio}, #020806 75%)` }}>
+      {b.neve ? <Neve n={60} vel={0.9} /> : <Poeira n={40} semente={`ct-${b.id}`} />}
+      {corpo}
+    </AbsoluteFill>
+  );
+};
+
+/** Retrato do autor (só quem tem retrato em public/autores), com o nome e uma linha. */
+const CenaRetrato: React.FC<CenaProps> = ({ b, livro }) => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ background: COR.verdeFundo }}>
+      <Foto autor={livro.autor} zoom={[1.02, 1.16]} desvio={[-1.5, -2]} estilo={{ top: 0, height: 1180 }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(4,21,15,0) 40%, ${COR.verdeFundo} 62%)` }} />
+      <Feixes forca={0.22} angulo={14} x={62} />
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 1000 }}>
+        <TituloFenda texto={str(b.nome, sobrenome(livro.autor))} inicio={2} tamanho={150} passo={1.6} />
+        <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 60, color: COR.douradoClaro, marginTop: 6, opacity: interpolate(frame, [16, 28], [0, 1], clamp) }}>{str(b.texto)}</div>
+      </AbsoluteFill>
+      <Clarao forca={0.25} />
+    </AbsoluteFill>
+  );
+};
+
 const CENAS: Record<string, React.FC<CenaProps>> = {
+  contagem: CenaContagem,
+  versus: CenaVersus,
+  gravura: CenaGravura,
+  cartela: CenaCartela,
+  retrato: CenaRetrato,
   gancho: CenaGancho,
   outro: CenaOutro,
   anos: CenaAnos,
@@ -637,6 +966,7 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
   const { nar, cenas, fimDaVoz, total } = planoSeGostou(p);
   const frame = useCurrentFrame();
   const em = (id: string) => cenas.find((c) => c.b.id === id)?.inicio ?? 0;
+  const tem = (id: string) => cenas.some((c) => c.b.id === id);
   return (
     <AbsoluteFill style={{ backgroundColor: COR.verdeFundo, fontVariantNumeric: "lining-nums" }}>
       {cenas.map(({ b, inicio, dur }) => {
@@ -664,19 +994,24 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
         O Escaravelho · nº {livro.numero}
       </div>
       <div style={{ position: "absolute", left: 0, top: 0, height: 5, width: `${(frame / total) * 100}%`, background: COR.dourado, opacity: 0.9 }} />
-      <Legenda narracao={nar} ate={fimDaVoz} />
+      <Legenda narracao={nar} ate={fimDaVoz} tarja={Boolean(p.cenario)} />
       <Pelicula grao={0.1} vinheta={0.5} />
       {/* som */}
       <Trilha arquivo={p.trilha ?? trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} />
       <Som arquivo={nar.arquivo} em={0} />
-      {["outro", "lugar", "autor", "livro"].map((id) => (
-        <Som key={id} arquivo={SFX.sopro} em={em(id) - 3} volume={0.2} />
-      ))}
-      <Som arquivo={SFX.pagina} em={em("ficha") + 2} volume={0.4} />
-      <Som arquivo={SFX.livro} em={em("identico") + 4} volume={0.9} />
-      {[0, 1, 2, 3, 4, 5].map((i) => (
-        <Som key={i} arquivo={SFX.trinco} em={em("preso") + 9 + i * 3} volume={0.3} />
-      ))}
+      {cenas
+        .filter(({ b }) => ["outro", "lugar", "autor", "livro", "versus", "gravura", "retrato", "contagem"].includes(b.tipo))
+        .map(({ b, inicio }) => (
+          <Som key={b.id} arquivo={SFX.sopro} em={Math.max(0, inicio - 3)} volume={0.2} />
+        ))}
+      {tem("ficha") ? <Som arquivo={SFX.pagina} em={em("ficha") + 2} volume={0.4} /> : null}
+      {tem("identico") ? <Som arquivo={SFX.livro} em={em("identico") + 4} volume={0.9} /> : null}
+      {tem("preso") ? [0, 1, 2, 3, 4, 5].map((i) => <Som key={i} arquivo={SFX.trinco} em={em("preso") + 9 + i * 3} volume={0.3} />) : null}
+      {cenas
+        .filter(({ b }) => b.tipo === "cartela")
+        .map(({ b, inicio }) => (
+          <Som key={`p-${b.id}`} arquivo={SFX.pagina} em={inicio + 1} volume={0.25} />
+        ))}
       <Som arquivo={SFX.livro} em={em("livro") + 30} volume={0.45} />
       <Som arquivo={SFX.sino} em={em("chamada") + 30} volume={0.14} />
     </AbsoluteFill>

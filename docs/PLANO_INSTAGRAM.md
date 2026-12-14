@@ -71,6 +71,30 @@ Conclusão: o que decide são os dois primeiros segundos. Regra para **todo Reel
 
 Aplicado em 12/12: aberturas regravadas (só o gancho, emendado na narração original) nos Reels 63, 64, 65 e 66; texto do quadro 0 trocado nos 61 e 62, que já abriam com gancho na fala; ganchos novos nos documentários 58 (palavra do Duplo), 59 (Krakatit) e 60 (Nabokov), e o 57 (estepe) já abria certo. Como fazer: skill `documentario-literario`, seção 2-0, e `videos/scripts/emendar_abertura.py`.
 
+## SeGostouLeia é o formato prioritário (Mestre, 14/12/2026)
+
+| Post | Formato | Views | Observação |
+| --- | --- | --- | --- |
+| 56 "Se você gostou de O Homem Duplicado, do Saramago" | SeGostouLeia | **1.182** (71 curtidas) em 2 dias | o melhor até agora |
+| 55 "Nada mais sério" | frase do autor + enredo | 494 | o campeão anterior |
+| 65 Katzensilber | frase do autor + enredo | 47 | |
+| 14 Bergkristall | Reels antigo | 25 | |
+| 49 e 50 | documentários | 22 e 9 | |
+
+Seguidores: de 35 para 43 no fim de semana (13 e 14/12).
+
+Leitura: a ponte com um livro ou autor que o público brasileiro já conhece é o gancho mais forte que temos. O nome da obra famosa é o que faz parar o dedo.
+
+Regras do formato daqui pra frente:
+- **Prioridade na fila**: SeGostouLeia vem antes dos outros formatos; manter sempre pelo menos um pronto.
+- **Ponte com obra muito lida no Brasil** (escola, vestibular, clássico infantil, best-seller): Machado, Guimarães Rosa, Andersen, Saramago... A obra famosa é nomeada nos 2 primeiros segundos, e a primeira fala segue a regra do gancho (seção acima): "Se você gostou de X," já é o gancho.
+- **Semelhança real, cada uma com fonte** em `docs/fontes.md` (texto da obra famosa ou referência; texto original do nosso livro). Nada de ligação forçada.
+- **Só o título da obra famosa, em texto**: nunca a capa ou a imagem dela. O nosso livro entra pelas gravuras da edição, retratos de época e o livro em 3D.
+- **Sem spoiler** de nenhum dos dois quando o final do nosso ainda é segredo; o fecho deixa o laço aberto ("a de Stifter... você vai ter que ler").
+- Livros "em breve" (Krakatit) ficam de fora até estarem à venda.
+- Cenas genéricas do formato (14/12): `contagem` (o ano rola de uma obra à outra, ou o carimbo "o mesmo ano"), `versus` (em cima, no papel, a obra famosa; embaixo, no verde, o nosso livro), `gravura` (máscara dourada ou imagem de `public/historia`), `cartela`, `retrato`; o gancho aceita `cenario` "papel" ou "neve".
+- Lote de 14/12: 69 Dom Casmurro → Turmalin, 70 A Pequena Vendedora de Fósforos → Bergkristall, 71 Grande Sertão: Veredas → O Peregrino Encantado.
+
 ## Conversa com o leitor (tipo de post, 02/12/2026)
 
 Tipo a mais no calendário, sem substituir os outros: posts de interação, que não vendem nada, para fidelizar e movimentar o perfil.
