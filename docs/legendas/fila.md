@@ -72,8 +72,11 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 64 | `64-reels-duplo-dez-vezes` | reels | MP4, 39 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta). Voz do perfil. Trilha: Chopin, noturno op. 27 nº 1 (inédita nos Reels). Fontes em docs/fontes.md (lote 2). Ângulo diferente do 55: as cartas de 1846, não o Diário de 1877. 12/12: abertura regravada (abria com contexto, 'No dia em que este livro saiu'); agora 'Dez vezes melhor que o meu primeiro livro.' |
 | 65 | `65-reels-katzensilber-menina` | reels | MP4, 38 s | 10/12, Reels narrado no formato do 55 (frase do autor no quadro 0 + enredo + pergunta), primeiro Reels do nº 07 (à venda, B0HTK7R1BQ). Voz do perfil. Trilha: Chopin, Fantasia op. 49. Só gravuras da edição. Fontes em docs/fontes.md (lote 2). Sem o desfecho. 12/12: abertura regravada (abria com lembrança de infância do autor); agora 'Ela sabe, antes de todos, o que vai cair do céu.' |
 | 66 | `66-reels-bergkristall-estrelas` | reels | MP4, 43 s | 10/12, Reels narrado no formato do 55 (frase no quadro 0 + enredo + pergunta), Natal. Ângulo novo: o epigrama de Hebbel e a resposta de Stifter no prefácio (não repete a caverna azul do 50). Voz do perfil. Trilha: Chopin, noturno op. 32 nº 2. Só gravuras da edição. Fontes em docs/fontes.md (lote 2). Sem o desfecho. 12/12: abertura regravada (abria com o nome do autor); agora 'Vocês só acertam nos besouros e nas flores porque não veem as estrelas.' |
-| 67 | `67-doc-duplo-novo-gogol` | reels | MP4, 115 s | documentário (feito no chat de documentários; a pasta é mantida por lá); 10/12, abertura "o senhor mesmo entende o que escreveu?" em reels.mp4 (o gancho "dez vezes" ficou para o 64); folha de 5 s em docs/previa/doc67-folha-5s.jpg |
-| 68 | `68-doc-krakatit-vulcao` | reels | MP4, 92 s | documentário (feito no chat de documentários; a pasta é mantida por lá); 10/12, livro em breve (não dizer à venda); abertura A em reels.mp4; folha de 5 s em docs/previa/doc68-folha-5s.jpg |
+| 67 | `67-doc-duplo-novo-gogol` | reels | MP4, 115 s | documentário (feito no chat de documentários; a pasta é mantida por lá); 12/12, gancho refeito pela regra "a primeira fala é gancho": "O senhor mesmo entende o que escreveu? Um crítico disse isso a um estreante. E era um elogio." em reels.mp4; folha de 5 s em docs/previa/doc67-folha-5s.jpg |
+| 68 | `68-doc-krakatit-vulcao` | reels | MP4, 90 s | documentário (feito no chat de documentários; a pasta é mantida por lá); livro em breve (não dizer à venda); 12/12, gancho refeito (o antigo abria com o ano e repetia o do 59): "Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol." em reels.mp4; folha de 5 s em docs/previa/doc68-folha-5s.jpg |
+| 69 | `69-reels-se-gostou-dom-casmurro` | reels | MP4, 57 s | 14/12, formato prioritário SeGostouLeia (o 56 fez 1.182 views). Ponte Dom Casmurro → Turmalin (nº 05). Gancho nomeia a obra em 1,2 s. Medalhões de César, Augusto, Nero e Massinissa (cap. II) × o quarto de retratos de homens célebres; Escobar × Dall; a dúvida de Capitu × a mulher que conta tudo. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Beethoven, quarteto op. 18 nº 6, La Malinconia. Sem o que acontece depois da confissão. |
+| 70 | `70-reels-se-gostou-vendedora-fosforos` | reels | MP4, 55 s | 14/12, formato prioritário SeGostouLeia. Ponte A Pequena Vendedora de Fósforos (Andersen) → Bergkristall (nº 06). Gancho nomeia a obra em 1,1 s. O mesmo ano, 1845; a rua no Ano-Novo × a montanha no Natal; os fósforos × o café da avó; a luz entre as estrelas. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Schubert, sonata D 664, andante. Sem o desfecho de Stifter. |
+| 71 | `71-reels-se-gostou-grande-sertao` | reels | MP4, 60 s | 14/12, formato prioritário SeGostouLeia. Ponte Grande Sertão: Veredas → O Peregrino Encantado (nº 02). Gancho nomeia a obra em 1,0 s. A vida inteira contada a quem ouve; jagunço × cativo na estepe; a encruzilhada × o monge morto e a profecia; retrato de Leskov e a litografia de Valaam (1864). Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Dvořák, quarteto Americano, lento. |
 
 ## Legendas
 
@@ -637,6 +640,7 @@ Comente CRISTAL e eu te mando o link da amostra grátis no direct. Ou nº 06 no 
 
 ### 67 · doc-duplo-novo-gogol
 
+“O senhor mesmo entende o que escreveu?” Um crítico disse isso a um estreante de 23 anos. E era um elogio.
 Dostoiévski, Gente Pobre e O Duplo: a noite em que ele virou "o novo Gógol" e o livro seguinte, que quase ninguém entendeu. Literatura russa, história e clássicos.
 Maio de 1845, uma noite branca em Petersburgo: Grigoróvitch e Nekrássov passam a noite lendo em voz alta o manuscrito de Gente Pobre e tocam a campainha do autor, que tinha acabado de chegar em casa às quatro da manhã. No terceiro dia, o crítico Bielínski pergunta ao rapaz de 23 anos: "o senhor mesmo entende o que escreveu?". Com O Duplo, a história foi outra. Trinta anos depois, Dostoiévski escreveu que a forma não tinha dado certo, mas que nunca tinha levado à literatura ideia mais séria.
 Aqui no Escaravelho, traduzimos O Duplo direto do russo, em tradução nova.
@@ -645,9 +649,37 @@ Comente DUPLO e eu te mando o link da amostra grátis no direct · nº 01 no lin
 
 ### 68 · doc-krakatit-vulcao
 
+Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol.
 Krakatit, de Karel Čapek, e o vulcão Krakatoa: o romance tcheco de 1924 em que um engenheiro diz "eu descobri as explosões atômicas". Literatura tcheca, história e ficção científica.
 Em 27 de agosto de 1883, o Krakatoa explodiu e foi ouvido a 4.800 km. As cinzas deram a volta ao mundo, e o céu ficou vermelho por meses: em Nova York, chamaram os bombeiros para apagar um incêndio que era o pôr do sol. Quarenta anos depois, em Praga, Čapek deu o nome do vulcão a um explosivo. Vinte e um anos antes de Hiroshima.
 Em breve no Escaravelho: Krakatit, em tradução direta do tcheco.
 Siga o perfil para saber quando ele chegar · nº 10 no link da bio
 #karelčapek #krakatit #literatura #ficçãocientífica #clássicos
+
+### 69 · reels-se-gostou-dom-casmurro
+
+Se você gostou de Dom Casmurro, precisa ler o Turmalin, de Adalbert Stifter, escrito quase meio século antes.
+Bentinho tem na parede da sala César, Augusto, Nero e Massinissa. O Senhor Rentista de Stifter cobriu as paredes inteiras com retratos de homens célebres: não sobrava um pedaço do tamanho de uma mão. Bentinho tem um melhor amigo, Escobar; o Rentista tem Dall, o ator que encantava Viena, e é ele mesmo quem o põe dentro de casa.
+Em Dom Casmurro, a dúvida nunca acaba. Em Turmalin, não há dúvida nenhuma, e é aí que a história começa a ficar escura.
+Capitu traiu ou não traiu? Conta aqui nos comentários.
+Leia a amostra grátis: nº 05 no link da bio.
+#domcasmurro #machadodeassis #stifter #literaturaalema #dicadeleitura
+
+### 70 · reels-se-gostou-vendedora-fosforos
+
+Se você chorou com A Pequena Vendedora de Fósforos, saiba que no mesmo ano, 1845, Adalbert Stifter deixou duas crianças sozinhas na neve.
+A menina de Andersen está numa rua da cidade, na noite de Ano-Novo, e acende os fósforos para se aquecer. Konrad e a irmãzinha, Sanna, estão no alto da montanha, na véspera de Natal, com um vidrinho de café da avó, e ele não deixa a irmã dormir: na montanha não se pode dormir.
+Todo mundo sabe como termina a história de Andersen. A de Stifter, você vai ter que ler.
+Qual conto de Natal fez você chorar?
+Leia a amostra grátis: nº 06 no link da bio.
+#andersen #contodenatal #stifter #literaturaalema #dicadeleitura
+
+### 71 · reels-se-gostou-grande-sertao
+
+Se você gostou de Grande Sertão: Veredas, precisa conhecer o peregrino de Nikolai Leskov, 83 anos mais velho.
+Riobaldo conta a vida inteira a um senhor que nunca responde. Iván Severiánitch conta a vida inteira a desconhecidos, num barco, no lago Ládoga. Riobaldo foi jagunço; Iván matou um monge sem querer aos onze anos e passou dez anos cativo na estepe. Riobaldo vai a uma encruzilhada, de noite, chamar o diabo; para Iván, quem volta é o monge morto, com uma profecia: “Você vai perecer muitas vezes e nunca vai perecer.”
+E o aviso se cumpre, à risca.
+Qual dos dois narradores você ouviria a noite inteira?
+Leia a amostra grátis: nº 02 no link da bio.
+#grandesertaoveredas #guimaraesrosa #leskov #literaturarussa #dicadeleitura
 
