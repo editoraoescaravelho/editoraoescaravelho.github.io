@@ -294,7 +294,7 @@
           "tipo": "versus",
           "fala": "Bentinho tem um melhor amigo, Escobar. O Rentista também: Dall, o ator que encantava Viena.",
           "linha1": "O melhor amigo: *Escobar*",
-          "linha2": "O melhor amigo: *Dall*, o ator",
+          "linha2": "O melhor amigo: *Dall*",
           "palavra2": "Rentista"
         },
         {
@@ -532,8 +532,8 @@
           "id": "profecia",
           "tipo": "cartela",
           "fala": "Você vai perecer muitas vezes... e nunca vai perecer.",
-          "texto": "“Você vai perecer muitas vezes\ne *nunca vai perecer*”",
-          "tamanho": 84,
+          "texto": "“Você vai perecer\nmuitas vezes\ne *nunca vai perecer*”",
+          "tamanho": 96,
           "tag": "whispers"
         },
         {
