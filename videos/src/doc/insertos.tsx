@@ -59,12 +59,12 @@ export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) 
         // imagem inteira (paisagem, página): o mesmo quadro desfocado preenche o fundo
         <>
           <Img src={src} style={{ position: "absolute", inset: -80, width: "calc(100% + 160px)", height: "calc(100% + 160px)", objectFit: "cover", filter: `${filtro} blur(38px) brightness(0.45)`, transform: `scale(${1.1 + u * 0.06})` }} />
-          <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingBottom: 260 }}>
+          <div style={{ position: "absolute", left: 0, right: 0, top: 180, height: 1080, display: "flex", alignItems: "center", justifyContent: "center" }}>
             <Img
               src={src}
-              style={{ width: "100%", maxHeight: 1250, objectFit: "contain", filter: filtro, transform: transformDe(mov, u).replace("1.16", "1.06"), boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }}
+              style={{ width: "100%", maxHeight: 1000, maxWidth: "100%", objectFit: "contain", filter: filtro, transform: transformDe(mov, u).replace("1.16", "1.06"), boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }}
             />
-          </AbsoluteFill>
+          </div>
         </>
       ) : (
         <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: i.foco ?? "50% 40%", filter: filtro, transform: transformDe(mov, u) }} />
@@ -75,7 +75,7 @@ export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) 
       {/* clarão curto só no corte, decaindo (nunca pisca) */}
       <AbsoluteFill style={{ background: "#FFE9C4", opacity: interpolate(frame, [0, 6], [0.22, 0], clamp), mixBlendMode: "screen" }} />
       {i.legenda ? (
-        <div style={{ position: "absolute", left: 0, right: 0, textAlign: "center", top: 1300, fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.26em", textTransform: "uppercase", color: COR.douradoClaro, textShadow: "0 2px 10px rgba(0,0,0,0.85)", opacity: interpolate(frame, [3, 10], [0, 1], clamp) }}>
+        <div style={{ position: "absolute", left: 0, right: 0, textAlign: "center", top: inteiro ? 1318 : 1300, fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.26em", textTransform: "uppercase", color: COR.douradoClaro, textShadow: "0 2px 10px rgba(0,0,0,0.85)", opacity: interpolate(frame, [3, 10], [0, 1], clamp) }}>
           {i.legenda}
         </div>
       ) : null}

@@ -1,0 +1,895 @@
+{
+ "arquivo": "audio/voz/rocambole-peregrino.mp3",
+ "duracao": 60.291,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "ba26eab85ae2",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 6.0,
+   "palavras": [
+    0,
+    16
+   ]
+  },
+  {
+   "id": "ano",
+   "inicio": 6.48,
+   "fim": 12.84,
+   "palavras": [
+    16,
+    35
+   ]
+  },
+  {
+   "id": "aventuras",
+   "inicio": 13.04,
+   "fim": 17.92,
+   "palavras": [
+    35,
+    47
+   ]
+  },
+  {
+   "id": "adjetivo",
+   "inicio": 17.987,
+   "fim": 21.36,
+   "palavras": [
+    47,
+    54
+   ]
+  },
+  {
+   "id": "bolo",
+   "inicio": 21.6,
+   "fim": 25.84,
+   "palavras": [
+    54,
+    65
+   ]
+  },
+  {
+   "id": "russia",
+   "inicio": 25.92,
+   "fim": 31.52,
+   "palavras": [
+    65,
+    77
+   ]
+  },
+  {
+   "id": "homem",
+   "inicio": 31.64,
+   "fim": 39.08,
+   "palavras": [
+    77,
+    101
+   ]
+  },
+  {
+   "id": "servo",
+   "inicio": 39.28,
+   "fim": 43.16,
+   "palavras": [
+    101,
+    111
+   ]
+  },
+  {
+   "id": "profecia",
+   "inicio": 43.44,
+   "fim": 49.44,
+   "palavras": [
+    111,
+    128
+   ]
+  },
+  {
+   "id": "cuide",
+   "inicio": 49.987,
+   "fim": 51.48,
+   "palavras": [
+    128,
+    132
+   ]
+  },
+  {
+   "id": "livro",
+   "inicio": 51.68,
+   "fim": 56.64,
+   "palavras": [
+    132,
+    144
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 56.72,
+   "fim": 60.32,
+   "palavras": [
+    144,
+    155
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "O",
+   "inicio": 0.0,
+   "fim": 0.04
+  },
+  {
+   "t": "rocambole",
+   "inicio": 0.08,
+   "fim": 0.6
+  },
+  {
+   "t": "da",
+   "inicio": 0.64,
+   "fim": 0.76
+  },
+  {
+   "t": "padaria",
+   "inicio": 0.8,
+   "fim": 1.32
+  },
+  {
+   "t": "e",
+   "inicio": 1.44,
+   "fim": 1.52
+  },
+  {
+   "t": "a",
+   "inicio": 1.6,
+   "fim": 1.627
+  },
+  {
+   "t": "palavra",
+   "inicio": 1.653,
+   "fim": 2.02
+  },
+  {
+   "t": "rocambolesco",
+   "inicio": 2.08,
+   "fim": 3.04
+  },
+  {
+   "t": "têm",
+   "inicio": 3.12,
+   "fim": 3.28
+  },
+  {
+   "t": "o",
+   "inicio": 3.36,
+   "fim": 3.44
+  },
+  {
+   "t": "mesmo",
+   "inicio": 3.56,
+   "fim": 3.76
+  },
+  {
+   "t": "pai:",
+   "inicio": 3.84,
+   "fim": 4.48
+  },
+  {
+   "t": "um",
+   "inicio": 4.52,
+   "fim": 4.56
+  },
+  {
+   "t": "aventureiro",
+   "inicio": 4.64,
+   "fim": 5.28
+  },
+  {
+   "t": "de",
+   "inicio": 5.32,
+   "fim": 5.36
+  },
+  {
+   "t": "folhetim.",
+   "inicio": 5.44,
+   "fim": 6.0
+  },
+  {
+   "t": "Em",
+   "inicio": 6.48,
+   "fim": 6.64
+  },
+  {
+   "t": "mil",
+   "inicio": 6.72,
+   "fim": 6.8
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 6.88,
+   "fim": 7.36
+  },
+  {
+   "t": "e",
+   "inicio": 7.44,
+   "fim": 7.52
+  },
+  {
+   "t": "cinquenta",
+   "inicio": 7.6,
+   "fim": 7.84
+  },
+  {
+   "t": "e",
+   "inicio": 7.92,
+   "fim": 8.0
+  },
+  {
+   "t": "sete,",
+   "inicio": 8.12,
+   "fim": 8.48
+  },
+  {
+   "t": "o",
+   "inicio": 8.56,
+   "fim": 8.6
+  },
+  {
+   "t": "jornal",
+   "inicio": 8.64,
+   "fim": 8.88
+  },
+  {
+   "t": "francês",
+   "inicio": 8.96,
+   "fim": 9.44
+  },
+  {
+   "t": "La",
+   "inicio": 9.52,
+   "fim": 9.6
+  },
+  {
+   "t": "Patrie",
+   "inicio": 9.68,
+   "fim": 10.08
+  },
+  {
+   "t": "começou",
+   "inicio": 10.24,
+   "fim": 10.64
+  },
+  {
+   "t": "a",
+   "inicio": 10.667,
+   "fim": 10.693
+  },
+  {
+   "t": "publicar",
+   "inicio": 10.72,
+   "fim": 11.2
+  },
+  {
+   "t": "as",
+   "inicio": 11.24,
+   "fim": 11.28
+  },
+  {
+   "t": "aventuras",
+   "inicio": 11.36,
+   "fim": 11.84
+  },
+  {
+   "t": "de",
+   "inicio": 11.88,
+   "fim": 11.92
+  },
+  {
+   "t": "Rocambole.",
+   "inicio": 12.0,
+   "fim": 12.84
+  },
+  {
+   "t": "O",
+   "inicio": 13.04,
+   "fim": 13.12
+  },
+  {
+   "t": "autor,",
+   "inicio": 13.32,
+   "fim": 13.68
+  },
+  {
+   "t": "Ponson",
+   "inicio": 13.72,
+   "fim": 14.16
+  },
+  {
+   "t": "du",
+   "inicio": 14.2,
+   "fim": 14.24
+  },
+  {
+   "t": "Terrail,",
+   "inicio": 14.32,
+   "fim": 14.88
+  },
+  {
+   "t": "encheu",
+   "inicio": 15.0,
+   "fim": 15.32
+  },
+  {
+   "t": "o",
+   "inicio": 15.36,
+   "fim": 15.4
+  },
+  {
+   "t": "herói",
+   "inicio": 15.44,
+   "fim": 15.68
+  },
+  {
+   "t": "de",
+   "inicio": 15.72,
+   "fim": 15.76
+  },
+  {
+   "t": "aventuras",
+   "inicio": 15.8,
+   "fim": 16.32
+  },
+  {
+   "t": "tão",
+   "inicio": 16.48,
+   "fim": 16.64
+  },
+  {
+   "t": "extraordinárias...",
+   "inicio": 16.8,
+   "fim": 17.92
+  },
+  {
+   "t": "que",
+   "inicio": 17.987,
+   "fim": 18.0
+  },
+  {
+   "t": "o",
+   "inicio": 18.04,
+   "fim": 18.08
+  },
+  {
+   "t": "nome",
+   "inicio": 18.2,
+   "fim": 18.32
+  },
+  {
+   "t": "dele",
+   "inicio": 18.4,
+   "fim": 18.64
+  },
+  {
+   "t": "virou",
+   "inicio": 18.72,
+   "fim": 18.88
+  },
+  {
+   "t": "adjetivo:",
+   "inicio": 19.0,
+   "fim": 20.0
+  },
+  {
+   "t": "rocambolesco.",
+   "inicio": 20.08,
+   "fim": 21.36
+  },
+  {
+   "t": "E,",
+   "inicio": 21.6,
+   "fim": 21.92
+  },
+  {
+   "t": "segundo",
+   "inicio": 22.0,
+   "fim": 22.24
+  },
+  {
+   "t": "o",
+   "inicio": 22.28,
+   "fim": 22.32
+  },
+  {
+   "t": "dicionário,",
+   "inicio": 22.427,
+   "fim": 23.04
+  },
+  {
+   "t": "virou",
+   "inicio": 23.12,
+   "fim": 23.28
+  },
+  {
+   "t": "também",
+   "inicio": 23.36,
+   "fim": 23.68
+  },
+  {
+   "t": "o",
+   "inicio": 23.72,
+   "fim": 23.76
+  },
+  {
+   "t": "bolo",
+   "inicio": 23.92,
+   "fim": 24.16
+  },
+  {
+   "t": "enrolado",
+   "inicio": 24.24,
+   "fim": 24.64
+  },
+  {
+   "t": "com",
+   "inicio": 24.72,
+   "fim": 24.8
+  },
+  {
+   "t": "recheio.",
+   "inicio": 24.88,
+   "fim": 25.84
+  },
+  {
+   "t": "Dezesseis",
+   "inicio": 25.92,
+   "fim": 26.4
+  },
+  {
+   "t": "anos",
+   "inicio": 26.48,
+   "fim": 26.64
+  },
+  {
+   "t": "depois,",
+   "inicio": 26.72,
+   "fim": 27.28
+  },
+  {
+   "t": "na",
+   "inicio": 27.36,
+   "fim": 27.44
+  },
+  {
+   "t": "Rússia,",
+   "inicio": 27.52,
+   "fim": 28.08
+  },
+  {
+   "t": "Leskov",
+   "inicio": 28.2,
+   "fim": 28.64
+  },
+  {
+   "t": "publicou",
+   "inicio": 28.72,
+   "fim": 29.04
+  },
+  {
+   "t": "uma",
+   "inicio": 29.12,
+   "fim": 29.28
+  },
+  {
+   "t": "vida",
+   "inicio": 29.36,
+   "fim": 29.6
+  },
+  {
+   "t": "tão",
+   "inicio": 29.76,
+   "fim": 29.92
+  },
+  {
+   "t": "rocambolesca",
+   "inicio": 30.0,
+   "fim": 30.72
+  },
+  {
+   "t": "quanto.",
+   "inicio": 30.8,
+   "fim": 31.52
+  },
+  {
+   "t": "Num",
+   "inicio": 31.64,
+   "fim": 31.76
+  },
+  {
+   "t": "barco",
+   "inicio": 31.84,
+   "fim": 32.08
+  },
+  {
+   "t": "no",
+   "inicio": 32.16,
+   "fim": 32.24
+  },
+  {
+   "t": "lago",
+   "inicio": 32.28,
+   "fim": 32.48
+  },
+  {
+   "t": "Ládoga,",
+   "inicio": 32.56,
+   "fim": 33.2
+  },
+  {
+   "t": "um",
+   "inicio": 33.24,
+   "fim": 33.28
+  },
+  {
+   "t": "homem",
+   "inicio": 33.36,
+   "fim": 33.6
+  },
+  {
+   "t": "enorme,",
+   "inicio": 33.72,
+   "fim": 34.32
+  },
+  {
+   "t": "de",
+   "inicio": 34.36,
+   "fim": 34.4
+  },
+  {
+   "t": "hábito",
+   "inicio": 34.48,
+   "fim": 34.76
+  },
+  {
+   "t": "de",
+   "inicio": 34.8,
+   "fim": 34.88
+  },
+  {
+   "t": "monge",
+   "inicio": 34.96,
+   "fim": 35.36
+  },
+  {
+   "t": "e",
+   "inicio": 35.44,
+   "fim": 35.48
+  },
+  {
+   "t": "bigode",
+   "inicio": 35.52,
+   "fim": 35.92
+  },
+  {
+   "t": "de",
+   "inicio": 35.96,
+   "fim": 36.0
+  },
+  {
+   "t": "hussardo,",
+   "inicio": 36.04,
+   "fim": 36.8
+  },
+  {
+   "t": "diz",
+   "inicio": 36.84,
+   "fim": 37.04
+  },
+  {
+   "t": "que",
+   "inicio": 37.08,
+   "fim": 37.12
+  },
+  {
+   "t": "a",
+   "inicio": 37.16,
+   "fim": 37.2
+  },
+  {
+   "t": "vida",
+   "inicio": 37.28,
+   "fim": 37.52
+  },
+  {
+   "t": "dele",
+   "inicio": 37.6,
+   "fim": 37.84
+  },
+  {
+   "t": "daria",
+   "inicio": 37.92,
+   "fim": 38.24
+  },
+  {
+   "t": "uma",
+   "inicio": 38.32,
+   "fim": 38.4
+  },
+  {
+   "t": "história.",
+   "inicio": 38.52,
+   "fim": 39.08
+  },
+  {
+   "t": "Nasceu",
+   "inicio": 39.28,
+   "fim": 39.68
+  },
+  {
+   "t": "servo.",
+   "inicio": 39.76,
+   "fim": 40.48
+  },
+  {
+   "t": "Matou",
+   "inicio": 40.6,
+   "fim": 40.8
+  },
+  {
+   "t": "um",
+   "inicio": 40.88,
+   "fim": 40.96
+  },
+  {
+   "t": "monge",
+   "inicio": 41.08,
+   "fim": 41.28
+  },
+  {
+   "t": "sem",
+   "inicio": 41.36,
+   "fim": 41.52
+  },
+  {
+   "t": "querer,",
+   "inicio": 41.6,
+   "fim": 42.08
+  },
+  {
+   "t": "aos",
+   "inicio": 42.2,
+   "fim": 42.32
+  },
+  {
+   "t": "onze",
+   "inicio": 42.4,
+   "fim": 42.56
+  },
+  {
+   "t": "anos.",
+   "inicio": 42.64,
+   "fim": 43.16
+  },
+  {
+   "t": "E",
+   "inicio": 43.44,
+   "fim": 43.48
+  },
+  {
+   "t": "o",
+   "inicio": 43.52,
+   "fim": 43.56
+  },
+  {
+   "t": "morto",
+   "inicio": 43.6,
+   "fim": 43.96
+  },
+  {
+   "t": "voltou",
+   "inicio": 44.0,
+   "fim": 44.32
+  },
+  {
+   "t": "em",
+   "inicio": 44.4,
+   "fim": 44.48
+  },
+  {
+   "t": "sonho",
+   "inicio": 44.56,
+   "fim": 44.8
+  },
+  {
+   "t": "para",
+   "inicio": 44.88,
+   "fim": 44.96
+  },
+  {
+   "t": "avisar:",
+   "inicio": 45.04,
+   "fim": 45.84
+  },
+  {
+   "t": "você",
+   "inicio": 45.88,
+   "fim": 46.08
+  },
+  {
+   "t": "vai",
+   "inicio": 46.12,
+   "fim": 46.2
+  },
+  {
+   "t": "perecer",
+   "inicio": 46.24,
+   "fim": 46.72
+  },
+  {
+   "t": "muitas",
+   "inicio": 46.8,
+   "fim": 47.2
+  },
+  {
+   "t": "vezes...",
+   "inicio": 47.28,
+   "fim": 48.08
+  },
+  {
+   "t": "e",
+   "inicio": 48.12,
+   "fim": 48.16
+  },
+  {
+   "t": "nunca",
+   "inicio": 48.32,
+   "fim": 48.64
+  },
+  {
+   "t": "vai",
+   "inicio": 48.72,
+   "fim": 48.8
+  },
+  {
+   "t": "perecer.",
+   "inicio": 48.88,
+   "fim": 49.44
+  },
+  {
+   "t": "Rocambole",
+   "inicio": 49.987,
+   "fim": 50.56
+  },
+  {
+   "t": "que",
+   "inicio": 50.64,
+   "fim": 50.72
+  },
+  {
+   "t": "se",
+   "inicio": 50.8,
+   "fim": 50.88
+  },
+  {
+   "t": "cuide.",
+   "inicio": 50.96,
+   "fim": 51.48
+  },
+  {
+   "t": "O",
+   "inicio": 51.68,
+   "fim": 51.72
+  },
+  {
+   "t": "Peregrino",
+   "inicio": 51.76,
+   "fim": 52.24
+  },
+  {
+   "t": "Encantado,",
+   "inicio": 52.32,
+   "fim": 53.12
+  },
+  {
+   "t": "de",
+   "inicio": 53.16,
+   "fim": 53.2
+  },
+  {
+   "t": "Nikolai",
+   "inicio": 53.28,
+   "fim": 53.68
+  },
+  {
+   "t": "Leskov,",
+   "inicio": 53.8,
+   "fim": 54.4
+  },
+  {
+   "t": "em",
+   "inicio": 54.48,
+   "fim": 54.56
+  },
+  {
+   "t": "nova",
+   "inicio": 54.64,
+   "fim": 54.88
+  },
+  {
+   "t": "tradução",
+   "inicio": 54.96,
+   "fim": 55.36
+  },
+  {
+   "t": "direta",
+   "inicio": 55.44,
+   "fim": 55.84
+  },
+  {
+   "t": "do",
+   "inicio": 55.88,
+   "fim": 55.92
+  },
+  {
+   "t": "russo.",
+   "inicio": 56.0,
+   "fim": 56.64
+  },
+  {
+   "t": "Leia",
+   "inicio": 56.72,
+   "fim": 56.96
+  },
+  {
+   "t": "a",
+   "inicio": 56.987,
+   "fim": 57.013
+  },
+  {
+   "t": "amostra",
+   "inicio": 57.04,
+   "fim": 57.44
+  },
+  {
+   "t": "grátis:",
+   "inicio": 57.52,
+   "fim": 58.16
+  },
+  {
+   "t": "número",
+   "inicio": 58.267,
+   "fim": 58.48
+  },
+  {
+   "t": "zero",
+   "inicio": 58.56,
+   "fim": 58.72
+  },
+  {
+   "t": "dois,",
+   "inicio": 58.8,
+   "fim": 59.28
+  },
+  {
+   "t": "no",
+   "inicio": 59.32,
+   "fim": 59.36
+  },
+  {
+   "t": "link",
+   "inicio": 59.44,
+   "fim": 59.6
+  },
+  {
+   "t": "da",
+   "inicio": 59.68,
+   "fim": 59.76
+  },
+  {
+   "t": "bio.",
+   "inicio": 59.84,
+   "fim": 60.32
+  }
+ ]
+}

@@ -261,7 +261,17 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Machado de Assis não foi o primeiro a pôr um melhor amigo entre marido e mulher."
+          "fala": "Machado de Assis não foi o primeiro a pôr um melhor amigo entre marido e mulher.",
+          "insertos": [
+            {
+              "imagem": "historia/casmurro-turmalin/dom-casmurro-1899-capa-garnier.jpg",
+              "palavra": "melhor",
+              "legenda": "Dom Casmurro · 1ª edição, 1899",
+              "enquadre": "inteiro",
+              "cor": true,
+              "dur": 2.2
+            }
+          ]
         },
         {
           "id": "anos",
@@ -272,7 +282,17 @@
           "rotulo_de": "Dom Casmurro",
           "rotulo_para": "Turmalin",
           "texto": "46 anos antes",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/casmurro-turmalin/bunte-steine-1853-vol1-frontispicio.jpg",
+              "palavra": "Stifter",
+              "legenda": "Bunte Steine · 1853",
+              "enquadre": "inteiro",
+              "cor": true,
+              "dur": 2.0
+            }
+          ]
         },
         {
           "id": "parede",
@@ -280,7 +300,22 @@
           "fala": "Bentinho tem na parede da sala César, Augusto, Nero e Massinissa. O Rentista de Stifter cobriu as paredes inteiras com retratos de homens célebres.",
           "linha1": "César, Augusto, Nero e *Massinissa*",
           "linha2": "Paredes inteiras de *homens célebres*",
-          "palavra2": "Rentista"
+          "palavra2": "Rentista",
+          "insertos": [
+            {
+              "imagem": "historia/casmurro-turmalin/cesar-busto-museu-britanico-frente-foto-1882.jpg",
+              "palavra": "César",
+              "legenda": "Júlio César · busto romano",
+              "ate": "Rentista",
+              "foco": "50% 30%"
+            },
+            {
+              "imagem": "historia/casmurro-turmalin/viena-graben-1847.jpg",
+              "palavra": "paredes",
+              "legenda": "Viena · 1847",
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "palmo",
@@ -295,7 +330,23 @@
           "fala": "Bentinho tem um melhor amigo, Escobar. O Rentista também: Dall, o ator que encantava Viena.",
           "linha1": "O melhor amigo: *Escobar*",
           "linha2": "O melhor amigo: *Dall*",
-          "palavra2": "Rentista"
+          "palavra2": "Rentista",
+          "insertos": [
+            {
+              "imagem": "historia/casmurro-turmalin/rio-rua-direita-rugendas-1835.jpg",
+              "palavra": "melhor",
+              "legenda": "Rio de Janeiro · Rugendas, 1835",
+              "ate": "O",
+              "mov": "sobe"
+            },
+            {
+              "imagem": "historia/casmurro-turmalin/viena-kohlmarkt-michaelerplatz-1847.jpg",
+              "palavra": "ator",
+              "legenda": "Viena · Michaelerplatz, 1847",
+              "mov": "entra",
+              "dur": 1.8
+            }
+          ]
         },
         {
           "id": "porta",
@@ -311,7 +362,31 @@
           "fala": "Em Dom Casmurro, a dúvida nunca acaba: Capitu traiu ou não traiu? Em Turmalin, não há dúvida: a própria mulher conta tudo ao marido.",
           "linha1": "Capitu traiu *ou não?*",
           "linha2": "A mulher *conta tudo*",
-          "palavra2": "Turmalin"
+          "palavra2": "Turmalin",
+          "insertos": [
+            {
+              "imagem": "historia/casmurro-turmalin/dom-casmurro-1899-folha-de-rosto.jpg",
+              "palavra": "Dom",
+              "legenda": "Dom Casmurro · 1899",
+              "ate": "Capitu",
+              "cor": true,
+              "enquadre": "inteiro"
+            },
+            {
+              "imagem": "historia/casmurro-turmalin/viena-hoher-markt-1847.jpg",
+              "palavra": "Turmalin",
+              "ate": "mulher",
+              "legenda": "Viena · 1847",
+              "mov": "dir"
+            },
+            {
+              "imagem": "historia/casmurro-turmalin/interior-noite-hammershoi-1891.jpg",
+              "palavra": "conta",
+              "legenda": "Interior · Hammershøi, 1891",
+              "cor": true,
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "escuro",
@@ -383,7 +458,16 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "A menina dos fósforos não foi a única criança deixada sozinha na neve"
+          "fala": "A menina dos fósforos não foi a única criança deixada sozinha na neve",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/vendedora-fosforos-tegner-1900-arvore-de-natal.jpg",
+              "palavra": "criança",
+              "legenda": "Andersen · ilustração de Hans Tegner, 1900",
+              "mov": "entra",
+              "dur": 1.9
+            }
+          ]
         },
         {
           "id": "ano",
@@ -394,7 +478,17 @@
           "rotulo_para": "Stifter",
           "carimbo": "O mesmo ano",
           "rotulo_de": "Andersen",
-          "inunda": "Stifter"
+          "inunda": "Stifter",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/bergkristall-bunte-steine-1853-frontispicio.jpg",
+              "palavra": "Stifter",
+              "legenda": "Bunte Steine · 1853",
+              "enquadre": "inteiro",
+              "cor": true,
+              "dur": 1.9
+            }
+          ]
         },
         {
           "id": "noite",
@@ -403,7 +497,31 @@
           "rotulo2": "Bergkristall",
           "linha1": "Uma rua, na noite de *Ano-Novo*",
           "linha2": "A montanha, na véspera de *Natal*",
-          "palavra2": "Konrad"
+          "palavra2": "Konrad",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/andersen-gravura-sentado-1871.jpg",
+              "palavra": "menina",
+              "ate": "rua",
+              "legenda": "Hans Christian Andersen",
+              "foco": "50% 30%",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fosforos-bergkristall/vendedora-fosforos-tegner-1900-rua-carruagens.jpg",
+              "palavra": "rua",
+              "ate": "Konrad",
+              "legenda": "Hans Tegner, 1900",
+              "mov": "dir"
+            },
+            {
+              "imagem": "historia/fosforos-bergkristall/alpes-matterhorn-passo-teodulo-whymper-1871.jpg",
+              "palavra": "montanha",
+              "dur": 2.2,
+              "legenda": "Alpes · gravura de 1871",
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "neve",
@@ -411,7 +529,15 @@
           "fala": "Começa a nevar, o caminho some, e os dois sobem até o gelo.",
           "gravura": "Bergkristall_B05_marco_neve",
           "texto": "O caminho *some*",
-          "neve": true
+          "neve": true,
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/alpes-passo-moming-neve-whymper-1871.jpg",
+              "palavra": "sobem",
+              "legenda": "Alpes · gravura de 1871",
+              "mov": "desce"
+            }
+          ]
         },
         {
           "id": "fogo",
@@ -420,14 +546,39 @@
           "rotulo2": "Bergkristall",
           "linha1": "Os *fósforos*",
           "linha2": "O café da avó, e *nada de dormir*",
-          "palavra2": "tem"
+          "palavra2": "tem",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/vendedora-fosforos-pedersen-menina.jpg",
+              "palavra": "fósforos",
+              "legenda": "Vilhelm Pedersen",
+              "ate": "Ele",
+              "enquadre": "inteiro"
+            },
+            {
+              "imagem": "historia/fosforos-bergkristall/alpes-matterhorn-tempestade-whymper-1871.jpg",
+              "palavra": "avó",
+              "dur": 2.8,
+              "legenda": "Alpes · gravura de 1871",
+              "mov": "sobe"
+            }
+          ]
         },
         {
           "id": "dormir",
           "tipo": "gravura",
           "fala": "Porque o pai dizia: na montanha, não se pode dormir.",
           "gravura": "Bergkristall_B08_abrigo_rocha",
-          "texto": "Na montanha,\n*não se pode dormir*"
+          "texto": "Na montanha,\n*não se pode dormir*",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/alpes-fenda-glaciar-dent-blanche-whymper-1871.jpg",
+              "palavra": "montanha",
+              "dur": 1.9,
+              "legenda": "Alpes · gravura de 1871",
+              "mov": "desce"
+            }
+          ]
         },
         {
           "id": "luz",
@@ -436,7 +587,16 @@
           "gravura": "Bergkristall_B07_gelo",
           "texto": "Uma luz no meio\ndas *estrelas*",
           "fundo": "#081420",
-          "tag": "whispers"
+          "tag": "whispers",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/alpes-arco-de-nevoa-matterhorn-whymper-1871.jpg",
+              "palavra": "luz",
+              "dur": 2.3,
+              "legenda": "Alpes · gravura de 1871",
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "fim",
@@ -445,7 +605,15 @@
           "texto": "Todo mundo sabe\ncomo termina *Andersen*",
           "tag": "serious",
           "tom": "claro",
-          "inunda": "termina"
+          "inunda": "termina",
+          "insertos": [
+            {
+              "imagem": "historia/fosforos-bergkristall/vendedora-fosforos-heath-robinson-1899-neve.jpg",
+              "palavra": "termina",
+              "legenda": "W. Heath Robinson, 1899",
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "ler",
@@ -507,7 +675,18 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "O Riobaldo, de Grande Sertão: Veredas, tem um irmão mais velho."
+          "fala": "O Riobaldo, de Grande Sertão: Veredas, tem um irmão mais velho.",
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/sertao-sertanejo-vaqueiro-de-couro-koster-1816.jpg",
+              "palavra": "Veredas",
+              "legenda": "Sertanejo · Henry Koster, 1816",
+              "cor": true,
+              "foco": "50% 25%",
+              "mov": "entra",
+              "dur": 2.4
+            }
+          ]
         },
         {
           "id": "anos",
@@ -518,7 +697,24 @@
           "rotulo_de": "Grande Sertão",
           "rotulo_para": "O Peregrino Encantado",
           "texto": "83 anos antes",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/russia-troika-na-neve-sverchkov-1889.jpg",
+              "palavra": "russo",
+              "ate": "Leskov",
+              "legenda": "Rússia · 1889",
+              "mov": "sai"
+            },
+            {
+              "imagem": "autores/leskov.jpg",
+              "palavra": "Leskov",
+              "dur": 2.5,
+              "legenda": "Nikolai Leskov",
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "conta",
@@ -531,15 +727,18 @@
           "palavra2": "Ivan",
           "insertos": [
             {
-              "imagem": "historia/ladoga/valaam-1889-sul.jpg",
-              "palavra": "barco",
-              "legenda": "Lago Ládoga, 1889",
-              "enquadre": "inteiro"
+              "imagem": "historia/sertao-peregrino/minas-carro-de-boi-tropeiros-rugendas-1835.jpg",
+              "palavra": "senhor",
+              "legenda": "Minas Gerais · Rugendas, 1835",
+              "ate": "Iván",
+              "mov": "dir"
             },
             {
-              "imagem": "historia/ladoga/valaam-1889-horizonte.jpg",
-              "palavra": "Ládoga",
-              "legenda": "Valaam, 1889",
+              "imagem": "historia/ladoga/valaam-1889-sul.jpg",
+              "palavra": "desconhecidos",
+              "dur": 3.0,
+              "legenda": "Lago Ládoga · 1889",
+              "enquadre": "inteiro",
               "mov": "esq"
             }
           ]
@@ -560,7 +759,25 @@
           "linha1": "*Jagunço*",
           "linha2": "Dez anos *cativo na estepe*",
           "palavra2": "Ivan",
-          "tam1": 120
+          "tam1": 120,
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/sertao-tropeiro-algodao-koster-1816.jpg",
+              "palavra": "Riobaldo",
+              "legenda": "Sertão · Henry Koster, 1816",
+              "ate": "Iván",
+              "cor": true,
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/sertao-peregrino/russia-tartaro-nogai-chapon-1889.jpg",
+              "palavra": "passou",
+              "legenda": "Estepe · 1889",
+              "foco": "50% 30%",
+              "mov": "sai",
+              "dur": 2.4
+            }
+          ]
         },
         {
           "id": "pacto",
@@ -570,7 +787,24 @@
           "rotulo2": "O Peregrino Encantado",
           "linha1": "Uma *encruzilhada*, de noite",
           "linha2": "O monge *morto* volta",
-          "palavra2": "Ivan"
+          "palavra2": "Ivan",
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/minas-vila-rica-desfiladeiro-rugendas-1835.jpg",
+              "palavra": "encruzilhada",
+              "legenda": "Minas Gerais · Rugendas, 1835",
+              "ate": "Iván",
+              "mov": "desce"
+            },
+            {
+              "imagem": "historia/sertao-peregrino/russia-valaam-sao-sergio-e-sao-germano-gravura-1892.jpg",
+              "palavra": "monge",
+              "legenda": "Valaam · 1892",
+              "foco": "50% 45%",
+              "mov": "entra",
+              "dur": 2.8
+            }
+          ]
         },
         {
           "id": "profecia",
@@ -593,7 +827,16 @@
           "tipo": "retrato",
           "fala": "Leskov escreveu isso em mil oitocentos e setenta e três, depois de navegar pelo mesmo lago.",
           "nome": "Leskov",
-          "texto": "1873 · lago Ládoga"
+          "texto": "1873 · lago Ládoga",
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/russia-valaam-grande-ermida-todos-os-santos-1892.jpg",
+              "palavra": "navegar",
+              "dur": 1.9,
+              "legenda": "Valaam · 1892",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "livro",
@@ -620,6 +863,669 @@
             "precisa conhecer o peregrino de Leskov, oitenta e três anos mais velho."
           ],
           "_nota": "15/12/2026: \"Se você gostou/chorou\" vetado como abertura; só as duas primeiras falas regravadas e emendadas na narração"
+        }
+      ]
+    },
+    {
+      "id": "subsolo-o-duplo",
+      "serie": "filosofia nos livros",
+      "gancho": "Entender tudo e não fazer nada",
+      "direto": true,
+      "de": {
+        "titulo": "tem nome de doença",
+        "autor": "Fiódor Dostoiévski",
+        "ano": "1864",
+        "fonte": "fontes.md › Séries de 15/12 › Memórias do Subsolo"
+      },
+      "para": "01",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/chopin-preludio-op28-6.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "_nota": "15/12/2026: série Filosofia nos livros, gancho 1 aprovado pelo Mestre. Só a citação do cap. II da Parte I (verificada); nada de 'inércia' (cap. V não verificado).",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Entender tudo... e não conseguir fazer nada. Dostoiévski jurou que isso é uma doença."
+        },
+        {
+          "id": "lugar",
+          "tipo": "lugar",
+          "fala": "Em mil oitocentos e sessenta e quatro, o narrador de Memórias do Subsolo confessa:",
+          "linha1": "Subsolo",
+          "linha2": "1864",
+          "fonte": "fontes.md › Memórias do Subsolo › revista Epokha, 1864"
+        },
+        {
+          "id": "juro",
+          "tipo": "linha",
+          "fala": "Eu juro, senhores: ter consciência demais é uma doença. Uma doença de verdade.",
+          "texto": "“ter consciência demais\né uma *doença*”",
+          "tag": "serious",
+          "fonte": "Parte I, cap. II (tradução nossa)"
+        },
+        {
+          "id": "voce",
+          "tipo": "linha",
+          "fala": "E quem nunca ficou parado, pensando demais, enquanto outro fazia?",
+          "texto": "Pensar demais…\nenquanto *outro faz*"
+        },
+        {
+          "id": "anos",
+          "tipo": "anos",
+          "fala": "Dezoito anos antes, Dostoiévski já tinha escrito sobre um homem que hesita demais.",
+          "de": 1864,
+          "para": 1846,
+          "rotulo_de": "Memórias do Subsolo",
+          "rotulo_para": "O Duplo",
+          "fonte": "fontes.md › primeiras publicações"
+        },
+        {
+          "id": "ficha",
+          "tipo": "ficha",
+          "fala": "O funcionário Goliádkin ensaia cada passo... e recua.",
+          "cargo": "Conselheiro titular",
+          "fonte": "sinopse do nº 01",
+          "nome": "Iákov Petróvitch Goliádkin"
+        },
+        {
+          "id": "identico",
+          "tipo": "identico",
+          "fala": "Até que, na mesa em frente à dele, se senta um homem idêntico.",
+          "carimbo": "Idêntico",
+          "fonte": "fontes.md › O Duplo cap. VI",
+          "nomeFicha": "Iákov Petróvitch Goliádkin"
+        },
+        {
+          "id": "hesita",
+          "tipo": "linha",
+          "fala": "E esse outro não hesita.",
+          "texto": "E o outro\n*não hesita.*",
+          "tag": "whispers"
+        },
+        {
+          "id": "papel",
+          "tipo": "cidade",
+          "fala": "Pega o papel que o chefe pediu ao Goliádkin, leva ao diretor... e recebe o obrigado.",
+          "linhas": [
+            "Pega o papel.",
+            "Leva ao diretor."
+          ],
+          "tag": "serious",
+          "fonte": "fontes.md › O Duplo cap. VIII"
+        },
+        {
+          "id": "rosto",
+          "tipo": "rosto",
+          "fala": "Enquanto um pensa... o outro toma o lugar dele.",
+          "texto": "Enquanto um pensa,\n*o outro toma o lugar.*"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Duplo, de Dostoiévski, em nova tradução direta do russo.",
+          "tag": "warmly"
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero um, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "rocambole-peregrino",
+      "serie": "palavras que saíram de livros",
+      "gancho": "O rocambole e o rocambolesco",
+      "direto": true,
+      "cenario": "papel",
+      "de": {
+        "titulo": "Rocambole",
+        "tituloTela": "têm o mesmo\npai",
+        "autor": "Ponson du Terrail",
+        "assinatura": "Ponson du Terrail",
+        "ano": "1857",
+        "fonte": "fontes.md › Séries de 15/12 › Rocambolesco"
+      },
+      "para": "02",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/chopin-mazurca-op17-4.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "_nota": "15/12/2026: série Palavras que saíram de livros, gancho 4 aprovado. O bolo: só 'segundo o dicionário' (Priberam); nenhuma fonte explica como o bolo ganhou o nome.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "O rocambole da padaria e a palavra rocambolesco têm o mesmo pai: um aventureiro de folhetim."
+        },
+        {
+          "id": "ano",
+          "tipo": "contagem",
+          "fala": "Em mil oitocentos e cinquenta e sete, o jornal francês La Patrie começou a publicar as aventuras de Rocambole.",
+          "de": "1857",
+          "para": "1857",
+          "rotulo_de": "La Patrie",
+          "rotulo_para": "Rocambole",
+          "carimbo": "Folhetim",
+          "texto": "Paris",
+          "tom": "escuro"
+        },
+        {
+          "id": "aventuras",
+          "tipo": "cartela",
+          "fala": "O autor, Ponson du Terrail, encheu o herói de aventuras tão extraordinárias...",
+          "texto": "aventuras\n*extraordinárias*",
+          "tom": "claro"
+        },
+        {
+          "id": "adjetivo",
+          "tipo": "cartela",
+          "fala": "que o nome dele virou adjetivo: rocambolesco.",
+          "texto": "Rocambole\nvirou *rocambolesco*",
+          "tag": "serious"
+        },
+        {
+          "id": "bolo",
+          "tipo": "cartela",
+          "fala": "E, segundo o dicionário, virou também o bolo enrolado com recheio.",
+          "texto": "e, segundo o dicionário,\nvirou *bolo*",
+          "tom": "claro",
+          "inunda": "bolo"
+        },
+        {
+          "id": "russia",
+          "tipo": "contagem",
+          "fala": "Dezesseis anos depois, na Rússia, Leskov publicou uma vida tão rocambolesca quanto.",
+          "de": "1857",
+          "para": "1873",
+          "rotulo_de": "Rocambole",
+          "rotulo_para": "O Peregrino Encantado",
+          "texto": "16 anos depois",
+          "tom": "escuro"
+        },
+        {
+          "id": "homem",
+          "tipo": "gravura",
+          "fala": "Num barco no lago Ládoga, um homem enorme, de hábito de monge e bigode de hussardo, diz que a vida dele daria uma história.",
+          "imagem": "historia/ladoga/valaam-1864-sul.jpg",
+          "texto": "Hábito de monge,\nbigode de *hussardo*"
+        },
+        {
+          "id": "servo",
+          "tipo": "cartela",
+          "fala": "Nasceu servo. Matou um monge sem querer, aos onze anos.",
+          "texto": "Matou um monge\n*aos onze anos*",
+          "tom": "claro"
+        },
+        {
+          "id": "profecia",
+          "tipo": "cartela",
+          "fala": "E o morto voltou em sonho para avisar: você vai perecer muitas vezes... e nunca vai perecer.",
+          "texto": "“Você vai perecer\nmuitas vezes\ne *nunca vai perecer*”",
+          "tamanho": 96,
+          "tag": "whispers"
+        },
+        {
+          "id": "cuide",
+          "tipo": "cartela",
+          "fala": "Rocambole que se cuide.",
+          "texto": "Rocambole\n*que se cuide*",
+          "tom": "claro",
+          "tag": "warmly"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Peregrino Encantado, de Nikolai Leskov, em nova tradução direta do russo."
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero dois, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "jogador-o-duplo",
+      "serie": "a vida mais louca que um romance",
+      "gancho": "Um romance inteiro em",
+      "direto": true,
+      "cenario": "papel",
+      "de": {
+        "titulo": "O Jogador",
+        "tituloTela": "26 dias",
+        "autor": "Fiódor Dostoiévski",
+        "assinatura": "Dostoiévski",
+        "ano": "1866",
+        "fonte": "fontes.md › Séries de 15/12 › O Jogador em 26 dias"
+      },
+      "para": "01",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/chopin-noturno-op48-1.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "_nota": "15/12/2026: série A vida mais louca que um romance, gancho 5 aprovado. 'nem quatro meses depois': 29/10/1866 → 15/2/1867 (calendário juliano). Multa na versão da carta do próprio Dostoiévski.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Dostoiévski ditou um romance inteiro em vinte e seis dias... e, nem quatro meses depois, casou com a moça que anotava."
+        },
+        {
+          "id": "prazo",
+          "tipo": "contagem",
+          "fala": "Ele devia ao editor Stellóvski um romance novo até primeiro de novembro de mil oitocentos e sessenta e seis.",
+          "de": "1866",
+          "para": "1866",
+          "rotulo_de": "Stellóvski",
+          "rotulo_para": "1º de novembro",
+          "carimbo": "Prazo",
+          "texto": "Petersburgo",
+          "tom": "escuro"
+        },
+        {
+          "id": "multa",
+          "tipo": "cartela",
+          "fala": "Se atrasasse, nas palavras do próprio Dostoiévski, o editor poderia publicar de graça, por nove anos, tudo o que ele escrevesse.",
+          "texto": "nove anos\npublicando *de graça*",
+          "tag": "serious",
+          "tom": "claro"
+        },
+        {
+          "id": "falta",
+          "tipo": "cartela",
+          "fala": "Em quatro de outubro, faltava menos de um mês.",
+          "texto": "Faltava\n*menos de um mês*"
+        },
+        {
+          "id": "anna",
+          "tipo": "cartela",
+          "fala": "Contratou uma estenógrafa, Anna Snítkina. Ele ditava, ela anotava.",
+          "texto": "Ele dita,\n*ela anota*",
+          "tom": "claro"
+        },
+        {
+          "id": "pronto",
+          "tipo": "contagem",
+          "fala": "Em vinte e seis dias, O Jogador estava pronto: um romance sobre um homem que perde tudo na roleta.",
+          "de": "4",
+          "para": "29",
+          "rotulo_de": "4 de outubro",
+          "rotulo_para": "29 de outubro",
+          "texto": "26 dias",
+          "tom": "escuro"
+        },
+        {
+          "id": "casou",
+          "tipo": "cartela",
+          "fala": "E, em fevereiro, Dostoiévski se casou com a estenógrafa.",
+          "texto": "e casou com\na *estenógrafa*",
+          "tag": "warmly",
+          "tom": "claro",
+          "inunda": "casou"
+        },
+        {
+          "id": "antes",
+          "tipo": "cartela",
+          "fala": "Vinte anos antes, ele tinha escrito um pesadelo de repartição:",
+          "texto": "Vinte anos antes,\num pesadelo de *repartição*",
+          "tag": "serious"
+        },
+        {
+          "id": "identico",
+          "tipo": "identico",
+          "fala": "um homem que perde o próprio lugar para alguém idêntico a ele.",
+          "carimbo": "Idêntico",
+          "nomeFicha": "Iákov Petróvitch Goliádkin",
+          "fonte": "sinopse do nº 01"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Duplo, de Fiódor Dostoiévski, em nova tradução direta do russo."
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero um, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "stifter-vida-comum",
+      "serie": "filosofia nos livros",
+      "gancho": "Achou sua vida",
+      "direto": true,
+      "cenario": "papel",
+      "de": {
+        "titulo": "Bunte Steine",
+        "tituloTela": "comum\ndemais?",
+        "autor": "Adalbert Stifter",
+        "assinatura": "Stifter",
+        "ano": "1852",
+        "fonte": "fontes.md › Stifter › Prefácio, lei suave"
+      },
+      "para": "09",
+      "selo": "Nova tradução direta do alemão",
+      "trilha": "audio/musica/brahms-sinfonia3-poco-allegretto.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "_nota": "15/12/2026: série Filosofia nos livros, gancho 2 aprovado. Sem a zombaria de Hebbel (o Reels 66 já usou). Citações do prefácio só na tradução nossa (Projekt Gutenberg, cap. 2). A lista dos fenômenos grandes é a verificada em fontes.md; nada do trecho sobre raio e vulcão, que não está anotado.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Você acha a sua vida comum demais? Um escritor escreveu um prefácio inteiro para discordar de você."
+        },
+        {
+          "id": "ano",
+          "tipo": "contagem",
+          "fala": "No outono de mil oitocentos e cinquenta e dois, Adalbert Stifter assinou o prefácio de Bunte Steine.",
+          "de": "1852",
+          "para": "1852",
+          "rotulo_de": "Prefácio",
+          "rotulo_para": "Bunte Steine",
+          "carimbo": "Outono",
+          "texto": "Stifter",
+          "tom": "escuro"
+        },
+        {
+          "id": "grande",
+          "tipo": "cartela",
+          "fala": "O sopro do ar, o correr da água, o crescer do trigo...",
+          "texto": "o sopro do ar,\no correr da água,\no crescer do *trigo*",
+          "tom": "claro",
+          "tamanho": 88
+        },
+        {
+          "id": "ceu",
+          "tipo": "cartela",
+          "fala": "o verde da terra, o brilho do céu, o cintilar dos astros: isso, escreve ele, eu considero grande.",
+          "texto": "“isso eu considero\n*grande*”",
+          "tag": "serious"
+        },
+        {
+          "id": "lei",
+          "tipo": "cartela",
+          "fala": "Stifter queria enxergar a lei suave que guia a humanidade.",
+          "texto": "a *lei suave*\nque guia a humanidade",
+          "tom": "claro",
+          "inunda": "lei"
+        },
+        {
+          "id": "gente",
+          "tipo": "cartela",
+          "fala": "E foi atrás dela em seis histórias de gente comum: duas crianças na neve, uma avó, um pároco pobre.",
+          "texto": "seis histórias\nde *gente comum*"
+        },
+        {
+          "id": "pequena",
+          "tipo": "cartela",
+          "fala": "Se a sua vida parece pequena demais... Stifter discordaria.",
+          "texto": "Stifter\n*discordaria*",
+          "tom": "claro",
+          "tag": "warmly"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "Bunte Steine, de Adalbert Stifter, em nova tradução direta do alemão."
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero nove, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "kafka-o-duplo",
+      "serie": "palavras que saíram de livros",
+      "gancho": "Kafka tinha um",
+      "direto": true,
+      "cenario": "papel",
+      "de": {
+        "titulo": "Kafka",
+        "tituloTela": "parente\nde sangue",
+        "autor": "Franz Kafka",
+        "assinatura": "Kafka",
+        "ano": "1913",
+        "fonte": "fontes.md › Séries de 15/12 › Kafkiano"
+      },
+      "para": "01",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/chopin-noturno-op27-1.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "_nota": "15/12/2026: série Palavras que saíram de livros, gancho 3 aprovado. Carta a Felice Bauer de 2/9/1913. 'Todos o amam' só no pesadelo do cap. X de O Duplo. Para não repetir o 73, aqui não entra o episódio do papel (cap. VIII).",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Você chama de kafkiana a fila que não anda. Mas o próprio Kafka se dizia parente de sangue de outro escritor."
+        },
+        {
+          "id": "dicionario",
+          "tipo": "cartela",
+          "fala": "Kafkiano, diz o dicionário: confuso, ilógico, absurdo.",
+          "texto": "*kafkiano*:\nconfuso, ilógico, absurdo",
+          "tom": "claro"
+        },
+        {
+          "id": "carta",
+          "tipo": "contagem",
+          "fala": "Em mil novecentos e treze, numa carta a Felice Bauer, Kafka nomeia os quatro escritores que sente como seus verdadeiros parentes de sangue.",
+          "de": "1913",
+          "para": "1913",
+          "rotulo_de": "Carta a Felice",
+          "rotulo_para": "Kafka",
+          "carimbo": "Parentes",
+          "texto": "Praga",
+          "tom": "escuro"
+        },
+        {
+          "id": "quatro",
+          "tipo": "cartela",
+          "fala": "Grillparzer, Dostoiévski, Kleist e Flaubert.",
+          "texto": "Grillparzer · *Dostoiévski*\nKleist · Flaubert",
+          "tom": "claro",
+          "tamanho": 80
+        },
+        {
+          "id": "casou",
+          "tipo": "cartela",
+          "fala": "E repara: dos quatro, só Dostoiévski se casou.",
+          "texto": "só *Dostoiévski*\nse casou",
+          "tag": "serious"
+        },
+        {
+          "id": "antes",
+          "tipo": "cartela",
+          "fala": "Muito antes de Kafka, Dostoiévski já tinha posto um funcionário num pesadelo de repartição.",
+          "texto": "um *pesadelo*\nde repartição",
+          "tom": "claro",
+          "inunda": "pesadelo"
+        },
+        {
+          "id": "lugar",
+          "tipo": "lugar",
+          "fala": "Petersburgo, mil oitocentos e quarenta e seis.",
+          "linha1": "Petersburgo",
+          "linha2": "1846"
+        },
+        {
+          "id": "identico",
+          "tipo": "identico",
+          "fala": "Goliádkin chega ao trabalho e encontra, na mesa em frente à dele, um homem idêntico.",
+          "carimbo": "Idêntico",
+          "nomeFicha": "Iákov Petróvitch Goliádkin",
+          "fonte": "fontes.md › O Duplo cap. VI"
+        },
+        {
+          "id": "sonho",
+          "tipo": "rosto",
+          "fala": "Num pesadelo, ele vê todos felizes com o outro. Todos o amam.",
+          "texto": "todos amam\n*o outro*",
+          "tag": "whispers",
+          "fonte": "fontes.md › O Duplo cap. X (só no sonho)"
+        },
+        {
+          "id": "isso",
+          "tipo": "cartela",
+          "fala": "Isso, sim, é kafkiano. Em mil oitocentos e quarenta e seis.",
+          "texto": "kafkiano,\n*em 1846*",
+          "tom": "claro",
+          "tag": "warmly"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Duplo, de Fiódor Dostoiévski, em nova tradução direta do russo."
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero um, no link da bio."
+        }
+      ]
+    },
+    {
+      "id": "pelotao-o-duplo",
+      "serie": "a vida mais louca que um romance",
+      "gancho": "Ele chegou a vestir a",
+      "direto": true,
+      "cenario": "neve",
+      "de": {
+        "titulo": "O pelotão",
+        "tituloTela": "camisa\nbranca",
+        "autor": "Fiódor Dostoiévski",
+        "assinatura": "Dostoiévski",
+        "ano": "1849",
+        "fonte": "fontes.md › Documentário piloto"
+      },
+      "para": "01",
+      "selo": "Nova tradução direta do russo",
+      "trilha": "audio/musica/chopin-preludio-op28-15.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
+        "modelo": "eleven_v4"
+      },
+      "_nota": "15/12/2026: série A vida mais louca que um romance, gancho 6 aprovado. Tudo da carta ao irmão de 22/12/1849 e de Петрашевцы (tabela do Documentário piloto). Pena sem o número de anos de serviço militar.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "tipo": "gancho",
+          "fala": "Dostoiévski escreveu sobre a morte como ninguém. Ele tinha motivo: chegou a vestir a camisa branca dos fuzilados."
+        },
+        {
+          "id": "data",
+          "tipo": "contagem",
+          "fala": "Vinte e dois de dezembro de mil oitocentos e quarenta e nove. Praça Semiónovski, em Petersburgo.",
+          "de": "1849",
+          "para": "1849",
+          "rotulo_de": "Praça Semiónovski",
+          "rotulo_para": "Petersburgo",
+          "carimbo": "22 de dezembro",
+          "texto": "Petersburgo",
+          "tom": "escuro"
+        },
+        {
+          "id": "idade",
+          "tipo": "autor",
+          "fala": "Ele tinha vinte e oito anos.",
+          "numero": "28",
+          "unidade": "anos",
+          "legenda": "Dostoiévski em 1847, desenho de K. Trutóvski",
+          "fonte": "fontes.md › Dostoiévski › nascimento"
+        },
+        {
+          "id": "sentenca",
+          "tipo": "cartela",
+          "fala": "Vinte e um graus negativos. Leem a sentença: morte por fuzilamento.",
+          "texto": "morte por\n*fuzilamento*",
+          "tom": "claro",
+          "tag": "serious"
+        },
+        {
+          "id": "camisas",
+          "tipo": "cartela",
+          "fala": "Quebram espadas sobre a cabeça dos presos e dão a eles as camisas brancas.",
+          "texto": "as camisas\n*brancas*"
+        },
+        {
+          "id": "tres",
+          "tipo": "cartela",
+          "fala": "Chamam de três em três. Os três primeiros vão para os postes, de olhos vendados.",
+          "texto": "de três\nem *três*",
+          "tom": "claro"
+        },
+        {
+          "id": "minuto",
+          "tipo": "cartela",
+          "fala": "Dostoiévski era o sexto. Escreveu ao irmão: me restava não mais que um minuto de vida.",
+          "texto": "“não mais que\n*um minuto* de vida”",
+          "tag": "whispers"
+        },
+        {
+          "id": "tambores",
+          "tipo": "cartela",
+          "fala": "Então os tambores tocam a retirada: o czar lhes concede a vida.",
+          "texto": "o czar\nconcede *a vida*",
+          "tom": "claro",
+          "tag": "serious",
+          "inunda": "tambores"
+        },
+        {
+          "id": "encenacao",
+          "tipo": "cartela",
+          "fala": "Era tudo encenação. O perdão já existia.",
+          "texto": "Era tudo\n*encenação*"
+        },
+        {
+          "id": "carta",
+          "tipo": "cartela",
+          "fala": "Naquele mesmo dia, ele escreveu: a vida é um dom... cada minuto podia ser um século de felicidade.",
+          "texto": "“cada minuto podia ser\num *século* de felicidade”",
+          "tom": "claro",
+          "tag": "softly",
+          "tamanho": 84
+        },
+        {
+          "id": "duplo",
+          "tipo": "identico",
+          "fala": "Três anos antes, ele tinha publicado O Duplo: um homem que perde o próprio lugar para um sósia.",
+          "carimbo": "Idêntico",
+          "nomeFicha": "Iákov Petróvitch Goliádkin",
+          "fonte": "sinopse do nº 01; fontes.md › primeiras publicações"
+        },
+        {
+          "id": "livro",
+          "tipo": "livro",
+          "fala": "O Duplo, de Fiódor Dostoiévski, em nova tradução direta do russo.",
+          "tag": "warmly"
+        },
+        {
+          "id": "chamada",
+          "tipo": "chamada",
+          "fala": "Leia a amostra grátis: número zero um, no link da bio."
         }
       ]
     }

@@ -69,6 +69,12 @@ import saramagoODuplo from "./saramago-o-duplo.json";
 import machadoDomCasmurro from "./machado-dom-casmurro.json";
 import andersenFosforos from "./andersen-fosforos.json";
 import rosaGrandeSertao from "./rosa-grande-sertao.json";
+import subsoloODuplo from "./subsolo-o-duplo.json";
+import rocambolePeregrino from "./rocambole-peregrino.json";
+import jogadorODuplo from "./jogador-o-duplo.json";
+import stifterVidaComum from "./stifter-vida-comum.json";
+import kafkaODuplo from "./kafka-o-duplo.json";
+import pelotaoODuplo from "./pelotao-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
 
 // Índices de narração gerados por scripts/gerar_voz.py (pontes e Reels curtos).
@@ -144,4 +150,10 @@ export const NARRACOES: Record<string, Narracao> = {
   "machado-dom-casmurro": machadoDomCasmurro as Narracao,
   "andersen-fosforos": andersenFosforos as Narracao,
   "rosa-grande-sertao": rosaGrandeSertao as Narracao,
+  "subsolo-o-duplo": subsoloODuplo as Narracao,
+  "rocambole-peregrino": rocambolePeregrino as Narracao,
+  "jogador-o-duplo": jogadorODuplo as Narracao,
+  "stifter-vida-comum": stifterVidaComum as Narracao,
+  "kafka-o-duplo": kafkaODuplo as Narracao,
+  "pelotao-o-duplo": pelotaoODuplo as Narracao,
 };
