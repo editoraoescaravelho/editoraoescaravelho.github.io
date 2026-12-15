@@ -1748,16 +1748,7 @@
           "tipo": "lugar",
           "fala": "Petersburgo, mil oitocentos e quarenta e seis.",
           "linha1": "Petersburgo",
-          "linha2": "1846",
-          "insertos": [
-            {
-              "imagem": "historia/subsolo-duplo/petersburgo-almirantado-cais-1836.jpg",
-              "palavra": "mil",
-              "legenda": "Petersburgo · gravura de 1836",
-              "dur": 2.0,
-              "mov": "esq"
-            }
-          ]
+          "linha2": "1846"
         },
         {
           "id": "identico",

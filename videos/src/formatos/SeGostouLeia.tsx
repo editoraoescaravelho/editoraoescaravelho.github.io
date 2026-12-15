@@ -269,13 +269,15 @@ const CenaLugar: React.FC<CenaProps> = ({ b }) => {
   const frame = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
   const l1 = str(b.linha1);
+  // com o espaçamento inicial de 0,5em cada letra ocupa ~1,2× o corpo: palavras longas (Petersburgo) encolhem para caber em ~960 px
+  const corpoL1 = Math.min(104, Math.floor(960 / (1.2 * Math.max(1, l1.length))));
   return (
     <AbsoluteFill>
       <Petersburgo paleta="noite" zoom={[1.5, 1.12]} pan={[160, -80]} tilt={[420, -40]} acesas={0.45} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,21,15,0.35), rgba(4,21,15,0) 40%, rgba(4,21,15,0.6))" }} />
       <Poeira n={60} semente="lugar" deriva={-frame * 5} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 420 }}>
-        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 104, textTransform: "uppercase", color: COR.papel, letterSpacing: `${interpolate(frame, [0, dur], [0.5, 0.14], { ...clamp, easing: Easing.out(Easing.cubic) })}em`, marginRight: "-0.14em", whiteSpace: "nowrap", textShadow: "0 4px 30px rgba(0,0,0,0.8)" }}>
+        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: corpoL1, textTransform: "uppercase", color: COR.papel, letterSpacing: `${interpolate(frame, [0, dur], [0.5, 0.14], { ...clamp, easing: Easing.out(Easing.cubic) })}em`, marginRight: "-0.14em", whiteSpace: "nowrap", textShadow: "0 4px 30px rgba(0,0,0,0.8)" }}>
           {l1.split("").map((c, i) => (
             <span key={i} style={{ opacity: frame >= i * 1.6 ? 1 : 0 }}>
               {c}
