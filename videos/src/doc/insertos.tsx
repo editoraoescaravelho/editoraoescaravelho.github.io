@@ -76,7 +76,7 @@ export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) 
       <AbsoluteFill style={{ background: "#FFE9C4", opacity: interpolate(frame, [0, 6], [0.22, 0], clamp), mixBlendMode: "screen" }} />
       {i.legenda ? (
         <div style={{ position: "absolute", left: 0, right: 0, textAlign: "center", top: inteiro ? 1318 : 1300, fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.26em", textTransform: "uppercase", color: COR.douradoClaro, textShadow: "0 2px 10px rgba(0,0,0,0.85)", opacity: interpolate(frame, [3, 10], [0, 1], clamp) }}>
-          {i.legenda}
+          <span style={{ background: "rgba(6,16,12,0.62)", padding: "6px 14px 6px 20px", borderRadius: 4 }}>{i.legenda}</span>
         </div>
       ) : null}
     </AbsoluteFill>

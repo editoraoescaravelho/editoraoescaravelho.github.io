@@ -997,7 +997,7 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
         O Escaravelho · nº {livro.numero}
       </div>
       <div style={{ position: "absolute", left: 0, top: 0, height: 5, width: `${(frame / total) * 100}%`, background: COR.dourado, opacity: 0.9 }} />
-      <Legenda narracao={nar} ate={fimDaVoz} tarja={Boolean(p.cenario)} />
+      <Legenda narracao={nar} ate={fimDaVoz} tarja={Boolean(p.cenario) || p.roteiro.some((b) => Array.isArray((b as { insertos?: unknown }).insertos))} />
       <Pelicula grao={0.1} vinheta={0.5} />
       {/* som */}
       <Trilha arquivo={p.trilha ?? trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} />

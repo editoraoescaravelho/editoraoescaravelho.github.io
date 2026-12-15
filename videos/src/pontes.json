@@ -890,7 +890,17 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Entender tudo... e não conseguir fazer nada. Dostoiévski jurou que isso é uma doença."
+          "fala": "Entender tudo... e não conseguir fazer nada. Dostoiévski jurou que isso é uma doença.",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/dostoievski-retrato-perov-1872.jpg",
+              "palavra": "Dostoiévski",
+              "legenda": "Dostoiévski · V. Perov, 1872",
+              "dur": 2.8,
+              "foco": "50% 28%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "lugar",
@@ -898,7 +908,16 @@
           "fala": "Em mil oitocentos e sessenta e quatro, o narrador de Memórias do Subsolo confessa:",
           "linha1": "Subsolo",
           "linha2": "1864",
-          "fonte": "fontes.md › Memórias do Subsolo › revista Epokha, 1864"
+          "fonte": "fontes.md › Memórias do Subsolo › revista Epokha, 1864",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/epoca-1864-n1-2-folha-de-rosto.jpg",
+              "palavra": "Memórias",
+              "legenda": "Revista Epokha · 1864",
+              "dur": 2.2,
+              "enquadre": "inteiro"
+            }
+          ]
         },
         {
           "id": "juro",
@@ -906,13 +925,31 @@
           "fala": "Eu juro, senhores: ter consciência demais é uma doença. Uma doença de verdade.",
           "texto": "“ter consciência demais\né uma *doença*”",
           "tag": "serious",
-          "fonte": "Parte I, cap. II (tradução nossa)"
+          "fonte": "Parte I, cap. II (tradução nossa)",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionario-escrevendo-agin-1846.jpg",
+              "palavra": "Uma",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 1.6,
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "voce",
           "tipo": "linha",
           "fala": "E quem nunca ficou parado, pensando demais, enquanto outro fazia?",
-          "texto": "Pensar demais…\nenquanto *outro faz*"
+          "texto": "Pensar demais…\nenquanto *outro faz*",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-reparticao-agin-1846.jpg",
+              "palavra": "enquanto",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 1.5,
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "anos",
@@ -922,7 +959,16 @@
           "para": 1846,
           "rotulo_de": "Memórias do Subsolo",
           "rotulo_para": "O Duplo",
-          "fonte": "fontes.md › primeiras publicações"
+          "fonte": "fontes.md › primeiras publicações",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/petersburgo-nevski-1836.jpg",
+              "palavra": "homem",
+              "legenda": "Petersburgo · Avenida Niévski, 1836",
+              "dur": 1.7,
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "ficha",
@@ -930,7 +976,17 @@
           "fala": "O funcionário Goliádkin ensaia cada passo... e recua.",
           "cargo": "Conselheiro titular",
           "fonte": "sinopse do nº 01",
-          "nome": "Iákov Petróvitch Goliádkin"
+          "nome": "Iákov Petróvitch Goliádkin",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/kopeikin-escadaria-ministro-agin-1846.jpg",
+              "palavra": "ensaia",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 2.6,
+              "foco": "50% 35%",
+              "mov": "sobe"
+            }
+          ]
         },
         {
           "id": "identico",
@@ -956,7 +1012,23 @@
             "Leva ao diretor."
           ],
           "tag": "serious",
-          "fonte": "fontes.md › O Duplo cap. VIII"
+          "fonte": "fontes.md › O Duplo cap. VIII",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-inspecao-agin-1846.jpg",
+              "palavra": "chefe",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "ate": "leva",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-sala-agin-1846.jpg",
+              "palavra": "recebe",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 1.4,
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "rosto",
