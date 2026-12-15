@@ -1170,6 +1170,21 @@
           "texto": "Hábito de monge,\nbigode de *hussardo*",
           "insertos": [
             {
+              "imagem": "historia/sertao-peregrino/russia-valaam-ermida-sao-nicolau-lago-1892.jpg",
+              "palavra": "barco",
+              "ate": "homem",
+              "legenda": "Lago Ládoga · gravura de 1892",
+              "mov": "esq"
+            },
+            {
+              "imagem": "historia/sertao-peregrino/russia-cossaco-do-volga-1889.jpg",
+              "palavra": "bigode",
+              "ate": "diz",
+              "legenda": "Cavaleiro russo · 1889",
+              "foco": "50% 30%",
+              "mov": "entra"
+            },
+            {
               "imagem": "historia/sertao-peregrino/russia-troika-na-neve-sverchkov-1889.jpg",
               "palavra": "diz",
               "legenda": "Rússia · 1889",
