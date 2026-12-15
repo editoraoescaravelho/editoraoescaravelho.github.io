@@ -1885,20 +1885,48 @@
           "id": "camisas",
           "tipo": "cartela",
           "fala": "Quebram espadas sobre a cabeça dos presos e dão a eles as camisas brancas.",
-          "texto": "as camisas\n*brancas*"
+          "texto": "as camisas\n*brancas*",
+          "insertos": [
+            {
+              "imagem": "historia/pelotao/siberia-revista-dos-grilhoes-portao-da-prisao-1891.jpg",
+              "palavra": "presos",
+              "ate": "Chamam",
+              "legenda": "Presos políticos russos · gravura de 1891",
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "tres",
           "tipo": "cartela",
           "fala": "Chamam de três em três. Os três primeiros vão para os postes, de olhos vendados.",
           "texto": "de três\nem *três*",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/pelotao/siberia-formando-o-comboio-prisao-de-tiumen-1891.jpg",
+              "palavra": "primeiros",
+              "ate": "Dostoiévski",
+              "legenda": "Soldados e presos · gravura de 1891",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "minuto",
           "tipo": "cartela",
           "fala": "Dostoiévski era o sexto. Escreveu ao irmão: me restava não mais que um minuto de vida.",
-          "texto": "“não mais que\n*um minuto* de vida”"
+          "texto": "“não mais que\n*um minuto* de vida”",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/dostoievski-valikhanov-foto-1858.jpg",
+              "palavra": "Dostoiévski",
+              "ate": "Escreveu",
+              "legenda": "Dostoiévski (à direita), de farda, no exílio · 1858",
+              "foco": "88% 30%",
+              "mov": "sobe"
+            }
+          ]
         },
         {
           "id": "tambores",
@@ -1931,7 +1959,16 @@
           "texto": "“cada minuto podia ser\num *século* de felicidade”",
           "tom": "claro",
           "tag": "softly",
-          "tamanho": 84
+          "tamanho": 84,
+          "insertos": [
+            {
+              "imagem": "historia/pelotao/siberia-cela-prisao-ust-kara-1891.jpg",
+              "palavra": "escreveu",
+              "ate": "cada",
+              "legenda": "Cela de prisão russa · gravura de 1891",
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "duplo",
