@@ -59,3 +59,9 @@ Baixados em 30/11/2026 das prévias em alta do Freesound (https://freesound.org)
 
 Ao adicionar áudio novo: só com licença clara (CC0 de preferência; CC BY só anotando o crédito exigido),
 uma linha nesta tabela com origem, autor e licença, e o arquivo de licença do pacote junto quando houver.
+
+## Gerado no Gemini (conta do Mestre) — `musica/gemini/`
+
+| Arquivo | Origem | Licença | Uso |
+| --- | --- | --- | --- |
+| `musica/gemini/gemini-01..24-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre em 15/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
