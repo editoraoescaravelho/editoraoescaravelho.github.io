@@ -1488,6 +1488,13 @@
           "tamanho": 88,
           "insertos": [
             {
+              "imagem": "historia/stifter-prefacio/boemerwald-lago-plockenstein-hein-1904.jpg",
+              "palavra": "sopro",
+              "ate": "água",
+              "legenda": "Lago Plöckenstein, Boêmia · A. R. Hein, 1904",
+              "mov": "esq"
+            },
+            {
               "imagem": "historia/stifter-prefacio/boemerwald-riacho-na-floresta-hein-1904.jpg",
               "palavra": "água",
               "legenda": "Boêmia · gravura de A. R. Hein, 1904",
@@ -1514,8 +1521,15 @@
               "imagem": "historia/stifter-prefacio/stifter-pintura-noite-de-lua-na-varzea.jpg",
               "palavra": "brilho",
               "legenda": "Pintura de Adalbert Stifter",
-              "ate": "isso",
+              "ate": "cintilar",
               "mov": "entra"
+            },
+            {
+              "imagem": "historia/stifter-prefacio/stifter-pintura-noturno-lago-e-castelo.jpg",
+              "palavra": "cintilar",
+              "ate": "isso",
+              "legenda": "Pintura de Adalbert Stifter",
+              "mov": "sobe"
             }
           ]
         },
@@ -1525,7 +1539,16 @@
           "fala": "Stifter queria enxergar a lei suave que guia a humanidade.",
           "texto": "a *lei suave*\nque guia a humanidade",
           "tom": "claro",
-          "inunda": "lei"
+          "inunda": "lei",
+          "insertos": [
+            {
+              "imagem": "historia/stifter-prefacio/stifter-pintura-paisagem-ideal-cachoeira.jpg",
+              "palavra": "lei",
+              "dur": 2.0,
+              "legenda": "Pintura de Adalbert Stifter",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "gente",
