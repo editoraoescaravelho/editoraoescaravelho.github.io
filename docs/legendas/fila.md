@@ -75,8 +75,8 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 67 | `67-doc-duplo-novo-gogol` | reels | MP4, 115 s | documentário (feito no chat de documentários; a pasta é mantida por lá); 12/12, gancho refeito pela regra "a primeira fala é gancho": "O senhor mesmo entende o que escreveu? Um crítico disse isso a um estreante. E era um elogio." em reels.mp4; folha de 5 s em docs/previa/doc67-folha-5s.jpg |
 | 68 | `68-doc-krakatit-vulcao` | reels | MP4, 90 s | documentário (feito no chat de documentários; a pasta é mantida por lá); livro em breve (não dizer à venda); 12/12, gancho refeito (o antigo abria com o ano e repetia o do 59): "Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol." em reels.mp4; folha de 5 s em docs/previa/doc68-folha-5s.jpg |
 | 69 | `69-reels-se-gostou-dom-casmurro` | reels | MP4, 57 s | 14/12, formato prioritário SeGostouLeia (o 56 fez 1.182 views). Ponte Dom Casmurro → Turmalin (nº 05). Gancho nomeia a obra em 1,2 s. Medalhões de César, Augusto, Nero e Massinissa (cap. II) × o quarto de retratos de homens célebres; Escobar × Dall; a dúvida de Capitu × a mulher que conta tudo. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Beethoven, quarteto op. 18 nº 6, La Malinconia. Sem o que acontece depois da confissão. |
-| 70 | `70-reels-se-gostou-vendedora-fosforos` | reels | MP4, 55 s | 14/12, formato prioritário SeGostouLeia. Ponte A Pequena Vendedora de Fósforos (Andersen) → Bergkristall (nº 06). Gancho nomeia a obra em 1,1 s. O mesmo ano, 1845; a rua no Ano-Novo × a montanha no Natal; os fósforos × o café da avó; a luz entre as estrelas. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Schubert, sonata D 664, andante. Sem o desfecho de Stifter. |
-| 71 | `71-reels-se-gostou-grande-sertao` | reels | MP4, 60 s | 14/12, formato prioritário SeGostouLeia. Ponte Grande Sertão: Veredas → O Peregrino Encantado (nº 02). Gancho nomeia a obra em 1,0 s. A vida inteira contada a quem ouve; jagunço × cativo na estepe; a encruzilhada × o monge morto e a profecia; retrato de Leskov e a litografia de Valaam (1864). Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Dvořák, quarteto Americano, lento. |
+| 70 | `70-reels-se-gostou-vendedora-fosforos` | reels | MP4, 55 s | 14/12, formato prioritário SeGostouLeia. Ponte A Pequena Vendedora de Fósforos (Andersen) → Bergkristall (nº 06). Gancho nomeia a obra em 1,1 s. O mesmo ano, 1845; a rua no Ano-Novo × a montanha no Natal; os fósforos × o café da avó; a luz entre as estrelas. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Schubert, sonata D 664, andante. Sem o desfecho de Stifter. 15/12: abertura regravada sem "Se você gostou/chorou" (vetado pelo Mestre); só as duas primeiras falas trocadas e emendadas na narração. |
+| 71 | `71-reels-se-gostou-grande-sertao` | reels | MP4, 62 s | 14/12, formato prioritário SeGostouLeia. Ponte Grande Sertão: Veredas → O Peregrino Encantado (nº 02). Gancho nomeia a obra em 1,0 s. A vida inteira contada a quem ouve; jagunço × cativo na estepe; a encruzilhada × o monge morto e a profecia; retrato de Leskov e a litografia de Valaam (1864). Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Dvořák, quarteto Americano, lento. 15/12: abertura regravada sem "Se você gostou/chorou" (vetado pelo Mestre); só as duas primeiras falas trocadas e emendadas na narração. |
 | 72 | `72-catalogo-nove-livros` | carrossel | 5 imagens | Post para FIXAR no topo do perfil, no lugar do nº 01 (que só listava 01 a 06). Lista os nove livros à venda (01 a 09; o 09, coletânea Bunte Steine, entrou à venda em 14/12/2026). Krakatit (10) só como "em breve", sem data. A 1ª lâmina funciona sozinha. |
 
 ## Legendas
@@ -668,7 +668,7 @@ Leia a amostra grátis: nº 05 no link da bio.
 
 ### 70 · reels-se-gostou-vendedora-fosforos
 
-Se você chorou com A Pequena Vendedora de Fósforos, saiba que no mesmo ano, 1845, Adalbert Stifter deixou duas crianças sozinhas na neve.
+A menina dos fósforos não foi a única criança deixada sozinha na neve em 1845. No mesmo ano, Adalbert Stifter deixou mais duas.
 A menina de Andersen está numa rua da cidade, na noite de Ano-Novo, e acende os fósforos para se aquecer. Konrad e a irmãzinha, Sanna, estão no alto da montanha, na véspera de Natal, com um vidrinho de café da avó, e ele não deixa a irmã dormir: na montanha não se pode dormir.
 Todo mundo sabe como termina a história de Andersen. A de Stifter, você vai ter que ler.
 Qual conto de Natal fez você chorar?
@@ -677,7 +677,7 @@ Leia a amostra grátis: nº 06 no link da bio.
 
 ### 71 · reels-se-gostou-grande-sertao
 
-Se você gostou de Grande Sertão: Veredas, precisa conhecer o peregrino de Nikolai Leskov, 83 anos mais velho.
+O Riobaldo, de Grande Sertão: Veredas, tem um irmão mais velho. E ele é russo: o peregrino de Nikolai Leskov, 83 anos antes.
 Riobaldo conta a vida inteira a um senhor que nunca responde. Iván Severiánitch conta a vida inteira a desconhecidos, num barco, no lago Ládoga. Riobaldo foi jagunço; Iván matou um monge sem querer aos onze anos e passou dez anos cativo na estepe. Riobaldo vai a uma encruzilhada, de noite, chamar o diabo; para Iván, quem volta é o monge morto, com uma profecia: “Você vai perecer muitas vezes e nunca vai perecer.”
 E o aviso se cumpre, à risca.
 Qual dos dois narradores você ouviria a noite inteira?

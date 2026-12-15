@@ -407,3 +407,36 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 - Dez anos cativo na estepe: seção Leskov acima (doc-estepe: "Dez anos inteiros").
 - "Você vai perecer muitas vezes e nunca vai perecer": chamada do nº 02 (nossa tradução; [C] cap. 2 no Documentário 4).
 - Leskov escreveu depois de navegar pelo mesmo lago: viagem de 1872 ao Ládoga e a Valaam, primeira versão enviada em janeiro de 1873 (Documentário 4 acima). Imagem: `historia/ladoga/valaam-1864-sul.jpg` (litografia de 1864, domínio público, `public/historia/FONTES.md`).
+
+## Séries de 15/12/2026: ganchos propostos (filosofia, palavras, vidas) — verificado em 15/12/2026
+
+**Memórias do Subsolo (filosofia: consciência demais)**
+- Parte I, cap. II: «Клянусь вам, господа, что слишком сознавать — это болезнь, настоящая, полная болезнь.» https://ru.wikisource.org/wiki/Записки_из_подполья_(Достоевский)/Часть_1/Глава_2 → "Eu juro, senhores: ter consciência demais é uma doença, uma doença de verdade" (tradução nossa).
+- Publicação: revista «Эпоха», 1864 (https://ru.wikisource.org/wiki/Записки_из_подполья_(Достоевский); https://en.wikipedia.org/wiki/Notes_from_Underground: "first published in the journal Epoch in 1864").
+
+**O Duplo (ponte; medo de ser substituído)** — texto revisto de 1866, ru.wikisource
+- Cap. VI, o sósia posto na mesa em frente: «вот здесь, напротив господина Голядкина» (https://ru.wikisource.org/wiki/Двойник_(Достоевский)/Глава_VI).
+- Cap. VIII, o sósia toma o papel que o chefe pedira ao herói, leva ao diretor e recebe o agradecimento: «овладел требуемой начальством бумагой […] и полетел с ним в директорский кабинет»; «его превосходительство сказали спасибо господину Голядкину-младшему» (https://ru.wikisource.org/wiki/Двойник_(Достоевский)/Глава_VIII).
+- "Todos o amam" só no pesadelo do cap. X («И все рады ему, и все любят его…»); fora do sonho, não afirmar.
+
+**Prefácio de Bunte Steine (filosofia: a vida pequena)** — seção Stifter acima ("lei suave", Projekt Gutenberg) e resposta a Hebbel (seção Reels lote 2).
+
+**Kafkiano**
+- Priberam, "kafkiano": "2. [Por extensão] Que é confuso, ilógico ou absurdo ou lembra o ambiente da obra de Kafka (ex.: situação kafkiana)." https://dicionario.priberam.org/kafkiano
+- Carta de Kafka a Felice Bauer, 2/9/1913: "von den vier Menschen, die ich […] als meine eigentlichen Blutsverwandten fühle, von Grillparzer, Dostojewski, Kleist und Flaubert, hat nur Dostojewski geheiratet" — https://homepage.univie.ac.at/werner.haas/1913/fe13-211.htm (transcrição das Briefe an Felice).
+
+**Rocambolesco / rocambole**
+- Priberam, "rocambolesco": do francês rocambolesque; "semelhança com a figura de Rocambole, herói aventureiro do escritor francês Ponson du Terrail (1829-1871)" — https://dicionario.priberam.org/rocambolesco ; CNRTL: "Dér. de Rocambole, n. du héros aux aventures extraordinaires des romans-feuilletons de P.-A. Ponson du Terrail" — https://www.cnrtl.fr/etymologie/rocambolesque
+- Estreia: "En 1857, il entame la rédaction du premier roman du cycle Rocambole […] : l'Héritage mystérieux, qui paraît dans le journal La Patrie." https://fr.wikipedia.org/wiki/Pierre_Alexis_de_Ponson_du_Terrail
+- O bolo: Priberam, "rocambole" (Brasil, culinária, "Bolo, salgado ou doce, enrolado com recheio"), origem "Rocambole, antropónimo [personagem do escritor francês Ponson du Terrail]" — https://dicionario.priberam.org/rocambole . Nenhuma fonte explica como o bolo ganhou o nome: na fala, só "segundo o dicionário".
+
+**O Jogador em 26 dias (vida: Dostoiévski)**
+- Prazo de 1º/11/1866 com Stellóvski: https://en.wikipedia.org/wiki/The_Gambler_(novel) ("by 1 November 1866"); memórias de Anna Dostoiévskaia: «доставить новый роман к 1 ноября 1866 года» (https://ru.wikisource.org/wiki/Воспоминания_(Достоевская)).
+- A multa: carta de Dostoiévski (citada em https://www.literaturus.ru/2020/12/istorija-sozdanija-igrok-dostoevskij-stellovskij.html): «волен он, Стелловский, в продолжении девяти лет издавать даром»; en.wikipedia: "for nine years […] without any compensation". (As memórias de Anna dão outra versão: multa em 1º/11 e perda dos direitos em 1º/12. Na fala, a versão da carta do próprio Dostoiévski.)
+- 26 dias: memórias de Anna, «С 4 по 29 октября, то есть в течение двадцати шести дней, Федор Михайлович написал роман» (mesma página). Datas do calendário juliano.
+- Casamento em 15/2/1867: https://en.wikipedia.org/wiki/Anna_Dostoevskaya ("On 15 February 1867, the couple were married").
+
+**O pelotão (vida: Dostoiévski)** — seção "Documentário piloto" acima. Pena: ru.wikipedia, «сократил Достоевскому срок каторжных работ до четырёх лет с последующей военной службой рядовым» (https://ru.wikipedia.org/wiki/Достоевский,_Фёдор_Михайлович). Na fala, sem número de anos de serviço militar.
+
+**Čapek e a Gestapo (reserva, para quando Krakatit estiver à venda)**
+- https://en.wikipedia.org/wiki/Karel_Čapek: "Several months later, just after the German invasion of Czechoslovakia, Nazi agents came to the Čapek family house in Prague to arrest him"; ČT24 (2008): "gestapo okamžitě přišlo Čapka zatknout. Netušilo, že spisovatel byl v té době již několik měsíců mrtev." (https://ct24.ceskatelevize.cz/archiv/1428905-capek-stihl-zemrit-driv-nez-si-pro-nej-prislo-gestapo). A ČT24 de 2018 usa "prý" (dizem): na fala, "conta-se que".
