@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import dados from "../pontes.json";
 import { Feixes, Pelicula, Poeira, VazamentoDeLuz } from "../doc/efeitos";
+import { Insertos, planoInsertos, type Inserto } from "../doc/insertos";
 import { Livro3D } from "../doc/Livro3D";
 import { Legenda, quadroDaPalavra, type Narracao } from "../doc/narracao";
 import { VINHETA_CURTA_S, VinhetaCurta, temRetrato } from "../doc/pecas";
@@ -969,12 +970,14 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
   const tem = (id: string) => cenas.some((c) => c.b.id === id);
   return (
     <AbsoluteFill style={{ backgroundColor: COR.verdeFundo, fontVariantNumeric: "lining-nums" }}>
-      {cenas.map(({ b, inicio, dur }) => {
+      {cenas.map(({ b, inicio, dur }, k) => {
         const Cena = CENAS[b.tipo];
         const props = { b, p, livro, nar, inicio };
         return (
           <Sequence key={b.id} from={inicio} durationInFrames={dur} name={b.id}>
             {b.tipo === "chamada" ? <CenaChamada {...props} chamada={chamada} rodape={rodape} /> : Cena ? <Cena {...props} /> : null}
+            {/* insertos de imagem presos às palavras (src/doc/insertos.tsx) */}
+            <Insertos insertos={b.insertos} nar={nar} inicio={inicio} dur={dur} base={k * 2} />
           </Sequence>
         );
       })}
@@ -1004,6 +1007,10 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
         .map(({ b, inicio }) => (
           <Som key={b.id} arquivo={SFX.sopro} em={Math.max(0, inicio - 3)} volume={0.2} />
         ))}
+      {/* um sopro baixo em cada corte para imagem */}
+      {cenas.flatMap(({ b, inicio, dur }) =>
+        Array.isArray(b.insertos) ? planoInsertos(b.insertos as Inserto[], nar, inicio, dur).map(({ ini }, k) => <Som key={`i-${b.id}-${k}`} arquivo={SFX.sopro} em={Math.max(0, inicio + ini - 2)} volume={0.12} />) : [],
+      )}
       {tem("ficha") ? <Som arquivo={SFX.pagina} em={em("ficha") + 2} volume={0.4} /> : null}
       {tem("identico") ? <Som arquivo={SFX.livro} em={em("identico") + 4} volume={0.9} /> : null}
       {tem("preso") ? [0, 1, 2, 3, 4, 5].map((i) => <Som key={i} arquivo={SFX.trinco} em={em("preso") + 9 + i * 3} volume={0.3} />) : null}

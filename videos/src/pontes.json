@@ -239,7 +239,7 @@
     },
     {
       "id": "machado-dom-casmurro",
-      "gancho": "Se você gostou de",
+      "gancho": "O melhor amigo entre marido e mulher",
       "direto": true,
       "cenario": "papel",
       "de": {
@@ -261,12 +261,12 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Se você gostou de Dom Casmurro,"
+          "fala": "Machado de Assis não foi o primeiro a pôr um melhor amigo entre marido e mulher."
         },
         {
           "id": "anos",
           "tipo": "contagem",
-          "fala": "precisa ler o Turmalin, de Stifter, escrito quase meio século antes.",
+          "fala": "Quase meio século antes de Dom Casmurro, Stifter fez isso em Turmalin.",
           "de": "1899",
           "para": "1853",
           "rotulo_de": "Dom Casmurro",
@@ -341,6 +341,21 @@
           "id": "chamada",
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero cinco, no link da bio."
+        }
+      ],
+      "_gancho_antes": "Se você gostou de",
+      "aberturas": [
+        {
+          "id": "sem-se-gostou",
+          "batidas": [
+            "Machado de Assis não foi o primeiro a pôr um melhor amigo entre marido e mulher.",
+            "Quase meio século antes de Dom Casmurro, Stifter fez isso em Turmalin."
+          ],
+          "_antes": [
+            "Se você gostou de Dom Casmurro,",
+            "precisa ler o Turmalin, de Stifter, escrito quase meio século antes."
+          ],
+          "_nota": "15/12/2026: \"Se você gostou de\" vetado; só as duas primeiras falas regravadas e emendadas"
         }
       ]
     },
@@ -513,7 +528,21 @@
           "rotulo2": "O Peregrino Encantado",
           "linha1": "A vida inteira, para *um senhor*",
           "linha2": "A vida inteira, *num barco*",
-          "palavra2": "Ivan"
+          "palavra2": "Ivan",
+          "insertos": [
+            {
+              "imagem": "historia/ladoga/valaam-1889-sul.jpg",
+              "palavra": "barco",
+              "legenda": "Lago Ládoga, 1889",
+              "enquadre": "inteiro"
+            },
+            {
+              "imagem": "historia/ladoga/valaam-1889-horizonte.jpg",
+              "palavra": "Ládoga",
+              "legenda": "Valaam, 1889",
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "homem",
