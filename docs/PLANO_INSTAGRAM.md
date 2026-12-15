@@ -87,13 +87,41 @@ Leitura: a ponte com um livro ou autor que o público brasileiro já conhece é 
 
 Regras do formato daqui pra frente:
 - **Prioridade na fila**: SeGostouLeia vem antes dos outros formatos; manter sempre pelo menos um pronto.
-- **Ponte com obra muito lida no Brasil** (escola, vestibular, clássico infantil, best-seller): Machado, Guimarães Rosa, Andersen, Saramago... A obra famosa é nomeada nos 2 primeiros segundos, e a primeira fala segue a regra do gancho (seção acima): "Se você gostou de X," já é o gancho.
+- **Ponte com obra muito lida no Brasil** (escola, vestibular, clássico infantil, best-seller): Machado, Guimarães Rosa, Andersen, Saramago... A obra famosa é nomeada nos 2 primeiros segundos, e a primeira fala segue a regra do gancho (seção acima). **Desde 15/12, "Se você gostou de X" está vetado como frase de abertura** (ver a seção seguinte): a ponte continua, a frase não.
 - **Semelhança real, cada uma com fonte** em `docs/fontes.md` (texto da obra famosa ou referência; texto original do nosso livro). Nada de ligação forçada.
 - **Só o título da obra famosa, em texto**: nunca a capa ou a imagem dela. O nosso livro entra pelas gravuras da edição, retratos de época e o livro em 3D.
 - **Sem spoiler** de nenhum dos dois quando o final do nosso ainda é segredo; o fecho deixa o laço aberto ("a de Stifter... você vai ter que ler").
 - Livros "em breve" (Krakatit) ficam de fora até estarem à venda.
 - Cenas genéricas do formato (14/12): `contagem` (o ano rola de uma obra à outra, ou o carimbo "o mesmo ano"), `versus` (em cima, no papel, a obra famosa; embaixo, no verde, o nosso livro), `gravura` (máscara dourada ou imagem de `public/historia`), `cartela`, `retrato`; o gancho aceita `cenario` "papel" ou "neve".
 - Lote de 14/12: 69 Dom Casmurro → Turmalin, 70 A Pequena Vendedora de Fósforos → Bergkristall, 71 Grande Sertão: Veredas → O Peregrino Encantado.
+
+## Mudança de estratégia: alcance amplo, o livro do selo entra no fim (Mestre, 15/12/2026)
+
+**Objetivo agora: crescer o perfil.** O assunto do vídeo parte do que o público já conhece ou já sente; o livro do selo entra no fim, como ponte, e não é o assunto.
+
+| Conteúdo | Views |
+| --- | --- |
+| Saramago (56, SeGostouLeia) | **1.183** |
+| Dostoiévski "nada mais sério" (55) | 495 |
+| Documentário O Duplo | 247 |
+| A palavra robô / Čapek | 151 |
+| 10 finais tristes da literatura russa | 138 |
+| Tudo que apresenta livro desconhecido (Granit, Peregrino, Bergkristall) | 9 a 26 |
+
+**Três séries novas, alternando, 1 Reels por dia**, sempre narradas (voz do perfil), todo fato com fonte em `docs/fontes.md`:
+1. **Filosofia nos livros** (prioridade): uma ideia de um clássico que mexe com o íntimo de quem assiste (a consciência demais que paralisa, no homem do subsolo; o medo de ser substituível no trabalho, em O Duplo; a culpa sem crime, em Kafka). Filosofia alcança muito mais que literatura.
+2. **Palavras que saíram de livros**: robô, rocambolesco, quixotesco, kafkiano, dantesco, utopia, Big Brother... A origem de cada uma é verificada antes do roteiro.
+3. **A vida mais louca que um romance**: biografia em 60 s (Dostoiévski no pelotão em 1849; O Jogador ditado em 26 dias à estenógrafa com quem ele casou; tudo verificado).
+
+**Gancho, regra nova:**
+- **"Se você gostou de…" está vetado como frase de abertura** (vale também para as variações: "Se você chorou com", "Se você amou"). A ponte entre a obra famosa e o nosso livro continua; a frase não. Também vale criar outra frase no lugar.
+- **A primeira fala mexe com o ego, a vaidade, a intimidade ou a curiosidade** de quem assiste, e **tem que ser verdadeira para o conteúdo**: nada de promessa que o vídeo não cumpre.
+- Modelos do Mestre (usar pelo formato, sem copiar o texto): "Pessoas muito inteligentes costumam sofrer de uma coisa que Dostoiévski descreveu em 1864." / "Você usa esta palavra toda semana e ela nasceu numa peça de teatro." / "Se você pensa demais antes de agir, este livro foi escrito sobre você."
+- Continuam valendo as regras dos 2 primeiros segundos (seção acima): texto no quadro 0 que funciona sem som, nada de cenário, título ou ano como primeira fala.
+
+Aplicado em 15/12: as aberturas do 70 e do 71 foram regravadas sem "Se você gostou/chorou" (só as duas primeiras falas, emendadas na narração original com `videos/scripts/emendar_abertura.py`, que agora aceita `"batidas"` para trocar mais de uma batida):
+- 70: "A menina dos fósforos não foi a única criança deixada sozinha na neve em mil oitocentos e quarenta e cinco. No mesmo ano, Stifter deixou mais duas."
+- 71: "O Riobaldo, de Grande Sertão: Veredas, tem um irmão mais velho. E ele é russo. Nasceu num livro de Leskov, oitenta e três anos antes."
 
 ## Conversa com o leitor (tipo de post, 02/12/2026)
 

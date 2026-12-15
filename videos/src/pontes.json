@@ -346,7 +346,7 @@
     },
     {
       "id": "andersen-fosforos",
-      "gancho": "Se você chorou com",
+      "gancho": "Não foi a única criança na neve",
       "direto": true,
       "cenario": "neve",
       "de": {
@@ -368,12 +368,12 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Se você chorou com A Pequena Vendedora de Fósforos,"
+          "fala": "A menina dos fósforos não foi a única criança deixada sozinha na neve"
         },
         {
           "id": "ano",
           "tipo": "contagem",
-          "fala": "saiba que no mesmo ano, mil oitocentos e quarenta e cinco, Stifter deixou duas crianças sozinhas na neve.",
+          "fala": "em mil oitocentos e quarenta e cinco. No mesmo ano, Stifter deixou mais duas.",
           "de": "1845",
           "para": "1845",
           "rotulo_para": "Stifter",
@@ -450,11 +450,26 @@
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero seis, no link da bio."
         }
+      ],
+      "_gancho_antes": "Se você chorou com",
+      "aberturas": [
+        {
+          "id": "sem-se-gostou",
+          "batidas": [
+            "A menina dos fósforos não foi a única criança deixada sozinha na neve",
+            "em mil oitocentos e quarenta e cinco. No mesmo ano, Stifter deixou mais duas."
+          ],
+          "_antes": [
+            "Se você chorou com A Pequena Vendedora de Fósforos,",
+            "saiba que no mesmo ano, mil oitocentos e quarenta e cinco, Stifter deixou duas crianças sozinhas na neve."
+          ],
+          "_nota": "15/12/2026: \"Se você gostou/chorou\" vetado como abertura; só as duas primeiras falas regravadas e emendadas na narração"
+        }
       ]
     },
     {
       "id": "rosa-grande-sertao",
-      "gancho": "Se você gostou de",
+      "gancho": "Riobaldo tem um irmão mais velho",
       "direto": true,
       "cenario": "papel",
       "de": {
@@ -477,12 +492,12 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Se você gostou de Grande Sertão: Veredas,"
+          "fala": "O Riobaldo, de Grande Sertão: Veredas, tem um irmão mais velho."
         },
         {
           "id": "anos",
           "tipo": "contagem",
-          "fala": "precisa conhecer o peregrino de Leskov, oitenta e três anos mais velho.",
+          "fala": "E ele é russo. Nasceu num livro de Leskov, oitenta e três anos antes.",
           "de": "1956",
           "para": "1873",
           "rotulo_de": "Grande Sertão",
@@ -561,6 +576,21 @@
           "id": "chamada",
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero dois, no link da bio."
+        }
+      ],
+      "_gancho_antes": "Se você gostou de",
+      "aberturas": [
+        {
+          "id": "sem-se-gostou",
+          "batidas": [
+            "O Riobaldo, de Grande Sertão: Veredas, tem um irmão mais velho.",
+            "E ele é russo. Nasceu num livro de Leskov, oitenta e três anos antes."
+          ],
+          "_antes": [
+            "Se você gostou de Grande Sertão: Veredas,",
+            "precisa conhecer o peregrino de Leskov, oitenta e três anos mais velho."
+          ],
+          "_nota": "15/12/2026: \"Se você gostou/chorou\" vetado como abertura; só as duas primeiras falas regravadas e emendadas na narração"
         }
       ]
     }

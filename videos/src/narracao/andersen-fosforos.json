@@ -1,33 +1,33 @@
 {
  "arquivo": "audio/voz/andersen-fosforos.mp3",
- "duracao": 51.879,
+ "duracao": 51.644,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "c2d31c00ce61",
+ "marca": "a2a62a70b400",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 2.88,
+   "fim": 4.16,
    "palavras": [
     0,
-    9
+    13
    ]
   },
   {
    "id": "ano",
-   "inicio": 2.96,
-   "fim": 9.4,
+   "inicio": 4.24,
+   "fim": 9.28,
    "palavras": [
-    9,
+    13,
     27
    ]
   },
   {
    "id": "noite",
-   "inicio": 9.68,
-   "fim": 18.44,
+   "inicio": 9.445,
+   "fim": 18.205,
    "palavras": [
     27,
     54
@@ -35,8 +35,8 @@
   },
   {
    "id": "neve",
-   "inicio": 18.64,
-   "fim": 22.84,
+   "inicio": 18.405,
+   "fim": 22.605,
    "palavras": [
     54,
     67
@@ -44,8 +44,8 @@
   },
   {
    "id": "fogo",
-   "inicio": 23.04,
-   "fim": 29.68,
+   "inicio": 22.805,
+   "fim": 29.445,
    "palavras": [
     67,
     89
@@ -53,8 +53,8 @@
   },
   {
    "id": "dormir",
-   "inicio": 30.0,
-   "fim": 33.6,
+   "inicio": 29.765,
+   "fim": 33.365,
    "palavras": [
     89,
     99
@@ -62,8 +62,8 @@
   },
   {
    "id": "luz",
-   "inicio": 33.84,
-   "fim": 38.4,
+   "inicio": 33.605,
+   "fim": 38.165,
    "palavras": [
     99,
     112
@@ -71,8 +71,8 @@
   },
   {
    "id": "fim",
-   "inicio": 38.768,
-   "fim": 41.44,
+   "inicio": 38.533,
+   "fim": 41.205,
    "palavras": [
     112,
     121
@@ -80,8 +80,8 @@
   },
   {
    "id": "ler",
-   "inicio": 41.48,
-   "fim": 43.76,
+   "inicio": 41.245,
+   "fim": 43.525,
    "palavras": [
     121,
     129
@@ -89,8 +89,8 @@
   },
   {
    "id": "livro",
-   "inicio": 43.84,
-   "fim": 48.32,
+   "inicio": 43.605,
+   "fim": 48.085,
    "palavras": [
     129,
     139
@@ -98,8 +98,8 @@
   },
   {
    "id": "chamada",
-   "inicio": 48.4,
-   "fim": 51.92,
+   "inicio": 48.165,
+   "fim": 51.685,
    "palavras": [
     139,
     150
@@ -108,754 +108,760 @@
  ],
  "palavras": [
   {
-   "t": "Se",
-   "inicio": 0.0,
-   "fim": 0.16
-  },
-  {
-   "t": "você",
-   "inicio": 0.2,
-   "fim": 0.4
-  },
-  {
-   "t": "chorou",
-   "inicio": 0.48,
-   "fim": 0.8
-  },
-  {
-   "t": "com",
-   "inicio": 0.88,
-   "fim": 0.96
-  },
-  {
    "t": "A",
-   "inicio": 1.0,
-   "fim": 1.04
+   "inicio": 0.0,
+   "fim": 0.08
   },
   {
-   "t": "Pequena",
-   "inicio": 1.12,
+   "t": "menina",
+   "inicio": 0.16,
+   "fim": 0.48
+  },
+  {
+   "t": "dos",
+   "inicio": 0.56,
+   "fim": 0.64
+  },
+  {
+   "t": "fósforos",
+   "inicio": 0.72,
+   "fim": 1.28
+  },
+  {
+   "t": "não",
+   "inicio": 1.333,
    "fim": 1.44
   },
   {
-   "t": "Vendedora",
+   "t": "foi",
    "inicio": 1.52,
-   "fim": 1.92
+   "fim": 1.68
   },
   {
-   "t": "de",
-   "inicio": 1.96,
-   "fim": 2.0
+   "t": "a",
+   "inicio": 1.72,
+   "fim": 1.76
   },
   {
-   "t": "Fósforos,",
-   "inicio": 2.08,
-   "fim": 2.88
+   "t": "única",
+   "inicio": 1.84,
+   "fim": 2.16
   },
   {
-   "t": "saiba",
-   "inicio": 2.96,
-   "fim": 3.28
+   "t": "criança",
+   "inicio": 2.28,
+   "fim": 2.64
   },
   {
-   "t": "que",
-   "inicio": 3.32,
-   "fim": 3.36
+   "t": "deixada",
+   "inicio": 2.68,
+   "fim": 3.04
   },
   {
-   "t": "no",
-   "inicio": 3.44,
-   "fim": 3.52
+   "t": "sozinha",
+   "inicio": 3.12,
+   "fim": 3.6
   },
   {
-   "t": "mesmo",
-   "inicio": 3.6,
-   "fim": 3.92
+   "t": "na",
+   "inicio": 3.68,
+   "fim": 3.76
   },
   {
-   "t": "ano,",
-   "inicio": 4.04,
-   "fim": 4.32
+   "t": "neve",
+   "inicio": 3.84,
+   "fim": 4.16
+  },
+  {
+   "t": "em",
+   "inicio": 4.24,
+   "fim": 4.4
   },
   {
    "t": "mil",
-   "inicio": 4.4,
+   "inicio": 4.48,
    "fim": 4.56
   },
   {
    "t": "oitocentos",
    "inicio": 4.64,
-   "fim": 5.12
+   "fim": 5.2
   },
   {
    "t": "e",
-   "inicio": 5.2,
-   "fim": 5.28
+   "inicio": 5.28,
+   "fim": 5.36
   },
   {
    "t": "quarenta",
-   "inicio": 5.36,
-   "fim": 5.56
+   "inicio": 5.44,
+   "fim": 5.64
   },
   {
    "t": "e",
-   "inicio": 5.6,
-   "fim": 5.68
+   "inicio": 5.68,
+   "fim": 5.76
   },
   {
-   "t": "cinco,",
-   "inicio": 5.76,
-   "fim": 6.24
+   "t": "cinco.",
+   "inicio": 5.84,
+   "fim": 6.48
+  },
+  {
+   "t": "No",
+   "inicio": 6.56,
+   "fim": 6.64
+  },
+  {
+   "t": "mesmo",
+   "inicio": 6.72,
+   "fim": 6.96
+  },
+  {
+   "t": "ano,",
+   "inicio": 7.04,
+   "fim": 7.44
   },
   {
    "t": "Stifter",
-   "inicio": 6.32,
-   "fim": 6.8
+   "inicio": 7.52,
+   "fim": 7.92
   },
   {
    "t": "deixou",
-   "inicio": 6.84,
-   "fim": 7.2
+   "inicio": 7.96,
+   "fim": 8.32
   },
   {
-   "t": "duas",
-   "inicio": 7.28,
-   "fim": 7.52
-  },
-  {
-   "t": "crianças",
-   "inicio": 7.6,
-   "fim": 8.0
-  },
-  {
-   "t": "sozinhas",
-   "inicio": 8.08,
+   "t": "mais",
+   "inicio": 8.4,
    "fim": 8.64
   },
   {
-   "t": "na",
-   "inicio": 8.68,
-   "fim": 8.72
-  },
-  {
-   "t": "neve.",
-   "inicio": 8.8,
-   "fim": 9.4
+   "t": "duas.",
+   "inicio": 8.72,
+   "fim": 9.28
   },
   {
    "t": "A",
-   "inicio": 9.68,
-   "fim": 9.72
+   "inicio": 9.445,
+   "fim": 9.485
   },
   {
    "t": "menina",
-   "inicio": 9.76,
-   "fim": 10.08
+   "inicio": 9.525,
+   "fim": 9.845
   },
   {
    "t": "de",
-   "inicio": 10.16,
-   "fim": 10.24
+   "inicio": 9.925,
+   "fim": 10.005
   },
   {
    "t": "Andersen",
-   "inicio": 10.32,
-   "fim": 10.72
+   "inicio": 10.085,
+   "fim": 10.485
   },
   {
    "t": "está",
-   "inicio": 10.8,
-   "fim": 10.92
+   "inicio": 10.565,
+   "fim": 10.685
   },
   {
    "t": "numa",
-   "inicio": 10.96,
-   "fim": 11.16
+   "inicio": 10.725,
+   "fim": 10.925
   },
   {
    "t": "rua",
-   "inicio": 11.2,
-   "fim": 11.36
+   "inicio": 10.965,
+   "fim": 11.125
   },
   {
    "t": "da",
-   "inicio": 11.44,
-   "fim": 11.52
+   "inicio": 11.205,
+   "fim": 11.285
   },
   {
    "t": "cidade,",
-   "inicio": 11.6,
-   "fim": 12.08
+   "inicio": 11.365,
+   "fim": 11.845
   },
   {
    "t": "na",
-   "inicio": 12.16,
-   "fim": 12.24
+   "inicio": 11.925,
+   "fim": 12.005
   },
   {
    "t": "noite",
-   "inicio": 12.32,
-   "fim": 12.56
+   "inicio": 12.085,
+   "fim": 12.325
   },
   {
    "t": "de",
-   "inicio": 12.64,
-   "fim": 12.72
+   "inicio": 12.405,
+   "fim": 12.485
   },
   {
    "t": "Ano-Novo.",
-   "inicio": 12.76,
-   "fim": 13.28
+   "inicio": 12.525,
+   "fim": 13.045
   },
   {
    "t": "Konrad",
-   "inicio": 13.68,
-   "fim": 14.16
+   "inicio": 13.445,
+   "fim": 13.925
   },
   {
    "t": "e",
-   "inicio": 14.2,
-   "fim": 14.24
+   "inicio": 13.965,
+   "fim": 14.005
   },
   {
    "t": "a",
-   "inicio": 14.267,
-   "fim": 14.293
+   "inicio": 14.032,
+   "fim": 14.058
   },
   {
    "t": "irmãzinha,",
-   "inicio": 14.32,
-   "fim": 15.04
+   "inicio": 14.085,
+   "fim": 14.805
   },
   {
    "t": "Sanna,",
-   "inicio": 15.08,
-   "fim": 15.6
+   "inicio": 14.845,
+   "fim": 15.365
   },
   {
    "t": "estão",
-   "inicio": 15.68,
-   "fim": 15.84
+   "inicio": 15.445,
+   "fim": 15.605
   },
   {
    "t": "no",
-   "inicio": 15.92,
-   "fim": 16.0
+   "inicio": 15.685,
+   "fim": 15.765
   },
   {
    "t": "alto",
-   "inicio": 16.08,
-   "fim": 16.32
+   "inicio": 15.845,
+   "fim": 16.085
   },
   {
    "t": "da",
-   "inicio": 16.36,
-   "fim": 16.4
+   "inicio": 16.125,
+   "fim": 16.165
   },
   {
    "t": "montanha,",
-   "inicio": 16.48,
-   "fim": 17.04
+   "inicio": 16.245,
+   "fim": 16.805
   },
   {
    "t": "na",
-   "inicio": 17.12,
-   "fim": 17.2
+   "inicio": 16.885,
+   "fim": 16.965
   },
   {
    "t": "véspera",
-   "inicio": 17.28,
-   "fim": 17.72
+   "inicio": 17.045,
+   "fim": 17.485
   },
   {
    "t": "de",
-   "inicio": 17.76,
-   "fim": 17.84
+   "inicio": 17.525,
+   "fim": 17.605
   },
   {
    "t": "Natal.",
-   "inicio": 17.973,
-   "fim": 18.44
+   "inicio": 17.738,
+   "fim": 18.205
   },
   {
    "t": "Começa",
-   "inicio": 18.64,
-   "fim": 18.96
+   "inicio": 18.405,
+   "fim": 18.725
   },
   {
    "t": "a",
-   "inicio": 19.0,
-   "fim": 19.04
+   "inicio": 18.765,
+   "fim": 18.805
   },
   {
    "t": "nevar,",
-   "inicio": 19.12,
-   "fim": 19.76
+   "inicio": 18.885,
+   "fim": 19.525
   },
   {
    "t": "o",
-   "inicio": 19.8,
-   "fim": 19.84
+   "inicio": 19.565,
+   "fim": 19.605
   },
   {
    "t": "caminho",
-   "inicio": 19.88,
-   "fim": 20.24
+   "inicio": 19.645,
+   "fim": 20.005
   },
   {
    "t": "some,",
-   "inicio": 20.44,
-   "fim": 20.88
+   "inicio": 20.205,
+   "fim": 20.645
   },
   {
    "t": "e",
-   "inicio": 20.92,
-   "fim": 20.96
+   "inicio": 20.685,
+   "fim": 20.725
   },
   {
    "t": "os",
-   "inicio": 21.04,
-   "fim": 21.12
+   "inicio": 20.805,
+   "fim": 20.885
   },
   {
    "t": "dois",
-   "inicio": 21.2,
-   "fim": 21.44
+   "inicio": 20.965,
+   "fim": 21.205
   },
   {
    "t": "sobem",
-   "inicio": 21.52,
-   "fim": 21.84
+   "inicio": 21.285,
+   "fim": 21.605
   },
   {
    "t": "até",
-   "inicio": 21.96,
-   "fim": 22.16
+   "inicio": 21.725,
+   "fim": 21.925
   },
   {
    "t": "o",
-   "inicio": 22.2,
-   "fim": 22.24
+   "inicio": 21.965,
+   "fim": 22.005
   },
   {
    "t": "gelo.",
-   "inicio": 22.32,
-   "fim": 22.84
+   "inicio": 22.085,
+   "fim": 22.605
   },
   {
    "t": "Ela",
-   "inicio": 23.04,
-   "fim": 23.2
+   "inicio": 22.805,
+   "fim": 22.965
   },
   {
    "t": "acende",
-   "inicio": 23.28,
-   "fim": 23.52
+   "inicio": 23.045,
+   "fim": 23.285
   },
   {
    "t": "os",
-   "inicio": 23.6,
-   "fim": 23.68
+   "inicio": 23.365,
+   "fim": 23.445
   },
   {
    "t": "fósforos",
-   "inicio": 23.76,
-   "fim": 24.24
+   "inicio": 23.525,
+   "fim": 24.005
   },
   {
    "t": "para",
-   "inicio": 24.32,
-   "fim": 24.4
+   "inicio": 24.085,
+   "fim": 24.165
   },
   {
    "t": "se",
-   "inicio": 24.44,
-   "fim": 24.48
+   "inicio": 24.205,
+   "fim": 24.245
   },
   {
    "t": "aquecer.",
-   "inicio": 24.6,
-   "fim": 25.04
+   "inicio": 24.365,
+   "fim": 24.805
   },
   {
    "t": "Ele",
-   "inicio": 25.44,
-   "fim": 25.6
+   "inicio": 25.205,
+   "fim": 25.365
   },
   {
    "t": "tem",
-   "inicio": 25.68,
-   "fim": 25.84
+   "inicio": 25.445,
+   "fim": 25.605
   },
   {
    "t": "só",
-   "inicio": 25.88,
-   "fim": 26.0
+   "inicio": 25.645,
+   "fim": 25.765
   },
   {
    "t": "um",
-   "inicio": 26.04,
-   "fim": 26.08
+   "inicio": 25.805,
+   "fim": 25.845
   },
   {
    "t": "vidrinho",
-   "inicio": 26.16,
-   "fim": 26.56
+   "inicio": 25.925,
+   "fim": 26.325
   },
   {
    "t": "de",
-   "inicio": 26.64,
-   "fim": 26.68
+   "inicio": 26.405,
+   "fim": 26.445
   },
   {
    "t": "café",
-   "inicio": 26.72,
-   "fim": 27.04
+   "inicio": 26.485,
+   "fim": 26.805
   },
   {
    "t": "da",
-   "inicio": 27.12,
-   "fim": 27.2
+   "inicio": 26.885,
+   "fim": 26.965
   },
   {
    "t": "avó...",
-   "inicio": 27.28,
-   "fim": 28.08
+   "inicio": 27.045,
+   "fim": 27.845
   },
   {
    "t": "e",
-   "inicio": 28.12,
-   "fim": 28.16
+   "inicio": 27.885,
+   "fim": 27.925
   },
   {
    "t": "não",
-   "inicio": 28.32,
-   "fim": 28.48
+   "inicio": 28.085,
+   "fim": 28.245
   },
   {
    "t": "deixa",
-   "inicio": 28.64,
-   "fim": 28.88
+   "inicio": 28.405,
+   "fim": 28.645
   },
   {
    "t": "a",
-   "inicio": 28.907,
-   "fim": 28.933
+   "inicio": 28.672,
+   "fim": 28.698
   },
   {
    "t": "irmã",
-   "inicio": 28.96,
-   "fim": 29.2
+   "inicio": 28.725,
+   "fim": 28.965
   },
   {
    "t": "dormir.",
-   "inicio": 29.24,
-   "fim": 29.68
+   "inicio": 29.005,
+   "fim": 29.445
   },
   {
    "t": "Porque",
-   "inicio": 30.0,
-   "fim": 30.24
+   "inicio": 29.765,
+   "fim": 30.005
   },
   {
    "t": "o",
-   "inicio": 30.293,
-   "fim": 30.347
+   "inicio": 30.058,
+   "fim": 30.112
   },
   {
    "t": "pai",
-   "inicio": 30.4,
-   "fim": 30.48
+   "inicio": 30.165,
+   "fim": 30.245
   },
   {
    "t": "dizia:",
-   "inicio": 30.56,
-   "fim": 31.04
+   "inicio": 30.325,
+   "fim": 30.805
   },
   {
    "t": "na",
-   "inicio": 31.36,
-   "fim": 31.44
+   "inicio": 31.125,
+   "fim": 31.205
   },
   {
    "t": "montanha,",
-   "inicio": 31.56,
-   "fim": 32.16
+   "inicio": 31.325,
+   "fim": 31.925
   },
   {
    "t": "não",
-   "inicio": 32.32,
-   "fim": 32.48
+   "inicio": 32.085,
+   "fim": 32.245
   },
   {
    "t": "se",
-   "inicio": 32.56,
-   "fim": 32.72
+   "inicio": 32.325,
+   "fim": 32.485
   },
   {
    "t": "pode",
-   "inicio": 32.8,
-   "fim": 32.96
+   "inicio": 32.565,
+   "fim": 32.725
   },
   {
    "t": "dormir.",
-   "inicio": 33.04,
-   "fim": 33.6
+   "inicio": 32.805,
+   "fim": 33.365
   },
   {
    "t": "E",
-   "inicio": 33.84,
-   "fim": 33.88
+   "inicio": 33.605,
+   "fim": 33.645
   },
   {
    "t": "então,",
-   "inicio": 33.92,
-   "fim": 34.64
+   "inicio": 33.685,
+   "fim": 34.405
   },
   {
    "t": "no",
-   "inicio": 34.72,
-   "fim": 34.8
+   "inicio": 34.485,
+   "fim": 34.565
   },
   {
    "t": "meio",
-   "inicio": 34.88,
-   "fim": 35.04
+   "inicio": 34.645,
+   "fim": 34.805
   },
   {
    "t": "das",
-   "inicio": 35.12,
-   "fim": 35.2
+   "inicio": 34.885,
+   "fim": 34.965
   },
   {
    "t": "estrelas,",
-   "inicio": 35.28,
-   "fim": 36.16
+   "inicio": 35.045,
+   "fim": 35.925
   },
   {
    "t": "uma",
-   "inicio": 36.24,
-   "fim": 36.32
+   "inicio": 36.005,
+   "fim": 36.085
   },
   {
    "t": "luz",
-   "inicio": 36.4,
-   "fim": 36.56
+   "inicio": 36.165,
+   "fim": 36.325
   },
   {
    "t": "pálida",
-   "inicio": 36.72,
-   "fim": 37.12
+   "inicio": 36.485,
+   "fim": 36.885
   },
   {
    "t": "se",
-   "inicio": 37.16,
-   "fim": 37.2
+   "inicio": 36.925,
+   "fim": 36.965
   },
   {
    "t": "acende",
-   "inicio": 37.28,
-   "fim": 37.68
+   "inicio": 37.045,
+   "fim": 37.445
   },
   {
    "t": "no",
-   "inicio": 37.76,
-   "fim": 37.84
+   "inicio": 37.525,
+   "fim": 37.605
   },
   {
    "t": "céu.",
-   "inicio": 37.92,
-   "fim": 38.4
+   "inicio": 37.685,
+   "fim": 38.165
   },
   {
    "t": "Todo",
-   "inicio": 38.768,
-   "fim": 38.8
+   "inicio": 38.533,
+   "fim": 38.565
   },
   {
    "t": "mundo",
-   "inicio": 38.88,
-   "fim": 39.04
+   "inicio": 38.645,
+   "fim": 38.805
   },
   {
    "t": "sabe",
-   "inicio": 39.2,
-   "fim": 39.44
+   "inicio": 38.965,
+   "fim": 39.205
   },
   {
    "t": "como",
-   "inicio": 39.52,
-   "fim": 39.68
+   "inicio": 39.285,
+   "fim": 39.445
   },
   {
    "t": "termina",
-   "inicio": 39.84,
-   "fim": 40.04
+   "inicio": 39.605,
+   "fim": 39.805
   },
   {
    "t": "a",
-   "inicio": 40.08,
-   "fim": 40.12
+   "inicio": 39.845,
+   "fim": 39.885
   },
   {
    "t": "história",
-   "inicio": 40.16,
-   "fim": 40.48
+   "inicio": 39.925,
+   "fim": 40.245
   },
   {
    "t": "de",
-   "inicio": 40.52,
-   "fim": 40.56
+   "inicio": 40.285,
+   "fim": 40.325
   },
   {
    "t": "Andersen.",
-   "inicio": 40.64,
-   "fim": 41.44
+   "inicio": 40.405,
+   "fim": 41.205
   },
   {
    "t": "A",
-   "inicio": 41.48,
-   "fim": 41.52
+   "inicio": 41.245,
+   "fim": 41.285
   },
   {
    "t": "de",
-   "inicio": 41.56,
-   "fim": 41.6
+   "inicio": 41.325,
+   "fim": 41.365
   },
   {
    "t": "Stifter...",
-   "inicio": 41.68,
-   "fim": 42.4
+   "inicio": 41.445,
+   "fim": 42.165
   },
   {
    "t": "você",
-   "inicio": 42.48,
-   "fim": 42.64
+   "inicio": 42.245,
+   "fim": 42.405
   },
   {
    "t": "vai",
-   "inicio": 42.72,
-   "fim": 42.8
+   "inicio": 42.485,
+   "fim": 42.565
   },
   {
    "t": "ter",
-   "inicio": 42.88,
-   "fim": 42.96
+   "inicio": 42.645,
+   "fim": 42.725
   },
   {
    "t": "que",
-   "inicio": 43.04,
-   "fim": 43.12
+   "inicio": 42.805,
+   "fim": 42.885
   },
   {
    "t": "ler.",
-   "inicio": 43.2,
-   "fim": 43.76
+   "inicio": 42.965,
+   "fim": 43.525
   },
   {
    "t": "Bergkristall,",
-   "inicio": 43.84,
-   "fim": 44.72
+   "inicio": 43.605,
+   "fim": 44.485
   },
   {
    "t": "de",
-   "inicio": 44.8,
-   "fim": 44.88
+   "inicio": 44.565,
+   "fim": 44.645
   },
   {
    "t": "Adalbert",
-   "inicio": 45.0,
-   "fim": 45.36
+   "inicio": 44.765,
+   "fim": 45.125
   },
   {
    "t": "Stifter,",
-   "inicio": 45.44,
-   "fim": 46.08
+   "inicio": 45.205,
+   "fim": 45.845
   },
   {
    "t": "em",
-   "inicio": 46.2,
-   "fim": 46.32
+   "inicio": 45.965,
+   "fim": 46.085
   },
   {
    "t": "nova",
-   "inicio": 46.44,
-   "fim": 46.56
+   "inicio": 46.205,
+   "fim": 46.325
   },
   {
    "t": "tradução",
-   "inicio": 46.64,
-   "fim": 47.04
+   "inicio": 46.405,
+   "fim": 46.805
   },
   {
    "t": "direta",
-   "inicio": 47.12,
-   "fim": 47.52
+   "inicio": 46.885,
+   "fim": 47.285
   },
   {
    "t": "do",
-   "inicio": 47.56,
-   "fim": 47.6
+   "inicio": 47.325,
+   "fim": 47.365
   },
   {
    "t": "alemão.",
-   "inicio": 47.72,
-   "fim": 48.32
+   "inicio": 47.485,
+   "fim": 48.085
   },
   {
    "t": "Leia",
-   "inicio": 48.4,
-   "fim": 48.64
+   "inicio": 48.165,
+   "fim": 48.405
   },
   {
    "t": "a",
-   "inicio": 48.7,
-   "fim": 48.76
+   "inicio": 48.465,
+   "fim": 48.525
   },
   {
    "t": "amostra",
-   "inicio": 48.82,
-   "fim": 49.04
+   "inicio": 48.585,
+   "fim": 48.805
   },
   {
    "t": "grátis:",
-   "inicio": 49.12,
-   "fim": 49.76
+   "inicio": 48.885,
+   "fim": 49.525
   },
   {
    "t": "número",
-   "inicio": 49.867,
-   "fim": 50.08
+   "inicio": 49.632,
+   "fim": 49.845
   },
   {
    "t": "zero",
-   "inicio": 50.16,
-   "fim": 50.32
+   "inicio": 49.925,
+   "fim": 50.085
   },
   {
    "t": "seis,",
-   "inicio": 50.48,
-   "fim": 50.88
+   "inicio": 50.245,
+   "fim": 50.645
   },
   {
    "t": "no",
-   "inicio": 50.92,
-   "fim": 50.96
+   "inicio": 50.685,
+   "fim": 50.725
   },
   {
    "t": "link",
-   "inicio": 51.04,
-   "fim": 51.2
+   "inicio": 50.805,
+   "fim": 50.965
   },
   {
    "t": "da",
-   "inicio": 51.28,
-   "fim": 51.36
+   "inicio": 51.045,
+   "fim": 51.125
   },
   {
    "t": "bio.",
-   "inicio": 51.44,
-   "fim": 51.92
+   "inicio": 51.205,
+   "fim": 51.685
   }
- ]
+ ],
+ "emenda": {
+  "gancho": "sem-se-gostou",
+  "delta": -0.235,
+  "corte_original": 9.561,
+  "corte_gancho": "gancho até a palavra 13 (neve), para a 2ª cena entrar antes"
+ }
 }

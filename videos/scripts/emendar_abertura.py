@@ -6,6 +6,10 @@ Uso (de dentro de videos/):
   2. python3 scripts/gerar_voz.py <id> --abertura gancho2     (grava só o gancho, com a entonação de quem continua)
   3. python3 scripts/emendar_abertura.py <id> gancho2
 
+Também vale para as pontes do SeGostouLeia (src/pontes.json). Com "batidas": [fala1, fala2, ...] no lugar de
+"fala", a abertura troca as N primeiras batidas (o gancho e a frase que o completa), e o corte cai na pausa
+antes da batida N+1.
+
 Emenda o MP3 do gancho com a narração original a partir do meio da pausa depois da 1ª batida, por cópia de
 quadros MP3 (sem recomprimir), e refaz os tempos de src/narracao/<id>.json (batidas e palavras deslocadas).
 O original fica em out/emenda/. Confira a sincronia com a correlação que o script imprime (deve dar 0 ms).
@@ -25,16 +29,18 @@ def ff(*a): subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
 def pcm(p, ss, t): return np.frombuffer(subprocess.check_output(["ffmpeg", "-v", "error", "-ss", str(ss), "-t", str(t), "-i", str(p), "-ac", "1", "-ar", "8000", "-f", "s16le", "-"]), np.int16).astype(float)
 
 
-reel = next(r for r in json.loads((raiz / "src/reels.json").read_text())["reels"] if r["id"] == ident)
+reel = next(r for r in json.loads((raiz / "src/reels.json").read_text())["reels"] + json.loads((raiz / "src/pontes.json").read_text())["pontes"] if r["id"] == ident)
+abertura = next(a for a in reel["aberturas"] if a["id"] == ab)
+K = len(abertura.get("batidas") or [1])  # quantas batidas do começo a abertura troca
 nj, nm = raiz / f"src/narracao/{ident}.json", raiz / f"public/audio/voz/{ident}.mp3"
 aj, am = raiz / f"src/narracao/{ident}-abertura-{ab}.json", raiz / f"public/audio/voz/{ident}-abertura-{ab}.mp3"
 orig_j, orig_m = tmp / f"{ident}.orig.json", tmp / f"{ident}.orig.mp3"
 shutil.copy(nj, orig_j); shutil.copy(nm, orig_m)
 N, A = json.loads(nj.read_text()), json.loads(aj.read_text())
-b0, b1 = N["batidas"][0], N["batidas"][1]
+b0, b1 = N["batidas"][K - 1], N["batidas"][K]
 g = (b1["inicio"] - b0["fim"]) / 2  # metade da pausa original: o corte cai no silêncio
 C = b0["fim"] + g
-ff("-i", str(am), "-t", f"{A['batidas'][0]['fim'] + g:.3f}", "-c", "copy", str(tmp / f"{ident}.a.mp3"))
+ff("-i", str(am), "-t", f"{A['batidas'][K - 1]['fim'] + g:.3f}", "-c", "copy", str(tmp / f"{ident}.a.mp3"))
 ff("-ss", f"{C:.3f}", "-i", str(orig_m), "-c", "copy", str(tmp / f"{ident}.b.mp3"))
 (tmp / f"{ident}.lst").write_text(f"file '{tmp}/{ident}.a.mp3'\nfile '{tmp}/{ident}.b.mp3'\n")
 ff("-f", "concat", "-safe", "0", "-i", str(tmp / f"{ident}.lst"), "-c", "copy", str(nm))
@@ -43,8 +49,8 @@ d = dur(tmp / f"{ident}.a.mp3") - corte
 n0, nA = b0["palavras"][1], len(A["palavras"])
 k = nA - n0
 pal = A["palavras"] + [{**w, "inicio": round(w["inicio"] + d, 3), "fim": round(w["fim"] + d, 3)} for w in N["palavras"][n0:]]
-bat = [{"id": b0["id"], "inicio": 0.0, "fim": A["batidas"][0]["fim"], "palavras": [0, nA]}] + [
-    {**b, "inicio": round(b["inicio"] + d, 3), "fim": round(b["fim"] + d, 3), "palavras": [b["palavras"][0] + k, b["palavras"][1] + k]} for b in N["batidas"][1:]]
+bat = [{"id": N["batidas"][i]["id"], "inicio": 0.0 if i == 0 else A["batidas"][i]["inicio"], "fim": A["batidas"][i]["fim"], "palavras": A["batidas"][i]["palavras"]} for i in range(K)] + [
+    {**b, "inicio": round(b["inicio"] + d, 3), "fim": round(b["fim"] + d, 3), "palavras": [b["palavras"][0] + k, b["palavras"][1] + k]} for b in N["batidas"][K:]]
 # a marca passa a ser a do roteiro novo, para o gerar_voz.py não regravar tudo achando que mudou
 texto = " ".join((f"[{b['tag']}] " if b.get("tag") else "") + b["fala"] for b in reel["roteiro"])
 marca = hashlib.sha1((N["voz"] + N["modelo"] + texto).encode()).hexdigest()[:12]

@@ -32,9 +32,15 @@ roteiro = ponte["roteiro"]
 proxima = None
 if "--abertura" in args:
     ab = next(a for a in ponte["aberturas"] if a["id"] == args[args.index("--abertura") + 1])
-    # "substitui": o gancho troca a 1ª batida do roteiro (Reels), então a fala seguinte é a 2ª
-    proxima = roteiro[1 if ab.get("substitui") else 0]["fala"]
-    roteiro = [{"id": "gancho", "fala": ab["fala"], **({"tag": ab["tag"]} if ab.get("tag") else {})}]
+    # "substitui": o gancho troca a 1ª batida do roteiro (Reels), então a fala seguinte é a 2ª;
+    # com "batidas" (lista de falas), troca as N primeiras batidas, e cada uma mantém o seu id e o seu corte
+    if ab.get("batidas"):
+        n = len(ab["batidas"])
+        proxima = roteiro[n]["fala"]
+        roteiro = [{"id": roteiro[i]["id"], "fala": f, **({"tag": ab["tag"]} if ab.get("tag") and i == 0 else {})} for i, f in enumerate(ab["batidas"])]
+    else:
+        proxima = roteiro[1 if ab.get("substitui") else 0]["fala"]
+        roteiro = [{"id": "gancho", "fala": ab["fala"], **({"tag": ab["tag"]} if ab.get("tag") else {})}]
     ident = f"{ident}-abertura-{ab['id']}"
 # tags de entrega do eleven_v4/v3 (pontes.json › roteiro › tag): valem até a próxima, então só onde a entrega muda
 texto = " ".join((f"[{b['tag']}] " if b.get("tag") else "") + b["fala"] for b in roteiro)

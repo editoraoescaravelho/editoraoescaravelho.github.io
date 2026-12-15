@@ -56,6 +56,14 @@ Dados do Instagram em 12/12/2026: o Reels 55 "Nada mais sério", que abre com um
 - Exemplos refeitos em 12/12 (antes → depois): 64 "No dia em que este livro saiu, Dostoiévski escreveu…" → "Dez vezes melhor que o meu primeiro livro."; 63 "A turmalina é escura, e o que aqui se conta é muito escuro." → "O que aqui se conta é muito escuro."; 66 "Um poeta zombou de Stifter: …" → "Vocês só acertam nos besouros e nas flores porque não veem as estrelas."; 65 "Quando menino, eu trazia para casa toda sorte de pedras" → "Ela sabe, antes de todos, o que vai cair do céu."; documentários: "Nabokov detestava Dostoiévski…" → "Ele chamou um clássico russo de lenga-lenga horrorosa…".
 - **Para trocar só a abertura de um Reels já narrado**: `aberturas` com `"substitui": true` em `src/reels.json`, `python3 scripts/gerar_voz.py <id> --abertura <a>` e `python3 scripts/emendar_abertura.py <id> <a>` (emenda por cópia de quadros MP3, sem recomprimir, e desloca batidas e palavras; a sincronia impressa deve dar 0 ms). Nos documentários, `aberturas` com a nova `recomendada`.
 
+### 2-1. Alcance amplo: o assunto é o que o público já sente (Mestre, 15/12/2026)
+Dados (views): Saramago (56) 1.183; Dostoiévski "nada mais sério" (55) 495; doc O Duplo 247; palavra robô/Čapek 151; 10 finais tristes da literatura russa 138; tudo que **apresenta livro desconhecido** (Granit, Peregrino, Bergkristall) **9 a 26**. O objetivo agora é crescer o perfil: o assunto parte do que o público já conhece ou já sente, e **o livro do selo entra no fim, como ponte, não como assunto** (a ligação continua tendo de ser real e com fonte: nada de ponte forçada).
+- **Três séries, alternando, 1 Reels por dia**, todas narradas: **Filosofia nos livros** (prioridade: uma ideia de um clássico que mexe com o íntimo de quem assiste), **Palavras que saíram de livros** (origem verificada) e **A vida mais louca que um romance** (biografia em 60 s). Detalhes em `docs/PLANO_INSTAGRAM.md`.
+- **"Se você gostou de…" vetado como frase de abertura** (e as variações "Se você chorou com", "Se você amou"). A ponte continua; a frase não.
+- **A 1ª fala mexe com ego, vaidade, intimidade ou curiosidade**, e é **verdadeira para o conteúdo**: o vídeo cumpre o que ela promete. Modelos do Mestre (formato, não texto): "Pessoas muito inteligentes costumam sofrer de uma coisa que Dostoiévski descreveu em 1864." / "Você usa esta palavra toda semana e ela nasceu numa peça de teatro." / "Se você pensa demais antes de agir, este livro foi escrito sobre você."
+- Ganchos de cada Reels novo vão ao Mestre por escrito antes de gravar.
+- Para trocar mais de uma fala do começo de um vídeo já narrado (o gancho e a frase que o completa): `aberturas` com `"batidas": [fala1, fala2]` (em `src/reels.json` ou `src/pontes.json`), `gerar_voz.py <id> --abertura <a>` e `emendar_abertura.py <id> <a>`. Feito assim no 70 e no 71 (15/12). Se o gancho novo ficar longo, o corte entre as duas primeiras cenas pode ser movido no `src/narracao/<id>.json` (mesmas palavras, outro ponto de corte), para a 2ª cena entrar antes de 4,5 s.
+
 ### 2a. Nos documentários (mesmas regras, mais estas; Mestre, 01/12/2026)
 - **A frase mais forte do episódio no segundo 0**, de preferência a revelação ou o paradoxo ("Dostoiévski esperava a vez de ser fuzilado: faltava um minuto. E um dos presos sabia que ninguém ia morrer."), dita até 1,5 s.
 - **Por volta de 1/3 e de 2/3 do vídeo, um gancho novo** (pergunta aberta ou "mas o que ninguém sabia...") para segurar quem já está vendo.
@@ -121,6 +129,7 @@ Os dois primeiros templates (29/11) mediram 2–4 quebras/min e 42–57% parado:
 6. Mandar os MP4 e a folha no chat; commit pequeno.
 
 ## 2b. Documentários: o assunto é o livro que se vende (o Mestre, 01/12)
+- **Atualização de 15/12 (seção 2-1):** nas três séries novas, o assunto é a ideia, a palavra ou a vida do autor, e o livro do selo entra no fim como ponte. A regra abaixo continua valendo no sentido de que a ponte tem de ser real (o mesmo autor, o mesmo tema, com fonte), nunca uma metáfora que finja ligação.
 - **Não falar de um livro o vídeo inteiro para vender outro no fim.** O livro do fecho é o próprio assunto: como ele nasceu, o que há dentro dele, a vida do autor ligada a ele. (Os episódios 2 e 3, Dickens → Bergkristall e R.U.R. → Krakatit, foram aprovados antes desta regra; não repetir o modelo.)
 - Estrutura que funcionou: abertura no meio da ação a partir de um fato concreto; um laço aberto cedo e pago perto do fim; fecho honesto na voz do selo ("aqui no Escaravelho, traduzimos…") e a premissa do livro. Nada de metáfora que finja ligação; tag de voz só onde a cena pede.
 
@@ -140,6 +149,7 @@ Transições (`documentario/transicao.tsx`: tinta, fenda, clarão, página) só 
 
 ## 8. Checklist antes de entregar
 - [ ] **Os 2 primeiros segundos (12/12):** a 1ª fala é gancho (afirmação estranha, conflito ou pergunta), sem cenário, título, autor ou ano? O quadro 0 tem texto que se entende sem som? O título do livro só entra depois? (55 abriu assim: 493 views; aberturas de contexto: 22, 16 e 8.)
+- [ ] **Gancho de 15/12:** a 1ª fala mexe com ego, vaidade, intimidade ou curiosidade, é verdadeira para o conteúdo e **não** é "Se você gostou de…" (nem "chorou com", "amou")? O assunto parte do que o público já conhece ou sente, e o livro do selo só entra no fim?
 - [ ] Primeira linha da `legenda.txt` também é gancho? O gancho não repete o de outro post da fila? (seção 2c)
 - [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Voz desde o segundo 0?
 - [ ] Mudança visual a cada 2 a 3 s nos primeiros 6 s?
