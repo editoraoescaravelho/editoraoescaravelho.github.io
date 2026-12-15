@@ -74,10 +74,16 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 66 | `66-reels-bergkristall-estrelas` | reels | MP4, 43 s | 10/12, Reels narrado no formato do 55 (frase no quadro 0 + enredo + pergunta), Natal. Ângulo novo: o epigrama de Hebbel e a resposta de Stifter no prefácio (não repete a caverna azul do 50). Voz do perfil. Trilha: Chopin, noturno op. 32 nº 2. Só gravuras da edição. Fontes em docs/fontes.md (lote 2). Sem o desfecho. 12/12: abertura regravada (abria com o nome do autor); agora 'Vocês só acertam nos besouros e nas flores porque não veem as estrelas.' |
 | 67 | `67-doc-duplo-novo-gogol` | reels | MP4, 115 s | documentário (feito no chat de documentários; a pasta é mantida por lá); 12/12, gancho refeito pela regra "a primeira fala é gancho": "O senhor mesmo entende o que escreveu? Um crítico disse isso a um estreante. E era um elogio." em reels.mp4; folha de 5 s em docs/previa/doc67-folha-5s.jpg |
 | 68 | `68-doc-krakatit-vulcao` | reels | MP4, 90 s | documentário (feito no chat de documentários; a pasta é mantida por lá); livro em breve (não dizer à venda); 12/12, gancho refeito (o antigo abria com o ano e repetia o do 59): "Em Nova York, os bombeiros saíram para apagar um incêndio. Era o pôr do sol." em reels.mp4; folha de 5 s em docs/previa/doc68-folha-5s.jpg |
-| 69 | `69-reels-se-gostou-dom-casmurro` | reels | MP4, 57 s | 14/12, formato prioritário SeGostouLeia (o 56 fez 1.182 views). Ponte Dom Casmurro → Turmalin (nº 05). Gancho nomeia a obra em 1,2 s. Medalhões de César, Augusto, Nero e Massinissa (cap. II) × o quarto de retratos de homens célebres; Escobar × Dall; a dúvida de Capitu × a mulher que conta tudo. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Beethoven, quarteto op. 18 nº 6, La Malinconia. Sem o que acontece depois da confissão. |
-| 70 | `70-reels-se-gostou-vendedora-fosforos` | reels | MP4, 55 s | 14/12, formato prioritário SeGostouLeia. Ponte A Pequena Vendedora de Fósforos (Andersen) → Bergkristall (nº 06). Gancho nomeia a obra em 1,1 s. O mesmo ano, 1845; a rua no Ano-Novo × a montanha no Natal; os fósforos × o café da avó; a luz entre as estrelas. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Schubert, sonata D 664, andante. Sem o desfecho de Stifter. 15/12: abertura regravada sem "Se você gostou/chorou" (vetado pelo Mestre); só as duas primeiras falas trocadas e emendadas na narração. |
-| 71 | `71-reels-se-gostou-grande-sertao` | reels | MP4, 62 s | 14/12, formato prioritário SeGostouLeia. Ponte Grande Sertão: Veredas → O Peregrino Encantado (nº 02). Gancho nomeia a obra em 1,0 s. A vida inteira contada a quem ouve; jagunço × cativo na estepe; a encruzilhada × o monge morto e a profecia; retrato de Leskov e a litografia de Valaam (1864). Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Dvořák, quarteto Americano, lento. 15/12: abertura regravada sem "Se você gostou/chorou" (vetado pelo Mestre); só as duas primeiras falas trocadas e emendadas na narração. |
+| 69 | `69-reels-se-gostou-dom-casmurro` | reels | MP4, 60 s | 14/12, formato prioritário SeGostouLeia (o 56 fez 1.182 views). Ponte Dom Casmurro → Turmalin (nº 05). Gancho nomeia a obra em 1,2 s. Medalhões de César, Augusto, Nero e Massinissa (cap. II) × o quarto de retratos de homens célebres; Escobar × Dall; a dúvida de Capitu × a mulher que conta tudo. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Beethoven, quarteto op. 18 nº 6, La Malinconia. Sem o que acontece depois da confissão. 15/12: abertura regravada sem "Se você gostou de" (vetado); insertos de imagens de época. |
+| 70 | `70-reels-se-gostou-vendedora-fosforos` | reels | MP4, 54 s | 14/12, formato prioritário SeGostouLeia. Ponte A Pequena Vendedora de Fósforos (Andersen) → Bergkristall (nº 06). Gancho nomeia a obra em 1,1 s. O mesmo ano, 1845; a rua no Ano-Novo × a montanha no Natal; os fósforos × o café da avó; a luz entre as estrelas. Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Schubert, sonata D 664, andante. Sem o desfecho de Stifter. 15/12: abertura regravada sem "Se você gostou/chorou" (vetado pelo Mestre); só as duas primeiras falas trocadas e emendadas na narração. Insertos de imagens de época (archive.org, domínio público; FONTES.md em videos/public/historia/), pedido do Mestre em 15/12. |
+| 71 | `71-reels-se-gostou-grande-sertao` | reels | MP4, 62 s | 14/12, formato prioritário SeGostouLeia. Ponte Grande Sertão: Veredas → O Peregrino Encantado (nº 02). Gancho nomeia a obra em 1,0 s. A vida inteira contada a quem ouve; jagunço × cativo na estepe; a encruzilhada × o monge morto e a profecia; retrato de Leskov e a litografia de Valaam (1864). Fontes em docs/fontes.md (Pontes de 14/12). Trilha: Dvořák, quarteto Americano, lento. 15/12: abertura regravada sem "Se você gostou/chorou" (vetado pelo Mestre); só as duas primeiras falas trocadas e emendadas na narração. Insertos de imagens de época (archive.org, domínio público; FONTES.md em videos/public/historia/), pedido do Mestre em 15/12. |
 | 72 | `72-catalogo-nove-livros` | carrossel | 5 imagens | Post para FIXAR no topo do perfil, no lugar do nº 01 (que só listava 01 a 06). Lista os nove livros à venda (01 a 09; o 09, coletânea Bunte Steine, entrou à venda em 14/12/2026). Krakatit (10) só como "em breve", sem data. A 1ª lâmina funciona sozinha. |
+| 73 | `73-reels-filosofia-consciencia-doenca` | reels | MP4, 55 s | 15/12, série Filosofia nos livros (gancho 1 aprovado pelo Mestre). Memórias do Subsolo (1864): "ter consciência demais é uma doença" (Parte I, cap. II, tradução nossa) → O Duplo (nº 01): o sósia na mesa em frente (cap. VI) leva ao diretor o papel que o chefe pedira ao herói (cap. VIII). Sem "Se você gostou de". Insertos de imagens de época. Fontes em docs/fontes.md (Séries de 15/12). Trilha: Chopin, prelúdio op. 28 nº 6. |
+| 74 | `74-reels-palavras-rocambolesco` | reels | MP4, 62 s | 15/12, série Palavras que saíram de livros (gancho 4 aprovado). Rocambole, de Ponson du Terrail, no La Patrie em 1857 → rocambolesco (Priberam, CNRTL) → o bolo só "segundo o dicionário" → O Peregrino Encantado (nº 02), 1873. Fontes em docs/fontes.md (Séries de 15/12). Trilha: Chopin, mazurca op. 17 nº 4. |
+| 75 | `75-reels-vida-dostoievski-26-dias` | reels | MP4, 57 s | 15/12, série A vida mais louca que um romance (gancho 5 aprovado). O Jogador ditado a Anna Snítkina de 4 a 29/10/1866 (memórias de Anna), prazo de 1º/11 com Stellóvski, multa na versão da carta de Dostoiévski (nove anos publicando de graça), casamento em 15/2/1867 → O Duplo (nº 01). Fontes em docs/fontes.md (Séries de 15/12). Trilha: Chopin, noturno op. 48 nº 1. |
+| 76 | `76-reels-filosofia-vida-comum` | reels | MP4, 51 s | 15/12, série Filosofia nos livros (gancho 2 aprovado). Prefácio de Bunte Steine, outono de 1852: a lista do que Stifter considera grande e a "lei suave" (Projekt Gutenberg, tradução nossa) → Bunte Steine (nº 09). Sem a zombaria de Hebbel (o 66 já usou). Trilha: Brahms, Sinfonia nº 3, poco allegretto. |
+| 77 | `77-reels-palavras-kafkiano` | reels | MP4, 60 s | 15/12, série Palavras que saíram de livros (gancho 3 aprovado). Kafkiano (Priberam, sentido 2); carta de Kafka a Felice Bauer, 2/9/1913 (Grillparzer, Dostoiévski, Kleist, Flaubert; só Dostoiévski se casou) → O Duplo (nº 01): o sósia na mesa em frente (cap. VI) e o pesadelo em que todos o amam (cap. X, só no sonho). Trilha: Chopin, noturno op. 27 nº 1. |
+| 78 | `78-reels-vida-dostoievski-pelotao` | reels | MP4, 67 s | 15/12, série A vida mais louca que um romance (gancho 6 aprovado). A falsa execução de 22/12/1849 em 60 s: carta ao irmão do mesmo dia e Петрашевцы (tabela do Documentário piloto em docs/fontes.md) → O Duplo (nº 01), publicado três anos antes. Trilha: Chopin, prelúdio op. 28 nº 15. |
 
 ## Legendas
 
@@ -659,7 +665,7 @@ Siga o perfil para saber quando ele chegar · nº 10 no link da bio
 
 ### 69 · reels-se-gostou-dom-casmurro
 
-Se você gostou de Dom Casmurro, precisa ler o Turmalin, de Adalbert Stifter, escrito quase meio século antes.
+Machado de Assis não foi o primeiro a pôr um melhor amigo entre marido e mulher. Quase meio século antes de Dom Casmurro, Adalbert Stifter fez isso em Turmalin.
 Bentinho tem na parede da sala César, Augusto, Nero e Massinissa. O Senhor Rentista de Stifter cobriu as paredes inteiras com retratos de homens célebres: não sobrava um pedaço do tamanho de uma mão. Bentinho tem um melhor amigo, Escobar; o Rentista tem Dall, o ator que encantava Viena, e é ele mesmo quem o põe dentro de casa.
 Em Dom Casmurro, a dúvida nunca acaba. Em Turmalin, não há dúvida nenhuma, e é aí que a história começa a ficar escura.
 Capitu traiu ou não traiu? Conta aqui nos comentários.
@@ -690,4 +696,57 @@ Viu um livro nos nossos vídeos? Procure pelo número: 01 O Duplo · 02 O Peregr
 Clássicos em novas traduções, direto do russo e do alemão. Todos com amostra grátis. Em breve, o nº 10: Krakatit, do tcheco.
 Comente o número e eu te mando o link no direct. Ou procure pelo número no link da bio.
 #literaturaclassica #clássicos #dostoiévski #stifter #livros
+
+### 73 · reels-filosofia-consciencia-doenca
+
+Entender tudo e não conseguir fazer nada. Dostoiévski jurou que isso é uma doença.
+Em Memórias do Subsolo, de 1864, o narrador confessa: “Eu juro, senhores: ter consciência demais é uma doença. Uma doença de verdade.”
+Dezoito anos antes, Dostoiévski já tinha escrito sobre um homem que hesita demais. O funcionário Goliádkin ensaia cada passo e recua, até que, na mesa em frente à dele, se senta um homem idêntico. E esse outro não hesita: pega o papel que o chefe pediu ao Goliádkin, leva ao diretor e recebe o obrigado.
+Você é mais o Goliádkin ou o outro?
+Leia a amostra grátis: nº 01 no link da bio.
+#dostoievski #memoriasdosubsolo #filosofia #literaturarussa #dicadeleitura
+
+### 74 · reels-palavras-rocambolesco
+
+O rocambole da padaria e a palavra rocambolesco têm o mesmo pai: um aventureiro de folhetim.
+Em 1857, o jornal francês La Patrie começou a publicar as aventuras de Rocambole, criado por Ponson du Terrail. Eram tão extraordinárias que o nome do herói virou adjetivo. E, segundo o dicionário, virou também o bolo enrolado com recheio.
+Dezesseis anos depois, na Rússia, Leskov publicou uma vida tão rocambolesca quanto: um homem enorme, de hábito de monge e bigode de hussardo, que nasceu servo, matou um monge sem querer aos onze anos e ouviu do morto, em sonho: “Você vai perecer muitas vezes e nunca vai perecer.”
+Que outra palavra você usa sem saber que saiu de um livro?
+Leia a amostra grátis: nº 02 no link da bio.
+#rocambole #etimologia #leskov #literaturarussa #literaturaclassica #dicadeleitura
+
+### 75 · reels-vida-dostoievski-26-dias
+
+Dostoiévski ditou um romance inteiro em 26 dias e, nem quatro meses depois, casou com a moça que anotava.
+Ele devia ao editor Stellóvski um romance novo até 1º de novembro de 1866. Se atrasasse, nas palavras do próprio Dostoiévski, o editor poderia publicar de graça, por nove anos, tudo o que ele escrevesse. Em 4 de outubro, faltava menos de um mês. Ele contratou uma estenógrafa, Anna Snítkina: ele ditava, ela anotava. Em 26 dias, O Jogador estava pronto. Em fevereiro, os dois se casaram.
+Vinte anos antes, ele tinha escrito um pesadelo de repartição: um homem que perde o próprio lugar para alguém idêntico a ele.
+Você conseguiria escrever um livro em 26 dias?
+Leia a amostra grátis: nº 01 no link da bio.
+#dostoievski #ojogador #literaturarussa #literaturaclassica #dicadeleitura
+
+### 76 · reels-filosofia-vida-comum
+
+Você acha a sua vida comum demais? Um escritor escreveu um prefácio inteiro para discordar de você.
+No outono de 1852, Adalbert Stifter assinou o prefácio de Bunte Steine: “O sopro do ar, o correr da água, o crescer do trigo, o verde da terra, o brilho do céu, o cintilar dos astros: isso eu considero grande.” Ele queria enxergar a lei suave que guia a humanidade, e foi atrás dela em seis histórias de gente comum: duas crianças na neve, uma avó, um pároco pobre.
+O que, na sua vida, parece pequeno e é grande?
+Leia a amostra grátis: nº 09 no link da bio.
+#stifter #filosofia #literaturaalema #literaturaclassica #dicadeleitura
+
+### 77 · reels-palavras-kafkiano
+
+Você chama de kafkiana a fila que não anda. Mas o próprio Kafka se dizia parente de sangue de outro escritor.
+Em 1913, numa carta a Felice Bauer, Kafka nomeia os quatro escritores que sente como seus verdadeiros parentes de sangue: Grillparzer, Dostoiévski, Kleist e Flaubert. E repara: dos quatro, só Dostoiévski se casou.
+Muito antes de Kafka, Dostoiévski já tinha posto um funcionário num pesadelo de repartição. Petersburgo, 1846: Goliádkin chega ao trabalho e encontra, na mesa em frente à dele, um homem idêntico. Num pesadelo, vê todos felizes com o outro.
+Qual foi a situação mais kafkiana que você já viveu?
+Leia a amostra grátis: nº 01 no link da bio.
+#kafka #kafkiano #dostoievski #literaturarussa #literaturaclassica #dicadeleitura
+
+### 78 · reels-vida-dostoievski-pelotao
+
+Dostoiévski escreveu sobre a morte como ninguém. Ele tinha motivo: chegou a vestir a camisa branca dos fuzilados.
+22 de dezembro de 1849, praça Semiónovski, Petersburgo. Ele tinha 28 anos. Vinte e um graus negativos. Leram a sentença: morte por fuzilamento. Quebraram espadas sobre a cabeça dos presos e deram a eles as camisas brancas. Dostoiévski era o sexto da fila; escreveu ao irmão que lhe restava não mais que um minuto de vida. Então os tambores tocaram a retirada: era tudo encenação, o perdão já existia.
+Naquele mesmo dia, ele escreveu: “A vida é um dom… cada minuto podia ser um século de felicidade.”
+O que você faria com um minuto a mais?
+Leia a amostra grátis: nº 01 no link da bio.
+#dostoievski #historia #literaturarussa #literaturaclassica #dicadeleitura
 

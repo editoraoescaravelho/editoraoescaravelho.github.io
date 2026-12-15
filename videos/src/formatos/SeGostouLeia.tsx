@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import dados from "../pontes.json";
 import { Feixes, Pelicula, Poeira, VazamentoDeLuz } from "../doc/efeitos";
+import { Insertos, planoInsertos, type Inserto } from "../doc/insertos";
 import { Livro3D } from "../doc/Livro3D";
 import { Legenda, quadroDaPalavra, type Narracao } from "../doc/narracao";
 import { VINHETA_CURTA_S, VinhetaCurta, temRetrato } from "../doc/pecas";
@@ -268,13 +269,15 @@ const CenaLugar: React.FC<CenaProps> = ({ b }) => {
   const frame = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
   const l1 = str(b.linha1);
+  // com o espaçamento inicial de 0,5em cada letra ocupa ~1,2× o corpo: palavras longas (Petersburgo) encolhem para caber em ~960 px
+  const corpoL1 = Math.min(104, Math.floor(960 / (1.2 * Math.max(1, l1.length))));
   return (
     <AbsoluteFill>
       <Petersburgo paleta="noite" zoom={[1.5, 1.12]} pan={[160, -80]} tilt={[420, -40]} acesas={0.45} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,21,15,0.35), rgba(4,21,15,0) 40%, rgba(4,21,15,0.6))" }} />
       <Poeira n={60} semente="lugar" deriva={-frame * 5} />
       <AbsoluteFill style={{ alignItems: "center", paddingTop: 420 }}>
-        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 104, textTransform: "uppercase", color: COR.papel, letterSpacing: `${interpolate(frame, [0, dur], [0.5, 0.14], { ...clamp, easing: Easing.out(Easing.cubic) })}em`, marginRight: "-0.14em", whiteSpace: "nowrap", textShadow: "0 4px 30px rgba(0,0,0,0.8)" }}>
+        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: corpoL1, textTransform: "uppercase", color: COR.papel, letterSpacing: `${interpolate(frame, [0, dur], [0.5, 0.14], { ...clamp, easing: Easing.out(Easing.cubic) })}em`, marginRight: "-0.14em", whiteSpace: "nowrap", textShadow: "0 4px 30px rgba(0,0,0,0.8)" }}>
           {l1.split("").map((c, i) => (
             <span key={i} style={{ opacity: frame >= i * 1.6 ? 1 : 0 }}>
               {c}
@@ -969,12 +972,14 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
   const tem = (id: string) => cenas.some((c) => c.b.id === id);
   return (
     <AbsoluteFill style={{ backgroundColor: COR.verdeFundo, fontVariantNumeric: "lining-nums" }}>
-      {cenas.map(({ b, inicio, dur }) => {
+      {cenas.map(({ b, inicio, dur }, k) => {
         const Cena = CENAS[b.tipo];
         const props = { b, p, livro, nar, inicio };
         return (
           <Sequence key={b.id} from={inicio} durationInFrames={dur} name={b.id}>
             {b.tipo === "chamada" ? <CenaChamada {...props} chamada={chamada} rodape={rodape} /> : Cena ? <Cena {...props} /> : null}
+            {/* insertos de imagem presos às palavras (src/doc/insertos.tsx) */}
+            <Insertos insertos={b.insertos} nar={nar} inicio={inicio} dur={dur} base={k * 2} />
           </Sequence>
         );
       })}
@@ -994,7 +999,7 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
         O Escaravelho · nº {livro.numero}
       </div>
       <div style={{ position: "absolute", left: 0, top: 0, height: 5, width: `${(frame / total) * 100}%`, background: COR.dourado, opacity: 0.9 }} />
-      <Legenda narracao={nar} ate={fimDaVoz} tarja={Boolean(p.cenario)} />
+      <Legenda narracao={nar} ate={fimDaVoz} tarja={Boolean(p.cenario) || p.roteiro.some((b) => Array.isArray((b as { insertos?: unknown }).insertos))} />
       <Pelicula grao={0.1} vinheta={0.5} />
       {/* som */}
       <Trilha arquivo={p.trilha ?? trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} />
@@ -1004,6 +1009,10 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
         .map(({ b, inicio }) => (
           <Som key={b.id} arquivo={SFX.sopro} em={Math.max(0, inicio - 3)} volume={0.2} />
         ))}
+      {/* um sopro baixo em cada corte para imagem */}
+      {cenas.flatMap(({ b, inicio, dur }) =>
+        Array.isArray(b.insertos) ? planoInsertos(b.insertos as Inserto[], nar, inicio, dur).map(({ ini }, k) => <Som key={`i-${b.id}-${k}`} arquivo={SFX.sopro} em={Math.max(0, inicio + ini - 2)} volume={0.12} />) : [],
+      )}
       {tem("ficha") ? <Som arquivo={SFX.pagina} em={em("ficha") + 2} volume={0.4} /> : null}
       {tem("identico") ? <Som arquivo={SFX.livro} em={em("identico") + 4} volume={0.9} /> : null}
       {tem("preso") ? [0, 1, 2, 3, 4, 5].map((i) => <Som key={i} arquivo={SFX.trinco} em={em("preso") + 9 + i * 3} volume={0.3} />) : null}

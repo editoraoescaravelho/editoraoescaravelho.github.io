@@ -64,6 +64,12 @@ Dados (views): Saramago (56) 1.183; Dostoiévski "nada mais sério" (55) 495; do
 - Ganchos de cada Reels novo vão ao Mestre por escrito antes de gravar.
 - Para trocar mais de uma fala do começo de um vídeo já narrado (o gancho e a frase que o completa): `aberturas` com `"batidas": [fala1, fala2]` (em `src/reels.json` ou `src/pontes.json`), `gerar_voz.py <id> --abertura <a>` e `emendar_abertura.py <id> <a>`. Feito assim no 70 e no 71 (15/12). Se o gancho novo ficar longo, o corte entre as duas primeiras cenas pode ser movido no `src/narracao/<id>.json` (mesmas palavras, outro ponto de corte), para a 2ª cena entrar antes de 4,5 s.
 
+### 2-2. Muitas imagens, em movimento (Mestre, 15/12/2026)
+"Os vídeos estão com muito pouca imagem": cada Reels precisa de **muitas imagens de época** (retrato do autor famoso, a cidade e o tempo da obra famosa, primeira edição, ilustrações antigas, o mundo do nosso livro), sempre em movimento (push-in, pull-out, pan, tilt), cortando nas palavras da fala. No 69 (Dom Casmurro) não havia nenhuma imagem de Machado nem do Rio: isso não pode se repetir.
+- **Como**: `insertos` na batida (`src/doc/insertos.tsx`): imagem em tela cheia presa a uma `palavra` da narração, com `legenda` curta (lugar e ano), `enquadre` "inteiro" para paisagens e páginas (fundo desfocado da própria imagem) e `mov` variando. Meta: uma imagem nova a cada 1,5 a 3 s nas batidas longas (versus de 8 a 9 s ganham 2 a 4 insertos). Cada corte tem um sopro baixo.
+- **De onde**: só domínio público (autor morto há mais de 70 anos) ou licença livre, com linha em `public/historia/FONTES.md`. O archive.org baixa direto destas sessões; o Wikimedia Commons, não (429): pedir ao Mestre que baixe pelo navegador, com a lista de páginas.
+- Nada de capa moderna nem foto com direitos (ex.: fotos de Guimarães Rosa e capas de Grande Sertão).
+
 ### 2a. Nos documentários (mesmas regras, mais estas; Mestre, 01/12/2026)
 - **A frase mais forte do episódio no segundo 0**, de preferência a revelação ou o paradoxo ("Dostoiévski esperava a vez de ser fuzilado: faltava um minuto. E um dos presos sabia que ninguém ia morrer."), dita até 1,5 s.
 - **Por volta de 1/3 e de 2/3 do vídeo, um gancho novo** (pergunta aberta ou "mas o que ninguém sabia...") para segurar quem já está vendo.
@@ -90,7 +96,7 @@ Dados (views): Saramago (56) 1.183; Dostoiévski "nada mais sério" (55) 495; do
 ## 3b. Padrão aprovado em 29/11 (o Mestre achou a 1ª versão "pausada, simples, voz artificial")
 - **Narração numa tomada só**, nunca uma fala por cena com espera entre elas. Modelo `eleven_v4` (o mais novo da conta; o Mestre ouviu resíduo de IA no v2/v3 e na aceleração por software). Voz do perfil: `09A6pRiVqoyvb0aGCjup` (Jacob L.).
 - **Áudio da voz intocado**: sem `atempo`, sem `loudnorm`, sem recomprimir. O ritmo vem do texto: reticências para a pausa dramática, vírgulas para o fôlego.
-- **Tags com bom gosto** (o Mestre reclamou de tags fora de lugar): 3 a 5 por vídeo, só onde a entrega muda de verdade (um sussurro no momento inquietante, `serious` para voltar ao tom, `warmly` no fecho). Cada tag vale até a próxima. Nada de risadas, suspiros ou efeitos sonoros na voz de um documentário.
+- **Tags com bom gosto** (o Mestre reclamou de tags fora de lugar): 3 a 5 por vídeo, só onde a entrega muda de verdade (`serious` para firmar o tom, `warmly` no fecho). Cada tag vale até a próxima. **Nada de cochicho: `whispers` e qualquer sussurro estão vetados (Mestre, 15/12/2026: "Pelo amor de Deus, sem cochichos!")**; a tensão vem do texto e da pausa. Nada de risadas, suspiros ou efeitos sonoros na voz de um documentário.
 - **Corte seco preso à fala**: cada batida do roteiro começa na 1ª palavra da sua fala; cenas de 1,5 a 4,5 s.
 - **Legenda sincronizada** palavra a palavra, sempre; o texto de cena é só o grafismo-chave (título, número, carimbo).
 - **Alternar claro e escuro** (papel × noite) e escala (cidade × objeto × rosto) a cada corte.
@@ -149,6 +155,7 @@ Transições (`documentario/transicao.tsx`: tinta, fenda, clarão, página) só 
 
 ## 8. Checklist antes de entregar
 - [ ] **Os 2 primeiros segundos (12/12):** a 1ª fala é gancho (afirmação estranha, conflito ou pergunta), sem cenário, título, autor ou ano? O quadro 0 tem texto que se entende sem som? O título do livro só entra depois? (55 abriu assim: 493 views; aberturas de contexto: 22, 16 e 8.)
+- [ ] **Imagens (15/12):** há imagem de época do autor e do mundo da obra famosa e do nosso livro, em movimento, uma nova a cada 1,5 a 3 s nas batidas longas? Cada uma com linha em `public/historia/FONTES.md`?
 - [ ] **Gancho de 15/12:** a 1ª fala mexe com ego, vaidade, intimidade ou curiosidade, é verdadeira para o conteúdo e **não** é "Se você gostou de…" (nem "chorou com", "amou")? O assunto parte do que o público já conhece ou sente, e o livro do selo só entra no fim?
 - [ ] Primeira linha da `legenda.txt` também é gancho? O gancho não repete o de outro post da fila? (seção 2c)
 - [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Voz desde o segundo 0?

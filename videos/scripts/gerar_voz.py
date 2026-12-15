@@ -43,6 +43,8 @@ if "--abertura" in args:
         roteiro = [{"id": "gancho", "fala": ab["fala"], **({"tag": ab["tag"]} if ab.get("tag") else {})}]
     ident = f"{ident}-abertura-{ab['id']}"
 # tags de entrega do eleven_v4/v3 (pontes.json › roteiro › tag): valem até a próxima, então só onde a entrega muda
+if any("whisper" in str(b.get("tag", "")).lower() for b in roteiro):
+    sys.exit("tag 'whispers' vetada pelo Mestre (15/12/2026): sem cochicho na narração")
 texto = " ".join((f"[{b['tag']}] " if b.get("tag") else "") + b["fala"] for b in roteiro)
 marca = hashlib.sha1((voz + modelo + texto).encode()).hexdigest()[:12]
 mp3 = raiz / "public" / "audio" / "voz" / f"{ident}.mp3"
