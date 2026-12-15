@@ -96,7 +96,7 @@ Dados (views): Saramago (56) 1.183; Dostoiévski "nada mais sério" (55) 495; do
 ## 3b. Padrão aprovado em 29/11 (o Mestre achou a 1ª versão "pausada, simples, voz artificial")
 - **Narração numa tomada só**, nunca uma fala por cena com espera entre elas. Modelo `eleven_v4` (o mais novo da conta; o Mestre ouviu resíduo de IA no v2/v3 e na aceleração por software). Voz do perfil: `09A6pRiVqoyvb0aGCjup` (Jacob L.).
 - **Áudio da voz intocado**: sem `atempo`, sem `loudnorm`, sem recomprimir. O ritmo vem do texto: reticências para a pausa dramática, vírgulas para o fôlego.
-- **Tags com bom gosto** (o Mestre reclamou de tags fora de lugar): 3 a 5 por vídeo, só onde a entrega muda de verdade (um sussurro no momento inquietante, `serious` para voltar ao tom, `warmly` no fecho). Cada tag vale até a próxima. Nada de risadas, suspiros ou efeitos sonoros na voz de um documentário.
+- **Tags com bom gosto** (o Mestre reclamou de tags fora de lugar): 3 a 5 por vídeo, só onde a entrega muda de verdade (`serious` para firmar o tom, `warmly` no fecho). Cada tag vale até a próxima. **Nada de cochicho: `whispers` e qualquer sussurro estão vetados (Mestre, 15/12/2026: "Pelo amor de Deus, sem cochichos!")**; a tensão vem do texto e da pausa. Nada de risadas, suspiros ou efeitos sonoros na voz de um documentário.
 - **Corte seco preso à fala**: cada batida do roteiro começa na 1ª palavra da sua fala; cenas de 1,5 a 4,5 s.
 - **Legenda sincronizada** palavra a palavra, sempre; o texto de cena é só o grafismo-chave (título, número, carimbo).
 - **Alternar claro e escuro** (papel × noite) e escala (cidade × objeto × rosto) a cada corte.

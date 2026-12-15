@@ -1,15 +1,15 @@
 {
  "arquivo": "audio/voz/pelotao-o-duplo.mp3",
- "duracao": 62.668,
+ "duracao": 64.209,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "4585b2100484",
+ "marca": "a954da602f79",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 7.08,
+   "fim": 7.16,
    "palavras": [
     0,
     18
@@ -17,8 +17,8 @@
   },
   {
    "id": "data",
-   "inicio": 7.36,
-   "fim": 12.6,
+   "inicio": 7.44,
+   "fim": 12.72,
    "palavras": [
     18,
     34
@@ -26,8 +26,8 @@
   },
   {
    "id": "idade",
-   "inicio": 12.8,
-   "fim": 14.64,
+   "inicio": 13.12,
+   "fim": 14.96,
    "palavras": [
     34,
     40
@@ -35,8 +35,8 @@
   },
   {
    "id": "sentenca",
-   "inicio": 14.96,
-   "fim": 19.84,
+   "inicio": 15.28,
+   "fim": 20.12,
    "palavras": [
     40,
     51
@@ -44,8 +44,8 @@
   },
   {
    "id": "camisas",
-   "inicio": 20.0,
-   "fim": 24.16,
+   "inicio": 20.32,
+   "fim": 24.32,
    "palavras": [
     51,
     65
@@ -53,8 +53,8 @@
   },
   {
    "id": "tres",
-   "inicio": 24.24,
-   "fim": 29.04,
+   "inicio": 24.64,
+   "fim": 29.56,
    "palavras": [
     65,
     80
@@ -62,8 +62,8 @@
   },
   {
    "id": "minuto",
-   "inicio": 29.267,
-   "fim": 34.8,
+   "inicio": 29.76,
+   "fim": 35.6,
    "palavras": [
     80,
     96
@@ -71,8 +71,8 @@
   },
   {
    "id": "tambores",
-   "inicio": 35.04,
-   "fim": 38.96,
+   "inicio": 35.92,
+   "fim": 39.88,
    "palavras": [
     96,
     108
@@ -80,8 +80,8 @@
   },
   {
    "id": "encenacao",
-   "inicio": 39.12,
-   "fim": 42.08,
+   "inicio": 40.08,
+   "fim": 43.2,
    "palavras": [
     108,
     115
@@ -89,8 +89,8 @@
   },
   {
    "id": "carta",
-   "inicio": 42.32,
-   "fim": 49.0,
+   "inicio": 43.573,
+   "fim": 50.56,
    "palavras": [
     115,
     133
@@ -98,8 +98,8 @@
   },
   {
    "id": "duplo",
-   "inicio": 49.2,
-   "fim": 54.72,
+   "inicio": 50.64,
+   "fim": 56.4,
    "palavras": [
     133,
     151
@@ -107,8 +107,8 @@
   },
   {
    "id": "livro",
-   "inicio": 55.024,
-   "fim": 59.16,
+   "inicio": 56.544,
+   "fim": 60.8,
    "palavras": [
     151,
     162
@@ -116,8 +116,8 @@
   },
   {
    "id": "chamada",
-   "inicio": 59.28,
-   "fim": 62.72,
+   "inicio": 60.88,
+   "fim": 64.16,
    "palavras": [
     162,
     173
@@ -132,7 +132,7 @@
   },
   {
    "t": "escreveu",
-   "inicio": 0.8,
+   "inicio": 0.76,
    "fim": 1.12
   },
   {
@@ -157,838 +157,838 @@
   },
   {
    "t": "ninguém.",
-   "inicio": 2.2,
-   "fim": 2.64
+   "inicio": 2.16,
+   "fim": 2.72
   },
   {
    "t": "Ele",
-   "inicio": 3.04,
-   "fim": 3.2
+   "inicio": 3.2,
+   "fim": 3.36
   },
   {
    "t": "tinha",
-   "inicio": 3.28,
-   "fim": 3.44
+   "inicio": 3.44,
+   "fim": 3.6
   },
   {
    "t": "motivo:",
-   "inicio": 3.56,
-   "fim": 4.32
+   "inicio": 3.72,
+   "fim": 4.56
   },
   {
    "t": "chegou",
-   "inicio": 4.4,
-   "fim": 4.64
+   "inicio": 4.6,
+   "fim": 4.8
   },
   {
    "t": "a",
-   "inicio": 4.68,
-   "fim": 4.72
+   "inicio": 4.84,
+   "fim": 4.88
   },
   {
    "t": "vestir",
-   "inicio": 4.84,
-   "fim": 5.04
+   "inicio": 5.0,
+   "fim": 5.2
   },
   {
    "t": "a",
-   "inicio": 5.12,
-   "fim": 5.16
+   "inicio": 5.28,
+   "fim": 5.32
   },
   {
    "t": "camisa",
-   "inicio": 5.2,
-   "fim": 5.52
+   "inicio": 5.36,
+   "fim": 5.6
   },
   {
    "t": "branca",
-   "inicio": 5.6,
-   "fim": 5.92
-  },
-  {
-   "t": "dos",
-   "inicio": 6.0,
+   "inicio": 5.76,
    "fim": 6.08
   },
   {
+   "t": "dos",
+   "inicio": 6.16,
+   "fim": 6.24
+  },
+  {
    "t": "fuzilados.",
-   "inicio": 6.12,
-   "fim": 7.08
+   "inicio": 6.28,
+   "fim": 7.16
   },
   {
    "t": "Vinte",
-   "inicio": 7.36,
-   "fim": 7.52
-  },
-  {
-   "t": "e",
-   "inicio": 7.56,
+   "inicio": 7.44,
    "fim": 7.6
   },
   {
-   "t": "dois",
-   "inicio": 7.64,
+   "t": "e",
+   "inicio": 7.68,
    "fim": 7.76
   },
   {
+   "t": "dois",
+   "inicio": 7.8,
+   "fim": 7.92
+  },
+  {
    "t": "de",
-   "inicio": 7.84,
-   "fim": 7.88
+   "inicio": 8.0,
+   "fim": 8.04
   },
   {
    "t": "dezembro",
-   "inicio": 7.92,
-   "fim": 8.4
+   "inicio": 8.08,
+   "fim": 8.48
   },
   {
    "t": "de",
-   "inicio": 8.48,
-   "fim": 8.56
+   "inicio": 8.56,
+   "fim": 8.64
   },
   {
    "t": "mil",
-   "inicio": 8.64,
-   "fim": 8.72
+   "inicio": 8.72,
+   "fim": 8.8
   },
   {
    "t": "oitocentos",
-   "inicio": 8.8,
-   "fim": 9.36
+   "inicio": 8.88,
+   "fim": 9.44
   },
   {
    "t": "e",
-   "inicio": 9.44,
-   "fim": 9.467
+   "inicio": 9.52,
+   "fim": 9.56
   },
   {
    "t": "quarenta",
-   "inicio": 9.493,
-   "fim": 9.787
+   "inicio": 9.6,
+   "fim": 9.867
   },
   {
    "t": "e",
-   "inicio": 9.813,
-   "fim": 9.84
+   "inicio": 9.893,
+   "fim": 9.92
   },
   {
    "t": "nove.",
-   "inicio": 9.92,
-   "fim": 10.48
+   "inicio": 10.0,
+   "fim": 10.64
   },
   {
    "t": "Praça",
-   "inicio": 10.52,
-   "fim": 10.8
+   "inicio": 10.68,
+   "fim": 10.96
   },
   {
    "t": "Semiónovski,",
-   "inicio": 10.88,
-   "fim": 11.6
+   "inicio": 11.04,
+   "fim": 11.84
   },
   {
    "t": "em",
-   "inicio": 11.64,
-   "fim": 11.68
+   "inicio": 11.92,
+   "fim": 12.0
   },
   {
    "t": "Petersburgo.",
-   "inicio": 11.76,
-   "fim": 12.6
+   "inicio": 12.04,
+   "fim": 12.72
   },
   {
    "t": "Ele",
-   "inicio": 12.8,
-   "fim": 12.96
-  },
-  {
-   "t": "tinha",
-   "inicio": 13.04,
+   "inicio": 13.12,
    "fim": 13.28
   },
   {
-   "t": "vinte",
-   "inicio": 13.44,
+   "t": "tinha",
+   "inicio": 13.36,
    "fim": 13.6
   },
   {
+   "t": "vinte",
+   "inicio": 13.76,
+   "fim": 14.0
+  },
+  {
    "t": "e",
-   "inicio": 13.68,
-   "fim": 13.76
+   "inicio": 14.04,
+   "fim": 14.08
   },
   {
    "t": "oito",
-   "inicio": 13.8,
-   "fim": 13.92
+   "inicio": 14.12,
+   "fim": 14.24
   },
   {
    "t": "anos.",
-   "inicio": 14.08,
-   "fim": 14.64
+   "inicio": 14.4,
+   "fim": 14.96
   },
   {
    "t": "Vinte",
-   "inicio": 14.96,
-   "fim": 15.2
+   "inicio": 15.28,
+   "fim": 15.44
   },
   {
    "t": "e",
-   "inicio": 15.24,
-   "fim": 15.28
+   "inicio": 15.52,
+   "fim": 15.56
   },
   {
    "t": "um",
-   "inicio": 15.32,
-   "fim": 15.36
+   "inicio": 15.6,
+   "fim": 15.68
   },
   {
    "t": "graus",
-   "inicio": 15.52,
-   "fim": 15.76
+   "inicio": 15.76,
+   "fim": 16.0
   },
   {
    "t": "negativos.",
-   "inicio": 15.84,
-   "fim": 16.72
+   "inicio": 16.08,
+   "fim": 17.0
   },
   {
    "t": "Leem",
-   "inicio": 16.96,
-   "fim": 17.2
+   "inicio": 17.28,
+   "fim": 17.52
   },
   {
    "t": "a",
-   "inicio": 17.24,
-   "fim": 17.28
+   "inicio": 17.56,
+   "fim": 17.6
   },
   {
    "t": "sentença:",
-   "inicio": 17.36,
-   "fim": 18.24
+   "inicio": 17.68,
+   "fim": 18.44
   },
   {
    "t": "morte",
-   "inicio": 18.32,
-   "fim": 18.64
+   "inicio": 18.64,
+   "fim": 18.96
   },
   {
    "t": "por",
-   "inicio": 18.72,
-   "fim": 18.88
+   "inicio": 19.04,
+   "fim": 19.12
   },
   {
    "t": "fuzilamento.",
-   "inicio": 18.96,
-   "fim": 19.84
+   "inicio": 19.2,
+   "fim": 20.12
   },
   {
    "t": "Quebram",
-   "inicio": 20.0,
-   "fim": 20.24
+   "inicio": 20.32,
+   "fim": 20.56
   },
   {
    "t": "espadas",
-   "inicio": 20.32,
-   "fim": 20.8
+   "inicio": 20.64,
+   "fim": 21.12
   },
   {
    "t": "sobre",
-   "inicio": 20.88,
-   "fim": 21.04
+   "inicio": 21.16,
+   "fim": 21.28
   },
   {
    "t": "a",
-   "inicio": 21.067,
-   "fim": 21.093
+   "inicio": 21.36,
+   "fim": 21.4
   },
   {
    "t": "cabeça",
-   "inicio": 21.12,
-   "fim": 21.44
+   "inicio": 21.44,
+   "fim": 21.76
   },
   {
    "t": "dos",
-   "inicio": 21.52,
-   "fim": 21.6
+   "inicio": 21.84,
+   "fim": 21.92
   },
   {
    "t": "presos",
-   "inicio": 21.68,
-   "fim": 22.08
+   "inicio": 22.08,
+   "fim": 22.4
   },
   {
    "t": "e",
-   "inicio": 22.24,
-   "fim": 22.32
+   "inicio": 22.56,
+   "fim": 22.64
   },
   {
    "t": "dão",
-   "inicio": 22.4,
-   "fim": 22.48
-  },
-  {
-   "t": "a",
-   "inicio": 22.52,
-   "fim": 22.56
-  },
-  {
-   "t": "eles",
-   "inicio": 22.64,
+   "inicio": 22.72,
    "fim": 22.8
   },
   {
-   "t": "as",
+   "t": "a",
    "inicio": 22.88,
-   "fim": 22.96
+   "fim": 22.92
+  },
+  {
+   "t": "eles",
+   "inicio": 22.96,
+   "fim": 23.2
+  },
+  {
+   "t": "as",
+   "inicio": 23.24,
+   "fim": 23.28
   },
   {
    "t": "camisas",
-   "inicio": 23.04,
-   "fim": 23.36
+   "inicio": 23.36,
+   "fim": 23.76
   },
   {
    "t": "brancas.",
-   "inicio": 23.44,
-   "fim": 24.16
+   "inicio": 23.84,
+   "fim": 24.32
   },
   {
    "t": "Chamam",
-   "inicio": 24.24,
-   "fim": 24.48
+   "inicio": 24.64,
+   "fim": 24.88
   },
   {
    "t": "de",
-   "inicio": 24.56,
-   "fim": 24.64
+   "inicio": 24.96,
+   "fim": 25.04
   },
   {
    "t": "três",
-   "inicio": 24.8,
-   "fim": 24.96
+   "inicio": 25.2,
+   "fim": 25.44
   },
   {
    "t": "em",
-   "inicio": 25.04,
-   "fim": 25.2
+   "inicio": 25.52,
+   "fim": 25.68
   },
   {
    "t": "três.",
-   "inicio": 25.28,
-   "fim": 25.72
-  },
-  {
-   "t": "Os",
-   "inicio": 25.84,
-   "fim": 26.0
-  },
-  {
-   "t": "três",
-   "inicio": 26.08,
+   "inicio": 25.76,
    "fim": 26.24
   },
   {
+   "t": "Os",
+   "inicio": 26.4,
+   "fim": 26.56
+  },
+  {
+   "t": "três",
+   "inicio": 26.64,
+   "fim": 26.8
+  },
+  {
    "t": "primeiros",
-   "inicio": 26.32,
-   "fim": 26.72
+   "inicio": 26.88,
+   "fim": 27.28
   },
   {
    "t": "vão",
-   "inicio": 26.8,
-   "fim": 26.88
+   "inicio": 27.36,
+   "fim": 27.44
   },
   {
    "t": "para",
-   "inicio": 26.96,
-   "fim": 27.04
+   "inicio": 27.52,
+   "fim": 27.6
   },
   {
    "t": "os",
-   "inicio": 27.12,
-   "fim": 27.2
+   "inicio": 27.68,
+   "fim": 27.76
   },
   {
    "t": "postes,",
-   "inicio": 27.28,
-   "fim": 27.84
+   "inicio": 27.84,
+   "fim": 28.4
   },
   {
    "t": "de",
-   "inicio": 27.92,
-   "fim": 28.0
+   "inicio": 28.44,
+   "fim": 28.48
   },
   {
    "t": "olhos",
-   "inicio": 28.08,
-   "fim": 28.24
+   "inicio": 28.56,
+   "fim": 28.72
   },
   {
    "t": "vendados.",
-   "inicio": 28.32,
-   "fim": 29.04
+   "inicio": 28.8,
+   "fim": 29.56
   },
   {
    "t": "Dostoiévski",
-   "inicio": 29.267,
-   "fim": 30.0
+   "inicio": 29.76,
+   "fim": 30.48
   },
   {
    "t": "era",
-   "inicio": 30.08,
-   "fim": 30.16
+   "inicio": 30.64,
+   "fim": 30.72
   },
   {
    "t": "o",
-   "inicio": 30.2,
-   "fim": 30.24
+   "inicio": 30.76,
+   "fim": 30.8
   },
   {
    "t": "sexto.",
-   "inicio": 30.32,
-   "fim": 30.88
+   "inicio": 30.88,
+   "fim": 31.44
   },
   {
    "t": "Escreveu",
-   "inicio": 31.04,
-   "fim": 31.52
+   "inicio": 31.6,
+   "fim": 32.08
   },
   {
    "t": "ao",
-   "inicio": 31.56,
-   "fim": 31.6
+   "inicio": 32.12,
+   "fim": 32.16
   },
   {
    "t": "irmão:",
-   "inicio": 31.68,
-   "fim": 32.32
+   "inicio": 32.24,
+   "fim": 32.76
   },
   {
    "t": "me",
-   "inicio": 32.36,
-   "fim": 32.4
+   "inicio": 32.96,
+   "fim": 33.04
   },
   {
    "t": "restava",
-   "inicio": 32.48,
-   "fim": 32.96
+   "inicio": 33.2,
+   "fim": 33.6
   },
   {
    "t": "não",
-   "inicio": 33.013,
-   "fim": 33.12
+   "inicio": 33.64,
+   "fim": 33.76
   },
   {
    "t": "mais",
-   "inicio": 33.2,
-   "fim": 33.44
+   "inicio": 33.84,
+   "fim": 34.08
   },
   {
    "t": "que",
-   "inicio": 33.48,
-   "fim": 33.52
-  },
-  {
-   "t": "um",
-   "inicio": 33.6,
-   "fim": 33.68
-  },
-  {
-   "t": "minuto",
-   "inicio": 33.76,
-   "fim": 34.16
-  },
-  {
-   "t": "de",
-   "inicio": 34.2,
+   "inicio": 34.16,
    "fim": 34.24
   },
   {
-   "t": "vida.",
-   "inicio": 34.32,
-   "fim": 34.8
-  },
-  {
-   "t": "Então",
-   "inicio": 35.04,
-   "fim": 35.36
-  },
-  {
-   "t": "os",
-   "inicio": 35.44,
-   "fim": 35.52
-  },
-  {
-   "t": "tambores",
-   "inicio": 35.6,
-   "fim": 36.0
-  },
-  {
-   "t": "tocam",
-   "inicio": 36.08,
-   "fim": 36.4
-  },
-  {
-   "t": "a",
-   "inicio": 36.427,
-   "fim": 36.453
-  },
-  {
-   "t": "retirada:",
-   "inicio": 36.48,
-   "fim": 37.28
-  },
-  {
-   "t": "o",
-   "inicio": 37.32,
-   "fim": 37.36
-  },
-  {
-   "t": "czar",
-   "inicio": 37.48,
-   "fim": 37.76
-  },
-  {
-   "t": "lhes",
-   "inicio": 37.813,
-   "fim": 37.92
-  },
-  {
-   "t": "concede",
-   "inicio": 38.04,
-   "fim": 38.4
-  },
-  {
-   "t": "a",
-   "inicio": 38.44,
-   "fim": 38.48
-  },
-  {
-   "t": "vida.",
-   "inicio": 38.56,
-   "fim": 38.96
-  },
-  {
-   "t": "Era",
-   "inicio": 39.12,
-   "fim": 39.28
-  },
-  {
-   "t": "tudo",
-   "inicio": 39.44,
-   "fim": 39.6
-  },
-  {
-   "t": "encenação.",
-   "inicio": 39.72,
-   "fim": 40.44
-  },
-  {
-   "t": "O",
-   "inicio": 40.56,
-   "fim": 40.64
-  },
-  {
-   "t": "perdão",
-   "inicio": 40.72,
-   "fim": 41.12
-  },
-  {
-   "t": "já",
-   "inicio": 41.2,
-   "fim": 41.28
-  },
-  {
-   "t": "existia.",
-   "inicio": 41.48,
-   "fim": 42.08
-  },
-  {
-   "t": "Naquele",
-   "inicio": 42.32,
-   "fim": 42.56
-  },
-  {
-   "t": "mesmo",
-   "inicio": 42.64,
-   "fim": 42.96
-  },
-  {
-   "t": "dia,",
-   "inicio": 43.04,
-   "fim": 43.44
-  },
-  {
-   "t": "ele",
-   "inicio": 43.52,
-   "fim": 43.6
-  },
-  {
-   "t": "escreveu:",
-   "inicio": 43.64,
-   "fim": 44.16
-  },
-  {
-   "t": "a",
-   "inicio": 44.48,
-   "fim": 44.56
-  },
-  {
-   "t": "vida",
-   "inicio": 44.72,
-   "fim": 45.04
-  },
-  {
-   "t": "é",
-   "inicio": 45.2,
-   "fim": 45.28
-  },
-  {
    "t": "um",
-   "inicio": 45.32,
-   "fim": 45.36
-  },
-  {
-   "t": "dom...",
-   "inicio": 45.44,
-   "fim": 46.08
-  },
-  {
-   "t": "cada",
-   "inicio": 46.12,
-   "fim": 46.32
+   "inicio": 34.32,
+   "fim": 34.4
   },
   {
    "t": "minuto",
-   "inicio": 46.4,
-   "fim": 46.8
-  },
-  {
-   "t": "podia",
-   "inicio": 46.88,
-   "fim": 47.12
-  },
-  {
-   "t": "ser",
-   "inicio": 47.2,
-   "fim": 47.28
-  },
-  {
-   "t": "um",
-   "inicio": 47.36,
-   "fim": 47.44
-  },
-  {
-   "t": "século",
-   "inicio": 47.6,
-   "fim": 47.92
+   "inicio": 34.48,
+   "fim": 34.88
   },
   {
    "t": "de",
-   "inicio": 48.0,
-   "fim": 48.08
+   "inicio": 34.92,
+   "fim": 34.96
   },
   {
-   "t": "felicidade.",
-   "inicio": 48.12,
-   "fim": 49.0
+   "t": "vida.",
+   "inicio": 35.04,
+   "fim": 35.6
   },
   {
-   "t": "Três",
-   "inicio": 49.2,
-   "fim": 49.44
+   "t": "Então",
+   "inicio": 35.92,
+   "fim": 36.16
   },
   {
-   "t": "anos",
-   "inicio": 49.52,
-   "fim": 49.68
+   "t": "os",
+   "inicio": 36.24,
+   "fim": 36.32
   },
   {
-   "t": "antes,",
-   "inicio": 49.76,
-   "fim": 50.16
+   "t": "tambores",
+   "inicio": 36.4,
+   "fim": 36.8
   },
   {
-   "t": "ele",
-   "inicio": 50.24,
-   "fim": 50.32
+   "t": "tocam",
+   "inicio": 36.88,
+   "fim": 37.2
   },
   {
-   "t": "tinha",
-   "inicio": 50.4,
-   "fim": 50.56
+   "t": "a",
+   "inicio": 37.24,
+   "fim": 37.28
   },
   {
-   "t": "publicado",
-   "inicio": 50.64,
-   "fim": 51.12
-  },
-  {
-   "t": "O",
-   "inicio": 51.28,
-   "fim": 51.36
-  },
-  {
-   "t": "Duplo:",
-   "inicio": 51.44,
-   "fim": 52.0
-  },
-  {
-   "t": "um",
-   "inicio": 52.08,
-   "fim": 52.16
-  },
-  {
-   "t": "homem",
-   "inicio": 52.24,
-   "fim": 52.48
-  },
-  {
-   "t": "que",
-   "inicio": 52.56,
-   "fim": 52.64
-  },
-  {
-   "t": "perde",
-   "inicio": 52.72,
-   "fim": 52.96
+   "t": "retirada:",
+   "inicio": 37.36,
+   "fim": 38.08
   },
   {
    "t": "o",
-   "inicio": 53.0,
-   "fim": 53.04
+   "inicio": 38.16,
+   "fim": 38.24
   },
   {
-   "t": "próprio",
-   "inicio": 53.2,
-   "fim": 53.44
+   "t": "czar",
+   "inicio": 38.36,
+   "fim": 38.64
   },
   {
-   "t": "lugar",
-   "inicio": 53.52,
-   "fim": 53.84
+   "t": "lhes",
+   "inicio": 38.693,
+   "fim": 38.8
   },
   {
-   "t": "para",
-   "inicio": 53.92,
-   "fim": 54.0
+   "t": "concede",
+   "inicio": 38.92,
+   "fim": 39.28
   },
   {
-   "t": "um",
-   "inicio": 54.08,
-   "fim": 54.12
+   "t": "a",
+   "inicio": 39.32,
+   "fim": 39.36
   },
   {
-   "t": "sósia.",
-   "inicio": 54.16,
-   "fim": 54.72
+   "t": "vida.",
+   "inicio": 39.44,
+   "fim": 39.88
+  },
+  {
+   "t": "Era",
+   "inicio": 40.08,
+   "fim": 40.24
+  },
+  {
+   "t": "tudo",
+   "inicio": 40.4,
+   "fim": 40.56
+  },
+  {
+   "t": "encenação.",
+   "inicio": 40.64,
+   "fim": 41.44
   },
   {
    "t": "O",
-   "inicio": 55.024,
-   "fim": 55.04
+   "inicio": 41.6,
+   "fim": 41.68
   },
   {
-   "t": "Duplo,",
-   "inicio": 55.12,
-   "fim": 55.6
+   "t": "perdão",
+   "inicio": 41.76,
+   "fim": 42.16
+  },
+  {
+   "t": "já",
+   "inicio": 42.24,
+   "fim": 42.32
+  },
+  {
+   "t": "existia.",
+   "inicio": 42.4,
+   "fim": 43.2
+  },
+  {
+   "t": "Naquele",
+   "inicio": 43.573,
+   "fim": 43.76
+  },
+  {
+   "t": "mesmo",
+   "inicio": 43.84,
+   "fim": 44.16
+  },
+  {
+   "t": "dia,",
+   "inicio": 44.24,
+   "fim": 44.64
+  },
+  {
+   "t": "ele",
+   "inicio": 44.72,
+   "fim": 44.8
+  },
+  {
+   "t": "escreveu:",
+   "inicio": 44.84,
+   "fim": 45.68
+  },
+  {
+   "t": "a",
+   "inicio": 45.76,
+   "fim": 45.84
+  },
+  {
+   "t": "vida",
+   "inicio": 46.0,
+   "fim": 46.4
+  },
+  {
+   "t": "é",
+   "inicio": 46.48,
+   "fim": 46.56
+  },
+  {
+   "t": "um",
+   "inicio": 46.6,
+   "fim": 46.64
+  },
+  {
+   "t": "dom...",
+   "inicio": 46.72,
+   "fim": 47.44
+  },
+  {
+   "t": "cada",
+   "inicio": 47.48,
+   "fim": 47.68
+  },
+  {
+   "t": "minuto",
+   "inicio": 47.76,
+   "fim": 48.16
+  },
+  {
+   "t": "podia",
+   "inicio": 48.24,
+   "fim": 48.48
+  },
+  {
+   "t": "ser",
+   "inicio": 48.56,
+   "fim": 48.64
+  },
+  {
+   "t": "um",
+   "inicio": 48.72,
+   "fim": 48.88
+  },
+  {
+   "t": "século",
+   "inicio": 48.96,
+   "fim": 49.28
   },
   {
    "t": "de",
-   "inicio": 55.68,
-   "fim": 55.76
+   "inicio": 49.36,
+   "fim": 49.4
   },
   {
-   "t": "Fiódor",
-   "inicio": 55.84,
-   "fim": 56.24
+   "t": "felicidade.",
+   "inicio": 49.44,
+   "fim": 50.56
   },
   {
-   "t": "Dostoiévski,",
-   "inicio": 56.32,
+   "t": "Três",
+   "inicio": 50.64,
+   "fim": 50.8
+  },
+  {
+   "t": "anos",
+   "inicio": 50.88,
+   "fim": 51.12
+  },
+  {
+   "t": "antes,",
+   "inicio": 51.2,
+   "fim": 51.56
+  },
+  {
+   "t": "ele",
+   "inicio": 51.6,
+   "fim": 51.76
+  },
+  {
+   "t": "tinha",
+   "inicio": 51.813,
+   "fim": 51.92
+  },
+  {
+   "t": "publicado",
+   "inicio": 52.0,
+   "fim": 52.64
+  },
+  {
+   "t": "O",
+   "inicio": 52.68,
+   "fim": 52.72
+  },
+  {
+   "t": "Duplo:",
+   "inicio": 52.8,
+   "fim": 53.44
+  },
+  {
+   "t": "um",
+   "inicio": 53.52,
+   "fim": 53.6
+  },
+  {
+   "t": "homem",
+   "inicio": 53.68,
+   "fim": 53.92
+  },
+  {
+   "t": "que",
+   "inicio": 54.0,
+   "fim": 54.16
+  },
+  {
+   "t": "perde",
+   "inicio": 54.24,
+   "fim": 54.4
+  },
+  {
+   "t": "o",
+   "inicio": 54.48,
+   "fim": 54.56
+  },
+  {
+   "t": "próprio",
+   "inicio": 54.64,
+   "fim": 54.88
+  },
+  {
+   "t": "lugar",
+   "inicio": 54.96,
+   "fim": 55.28
+  },
+  {
+   "t": "para",
+   "inicio": 55.36,
+   "fim": 55.44
+  },
+  {
+   "t": "um",
+   "inicio": 55.52,
+   "fim": 55.6
+  },
+  {
+   "t": "sósia.",
+   "inicio": 55.64,
+   "fim": 56.4
+  },
+  {
+   "t": "O",
+   "inicio": 56.544,
+   "fim": 56.56
+  },
+  {
+   "t": "Duplo,",
+   "inicio": 56.64,
    "fim": 57.12
   },
   {
-   "t": "em",
+   "t": "de",
    "inicio": 57.2,
    "fim": 57.28
   },
   {
-   "t": "nova",
+   "t": "Fiódor",
    "inicio": 57.36,
-   "fim": 57.6
+   "fim": 57.76
   },
   {
-   "t": "tradução",
-   "inicio": 57.68,
-   "fim": 58.08
-  },
-  {
-   "t": "direta",
-   "inicio": 58.16,
-   "fim": 58.56
-  },
-  {
-   "t": "do",
-   "inicio": 58.6,
+   "t": "Dostoiévski,",
+   "inicio": 57.8,
    "fim": 58.64
   },
   {
-   "t": "russo.",
-   "inicio": 58.72,
-   "fim": 59.16
+   "t": "em",
+   "inicio": 58.76,
+   "fim": 58.88
   },
   {
-   "t": "Leia",
-   "inicio": 59.28,
-   "fim": 59.52
+   "t": "nova",
+   "inicio": 59.0,
+   "fim": 59.12
   },
   {
-   "t": "a",
-   "inicio": 59.56,
+   "t": "tradução",
+   "inicio": 59.2,
    "fim": 59.6
   },
   {
-   "t": "amostra",
+   "t": "direta",
    "inicio": 59.68,
    "fim": 60.0
   },
   {
-   "t": "grátis:",
+   "t": "do",
    "inicio": 60.08,
-   "fim": 60.72
+   "fim": 60.16
+  },
+  {
+   "t": "russo.",
+   "inicio": 60.28,
+   "fim": 60.8
+  },
+  {
+   "t": "Leia",
+   "inicio": 60.88,
+   "fim": 61.12
+  },
+  {
+   "t": "a",
+   "inicio": 61.18,
+   "fim": 61.24
+  },
+  {
+   "t": "amostra",
+   "inicio": 61.3,
+   "fim": 61.52
+  },
+  {
+   "t": "grátis:",
+   "inicio": 61.6,
+   "fim": 62.24
   },
   {
    "t": "número",
-   "inicio": 60.76,
-   "fim": 61.04
+   "inicio": 62.347,
+   "fim": 62.56
   },
   {
    "t": "zero",
-   "inicio": 61.12,
-   "fim": 61.28
+   "inicio": 62.64,
+   "fim": 62.8
   },
   {
    "t": "um,",
-   "inicio": 61.36,
-   "fim": 61.68
+   "inicio": 62.88,
+   "fim": 63.2
   },
   {
    "t": "no",
-   "inicio": 61.72,
-   "fim": 61.76
+   "inicio": 63.24,
+   "fim": 63.28
   },
   {
    "t": "link",
-   "inicio": 61.84,
-   "fim": 62.0
+   "inicio": 63.36,
+   "fim": 63.52
   },
   {
    "t": "da",
-   "inicio": 62.08,
-   "fim": 62.16
+   "inicio": 63.6,
+   "fim": 63.68
   },
   {
    "t": "bio.",
-   "inicio": 62.24,
-   "fim": 62.72
+   "inicio": 63.76,
+   "fim": 64.16
   }
  ]
 }

@@ -393,7 +393,6 @@
           "tipo": "cartela",
           "fala": "E é aí que a história começa a ficar escura.",
           "texto": "E aí começa\no *escuro*",
-          "tag": "whispers",
           "tom": "claro",
           "inunda": "escura"
         },
@@ -432,7 +431,8 @@
           ],
           "_nota": "15/12/2026: \"Se você gostou de\" vetado; só as duas primeiras falas regravadas e emendadas"
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     },
     {
       "id": "andersen-fosforos",
@@ -587,7 +587,6 @@
           "gravura": "Bergkristall_B07_gelo",
           "texto": "Uma luz no meio\ndas *estrelas*",
           "fundo": "#081420",
-          "tag": "whispers",
           "insertos": [
             {
               "imagem": "historia/fosforos-bergkristall/alpes-arco-de-nevoa-matterhorn-whymper-1871.jpg",
@@ -648,7 +647,8 @@
           ],
           "_nota": "15/12/2026: \"Se você gostou/chorou\" vetado como abertura; só as duas primeiras falas regravadas e emendadas na narração"
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     },
     {
       "id": "rosa-grande-sertao",
@@ -811,8 +811,7 @@
           "tipo": "cartela",
           "fala": "Você vai perecer muitas vezes... e nunca vai perecer.",
           "texto": "“Você vai perecer\nmuitas vezes\ne *nunca vai perecer*”",
-          "tamanho": 96,
-          "tag": "whispers"
+          "tamanho": 96
         },
         {
           "id": "risca",
@@ -864,7 +863,8 @@
           ],
           "_nota": "15/12/2026: \"Se você gostou/chorou\" vetado como abertura; só as duas primeiras falas regravadas e emendadas na narração"
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     },
     {
       "id": "subsolo-o-duplo",
@@ -1000,8 +1000,7 @@
           "id": "hesita",
           "tipo": "linha",
           "fala": "E esse outro não hesita.",
-          "texto": "E o outro\n*não hesita.*",
-          "tag": "whispers"
+          "texto": "E o outro\n*não hesita.*"
         },
         {
           "id": "papel",
@@ -1047,7 +1046,8 @@
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero um, no link da bio."
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     },
     {
       "id": "rocambole-peregrino",
@@ -1142,8 +1142,7 @@
           "tipo": "cartela",
           "fala": "E o morto voltou em sonho para avisar: você vai perecer muitas vezes... e nunca vai perecer.",
           "texto": "“Você vai perecer\nmuitas vezes\ne *nunca vai perecer*”",
-          "tamanho": 96,
-          "tag": "whispers"
+          "tamanho": 96
         },
         {
           "id": "cuide",
@@ -1163,7 +1162,8 @@
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero dois, no link da bio."
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     },
     {
       "id": "jogador-o-duplo",
@@ -1455,7 +1455,6 @@
           "tipo": "rosto",
           "fala": "Num pesadelo, ele vê todos felizes com o outro. Todos o amam.",
           "texto": "todos amam\n*o outro*",
-          "tag": "whispers",
           "fonte": "fontes.md › O Duplo cap. X (só no sonho)"
         },
         {
@@ -1476,7 +1475,8 @@
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero um, no link da bio."
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     },
     {
       "id": "pelotao-o-duplo",
@@ -1553,8 +1553,7 @@
           "id": "minuto",
           "tipo": "cartela",
           "fala": "Dostoiévski era o sexto. Escreveu ao irmão: me restava não mais que um minuto de vida.",
-          "texto": "“não mais que\n*um minuto* de vida”",
-          "tag": "whispers"
+          "texto": "“não mais que\n*um minuto* de vida”"
         },
         {
           "id": "tambores",
@@ -1599,7 +1598,8 @@
           "tipo": "chamada",
           "fala": "Leia a amostra grátis: número zero um, no link da bio."
         }
-      ]
+      ],
+      "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
     }
   ]
 }
