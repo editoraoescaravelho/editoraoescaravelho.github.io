@@ -1076,7 +1076,17 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "O rocambole da padaria e a palavra rocambolesco têm o mesmo pai: um aventureiro de folhetim."
+          "fala": "O rocambole da padaria e a palavra rocambolesco têm o mesmo pai: um aventureiro de folhetim.",
+          "insertos": [
+            {
+              "imagem": "historia/rocambole/rocambole-dandi-e-fantasma-1866.jpg",
+              "palavra": "aventureiro",
+              "legenda": "Rocambole · gravura de 1866",
+              "dur": 1.8,
+              "foco": "50% 25%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "ano",
@@ -1088,14 +1098,33 @@
           "rotulo_para": "Rocambole",
           "carimbo": "Folhetim",
           "texto": "Paris",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/rocambole/rocambole-rua-de-paris-1866.jpg",
+              "palavra": "Patrie",
+              "legenda": "Paris · gravura de 1866",
+              "ate": "Rocambole",
+              "enquadre": "inteiro"
+            }
+          ]
         },
         {
           "id": "aventuras",
           "tipo": "cartela",
           "fala": "O autor, Ponson du Terrail, encheu o herói de aventuras tão extraordinárias...",
           "texto": "aventuras\n*extraordinárias*",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/rocambole/ponson-du-terrail-retrato-monde-illustre-1871.jpg",
+              "palavra": "Ponson",
+              "legenda": "Ponson du Terrail",
+              "dur": 1.8,
+              "foco": "50% 25%",
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "adjetivo",
@@ -1121,28 +1150,66 @@
           "rotulo_de": "Rocambole",
           "rotulo_para": "O Peregrino Encantado",
           "texto": "16 anos depois",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "autores/leskov.jpg",
+              "palavra": "Leskov",
+              "legenda": "Nikolai Leskov",
+              "dur": 1.6,
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "homem",
           "tipo": "gravura",
           "fala": "Num barco no lago Ládoga, um homem enorme, de hábito de monge e bigode de hussardo, diz que a vida dele daria uma história.",
           "imagem": "historia/ladoga/valaam-1864-sul.jpg",
-          "texto": "Hábito de monge,\nbigode de *hussardo*"
+          "texto": "Hábito de monge,\nbigode de *hussardo*",
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/russia-troika-na-neve-sverchkov-1889.jpg",
+              "palavra": "diz",
+              "legenda": "Rússia · 1889",
+              "dur": 1.7,
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "servo",
           "tipo": "cartela",
           "fala": "Nasceu servo. Matou um monge sem querer, aos onze anos.",
           "texto": "Matou um monge\n*aos onze anos*",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/russia-mosteiro-pechersk-kiev-1889.jpg",
+              "palavra": "monge",
+              "legenda": "Mosteiro russo · 1889",
+              "dur": 2.1,
+              "mov": "sobe"
+            }
+          ]
         },
         {
           "id": "profecia",
           "tipo": "cartela",
           "fala": "E o morto voltou em sonho para avisar: você vai perecer muitas vezes... e nunca vai perecer.",
           "texto": "“Você vai perecer\nmuitas vezes\ne *nunca vai perecer*”",
-          "tamanho": 96
+          "tamanho": 96,
+          "insertos": [
+            {
+              "imagem": "historia/sertao-peregrino/russia-valaam-sao-sergio-e-sao-germano-gravura-1892.jpg",
+              "palavra": "sonho",
+              "legenda": "Valaam · gravura de 1892",
+              "dur": 1.5,
+              "foco": "50% 40%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "cuide",
@@ -1192,7 +1259,17 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Dostoiévski ditou um romance inteiro em vinte e seis dias... e, nem quatro meses depois, casou com a moça que anotava."
+          "fala": "Dostoiévski ditou um romance inteiro em vinte e seis dias... e, nem quatro meses depois, casou com a moça que anotava.",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/dostoievski-foto-1872.jpg",
+              "palavra": "dias",
+              "legenda": "Dostoiévski · foto de 1872",
+              "dur": 2.6,
+              "foco": "50% 25%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "prazo",
@@ -1204,7 +1281,16 @@
           "rotulo_para": "1º de novembro",
           "carimbo": "Prazo",
           "texto": "Petersburgo",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/petersburgo-neva-ponte-isaac-1836.jpg",
+              "palavra": "novembro",
+              "legenda": "Petersburgo · gravura de 1836",
+              "dur": 2.8,
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "multa",
@@ -1212,7 +1298,17 @@
           "fala": "Se atrasasse, nas palavras do próprio Dostoiévski, o editor poderia publicar de graça, por nove anos, tudo o que ele escrevesse.",
           "texto": "nove anos\npublicando *de graça*",
           "tag": "serious",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/dostoievski-gravura-1888.jpg",
+              "palavra": "Dostoiévski",
+              "legenda": "Dostoiévski · gravura de 1888",
+              "ate": "publicar",
+              "foco": "50% 30%",
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "falta",
@@ -1225,7 +1321,16 @@
           "tipo": "cartela",
           "fala": "Contratou uma estenógrafa, Anna Snítkina. Ele ditava, ela anotava.",
           "texto": "Ele dita,\n*ela anota*",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/jogador/estenografia-gabelsberger-1865.jpg",
+              "palavra": "ditava",
+              "legenda": "Estenografia · página de 1865",
+              "dur": 1.7,
+              "mov": "sobe"
+            }
+          ]
         },
         {
           "id": "pronto",
@@ -1236,7 +1341,23 @@
           "rotulo_de": "4 de outubro",
           "rotulo_para": "29 de outubro",
           "texto": "26 dias",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/jogador/roleta-interior-do-inferno-thackeray-1850.jpg",
+              "palavra": "romance",
+              "legenda": "Roleta · gravura de 1850",
+              "ate": "tudo",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/jogador/salao-do-kursaal-wiesbaden-1842.jpg",
+              "palavra": "tudo",
+              "legenda": "Salão de jogo de Wiesbaden · 1842",
+              "dur": 1.4,
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "casou",
@@ -1252,7 +1373,16 @@
           "tipo": "cartela",
           "fala": "Vinte anos antes, ele tinha escrito um pesadelo de repartição:",
           "texto": "Vinte anos antes,\num pesadelo de *repartição*",
-          "tag": "serious"
+          "tag": "serious",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-reparticao-agin-1846.jpg",
+              "palavra": "pesadelo",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 1.8,
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "identico",
@@ -1301,7 +1431,17 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Você acha a sua vida comum demais? Um escritor escreveu um prefácio inteiro para discordar de você."
+          "fala": "Você acha a sua vida comum demais? Um escritor escreveu um prefácio inteiro para discordar de você.",
+          "insertos": [
+            {
+              "imagem": "historia/bergkristall/stifter-retrato-hein-1904.jpg",
+              "palavra": "escritor",
+              "legenda": "Adalbert Stifter",
+              "ate": "discordar",
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "ano",
@@ -1313,7 +1453,16 @@
           "rotulo_para": "Bunte Steine",
           "carimbo": "Outono",
           "texto": "Stifter",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/stifter-prefacio/stifter-pintura-strasserau-entardecer-linz.jpg",
+              "palavra": "Stifter",
+              "legenda": "Pintura de Adalbert Stifter",
+              "dur": 3.0,
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "grande",
@@ -1321,14 +1470,39 @@
           "fala": "O sopro do ar, o correr da água, o crescer do trigo...",
           "texto": "o sopro do ar,\no correr da água,\no crescer do *trigo*",
           "tom": "claro",
-          "tamanho": 88
+          "tamanho": 88,
+          "insertos": [
+            {
+              "imagem": "historia/stifter-prefacio/boemerwald-riacho-na-floresta-hein-1904.jpg",
+              "palavra": "água",
+              "legenda": "Boêmia · gravura de A. R. Hein, 1904",
+              "dur": 2.4,
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "ceu",
           "tipo": "cartela",
           "fala": "o verde da terra, o brilho do céu, o cintilar dos astros: isso, escreve ele, eu considero grande.",
           "texto": "“isso eu considero\n*grande*”",
-          "tag": "serious"
+          "tag": "serious",
+          "insertos": [
+            {
+              "imagem": "historia/stifter-prefacio/boemerwald-riacho-e-prado-oberplan-hein-1904.jpg",
+              "palavra": "verde",
+              "legenda": "Oberplan, terra de Stifter · A. R. Hein, 1904",
+              "ate": "brilho",
+              "mov": "sobe"
+            },
+            {
+              "imagem": "historia/stifter-prefacio/stifter-pintura-noite-de-lua-na-varzea.jpg",
+              "palavra": "brilho",
+              "legenda": "Pintura de Adalbert Stifter",
+              "ate": "isso",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "lei",
@@ -1342,7 +1516,25 @@
           "id": "gente",
           "tipo": "cartela",
           "fala": "E foi atrás dela em seis histórias de gente comum: duas crianças na neve, uma avó, um pároco pobre.",
-          "texto": "seis histórias\nde *gente comum*"
+          "texto": "seis histórias\nde *gente comum*",
+          "insertos": [
+            {
+              "imagem": "historia/stifter-prefacio/avo-e-neto-no-caminho-da-floresta-kaiser-1869.jpg",
+              "palavra": "histórias",
+              "legenda": "Bunte Steine · ilustração de J. M. Kaiser, 1869",
+              "ate": "duas",
+              "foco": "50% 35%",
+              "mov": "sai"
+            },
+            {
+              "imagem": "historia/stifter-prefacio/criancas-abrigadas-da-tempestade-kaiser-1869.jpg",
+              "palavra": "avó",
+              "legenda": "Bunte Steine · ilustração de J. M. Kaiser, 1869",
+              "dur": 2.2,
+              "foco": "50% 45%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "pequena",
@@ -1350,7 +1542,16 @@
           "fala": "Se a sua vida parece pequena demais... Stifter discordaria.",
           "texto": "Stifter\n*discordaria*",
           "tom": "claro",
-          "tag": "warmly"
+          "tag": "warmly",
+          "insertos": [
+            {
+              "imagem": "historia/stifter-prefacio/boemerwald-capela-e-arvore-gutwasser-hein-1904.jpg",
+              "palavra": "pequena",
+              "legenda": "Boêmia · gravura de A. R. Hein, 1904",
+              "ate": "Stifter",
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "livro",
@@ -1391,14 +1592,32 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Você chama de kafkiana a fila que não anda. Mas o próprio Kafka se dizia parente de sangue de outro escritor."
+          "fala": "Você chama de kafkiana a fila que não anda. Mas o próprio Kafka se dizia parente de sangue de outro escritor.",
+          "insertos": [
+            {
+              "imagem": "historia/kafka-parentes/praga-ponte-carlos-e-castelo-1912.jpg",
+              "palavra": "Kafka",
+              "legenda": "Praga · 1912",
+              "dur": 2.0,
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "dicionario",
           "tipo": "cartela",
           "fala": "Kafkiano, diz o dicionário: confuso, ilógico, absurdo.",
           "texto": "*kafkiano*:\nconfuso, ilógico, absurdo",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/kafka-parentes/escritorio-escrivaninha-com-escaninhos-1903.jpg",
+              "palavra": "confuso",
+              "legenda": "Escrivaninha de escritório · 1903",
+              "dur": 2.6,
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "carta",
@@ -1410,7 +1629,16 @@
           "rotulo_para": "Kafka",
           "carimbo": "Parentes",
           "texto": "Praga",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/kafka-parentes/praga-praca-da-cidade-velha-igreja-tyn-1912.jpg",
+              "palavra": "Kafka",
+              "legenda": "Praga · 1912",
+              "ate": "parentes",
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "quatro",
@@ -1418,7 +1646,41 @@
           "fala": "Grillparzer, Dostoiévski, Kleist e Flaubert.",
           "texto": "Grillparzer · *Dostoiévski*\nKleist · Flaubert",
           "tom": "claro",
-          "tamanho": 80
+          "tamanho": 80,
+          "insertos": [
+            {
+              "imagem": "historia/kafka-parentes/grillparzer-retrato-na-velhice-pollak-1907.jpg",
+              "palavra": "Grillparzer",
+              "legenda": "Franz Grillparzer",
+              "ate": "Dostoiévski",
+              "foco": "50% 30%",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/subsolo-duplo/dostoievski-gravura-bobrov-1883.jpg",
+              "palavra": "Dostoiévski",
+              "legenda": "Fiódor Dostoiévski",
+              "ate": "Kleist",
+              "foco": "50% 30%",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/kafka-parentes/kleist-miniatura-1801-herzog-1914.jpg",
+              "palavra": "Kleist",
+              "legenda": "Heinrich von Kleist",
+              "ate": "Flaubert",
+              "foco": "50% 40%",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/kafka-parentes/flaubert-jovem-gravura-prunaire-1895.jpg",
+              "palavra": "Flaubert",
+              "legenda": "Gustave Flaubert, jovem",
+              "dur": 1.0,
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "casou",
@@ -1433,14 +1695,31 @@
           "fala": "Muito antes de Kafka, Dostoiévski já tinha posto um funcionário num pesadelo de repartição.",
           "texto": "um *pesadelo*\nde repartição",
           "tom": "claro",
-          "inunda": "pesadelo"
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionario-escrevendo-agin-1846.jpg",
+              "palavra": "funcionário",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 2.5,
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "lugar",
           "tipo": "lugar",
           "fala": "Petersburgo, mil oitocentos e quarenta e seis.",
           "linha1": "Petersburgo",
-          "linha2": "1846"
+          "linha2": "1846",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/petersburgo-almirantado-cais-1836.jpg",
+              "palavra": "mil",
+              "legenda": "Petersburgo · gravura de 1836",
+              "dur": 2.0,
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "identico",
@@ -1455,7 +1734,16 @@
           "tipo": "rosto",
           "fala": "Num pesadelo, ele vê todos felizes com o outro. Todos o amam.",
           "texto": "todos amam\n*o outro*",
-          "fonte": "fontes.md › O Duplo cap. X (só no sonho)"
+          "fonte": "fontes.md › O Duplo cap. X (só no sonho)",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-sala-agin-1846.jpg",
+              "palavra": "Todos",
+              "legenda": "Ilustração de A. Ágin, 1846",
+              "dur": 1.3,
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "isso",
@@ -1505,7 +1793,17 @@
         {
           "id": "gancho",
           "tipo": "gancho",
-          "fala": "Dostoiévski escreveu sobre a morte como ninguém. Ele tinha motivo: chegou a vestir a camisa branca dos fuzilados."
+          "fala": "Dostoiévski escreveu sobre a morte como ninguém. Ele tinha motivo: chegou a vestir a camisa branca dos fuzilados.",
+          "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/dostoievski-gravura-bobrov-1883.jpg",
+              "palavra": "Ele",
+              "legenda": "Dostoiévski · gravura de 1883",
+              "dur": 2.4,
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "data",
@@ -1517,7 +1815,16 @@
           "rotulo_para": "Petersburgo",
           "carimbo": "22 de dezembro",
           "texto": "Petersburgo",
-          "tom": "escuro"
+          "tom": "escuro",
+          "insertos": [
+            {
+              "imagem": "historia/pelotao/fortaleza-pedro-e-paulo-neva-congelado-1889.jpg",
+              "palavra": "Praça",
+              "legenda": "Fortaleza de Pedro e Paulo, onde ele estava preso · 1889",
+              "dur": 2.4,
+              "mov": "esq"
+            }
+          ]
         },
         {
           "id": "idade",
@@ -1534,7 +1841,16 @@
           "fala": "Vinte e um graus negativos. Leem a sentença: morte por fuzilamento.",
           "texto": "morte por\n*fuzilamento*",
           "tom": "claro",
-          "tag": "serious"
+          "tag": "serious",
+          "insertos": [
+            {
+              "imagem": "historia/pelotao/russia-correio-preso-na-neve-1864.jpg",
+              "palavra": "negativos",
+              "legenda": "Inverno russo · gravura de 1864",
+              "ate": "Leem",
+              "mov": "dir"
+            }
+          ]
         },
         {
           "id": "camisas",
@@ -1568,7 +1884,16 @@
           "id": "encenacao",
           "tipo": "cartela",
           "fala": "Era tudo encenação. O perdão já existia.",
-          "texto": "Era tudo\n*encenação*"
+          "texto": "Era tudo\n*encenação*",
+          "insertos": [
+            {
+              "imagem": "historia/pelotao/siberia-comboio-de-exilados-em-marcha-1891.jpg",
+              "palavra": "perdão",
+              "legenda": "A caminho da Sibéria · gravura de 1891",
+              "dur": 1.8,
+              "mov": "entra"
+            }
+          ]
         },
         {
           "id": "carta",

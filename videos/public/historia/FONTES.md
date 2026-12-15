@@ -207,3 +207,86 @@ Baixadas do archive.org em 15/12/2026. Tons em sépia uniformes; margens e legen
 | `funcionario-escrevendo-agin-1846.jpg` | um funcionário sozinho, à mesa, debaixo do lampião, mão na testa (Tchítchikov no início da carreira) (Рис. 89) | idem | Agin / Bernárdski | mesma obra, página n184 | idem |
 | `funcionarios-inspecao-agin-1846.jpg` | chefe inspecionando subordinados numa repartição, papéis e armário (Рис. 95) | idem | Agin / Bernárdski | mesma obra, página n196 | idem |
 | `kopeikin-escadaria-ministro-agin-1846.jpg` | o capitão Kopéikin, de muleta, descendo a escadaria do gabinete do ministro em Petersburgo (Рис. 75) | idem | Agin / Bernárdski | mesma obra, página n156 | idem |
+
+# Insertos dos Reels 74 a 78 (séries de 15/12/2026): pastas `rocambole/`, `jogador/`, `stifter-prefacio/`, `kafka-parentes/`, `pelotao/`
+
+Baixadas do archive.org em 15/12/2026, recortadas e redimensionadas. As gravuras de Rocambole são de *La Résurrection de Rocambole* (1866), entram só como "Rocambole · gravura de 1866". As da Sibéria (Kennan, 1891) não mostram a falsa execução: entram com a legenda do que mostram. Nenhuma ilustração da execução de 1849 foi encontrada.
+
+## A) rocambole/
+| arquivo | o que mostra | ano | autor | origem (archive.org URL) | por que é domínio público |
+|---|---|---|---|---|---|
+| rocambole-forcados-gerlier-1866.jpg | dois forçados (frontispício) | 1866 | desenho de Gerlier, gravura em madeira de Delaville, Demarle, Hildibrand ou Jahyer | https://archive.org/details/bub_gb_YllEW40o1zAC (n10) | publicada em Paris em 1866; artistas mortos há mais de 100 anos |
+| rocambole-comboio-de-forcados-1866.jpg | grupo de forçados | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n14) | idem |
+| rocambole-masmorra-1866.jpg | homem numa masmorra, saindo de um alçapão | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n34) | idem |
+| rocambole-patio-da-prisao-1866.jpg | comboio de presos num pátio de prisão | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n38) | idem |
+| rocambole-taberna-1866.jpg | multidão numa taberna | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n97) | idem |
+| rocambole-dandi-e-fantasma-1866.jpg | dândi de cartola e um fantasma de mulher | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n93) | idem |
+| rocambole-rua-de-paris-1866.jpg | rua de Paris | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n125) | idem |
+| rocambole-rua-a-noite-lampiao-1866.jpg | rua à noite com lampião | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n169) | idem |
+| rocambole-dois-homens-a-mesa-1866.jpg | dois homens à mesa | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n313) | idem |
+| rocambole-esqueleto-1866.jpg | homem apavorado diante de um esqueleto | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n372) | idem |
+| rocambole-cripta-caveiras-1866.jpg | homem numa cripta com caveiras | 1866 | Gerlier e gravadores | https://archive.org/details/bub_gb_YllEW40o1zAC (n411) | idem |
+| ponson-du-terrail-retrato-monde-illustre-1871.jpg | retrato de Ponson du Terrail (necrológio; ele morreu em Bordeaux em 20/01/1871) | 1871 | gravura em madeira, *Le Monde illustré*, p. 92 | https://archive.org/details/lemondeillustre_1871_ja-je (n101) | periódico de 1871 |
+| paris-barricada-dore-1860.jpg | combate de rua numa barricada em Paris | 1860 | Gustave Doré (m. 1883), em É. de La Bédollière, *Le Nouveau Paris* | https://archive.org/details/lenouveauparishi00labd (n36) | publicada em 1860; Doré morreu em 1883 |
+| paris-champs-elysees-dore-1860.jpg | "La grande avenue des Champs-Élysées", cavaleiros | 1860 | Gustave Doré | https://archive.org/details/lenouveauparishi00labd (n178) | idem |
+## B) jogador/
+| arquivo | o que mostra | ano | autor | origem (archive.org URL) | por que é domínio público |
+|---|---|---|---|---|---|
+| baden-baden-salao-da-conversation-restaurante-1868.jpg | Baden-Baden: grande salão de restaurante da Conversation (cassino), com lustres e público | 1868 | desenho de Godefroy-Durand, *Le Monde illustré*, jul.–dez. de 1868 | https://archive.org/details/lemondeillustreyr1868mojul-dec (n56) | periódico de 1868 |
+| baden-baden-sala-de-leitura-conversation-1868.jpg | Baden-Baden: sala de leitura da Conversation, à luz dos lampiões | 1868 | Godefroy-Durand, *Le Monde illustré* | https://archive.org/details/lemondeillustreyr1868mojul-dec (n56) | idem |
+| baden-baden-musica-diante-da-conversation-1869.jpg | "La saison à Bade": hora da música diante da Conversation, coreto e multidão | 1869 | Godefroy-Durand, *Le Monde illustré*, jul.–dez. de 1869 | https://archive.org/details/lemondeillustre_yr_1869_mo_jul-dec (n35) | periódico de 1869 |
+| mesa-de-jogo-baden-doyle-1854.jpg | "A Scene at Baden": mesa de jogo lotada | 1854 | Richard Doyle (m. 1883), *The Foreign Tour of Messrs. Brown, Jones and Robinson* | https://archive.org/details/cu31924030683712 (n130) | publicada em 1854; autor morto em 1883 |
+| roleta-interior-do-inferno-thackeray-1850.jpg | "The Interior of Hades": mesa de roleta em "Rougetnoirbourg" | 1850 (scan de 1879) | W. M. Thackeray (m. 1863), *The Kickleburys on the Rhine* | https://archive.org/details/christmasbooksof00thacuoft (n346) | publicada em 1850/1879; autor morto em 1863 |
+| kursaal-homburg-1842.jpg | Kursaal de Homburg vor der Höhe (exterior) | 1842 | gravura em aço, *Homburg vor der Höhe und seine Heilquellen* | https://archive.org/details/10287941bsb (n20) | publicada em 1842 |
+| kursaal-wiesbaden-1842.jpg | "Der Cursaal in Wiesbaden" (exterior) | 1842 | gravura em aço, vistas de J. Poppel e outros, *Wiesbaden und seine Umgegend* (Darmstadt) | https://archive.org/details/bub_gb_aHkAAAAAcAAJ_2 (n50) | publicada em 1842 |
+| salao-do-kursaal-wiesbaden-1842.jpg | "Innere Ansicht des Kursaals zu Wiesbaden": salão de conversação e jogo | 1842 | idem | https://archive.org/details/bub_gb_aHkAAAAAcAAJ_2 (n4) | publicada em 1842 |
+| estenografia-gabelsberger-1865.jpg | página de estenografia Gabelsberger ("VII. Section") | 1865 | Alexander Puschkin, *Theoretisch-praktischer Lehrgang der Stenographie nach Gabelsbergers System* (Bayreuth) | https://archive.org/details/10481708bsb (n62) | publicada em 1865 |
+## C) stifter-prefacio/
+| arquivo | o que mostra | ano | autor | origem (archive.org URL) | por que é domínio público |
+|---|---|---|---|---|---|
+| stifter-pintura-strasserau-entardecer-linz.jpg | "Die Strasserau bei Linz": várzea ao entardecer, céu calmo sobre a água (óleo de Stifter) | pintura de c. 1840–60; heliogravura de 1904 | Adalbert Stifter (m. 1868); heliogravura de J. Löwy, em A. R. Hein, *Adalbert Stifter. Sein Leben und seine Werke* (Praga, 1904) | https://archive.org/details/adalbertstifters00hein (n548) | Stifter morreu em 1868; livro de 1904; Hein morreu em 1937 (mais de 70 anos) |
+| stifter-pintura-noite-de-lua-na-varzea.jpg | "Mondnacht in der Au": lua sobre a várzea, figura à beira d'água (óleo de Stifter) | 1904 (repr.) | Stifter; heliogravura de J. Löwy | https://archive.org/details/adalbertstifters00hein (n546) | idem |
+| stifter-pintura-moinho-ao-luar.jpg | "Windmühle im Mondlicht": moinho ao luar (óleo de Stifter, Stift St. Florian) | 1904 (repr.) | Stifter; heliogravura de J. Löwy | https://archive.org/details/adalbertstifters00hein (n554) | idem |
+| stifter-pintura-noturno-lago-e-castelo.jpg | "Nachtstück": castelo e lago ao luar (óleo de Stifter) | 1904 (repr.) | Stifter; heliogravura de J. Löwy | https://archive.org/details/adalbertstifters00hein (n544) | idem |
+| stifter-pintura-paisagem-ideal-cachoeira.jpg | "Ideale Landschaft": torrente entre rochedos (óleo de Stifter) | 1904 (repr.) | Stifter; heliogravura de J. Löwy | https://archive.org/details/adalbertstifters00hein (n550) | idem |
+| stifter-pintura-teufelsmauer-rochedos.jpg | "Die Teufelsmauer bei Kienberg": rochedos e torrente na névoa (óleo de Stifter) | 1904 (repr.) | Stifter | https://archive.org/details/adalbertstifters00hein (n538) | idem |
+| boemerwald-lago-plockenstein-hein-1904.jpg | "Motiv vom Plöckensteinersee": lago do Böhmerwald com pedras e troncos | 1904 | A. R. Hein (m. 1937); heliogravura de J. Löwy | https://archive.org/details/adalbertstifters00hein (n32) | livro de 1904; Hein morreu em 1937 |
+| boemerwald-capela-e-arvore-gutwasser-hein-1904.jpg | "Gutwasserbrunnen": capela, árvore nua e campo com medas de feno, perto de Oberplan | 1904 | A. R. Hein, água-forte | https://archive.org/details/adalbertstifters00hein (n298) | idem |
+| boemerwald-riacho-e-prado-oberplan-hein-1904.jpg | "Der Abfluss des Langenbruckerteiches bei Oberplan": riacho entre pedras e prado em encosta | 1904 | A. R. Hein | https://archive.org/details/adalbertstifters00hein (n335) | idem |
+| boemerwald-rochedos-oberplan-hein-1904.jpg | "Die Milchbäuerin": rochedos e pinheiros perto de Oberplan | 1904 | A. R. Hein | https://archive.org/details/adalbertstifters00hein (n333) | idem |
+| boemerwald-riacho-na-floresta-hein-1904.jpg | "Motiv an der Teufelsmauer bei Hohenfurt": riacho na floresta | 1904 | A. R. Hein | https://archive.org/details/adalbertstifters00hein (n648) | idem |
+| avo-e-neto-no-caminho-da-floresta-kaiser-1869.jpg | avô e menino num caminho de floresta, olhando a paisagem aberta (provavelmente de "Granit") | 1869 | J. M. Kaiser, em Stifter, *Bunte Steine* (Pest, Heckenast, 1869) | https://archive.org/details/10858966bsb (n34) | publicada em 1869 |
+| criancas-abrigadas-da-tempestade-kaiser-1869.jpg | crianças abrigadas numa moita durante a tempestade (provavelmente a chuva de granizo de "Katzensilber") | 1869 | J. M. Kaiser | https://archive.org/details/10858966bsb (n288) | idem |
+| menina-e-criancas-na-colina-kaiser-1869.jpg | menina entre pedras e crianças na colina (provavelmente "Katzensilber") | 1869 | J. M. Kaiser | https://archive.org/details/10858966bsb (n280) | idem |
+| descanso-sob-a-rocha-chuva-ao-longe-kaiser-1869.jpg | homem deitado sob uma rocha; ao longe, aldeia e céu de chuva | 1869 | J. M. Kaiser | https://archive.org/details/10858966bsb (n80) | idem |
+## D) kafka-parentes/
+| arquivo | o que mostra | ano | autor | origem (archive.org URL) | por que é domínio público |
+|---|---|---|---|---|---|
+| grillparzer-retrato-na-velhice-pollak-1907.jpg | "Grillparzer in old age" | antes de 1872 (Grillparzer morreu em 1872); publicado em 1907 | autor do original não indicado; G. Pollak, *Franz Grillparzer and the Austrian Drama* (Nova York, Dodd, Mead, 1907) | https://archive.org/details/cu31924026186027 (n9) | publicado nos EUA em 1907; original anterior a 1872 |
+| kleist-miniatura-1801-herzog-1914.jpg | "Heinrich von Kleist im 24. Lebensjahre": miniatura de 1801, o único retrato autêntico | 1801; repr. 1914 | miniatura atribuída a Peter Friedel; W. Herzog, *Heinrich von Kleist* (Munique, Beck, 1914) | https://archive.org/details/heinrichvonkleis00herzuoft (n140) | pintura de 1801; livro de 1914 |
+| flaubert-jovem-gravura-prunaire-1895.jpg | Flaubert adolescente (assinatura no original: "E.-H. Langlois 1830") | desenho de 1830; gravura de 1895 | gravura de Prunaire, em J. C. Tarver, *Gustave Flaubert as seen in his works and correspondence* (1895) | https://archive.org/details/gustaveflauberta00tarv (n9) | publicada em 1895 |
+| praga-hradschin-castelo-e-catedral-1912.jpg | Hradschin: castelo e catedral sobre a encosta arborizada | c. 1900–1912 | fotógrafo não indicado; J. Neuwirth, *Prag* (Leipzig, Seemann, 2ª ed., 1912; série Berühmte Kunststätten) | https://archive.org/details/pragneuw00neuw (n10) | fotografia anônima publicada em 1912 (mais de 70 anos) |
+| praga-ponte-carlos-e-castelo-1912.jpg | Ponte Carlos e o castelo ao fundo | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n14) | idem |
+| praga-praca-da-cidade-velha-igreja-tyn-1912.jpg | Praça da Cidade Velha com a igreja de Týn | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n27, girada) | idem |
+| praga-prefeitura-da-cidade-velha-1912.jpg | Prefeitura da Cidade Velha com a torre | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n28) | idem |
+| praga-rua-com-torre-medieval-1912.jpg | rua em subida com torre medieval e passantes | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n47) | idem |
+| praga-torre-da-ponte-carlos-1912.jpg | torre da Ponte Carlos, do lado da Cidade Velha | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n56) | idem |
+| praga-torre-da-polvora-1912.jpg | Torre da Pólvora com carruagem | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n59) | idem |
+| praga-moldava-e-torres-da-cidade-velha-1912.jpg | o Moldava e as torres da margem da Cidade Velha | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n60) | idem |
+| praga-casa-antiga-em-viela-1912.jpg | casa antiga com frontão numa viela | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n120) | idem |
+| praga-museu-nacional-praca-venceslau-1912.jpg | Museu Nacional no alto da Praça Venceslau, com pedestres e trilhos de bonde | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n159) | idem |
+| praga-praca-da-cidade-pequena-estatua-1912.jpg | praça da Cidade Pequena com monumento (provavelmente o de Radetzky) | c. 1900–1912 | idem | https://archive.org/details/pragneuw00neuw (n165) | idem |
+| escritorio-escrivaninha-com-escaninhos-1903.jpg | escrivaninha de tampa de enrolar aberta, cheia de escaninhos e gavetas (catálogo de móveis de escritório) | 1903 | catálogo *Office and Library Furniture*, Fred Macey Co. (Grand Rapids, EUA) | https://archive.org/details/officelibraryfur00mace (n8) | publicada nos EUA em 1903 |
+## E) pelotao/
+| arquivo | o que mostra | ano | autor | origem (archive.org URL) | por que é domínio público |
+|---|---|---|---|---|---|
+| fortaleza-pedro-e-paulo-neva-congelado-1889.jpg | "The Fortress and Cathedral of Saints Peter and Paul, St. Petersburg": troicas no Neva congelado | 1889 | frontispício de T. Michell, *Russian Pictures Drawn with Pen and Pencil* (Religious Tract Society) | https://archive.org/details/russianpictures00mich (n3) | publicada em 1889 |
+| russia-correio-preso-na-neve-1864.jpg | "La malle de Saint-Pétersbourg à Moscou arrêtée par les neiges": a mala-posta presa na neve | 1864 | *Le Monde illustré* | https://archive.org/details/lemondeillustre_1864_jy-d (n387) | periódico de 1864 |
+| siberia-marco-da-fronteira-kennan-1891.jpg | "The Siberian Boundary Post": exilados diante do marco da Sibéria | 1891 | ilustração de H. Sandham, em G. Kennan, *Siberia and the Exile System* (Nova York, Century, 1891), vol. 1 | https://archive.org/details/siberiaexilesyst01kenn (n76) | publicada em 1891 |
+| siberia-formando-o-comboio-prisao-de-tiumen-1891.jpg | "Making Up an Exile Party in the Tiumen Prison" | 1891 | Kennan, vol. 1 | https://archive.org/details/siberiaexilesyst01kenn (n111) | idem |
+| siberia-comboio-de-exilados-em-marcha-1891.jpg | "A Marching Exile Party" | 1891 | H. Sandham; Kennan, vol. 1 | https://archive.org/details/siberiaexilesyst01kenn (n132) | idem |
+| siberia-parada-do-comboio-para-comer-1891.jpg | "Halt of a Convict Party for Lunch" | 1891 | Kennan, vol. 1 | https://archive.org/details/siberiaexilesyst01kenn (n402) | idem |
+| siberia-cela-prisao-ust-kara-1891.jpg | "A Kamera in the Ust Kara Prison": cela coletiva | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n163) | idem |
+| siberia-velho-forcado-katorga-1891.jpg | "Old Hard-Labor Convict" | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n172) | idem |
+| siberia-forcados-voltando-das-minas-kara-1891.jpg | "Convicts Returning at Night from the Mines" (Kara) | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n178) | idem |
+| siberia-revista-dos-grilhoes-portao-da-prisao-1891.jpg | "Examination of Political Convicts' Leg-Fetters at the Prison Gate" | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n386) | idem |
