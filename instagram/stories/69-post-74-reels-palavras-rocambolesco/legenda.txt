@@ -1,0 +1,4 @@
+Story "post novo" do post 74 da fila (reels-palavras-rocambolesco, reels).
+Chamada no story: O rocambole e o rocambolesco têm o mesmo pai.
+Figurinha de LINK (colar na faixa livre do terço de baixo): link: post do feed
+(depois de postar, copie o link do post: ··· › Copiar link). Publicar no mesmo dia do post.
