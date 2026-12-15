@@ -1441,7 +1441,7 @@
         "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
         "modelo": "eleven_v4"
       },
-      "_nota": "15/12/2026: série Filosofia nos livros, gancho 2 aprovado. Sem a zombaria de Hebbel (o Reels 66 já usou). Citações do prefácio só na tradução nossa (Projekt Gutenberg, cap. 2). A lista dos fenômenos grandes é a verificada em fontes.md; nada do trecho sobre raio e vulcão, que não está anotado.",
+      "_nota": "15/12/2026: série Filosofia nos livros, gancho 2 aprovado. Sem a zombaria de Hebbel (o Reels 66 já usou). Citações do prefácio só na tradução nossa (Projekt Gutenberg, cap. 2). A lista dos fenômenos grandes é a verificada em fontes.md; nada do trecho sobre raio e vulcão, que não está anotado. 16/12: a nossa edição traz só a Einleitung; a Vorrede da 'lei suave' não está nela (conferido pelo coordenador no EPUB). Fala e legenda não ligam o prefácio ao livro: o livro entra como a coletânea das seis histórias.",
       "roteiro": [
         {
           "id": "gancho",
@@ -1461,11 +1461,11 @@
         {
           "id": "ano",
           "tipo": "contagem",
-          "fala": "No outono de mil oitocentos e cinquenta e dois, Adalbert Stifter assinou o prefácio de Bunte Steine.",
+          "fala": "No outono de mil oitocentos e cinquenta e dois, Adalbert Stifter assinou esse prefácio.",
           "de": "1852",
           "para": "1852",
           "rotulo_de": "Prefácio",
-          "rotulo_para": "Bunte Steine",
+          "rotulo_para": "Prefácio",
           "carimbo": "Outono",
           "texto": "Stifter",
           "tom": "escuro",
@@ -1594,7 +1594,7 @@
         {
           "id": "livro",
           "tipo": "livro",
-          "fala": "Bunte Steine, de Adalbert Stifter, em nova tradução direta do alemão."
+          "fala": "As seis histórias estão em Bunte Steine, de Adalbert Stifter, em nova tradução direta do alemão."
         },
         {
           "id": "chamada",
