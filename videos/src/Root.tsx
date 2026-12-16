@@ -17,6 +17,8 @@ import { IDS_REELS, ReelCurto, planoReel, reelPorId } from "./formatos/ReelCurto
 import { A as ALTURA_CARROSSEL, CARROSSEIS, Carrossel, L as LARGURA_SLIDE, numeroDeSlides } from "./carrossel/Carrossel";
 import { SeGostouLeia, planoSeGostou, pontePorId } from "./formatos/SeGostouLeia";
 import { Documentario, IDS_DOCS, docPorId, planoDoc } from "./documentario/Documentario";
+import { TesteCamadas } from "./documentario/CenaCamadas";
+import { CENAS_CAMADAS } from "./camadas";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -105,6 +107,8 @@ export const RemotionRoot: React.FC = () => {
       {IDS_REELS.map((id) => (
         <Composition key={id} id={`Reel-${id}`} component={ReelCurto} durationInFrames={900} fps={30} width={1080} height={1920} defaultProps={{ reel: id }} calculateMetadata={({ props }) => ({ durationInFrames: planoReel(reelPorId(props.reel)).total })} />
       ))}
+      {/* Cenas em camadas de profundidade (Google Flow, public/historia/camadas-flow; planos em src/camadas) */}
+      <Composition id="Teste-camadas-comboio" component={TesteCamadas} durationInFrames={270} fps={30} width={1080} height={1920} defaultProps={{ cena: CENAS_CAMADAS.comboio, rotulo: "Sibéria · 1891" }} />
       {/* Documentários (src/documentarios.json) */}
       {IDS_DOCS.map((id) => (
         <Composition key={id} id={`Doc-${id}`} component={Documentario} durationInFrames={900} fps={30} width={1080} height={1920} defaultProps={{ doc: id }} calculateMetadata={({ props }) => ({ durationInFrames: planoDoc(docPorId(props.doc), props.abertura).total })} />

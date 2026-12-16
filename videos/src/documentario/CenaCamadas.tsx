@@ -7,20 +7,21 @@ import { Palco, Plano, prog, suave } from "./papel";
 // (Image Extract) num fundo reconstruído e PNGs transparentes por figura. O Flow só
 // separa; todo o movimento é daqui: câmera lenta avançando, cada plano com o seu
 // parallax, desfoque e névoa por profundidade, neve entre os planos, figuras que
-// andam devagar no sentido da marcha. Manifesto em src/camadas/<nome>.json,
-// gerado por scripts/camadas.py (posição de cada figura sobre a gravura).
-// A resolução do Flow é baixa (~740 px): a cena fica numa janela, não em tela cheia.
+// andam devagar (para o lado e/ou na direção da câmera). As camadas ficam em
+// public/historia/camadas-flow/<gravura>/ (fundo.webp, camada-N.webp e camadas.json
+// com a posição de cada uma); o plano de cada camada é escolhido em src/camadas/index.ts.
 
 export type PlanoCamada = "longe" | "meio" | "frente";
-export type Camada = { src: string; arquivo: string; x: number; y: number; w: number; h: number; plano: PlanoCamada };
+export type Camada = { src: string; arquivo: string; x: number; y: number; w: number; h: number; plano: PlanoCamada; /** z próprio, para separar duas camadas do mesmo plano */ z?: number };
 export type ManifestoCamadas = { nome: string; fundo: { src: string; w: number; h: number }; camadas: Camada[] };
 
 // profundidade (z do Plano: >1 anda menos), desfoque e névoa de cada plano
-const PROF: Record<"fundo" | PlanoCamada, { z: number; blur: number; nevoa: number; anda: number }> = {
-  fundo: { z: 2.8, blur: 1.6, nevoa: 0.2, anda: 0 },
-  longe: { z: 1.9, blur: 0.9, nevoa: 0.1, anda: 6 },
-  meio: { z: 1.35, blur: 0.3, nevoa: 0.04, anda: 12 },
-  frente: { z: 1.0, blur: 0, nevoa: 0, anda: 20 },
+// anda: deslocamento lateral (px) na marcha; avanca: quanto a figura cresce, presa pelos pés (vindo na direção da câmera)
+const PROF: Record<"fundo" | PlanoCamada, { z: number; blur: number; nevoa: number; anda: number; avanca: number }> = {
+  fundo: { z: 2.8, blur: 1.6, nevoa: 0.2, anda: 0, avanca: 0 },
+  longe: { z: 1.9, blur: 0.9, nevoa: 0.1, anda: 6, avanca: 0.015 },
+  meio: { z: 1.35, blur: 0.3, nevoa: 0.04, anda: 12, avanca: 0.03 },
+  frente: { z: 1.0, blur: 0, nevoa: 0, anda: 20, avanca: 0.05 },
 };
 
 /** Neve dentro de uma área (w×h), com tamanho e velocidade do plano onde cai. */
@@ -54,7 +55,9 @@ export const CenaCamadas: React.FC<{
   deriva?: number;
   /** tom de inverno (frio) sobre a gravura sépia */
   frio?: number;
-}> = ({ cena, duracao, janela = { x: 120, y: 330, w: 840, h: 1300 }, marcha = 0, neve = true, zoom = 1.16, deriva = -36, frio = 0.35 }) => {
+  /** figuras vindo na direção da câmera (crescem presas pelos pés) */
+  avancam?: boolean;
+}> = ({ cena, duracao, janela = { x: 40, y: 240, w: 1000, h: 1400 }, marcha = 0, neve = true, zoom = 1.16, deriva = -36, frio = 0.35, avancam = false }) => {
   const f = useCurrentFrame();
   const t = prog(f, 0, duracao, suave);
   const camera = { x: deriva * t, y: -18 * t, zoom: 1 + (zoom - 1) * t };
@@ -65,19 +68,31 @@ export const CenaCamadas: React.FC<{
   const ox = (janela.w - GW) / 2;
   const oy = (janela.h - GH) / 2;
 
-  const plano = (p: PlanoCamada) =>
+  const img = (c: Camada, p: PlanoCamada) => (
+    <Img
+      key={c.arquivo}
+      src={staticFile(c.src)}
+      style={{
+        position: "absolute",
+        left: ox + c.x * S + marcha * PROF[p].anda * t,
+        top: oy + c.y * S,
+        width: c.w * S,
+        height: c.h * S,
+        transform: avancam ? `scale(${1 + PROF[p].avanca * t})` : undefined,
+        transformOrigin: "50% 100%",
+        filter: PROF[p].blur ? `blur(${PROF[p].blur}px)` : undefined,
+      }}
+    />
+  );
+  // camadas do plano na ordem do Flow (número maior na frente); as com z próprio ganham um Plano só delas
+  const plano = (p: PlanoCamada, sombra = 0) =>
     cena.camadas
       .filter((c) => c.plano === p)
-      .map((c, i) => {
-        const anda = marcha * PROF[p].anda * t;
-        return (
-          <Img
-            key={`${p}${i}`}
-            src={staticFile(c.src)}
-            style={{ position: "absolute", left: ox + c.x * S + anda, top: oy + c.y * S, width: c.w * S, height: c.h * S, filter: PROF[p].blur ? `blur(${PROF[p].blur}px)` : undefined }}
-          />
-        );
-      });
+      .map((c) => (
+        <Plano key={c.arquivo} z={c.z ?? PROF[p].z} sombra={sombra}>
+          {img(c, p)}
+        </Plano>
+      ));
   const nevoa = (k: number) => (k > 0 ? <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(214,218,222,${k * 1.2}) 0%, rgba(214,218,222,${k}) 55%, rgba(214,218,222,${k * 0.4}) 100%)` }} /> : null);
   const temNeve = neve ? 1 : 0;
 
@@ -90,14 +105,12 @@ export const CenaCamadas: React.FC<{
             {nevoa(PROF.fundo.nevoa)}
           </Plano>
           {temNeve ? <Plano z={2.2}><NeveCamada w={janela.w} h={janela.h} n={90} escala={0.7} semente="nl" forca={0.6} /></Plano> : null}
-          <Plano z={PROF.longe.z}>
-            {plano("longe")}
-            {nevoa(PROF.longe.nevoa)}
-          </Plano>
+          {plano("longe")}
+          <Plano z={PROF.longe.z}>{nevoa(PROF.longe.nevoa)}</Plano>
           {temNeve ? <Plano z={1.6}><NeveCamada w={janela.w} h={janela.h} n={55} escala={1.0} semente="nm" forca={0.8} /></Plano> : null}
-          <Plano z={PROF.meio.z}>{plano("meio")}</Plano>
+          {plano("meio", 3)}
           {temNeve ? <Plano z={1.15}><NeveCamada w={janela.w} h={janela.h} n={30} escala={1.5} semente="nf" forca={0.85} /></Plano> : null}
-          <Plano z={PROF.frente.z} sombra={6}>{plano("frente")}</Plano>
+          {plano("frente", 6)}
           {temNeve ? <Plano z={0.7}><NeveCamada w={janela.w} h={janela.h} n={10} escala={3.4} semente="np" forca={0.8} desfoque={3} /></Plano> : null}
         </Palco>
         {/* tom de inverno e luz baixa vinda da esquerda */}
@@ -111,12 +124,12 @@ export const CenaCamadas: React.FC<{
 };
 
 /** Composição de teste: 9 s da cena do comboio, com o rótulo fora da janela. */
-export const TesteCamadas: React.FC<{ cena: ManifestoCamadas; rotulo: string; marcha?: 1 | -1 | 0 }> = ({ cena, rotulo, marcha = -1 }) => {
+export const TesteCamadas: React.FC<{ cena: ManifestoCamadas; rotulo: string; marcha?: 1 | -1 | 0 }> = ({ cena, rotulo, marcha = 0 }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <CenaCamadas cena={cena} duracao={270} marcha={marcha} />
-      <div style={{ position: "absolute", top: 250, width: "100%", textAlign: "center", fontFamily: TITULO, fontSize: 40, letterSpacing: "0.32em", color: COR.dourado, fontVariant: "small-caps lining-nums", opacity: interpolate(f, [0, 12], [0.6, 1], clamp) }}>{rotulo}</div>
+      <CenaCamadas cena={cena} duracao={270} marcha={marcha} avancam />
+      <div style={{ position: "absolute", top: 1690, width: "100%", textAlign: "center", fontFamily: TITULO, fontSize: 40, letterSpacing: "0.32em", color: COR.dourado, fontVariant: "small-caps lining-nums", opacity: interpolate(f, [0, 12], [0.6, 1], clamp) }}>{rotulo}</div>
     </AbsoluteFill>
   );
 };
