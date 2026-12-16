@@ -1,0 +1,122 @@
+import React from "react";
+import { AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame } from "remotion";
+import { COR, TITULO, clamp } from "../doc/tema";
+import { Palco, Plano, prog, suave } from "./papel";
+
+// Cena em camadas de profundidade: uma gravura de época separada pelo Google Flow
+// (Image Extract) num fundo reconstruído e PNGs transparentes por figura. O Flow só
+// separa; todo o movimento é daqui: câmera lenta avançando, cada plano com o seu
+// parallax, desfoque e névoa por profundidade, neve entre os planos, figuras que
+// andam devagar no sentido da marcha. Manifesto em src/camadas/<nome>.json,
+// gerado por scripts/camadas.py (posição de cada figura sobre a gravura).
+// A resolução do Flow é baixa (~740 px): a cena fica numa janela, não em tela cheia.
+
+export type PlanoCamada = "longe" | "meio" | "frente";
+export type Camada = { src: string; arquivo: string; x: number; y: number; w: number; h: number; plano: PlanoCamada };
+export type ManifestoCamadas = { nome: string; fundo: { src: string; w: number; h: number }; camadas: Camada[] };
+
+// profundidade (z do Plano: >1 anda menos), desfoque e névoa de cada plano
+const PROF: Record<"fundo" | PlanoCamada, { z: number; blur: number; nevoa: number; anda: number }> = {
+  fundo: { z: 2.8, blur: 1.6, nevoa: 0.2, anda: 0 },
+  longe: { z: 1.9, blur: 0.9, nevoa: 0.1, anda: 6 },
+  meio: { z: 1.35, blur: 0.3, nevoa: 0.04, anda: 12 },
+  frente: { z: 1.0, blur: 0, nevoa: 0, anda: 20 },
+};
+
+/** Neve dentro de uma área (w×h), com tamanho e velocidade do plano onde cai. */
+const NeveCamada: React.FC<{ w: number; h: number; n: number; escala: number; semente: string; forca: number; vento?: number; desfoque?: number }> = ({ w, h, n, escala, semente, forca, vento = -0.5, desfoque = 0 }) => {
+  const t = useCurrentFrame() / 30;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none", filter: desfoque ? `blur(${desfoque}px)` : undefined }}>
+      {Array.from({ length: n }, (_, i) => {
+        const z = random(`${semente}z${i}`);
+        const vel = (0.6 + z * 0.6) * escala;
+        const x = (((random(`${semente}x${i}`) + t * vento * 0.035 * vel + Math.sin(t * 0.9 + i * 1.7) * 0.006) % 1) + 1) % 1;
+        const y = (random(`${semente}y${i}`) + t * 0.07 * vel) % 1;
+        const r = (1.6 + z * 3.2) * escala;
+        return <div key={i} style={{ position: "absolute", left: x * (w + 40) - 20, top: y * (h + 40) - 20, width: r * 2, height: r * 2, borderRadius: "50%", background: "#F6F3EA", opacity: (0.45 + 0.5 * z) * forca, boxShadow: "0 0 3px rgba(40,50,60,0.35)" }} />;
+      })}
+    </AbsoluteFill>
+  );
+};
+
+export const CenaCamadas: React.FC<{
+  cena: ManifestoCamadas;
+  duracao: number;
+  /** janela da cena na tela (px do quadro 1080×1920) */
+  janela?: { x: number; y: number; w: number; h: number };
+  /** sentido da marcha das figuras: 1 = para a direita, -1 = esquerda, 0 = paradas */
+  marcha?: 1 | -1 | 0;
+  neve?: boolean;
+  /** zoom final da câmera (começa em 1) */
+  zoom?: number;
+  /** deslocamento lateral da câmera ao longo da cena (px) */
+  deriva?: number;
+  /** tom de inverno (frio) sobre a gravura sépia */
+  frio?: number;
+}> = ({ cena, duracao, janela = { x: 120, y: 330, w: 840, h: 1300 }, marcha = 0, neve = true, zoom = 1.16, deriva = -36, frio = 0.35 }) => {
+  const f = useCurrentFrame();
+  const t = prog(f, 0, duracao, suave);
+  const camera = { x: deriva * t, y: -18 * t, zoom: 1 + (zoom - 1) * t };
+  // escala da gravura para cobrir a janela, com sobra para o parallax não mostrar borda
+  const S = Math.max(janela.w / cena.fundo.w, janela.h / cena.fundo.h) * 1.07;
+  const GW = cena.fundo.w * S;
+  const GH = cena.fundo.h * S;
+  const ox = (janela.w - GW) / 2;
+  const oy = (janela.h - GH) / 2;
+
+  const plano = (p: PlanoCamada) =>
+    cena.camadas
+      .filter((c) => c.plano === p)
+      .map((c, i) => {
+        const anda = marcha * PROF[p].anda * t;
+        return (
+          <Img
+            key={`${p}${i}`}
+            src={staticFile(c.src)}
+            style={{ position: "absolute", left: ox + c.x * S + anda, top: oy + c.y * S, width: c.w * S, height: c.h * S, filter: PROF[p].blur ? `blur(${PROF[p].blur}px)` : undefined }}
+          />
+        );
+      });
+  const nevoa = (k: number) => (k > 0 ? <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(214,218,222,${k * 1.2}) 0%, rgba(214,218,222,${k}) 55%, rgba(214,218,222,${k * 0.4}) 100%)` }} /> : null);
+  const temNeve = neve ? 1 : 0;
+
+  return (
+    <AbsoluteFill style={{ background: COR.verdeFundo }}>
+      <div style={{ position: "absolute", left: janela.x, top: janela.y, width: janela.w, height: janela.h, overflow: "hidden", borderRadius: 6, boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }}>
+        <Palco camera={camera} fundo="#8E8A82">
+          <Plano z={PROF.fundo.z}>
+            <Img src={staticFile(cena.fundo.src)} style={{ position: "absolute", left: ox, top: oy, width: GW, height: GH, filter: `blur(${PROF.fundo.blur}px)` }} />
+            {nevoa(PROF.fundo.nevoa)}
+          </Plano>
+          {temNeve ? <Plano z={2.2}><NeveCamada w={janela.w} h={janela.h} n={90} escala={0.7} semente="nl" forca={0.6} /></Plano> : null}
+          <Plano z={PROF.longe.z}>
+            {plano("longe")}
+            {nevoa(PROF.longe.nevoa)}
+          </Plano>
+          {temNeve ? <Plano z={1.6}><NeveCamada w={janela.w} h={janela.h} n={55} escala={1.0} semente="nm" forca={0.8} /></Plano> : null}
+          <Plano z={PROF.meio.z}>{plano("meio")}</Plano>
+          {temNeve ? <Plano z={1.15}><NeveCamada w={janela.w} h={janela.h} n={30} escala={1.5} semente="nf" forca={0.85} /></Plano> : null}
+          <Plano z={PROF.frente.z} sombra={6}>{plano("frente")}</Plano>
+          {temNeve ? <Plano z={0.7}><NeveCamada w={janela.w} h={janela.h} n={10} escala={3.4} semente="np" forca={0.8} desfoque={3} /></Plano> : null}
+        </Palco>
+        {/* tom de inverno e luz baixa vinda da esquerda */}
+        <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(70,95,120,${frio}) 0%, rgba(70,95,120,${frio * 0.5}) 60%, rgba(30,40,50,${frio * 0.6}) 100%)`, mixBlendMode: "multiply" }} />
+        <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 70% at 30% 35%, rgba(255,236,200,0.16), rgba(0,0,0,0) 60%), radial-gradient(ellipse 120% 90% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
+      </div>
+      {/* fio dourado da janela */}
+      <div style={{ position: "absolute", left: janela.x - 14, top: janela.y - 14, width: janela.w + 28, height: janela.h + 28, border: `1.5px solid ${COR.dourado}`, opacity: 0.55, borderRadius: 10 }} />
+    </AbsoluteFill>
+  );
+};
+
+/** Composição de teste: 9 s da cena do comboio, com o rótulo fora da janela. */
+export const TesteCamadas: React.FC<{ cena: ManifestoCamadas; rotulo: string; marcha?: 1 | -1 | 0 }> = ({ cena, rotulo, marcha = -1 }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <CenaCamadas cena={cena} duracao={270} marcha={marcha} />
+      <div style={{ position: "absolute", top: 250, width: "100%", textAlign: "center", fontFamily: TITULO, fontSize: 40, letterSpacing: "0.32em", color: COR.dourado, fontVariant: "small-caps lining-nums", opacity: interpolate(f, [0, 12], [0.6, 1], clamp) }}>{rotulo}</div>
+    </AbsoluteFill>
+  );
+};
