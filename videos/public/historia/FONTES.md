@@ -290,3 +290,7 @@ Baixadas do archive.org em 15/12/2026, recortadas e redimensionadas. As gravuras
 | siberia-velho-forcado-katorga-1891.jpg | "Old Hard-Labor Convict" | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n172) | idem |
 | siberia-forcados-voltando-das-minas-kara-1891.jpg | "Convicts Returning at Night from the Mines" (Kara) | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n178) | idem |
 | siberia-revista-dos-grilhoes-portao-da-prisao-1891.jpg | "Examination of Political Convicts' Leg-Fetters at the Prison Gate" | 1891 | Kennan, vol. 2 | https://archive.org/details/siberiaexilesyst02kenn (n386) | idem |
+
+## Camadas (Google Flow)
+
+`camadas-flow/` tem onze gravuras desta lista separadas em camadas para parallax pelo Image Extract do Google Flow (conta do Mestre, 16/12/2026). Cada pasta tem o nome do arquivo de origem acima; a fonte é a mesma. Detalhes em `camadas-flow/LEIAME.md`.

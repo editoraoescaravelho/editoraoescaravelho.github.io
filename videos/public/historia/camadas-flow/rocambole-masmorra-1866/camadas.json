@@ -1,0 +1,42 @@
+{
+  "fundo": {
+    "arquivo": "fundo.webp",
+    "w": 961,
+    "h": 1351
+  },
+  "original": {
+    "w": 961,
+    "h": 1351,
+    "escala_do_original_para_fundo": 1.0,
+    "proporcao_igual": true
+  },
+  "camadas": [
+    {
+      "arquivo": "camada-1.webp",
+      "x": 11,
+      "y": 68,
+      "w": 652,
+      "h": 1107,
+      "correlacao": 0.99
+    },
+    {
+      "arquivo": "camada-2.webp",
+      "x": 0,
+      "y": 827,
+      "w": 915,
+      "h": 255,
+      "correlacao": 0.046,
+      "posicao_incerta": true,
+      "nota": "o Flow redesenhou a laje; o encaixe automatico nao bate com a gravura. Posicionar a olho ou nao usar."
+    },
+    {
+      "arquivo": "camada-3.webp",
+      "x": 215,
+      "y": 1096,
+      "w": 386,
+      "h": 216,
+      "correlacao": 0.971
+    }
+  ],
+  "ordem": "camada de numero maior fica na frente (como na lista do Flow)"
+}

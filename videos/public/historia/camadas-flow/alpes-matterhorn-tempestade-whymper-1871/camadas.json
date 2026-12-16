@@ -1,0 +1,48 @@
+{
+  "fundo": {
+    "arquivo": "fundo.webp",
+    "w": 1396,
+    "h": 1900
+  },
+  "original": {
+    "w": 1396,
+    "h": 1900,
+    "escala_do_original_para_fundo": 1.0,
+    "proporcao_igual": true
+  },
+  "camadas": [
+    {
+      "arquivo": "camada-1.webp",
+      "x": 51,
+      "y": 1018,
+      "w": 1248,
+      "h": 882,
+      "correlacao": 0.987
+    },
+    {
+      "arquivo": "camada-2.webp",
+      "x": 172,
+      "y": 731,
+      "w": 1079,
+      "h": 600,
+      "correlacao": 0.963
+    },
+    {
+      "arquivo": "camada-3.webp",
+      "x": 554,
+      "y": 0,
+      "w": 747,
+      "h": 1097,
+      "correlacao": 0.942
+    },
+    {
+      "arquivo": "camada-4.webp",
+      "x": 109,
+      "y": 22,
+      "w": 964,
+      "h": 1535,
+      "correlacao": 0.842
+    }
+  ],
+  "ordem": "camada de numero maior fica na frente (como na lista do Flow)"
+}
