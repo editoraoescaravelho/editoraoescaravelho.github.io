@@ -426,6 +426,11 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 - Priberam, "kafkiano": "2. [Por extensão] Que é confuso, ilógico ou absurdo ou lembra o ambiente da obra de Kafka (ex.: situação kafkiana)." https://dicionario.priberam.org/kafkiano
 - Carta de Kafka a Felice Bauer, 2/9/1913: "von den vier Menschen, die ich […] als meine eigentlichen Blutsverwandten fühle, von Grillparzer, Dostojewski, Kleist und Flaubert, hat nur Dostojewski geheiratet" — https://homepage.univie.ac.at/werner.haas/1913/fe13-211.htm (transcrição das Briefe an Felice).
 
+- Kafkiano (17/12, segunda metade reescrita sem O Duplo). Todos de https://de.wikipedia.org/wiki/Franz_Kafka (Britannica e Bodleian não abriram nesta sessão):
+  - Instituto de seguros: "von 1908 bis 1922 in der halbstaatlichen Arbeiter-Unfallversicherungs-Anstalt für das Königreich Böhmen in Prag" (fala: "funcionário de um instituto de seguros contra acidentes de trabalho, em Praga").
+  - Noivado desfeito: "im Juni 1914 zur offiziellen Verlobung in Berlin – doch schon sechs Wochen darauf zur Entlobung"; nunca casou: "Dass er bis zuletzt unverheiratet blieb". NÃO dizer "noivo duas vezes de Felice": em 1916 houve "ein zweites Eheversprechen", e o segundo noivado formal foi com Julie Wohryzek (1919).
+  - Queimar e Brod: "Als Kafkas Nachlassverwalter verhinderte Brod gegen dessen Willen die Verbrennung seiner Romanfragmente"; as obras foram "gegen seine letztwillige Verfügung von Max Brod veröffentlicht". Na fala, "romances que não terminou" (Romanfragmente) e "talvez nem existisse a palavra kafkiano" (hipótese, não fato).
+
 **Rocambolesco / rocambole**
 - Priberam, "rocambolesco": do francês rocambolesque; "semelhança com a figura de Rocambole, herói aventureiro do escritor francês Ponson du Terrail (1829-1871)" — https://dicionario.priberam.org/rocambolesco ; CNRTL: "Dér. de Rocambole, n. du héros aux aventures extraordinaires des romans-feuilletons de P.-A. Ponson du Terrail" — https://www.cnrtl.fr/etymologie/rocambolesque
 - Estreia: "En 1857, il entame la rédaction du premier roman du cycle Rocambole […] : l'Héritage mystérieux, qui paraît dans le journal La Patrie." https://fr.wikipedia.org/wiki/Pierre_Alexis_de_Ponson_du_Terrail

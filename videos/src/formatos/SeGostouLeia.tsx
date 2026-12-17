@@ -970,6 +970,8 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
   const frame = useCurrentFrame();
   const em = (id: string) => cenas.find((c) => c.b.id === id)?.inicio ?? 0;
   const tem = (id: string) => cenas.some((c) => c.b.id === id);
+  // vídeo de alcance (Mestre, 17/12/2026): sem batida de livro nem de chamada, a marca não mostra número de livro
+  const alcance = !p.roteiro.some((b) => b.tipo === "livro" || b.tipo === "chamada");
   return (
     <AbsoluteFill style={{ backgroundColor: COR.verdeFundo, fontVariantNumeric: "lining-nums" }}>
       {cenas.map(({ b, inicio, dur }, k) => {
@@ -996,7 +998,7 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
       </Sequence>
       {/* marca d'água do selo e fio de progresso */}
       <div style={{ position: "absolute", left: 60, top: 96, fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.3em", textTransform: "uppercase", color: COR.dourado, opacity: frame < fimDaVoz - 8 ? 0.85 : 0, mixBlendMode: "difference" }}>
-        O Escaravelho · nº {livro.numero}
+        {alcance ? "O Escaravelho" : `O Escaravelho · nº ${livro.numero}`}
       </div>
       <div style={{ position: "absolute", left: 0, top: 0, height: 5, width: `${(frame / total) * 100}%`, background: COR.dourado, opacity: 0.9 }} />
       <Legenda narracao={nar} ate={fimDaVoz} tarja={Boolean(p.cenario) || p.roteiro.some((b) => Array.isArray((b as { insertos?: unknown }).insertos))} />
@@ -1021,8 +1023,8 @@ export const SeGostouLeia: React.FC<SeGostouLeiaProps> = ({ ponte, chamada = "Le
         .map(({ b, inicio }) => (
           <Som key={`p-${b.id}`} arquivo={SFX.pagina} em={inicio + 1} volume={0.25} />
         ))}
-      <Som arquivo={SFX.livro} em={em("livro") + 30} volume={0.45} />
-      <Som arquivo={SFX.sino} em={em("chamada") + 30} volume={0.14} />
+      {tem("livro") ? <Som arquivo={SFX.livro} em={em("livro") + 30} volume={0.45} /> : null}
+      {tem("chamada") ? <Som arquivo={SFX.sino} em={em("chamada") + 30} volume={0.14} /> : null}
     </AbsoluteFill>
   );
 };

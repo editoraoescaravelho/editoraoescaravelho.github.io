@@ -2,6 +2,8 @@ import React from "react";
 import { AbsoluteFill, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { quadroDaPalavra, type Narracao } from "./narracao";
 import { COR, FPS, TITULO, clamp } from "./tema";
+import { CenaCamadas } from "../documentario/CenaCamadas";
+import { CENAS_CAMADAS } from "../camadas";
 
 // Insertos de imagem (Mestre, 15/12/2026: "muitas imagens, imagem dinâmica, motion").
 // Uma batida do roteiro pode cortar para imagens de época em tela cheia, cada uma presa a uma palavra
@@ -10,7 +12,10 @@ import { COR, FPS, TITULO, clamp } from "./tema";
 //
 // No JSON da batida:  "insertos": [{ "imagem": "historia/rio/rua.jpg", "palavra": "Bentinho",
 //   "ate": "Rentista" | "dur": 1.6, "legenda": "Rio de Janeiro, c. 1890", "foco": "50% 30%",
-//   "enquadre": "cheio" | "inteiro", "mov": "entra" | "sai" | "esq" | "dir" | "sobe" | "desce" }]
+//   "enquadre": "cheio" | "inteiro", "mov": "entra" | "sai" | "esq" | "dir" | "sobe" | "desce",
+//   "camadas": "roleta", "particulas": "poeira" | "neve" }]
+// Com "camadas" (chave de src/camadas/index.ts), a imagem vira cena em camadas de profundidade em tela cheia
+// (câmera avançando, parallax por plano, partículas entre os planos); "imagem" fica só como registro da gravura.
 // Sem "ate" nem "dur", o inserto vai até o próximo inserto ou até a cena acabar (se for o último, 1,6 s).
 
 export type Inserto = {
@@ -23,6 +28,8 @@ export type Inserto = {
   enquadre?: "cheio" | "inteiro";
   mov?: "entra" | "sai" | "esq" | "dir" | "sobe" | "desce";
   cor?: boolean;
+  camadas?: keyof typeof CENAS_CAMADAS;
+  particulas?: "neve" | "poeira" | "nenhuma";
 };
 
 const MOVS = ["entra", "esq", "sai", "dir", "sobe", "desce"] as const;
@@ -55,7 +62,11 @@ export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) 
   const inteiro = i.enquadre === "inteiro";
   return (
     <AbsoluteFill style={{ background: "#0B0906", overflow: "hidden" }}>
-      {inteiro ? (
+      {i.camadas ? (
+        <AbsoluteFill style={{ filter: filtro }}>
+          <CenaCamadas cena={CENAS_CAMADAS[i.camadas]} duracao={Math.max(dur, 45)} janela={{ x: 0, y: 0, w: 1080, h: 1920 }} moldura={false} frio={0} avancam neve={i.particulas !== "nenhuma"} particulas={i.particulas === "neve" ? "neve" : "poeira"} zoom={1.12} deriva={mov === "dir" ? 40 : -40} />
+        </AbsoluteFill>
+      ) : inteiro ? (
         // imagem inteira (paisagem, página): o mesmo quadro desfocado preenche o fundo
         <>
           <Img src={src} style={{ position: "absolute", inset: -80, width: "calc(100% + 160px)", height: "calc(100% + 160px)", objectFit: "cover", filter: `${filtro} blur(38px) brightness(0.45)`, transform: `scale(${1.1 + u * 0.06})` }} />

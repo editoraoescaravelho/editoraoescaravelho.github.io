@@ -1,15 +1,15 @@
 {
  "arquivo": "audio/voz/kafka-o-duplo.mp3",
- "duracao": 56.764,
+ "duracao": 56.268,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "5a966b38be8e",
+ "marca": "dc6d0dd44841",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 6.48,
+   "fim": 6.88,
    "palavras": [
     0,
     21
@@ -17,8 +17,8 @@
   },
   {
    "id": "dicionario",
-   "inicio": 6.88,
-   "fim": 11.2,
+   "inicio": 7.12,
+   "fim": 11.64,
    "palavras": [
     21,
     28
@@ -26,8 +26,8 @@
   },
   {
    "id": "carta",
-   "inicio": 11.6,
-   "fim": 19.12,
+   "inicio": 11.92,
+   "fim": 19.76,
    "palavras": [
     28,
     51
@@ -35,8 +35,8 @@
   },
   {
    "id": "quatro",
-   "inicio": 19.44,
-   "fim": 22.64,
+   "inicio": 20.08,
+   "fim": 23.44,
    "palavras": [
     51,
     56
@@ -44,74 +44,65 @@
   },
   {
    "id": "casou",
-   "inicio": 23.093,
-   "fim": 26.56,
+   "inicio": 23.904,
+   "fim": 27.36,
    "palavras": [
     56,
     64
    ]
   },
   {
-   "id": "antes",
-   "inicio": 26.88,
-   "fim": 32.04,
+   "id": "noivo",
+   "inicio": 27.6,
+   "fim": 34.48,
    "palavras": [
     64,
-    78
+    83
    ]
   },
   {
-   "id": "lugar",
-   "inicio": 32.24,
-   "fim": 35.12,
+   "id": "seguros",
+   "inicio": 34.72,
+   "fim": 39.56,
    "palavras": [
-    78,
-    85
+    83,
+    98
    ]
   },
   {
-   "id": "identico",
-   "inicio": 35.2,
-   "fim": 40.32,
+   "id": "queimar",
+   "inicio": 39.824,
+   "fim": 43.04,
    "palavras": [
-    85,
-    100
+    98,
+    108
    ]
   },
   {
-   "id": "sonho",
-   "inicio": 40.4,
-   "fim": 44.52,
+   "id": "brod",
+   "inicio": 43.08,
+   "fim": 46.24,
    "palavras": [
-    100,
-    112
+    108,
+    116
    ]
   },
   {
-   "id": "isso",
-   "inicio": 44.88,
-   "fim": 49.04,
+   "id": "fecho",
+   "inicio": 46.56,
+   "fim": 53.2,
    "palavras": [
-    112,
-    123
-   ]
-  },
-  {
-   "id": "livro",
-   "inicio": 49.08,
-   "fim": 53.36,
-   "palavras": [
-    123,
+    116,
     134
    ]
   },
   {
-   "id": "chamada",
-   "inicio": 53.44,
-   "fim": 56.8,
+   "id": "pergunta",
+   "inicio": 53.28,
+   "fim": 56.32,
    "palavras": [
     134,
-    145
+    144
    ]
   }
  ],
@@ -119,11 +110,11 @@
   {
    "t": "Você",
    "inicio": 0.0,
-   "fim": 0.24
+   "fim": 0.32
   },
   {
    "t": "chama",
-   "inicio": 0.32,
+   "inicio": 0.36,
    "fim": 0.56
   },
   {
@@ -133,713 +124,708 @@
   },
   {
    "t": "kafkiana",
-   "inicio": 0.76,
+   "inicio": 0.8,
    "fim": 1.52
   },
   {
    "t": "a",
-   "inicio": 1.56,
-   "fim": 1.6
+   "inicio": 1.6,
+   "fim": 1.68
   },
   {
    "t": "fila",
    "inicio": 1.76,
-   "fim": 1.92
+   "fim": 2.0
   },
   {
    "t": "que",
-   "inicio": 2.0,
+   "inicio": 2.04,
    "fim": 2.08
   },
   {
    "t": "não",
-   "inicio": 2.133,
-   "fim": 2.24
+   "inicio": 2.16,
+   "fim": 2.32
   },
   {
    "t": "anda.",
-   "inicio": 2.4,
-   "fim": 2.76
+   "inicio": 2.48,
+   "fim": 2.84
   },
   {
    "t": "Mas",
-   "inicio": 2.96,
-   "fim": 3.12
+   "inicio": 3.04,
+   "fim": 3.2
   },
   {
    "t": "o",
-   "inicio": 3.2,
-   "fim": 3.28
+   "inicio": 3.28,
+   "fim": 3.36
   },
   {
    "t": "próprio",
-   "inicio": 3.32,
-   "fim": 3.6
+   "inicio": 3.4,
+   "fim": 3.68
   },
   {
    "t": "Kafka",
-   "inicio": 3.68,
-   "fim": 4.08
+   "inicio": 3.76,
+   "fim": 4.16
   },
   {
    "t": "se",
-   "inicio": 4.16,
-   "fim": 4.24
+   "inicio": 4.24,
+   "fim": 4.32
   },
   {
    "t": "dizia",
-   "inicio": 4.347,
-   "fim": 4.56
+   "inicio": 4.427,
+   "fim": 4.64
   },
   {
    "t": "parente",
-   "inicio": 4.64,
-   "fim": 5.04
-  },
-  {
-   "t": "de",
-   "inicio": 5.08,
+   "inicio": 4.72,
    "fim": 5.12
   },
   {
-   "t": "sangue",
-   "inicio": 5.28,
-   "fim": 5.52
+   "t": "de",
+   "inicio": 5.2,
+   "fim": 5.28
   },
   {
-   "t": "de",
-   "inicio": 5.6,
+   "t": "sangue",
+   "inicio": 5.36,
    "fim": 5.68
   },
   {
-   "t": "outro",
+   "t": "de",
    "inicio": 5.76,
-   "fim": 5.92
+   "fim": 5.84
+  },
+  {
+   "t": "outro",
+   "inicio": 5.92,
+   "fim": 6.08
   },
   {
    "t": "escritor.",
-   "inicio": 6.0,
-   "fim": 6.48
+   "inicio": 6.16,
+   "fim": 6.88
   },
   {
    "t": "Kafkiano,",
-   "inicio": 6.88,
-   "fim": 7.68
+   "inicio": 7.12,
+   "fim": 7.92
   },
   {
    "t": "diz",
-   "inicio": 7.76,
-   "fim": 7.84
+   "inicio": 7.96,
+   "fim": 8.08
   },
   {
    "t": "o",
-   "inicio": 7.92,
-   "fim": 7.947
+   "inicio": 8.12,
+   "fim": 8.16
   },
   {
    "t": "dicionário:",
-   "inicio": 7.973,
-   "fim": 8.8
+   "inicio": 8.2,
+   "fim": 9.04
   },
   {
    "t": "confuso,",
-   "inicio": 8.96,
-   "fim": 9.6
+   "inicio": 9.2,
+   "fim": 9.84
   },
   {
    "t": "ilógico,",
-   "inicio": 9.72,
-   "fim": 10.48
+   "inicio": 9.96,
+   "fim": 10.72
   },
   {
    "t": "absurdo.",
-   "inicio": 10.64,
-   "fim": 11.2
+   "inicio": 10.88,
+   "fim": 11.64
   },
   {
    "t": "Em",
-   "inicio": 11.6,
-   "fim": 11.68
+   "inicio": 11.92,
+   "fim": 12.0
   },
   {
    "t": "mil",
-   "inicio": 11.76,
-   "fim": 11.84
+   "inicio": 12.08,
+   "fim": 12.16
   },
   {
    "t": "novecentos",
-   "inicio": 11.88,
-   "fim": 12.32
+   "inicio": 12.2,
+   "fim": 12.64
   },
   {
    "t": "e",
-   "inicio": 12.4,
-   "fim": 12.48
+   "inicio": 12.72,
+   "fim": 12.8
   },
   {
    "t": "treze,",
-   "inicio": 12.56,
-   "fim": 13.04
+   "inicio": 12.92,
+   "fim": 13.36
   },
   {
    "t": "numa",
-   "inicio": 13.12,
-   "fim": 13.24
-  },
-  {
-   "t": "carta",
-   "inicio": 13.28,
+   "inicio": 13.44,
    "fim": 13.56
   },
   {
-   "t": "a",
+   "t": "carta",
    "inicio": 13.6,
-   "fim": 13.68
+   "fim": 13.92
+  },
+  {
+   "t": "a",
+   "inicio": 13.96,
+   "fim": 14.0
   },
   {
    "t": "Felice",
-   "inicio": 13.76,
-   "fim": 14.08
+   "inicio": 14.08,
+   "fim": 14.4
   },
   {
    "t": "Bauer,",
-   "inicio": 14.12,
-   "fim": 14.72
+   "inicio": 14.48,
+   "fim": 15.12
   },
   {
    "t": "Kafka",
-   "inicio": 14.76,
-   "fim": 15.04
-  },
-  {
-   "t": "nomeia",
-   "inicio": 15.12,
+   "inicio": 15.16,
    "fim": 15.44
   },
   {
-   "t": "os",
+   "t": "nomeia",
    "inicio": 15.52,
-   "fim": 15.6
+   "fim": 15.84
+  },
+  {
+   "t": "os",
+   "inicio": 15.92,
+   "fim": 16.0
   },
   {
    "t": "quatro",
-   "inicio": 15.68,
-   "fim": 15.92
+   "inicio": 16.08,
+   "fim": 16.4
   },
   {
    "t": "escritores",
-   "inicio": 16.0,
-   "fim": 16.48
-  },
-  {
-   "t": "que",
-   "inicio": 16.56,
-   "fim": 16.64
-  },
-  {
-   "t": "sente",
-   "inicio": 16.72,
+   "inicio": 16.48,
    "fim": 16.96
   },
   {
-   "t": "como",
+   "t": "que",
    "inicio": 17.04,
    "fim": 17.12
   },
   {
-   "t": "seus",
+   "t": "sente",
    "inicio": 17.2,
-   "fim": 17.36
+   "fim": 17.44
+  },
+  {
+   "t": "como",
+   "inicio": 17.52,
+   "fim": 17.68
+  },
+  {
+   "t": "seus",
+   "inicio": 17.76,
+   "fim": 17.92
   },
   {
    "t": "verdadeiros",
-   "inicio": 17.44,
-   "fim": 18.08
+   "inicio": 18.0,
+   "fim": 18.72
   },
   {
    "t": "parentes",
-   "inicio": 18.16,
-   "fim": 18.56
-  },
-  {
-   "t": "de",
-   "inicio": 18.6,
-   "fim": 18.64
-  },
-  {
-   "t": "sangue.",
    "inicio": 18.8,
    "fim": 19.12
   },
   {
+   "t": "de",
+   "inicio": 19.2,
+   "fim": 19.28
+  },
+  {
+   "t": "sangue.",
+   "inicio": 19.36,
+   "fim": 19.76
+  },
+  {
    "t": "Grillparzer,",
-   "inicio": 19.44,
-   "fim": 20.32
+   "inicio": 20.08,
+   "fim": 21.04
   },
   {
    "t": "Dostoiévski,",
-   "inicio": 20.36,
-   "fim": 21.36
-  },
-  {
-   "t": "Kleist",
-   "inicio": 21.4,
-   "fim": 21.84
-  },
-  {
-   "t": "e",
-   "inicio": 22.0,
+   "inicio": 21.08,
    "fim": 22.08
   },
   {
-   "t": "Flaubert.",
-   "inicio": 22.16,
+   "t": "Kleist",
+   "inicio": 22.12,
    "fim": 22.64
   },
   {
+   "t": "e",
+   "inicio": 22.8,
+   "fim": 22.84
+  },
+  {
+   "t": "Flaubert.",
+   "inicio": 22.88,
+   "fim": 23.44
+  },
+  {
    "t": "E",
-   "inicio": 23.093,
-   "fim": 23.107
+   "inicio": 23.904,
+   "fim": 23.92
   },
   {
    "t": "repara:",
-   "inicio": 23.12,
-   "fim": 23.84
-  },
-  {
-   "t": "dos",
-   "inicio": 23.92,
-   "fim": 24.0
-  },
-  {
-   "t": "quatro,",
-   "inicio": 24.08,
+   "inicio": 24.0,
    "fim": 24.72
   },
   {
-   "t": "só",
+   "t": "dos",
    "inicio": 24.8,
-   "fim": 24.96
+   "fim": 24.88
+  },
+  {
+   "t": "quatro,",
+   "inicio": 24.96,
+   "fim": 25.6
+  },
+  {
+   "t": "só",
+   "inicio": 25.76,
+   "fim": 25.92
   },
   {
    "t": "Dostoiévski",
-   "inicio": 25.04,
-   "fim": 25.68
+   "inicio": 25.96,
+   "fim": 26.64
   },
   {
    "t": "se",
-   "inicio": 25.76,
-   "fim": 25.84
+   "inicio": 26.68,
+   "fim": 26.72
   },
   {
    "t": "casou.",
-   "inicio": 25.96,
-   "fim": 26.56
+   "inicio": 26.8,
+   "fim": 27.36
   },
   {
-   "t": "Muito",
-   "inicio": 26.88,
-   "fim": 27.2
+   "t": "Kafka",
+   "inicio": 27.6,
+   "fim": 27.92
   },
   {
-   "t": "antes",
-   "inicio": 27.32,
-   "fim": 27.44
-  },
-  {
-   "t": "de",
-   "inicio": 27.52,
-   "fim": 27.6
-  },
-  {
-   "t": "Kafka,",
-   "inicio": 27.64,
+   "t": "também",
+   "inicio": 27.973,
    "fim": 28.16
   },
   {
-   "t": "Dostoiévski",
-   "inicio": 28.2,
-   "fim": 28.8
+   "t": "não.",
+   "inicio": 28.24,
+   "fim": 28.6
   },
   {
-   "t": "já",
-   "inicio": 28.88,
-   "fim": 28.96
+   "t": "Ficou",
+   "inicio": 28.8,
+   "fim": 29.04
   },
   {
-   "t": "tinha",
-   "inicio": 29.04,
-   "fim": 29.28
+   "t": "noivo",
+   "inicio": 29.12,
+   "fim": 29.36
   },
   {
-   "t": "posto",
-   "inicio": 29.4,
-   "fim": 29.547
+   "t": "de",
+   "inicio": 29.44,
+   "fim": 29.52
   },
   {
-   "t": "um",
-   "inicio": 29.573,
-   "fim": 29.6
+   "t": "Felice",
+   "inicio": 29.64,
+   "fim": 30.0
   },
   {
-   "t": "funcionário",
-   "inicio": 29.68,
+   "t": "em",
+   "inicio": 30.04,
+   "fim": 30.08
+  },
+  {
+   "t": "mil",
+   "inicio": 30.16,
    "fim": 30.24
   },
   {
-   "t": "num",
-   "inicio": 30.32,
-   "fim": 30.4
+   "t": "novecentos",
+   "inicio": 30.28,
+   "fim": 30.76
   },
   {
-   "t": "pesadelo",
-   "inicio": 30.48,
-   "fim": 31.08
+   "t": "e",
+   "inicio": 30.8,
+   "fim": 30.88
   },
   {
-   "t": "de",
-   "inicio": 31.12,
-   "fim": 31.16
+   "t": "catorze...",
+   "inicio": 30.92,
+   "fim": 31.68
   },
   {
-   "t": "repartição.",
-   "inicio": 31.2,
-   "fim": 32.04
+   "t": "e",
+   "inicio": 31.72,
+   "fim": 31.76
   },
   {
-   "t": "Petersburgo,",
-   "inicio": 32.24,
-   "fim": 33.12
+   "t": "desmanchou",
+   "inicio": 31.84,
+   "fim": 32.32
   },
   {
-   "t": "mil",
-   "inicio": 33.2,
+   "t": "o",
+   "inicio": 32.36,
+   "fim": 32.4
+  },
+  {
+   "t": "noivado",
+   "inicio": 32.44,
+   "fim": 32.96
+  },
+  {
+   "t": "seis",
+   "inicio": 33.12,
    "fim": 33.28
   },
   {
-   "t": "oitocentos",
+   "t": "semanas",
    "inicio": 33.36,
-   "fim": 33.92
+   "fim": 33.76
   },
   {
-   "t": "e",
-   "inicio": 33.96,
-   "fim": 34.0
+   "t": "depois.",
+   "inicio": 33.84,
+   "fim": 34.48
   },
   {
-   "t": "quarenta",
-   "inicio": 34.04,
-   "fim": 34.32
+   "t": "De",
+   "inicio": 34.72,
+   "fim": 34.88
   },
   {
-   "t": "e",
-   "inicio": 34.36,
-   "fim": 34.4
+   "t": "dia,",
+   "inicio": 35.04,
+   "fim": 35.36
   },
   {
-   "t": "seis.",
-   "inicio": 34.48,
-   "fim": 35.12
+   "t": "era",
+   "inicio": 35.44,
+   "fim": 35.52
   },
   {
-   "t": "Goliádkin",
-   "inicio": 35.2,
-   "fim": 35.76
-  },
-  {
-   "t": "chega",
-   "inicio": 35.84,
-   "fim": 36.0
-  },
-  {
-   "t": "ao",
-   "inicio": 36.04,
+   "t": "funcionário",
+   "inicio": 35.64,
    "fim": 36.08
   },
   {
-   "t": "trabalho",
+   "t": "de",
    "inicio": 36.16,
-   "fim": 36.64
-  },
-  {
-   "t": "e",
-   "inicio": 36.8,
-   "fim": 36.88
-  },
-  {
-   "t": "encontra,",
-   "inicio": 36.96,
-   "fim": 37.52
-  },
-  {
-   "t": "na",
-   "inicio": 37.56,
-   "fim": 37.6
-  },
-  {
-   "t": "mesa",
-   "inicio": 37.68,
-   "fim": 37.88
-  },
-  {
-   "t": "em",
-   "inicio": 37.92,
-   "fim": 38.0
-  },
-  {
-   "t": "frente",
-   "inicio": 38.04,
-   "fim": 38.24
-  },
-  {
-   "t": "à",
-   "inicio": 38.28,
-   "fim": 38.32
-  },
-  {
-   "t": "dele,",
-   "inicio": 38.4,
-   "fim": 38.88
+   "fim": 36.2
   },
   {
    "t": "um",
-   "inicio": 38.92,
-   "fim": 38.96
+   "inicio": 36.24,
+   "fim": 36.28
   },
   {
-   "t": "homem",
-   "inicio": 39.04,
-   "fim": 39.28
-  },
-  {
-   "t": "idêntico.",
-   "inicio": 39.36,
-   "fim": 40.32
-  },
-  {
-   "t": "Num",
-   "inicio": 40.4,
-   "fim": 40.48
-  },
-  {
-   "t": "pesadelo,",
-   "inicio": 40.56,
-   "fim": 41.2
-  },
-  {
-   "t": "ele",
-   "inicio": 41.28,
-   "fim": 41.36
-  },
-  {
-   "t": "vê",
-   "inicio": 41.44,
-   "fim": 41.68
-  },
-  {
-   "t": "todos",
-   "inicio": 41.84,
-   "fim": 42.0
-  },
-  {
-   "t": "felizes",
-   "inicio": 42.12,
-   "fim": 42.56
-  },
-  {
-   "t": "com",
-   "inicio": 42.64,
-   "fim": 42.72
-  },
-  {
-   "t": "o",
-   "inicio": 42.76,
-   "fim": 42.8
-  },
-  {
-   "t": "outro.",
-   "inicio": 42.92,
-   "fim": 43.44
-  },
-  {
-   "t": "Todos",
-   "inicio": 43.64,
-   "fim": 43.84
-  },
-  {
-   "t": "o",
-   "inicio": 43.92,
-   "fim": 44.0
-  },
-  {
-   "t": "amam.",
-   "inicio": 44.08,
-   "fim": 44.52
-  },
-  {
-   "t": "Isso,",
-   "inicio": 44.88,
-   "fim": 45.32
-  },
-  {
-   "t": "sim,",
-   "inicio": 45.36,
-   "fim": 45.64
-  },
-  {
-   "t": "é",
-   "inicio": 45.68,
-   "fim": 45.76
-  },
-  {
-   "t": "kafkiano.",
-   "inicio": 45.8,
-   "fim": 46.8
-  },
-  {
-   "t": "Em",
-   "inicio": 46.88,
-   "fim": 46.96
-  },
-  {
-   "t": "mil",
-   "inicio": 47.04,
-   "fim": 47.12
-  },
-  {
-   "t": "oitocentos",
-   "inicio": 47.2,
-   "fim": 47.76
-  },
-  {
-   "t": "e",
-   "inicio": 47.84,
-   "fim": 47.92
-  },
-  {
-   "t": "quarenta",
-   "inicio": 48.0,
-   "fim": 48.2
-  },
-  {
-   "t": "e",
-   "inicio": 48.24,
-   "fim": 48.32
-  },
-  {
-   "t": "seis.",
-   "inicio": 48.4,
-   "fim": 49.04
-  },
-  {
-   "t": "O",
-   "inicio": 49.08,
-   "fim": 49.12
-  },
-  {
-   "t": "Duplo,",
-   "inicio": 49.2,
-   "fim": 49.76
+   "t": "instituto",
+   "inicio": 36.32,
+   "fim": 36.8
   },
   {
    "t": "de",
-   "inicio": 49.8,
-   "fim": 49.84
+   "inicio": 36.84,
+   "fim": 36.88
   },
   {
-   "t": "Fiódor",
-   "inicio": 49.92,
-   "fim": 50.32
+   "t": "seguros",
+   "inicio": 36.96,
+   "fim": 37.36
   },
   {
-   "t": "Dostoiévski,",
-   "inicio": 50.36,
-   "fim": 51.2
+   "t": "contra",
+   "inicio": 37.44,
+   "fim": 37.6
+  },
+  {
+   "t": "acidentes",
+   "inicio": 37.68,
+   "fim": 38.16
+  },
+  {
+   "t": "de",
+   "inicio": 38.2,
+   "fim": 38.24
+  },
+  {
+   "t": "trabalho,",
+   "inicio": 38.32,
+   "fim": 38.8
   },
   {
    "t": "em",
-   "inicio": 51.28,
-   "fim": 51.36
+   "inicio": 38.88,
+   "fim": 38.96
   },
   {
-   "t": "nova",
-   "inicio": 51.44,
-   "fim": 51.6
+   "t": "Praga.",
+   "inicio": 39.04,
+   "fim": 39.56
   },
   {
-   "t": "tradução",
-   "inicio": 51.68,
-   "fim": 52.08
+   "t": "E",
+   "inicio": 39.824,
+   "fim": 39.84
   },
   {
-   "t": "direta",
-   "inicio": 52.16,
-   "fim": 52.56
+   "t": "deixou",
+   "inicio": 39.92,
+   "fim": 40.24
   },
   {
-   "t": "do",
-   "inicio": 52.64,
-   "fim": 52.72
+   "t": "ordem",
+   "inicio": 40.32,
+   "fim": 40.64
   },
   {
-   "t": "russo.",
-   "inicio": 52.84,
-   "fim": 53.36
+   "t": "para",
+   "inicio": 40.72,
+   "fim": 40.8
   },
   {
-   "t": "Leia",
-   "inicio": 53.44,
-   "fim": 53.68
+   "t": "queimar",
+   "inicio": 40.88,
+   "fim": 41.28
+  },
+  {
+   "t": "os",
+   "inicio": 41.36,
+   "fim": 41.44
+  },
+  {
+   "t": "romances",
+   "inicio": 41.52,
+   "fim": 41.92
+  },
+  {
+   "t": "que",
+   "inicio": 41.96,
+   "fim": 42.0
+  },
+  {
+   "t": "não",
+   "inicio": 42.08,
+   "fim": 42.16
+  },
+  {
+   "t": "terminou.",
+   "inicio": 42.24,
+   "fim": 43.04
+  },
+  {
+   "t": "O",
+   "inicio": 43.08,
+   "fim": 43.12
+  },
+  {
+   "t": "amigo",
+   "inicio": 43.2,
+   "fim": 43.44
+  },
+  {
+   "t": "Max",
+   "inicio": 43.52,
+   "fim": 43.76
+  },
+  {
+   "t": "Brod",
+   "inicio": 43.84,
+   "fim": 44.24
+  },
+  {
+   "t": "não",
+   "inicio": 44.32,
+   "fim": 44.4
+  },
+  {
+   "t": "obedeceu...",
+   "inicio": 44.48,
+   "fim": 45.36
+  },
+  {
+   "t": "e",
+   "inicio": 45.4,
+   "fim": 45.44
+  },
+  {
+   "t": "publicou.",
+   "inicio": 45.52,
+   "fim": 46.24
+  },
+  {
+   "t": "Sem",
+   "inicio": 46.56,
+   "fim": 46.72
+  },
+  {
+   "t": "essa",
+   "inicio": 46.8,
+   "fim": 46.96
+  },
+  {
+   "t": "desobediência,",
+   "inicio": 47.04,
+   "fim": 48.0
+  },
+  {
+   "t": "talvez",
+   "inicio": 48.08,
+   "fim": 48.4
+  },
+  {
+   "t": "nem",
+   "inicio": 48.44,
+   "fim": 48.56
+  },
+  {
+   "t": "existisse",
+   "inicio": 48.76,
+   "fim": 49.12
   },
   {
    "t": "a",
-   "inicio": 53.74,
-   "fim": 53.8
+   "inicio": 49.2,
+   "fim": 49.28
   },
   {
-   "t": "amostra",
-   "inicio": 53.86,
-   "fim": 54.08
+   "t": "palavra",
+   "inicio": 49.36,
+   "fim": 49.6
   },
   {
-   "t": "grátis:",
-   "inicio": 54.16,
-   "fim": 54.8
+   "t": "kafkiano.",
+   "inicio": 49.76,
+   "fim": 50.72
   },
   {
-   "t": "número",
-   "inicio": 54.907,
-   "fim": 55.12
+   "t": "E",
+   "inicio": 50.76,
+   "fim": 50.8
   },
   {
-   "t": "zero",
-   "inicio": 55.2,
+   "t": "hoje",
+   "inicio": 50.88,
+   "fim": 51.04
+  },
+  {
+   "t": "ela",
+   "inicio": 51.12,
+   "fim": 51.28
+  },
+  {
+   "t": "serve",
+   "inicio": 51.4,
+   "fim": 51.52
+  },
+  {
+   "t": "até",
+   "inicio": 51.64,
+   "fim": 51.84
+  },
+  {
+   "t": "para",
+   "inicio": 51.96,
+   "fim": 52.08
+  },
+  {
+   "t": "fila",
+   "inicio": 52.16,
+   "fim": 52.32
+  },
+  {
+   "t": "de",
+   "inicio": 52.4,
+   "fim": 52.48
+  },
+  {
+   "t": "banco.",
+   "inicio": 52.56,
+   "fim": 53.2
+  },
+  {
+   "t": "Qual",
+   "inicio": 53.28,
+   "fim": 53.36
+  },
+  {
+   "t": "foi",
+   "inicio": 53.44,
+   "fim": 53.56
+  },
+  {
+   "t": "a",
+   "inicio": 53.6,
+   "fim": 53.64
+  },
+  {
+   "t": "situação",
+   "inicio": 53.68,
+   "fim": 54.16
+  },
+  {
+   "t": "mais",
+   "inicio": 54.24,
+   "fim": 54.48
+  },
+  {
+   "t": "kafkiana",
+   "inicio": 54.56,
+   "fim": 55.2
+  },
+  {
+   "t": "que",
+   "inicio": 55.24,
    "fim": 55.28
   },
   {
-   "t": "um,",
-   "inicio": 55.44,
-   "fim": 55.76
+   "t": "você",
+   "inicio": 55.36,
+   "fim": 55.52
   },
   {
-   "t": "no",
-   "inicio": 55.8,
-   "fim": 55.84
+   "t": "já",
+   "inicio": 55.6,
+   "fim": 55.68
   },
   {
-   "t": "link",
-   "inicio": 55.92,
-   "fim": 56.08
-  },
-  {
-   "t": "da",
-   "inicio": 56.16,
-   "fim": 56.24
-  },
-  {
-   "t": "bio.",
-   "inicio": 56.32,
-   "fim": 56.8
+   "t": "viveu?",
+   "inicio": 55.72,
+   "fim": 56.32
   }
  ]
 }

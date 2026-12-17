@@ -1,15 +1,15 @@
 {
  "arquivo": "audio/voz/jogador-o-duplo.mp3",
- "duracao": 54.047,
+ "duracao": 46.759,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "8f946360bd0f",
+ "marca": "ff9da9d04458",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 7.6,
+   "fim": 7.44,
    "palavras": [
     0,
     21
@@ -17,8 +17,8 @@
   },
   {
    "id": "prazo",
-   "inicio": 7.68,
-   "fim": 13.76,
+   "inicio": 7.92,
+   "fim": 14.32,
    "palavras": [
     21,
     40
@@ -26,8 +26,8 @@
   },
   {
    "id": "multa",
-   "inicio": 13.84,
-   "fim": 21.44,
+   "inicio": 14.387,
+   "fim": 22.16,
    "palavras": [
     40,
     61
@@ -35,8 +35,8 @@
   },
   {
    "id": "falta",
-   "inicio": 21.68,
-   "fim": 24.4,
+   "inicio": 22.48,
+   "fim": 25.04,
    "palavras": [
     61,
     70
@@ -44,8 +44,8 @@
   },
   {
    "id": "anna",
-   "inicio": 24.56,
-   "fim": 29.04,
+   "inicio": 25.36,
+   "fim": 29.88,
    "palavras": [
     70,
     79
@@ -53,8 +53,8 @@
   },
   {
    "id": "pronto",
-   "inicio": 29.12,
-   "fim": 35.12,
+   "inicio": 30.08,
+   "fim": 36.2,
    "palavras": [
     79,
     98
@@ -62,47 +62,29 @@
   },
   {
    "id": "casou",
-   "inicio": 35.257,
-   "fim": 38.8,
+   "inicio": 36.544,
+   "fim": 40.08,
    "palavras": [
     98,
     107
    ]
   },
   {
-   "id": "antes",
-   "inicio": 38.944,
-   "fim": 42.56,
+   "id": "fecho",
+   "inicio": 40.16,
+   "fim": 44.48,
    "palavras": [
     107,
-    117
+    118
    ]
   },
   {
-   "id": "identico",
-   "inicio": 42.64,
-   "fim": 46.24,
+   "id": "pergunta",
+   "inicio": 44.507,
+   "fim": 46.8,
    "palavras": [
-    117,
-    129
-   ]
-  },
-  {
-   "id": "livro",
-   "inicio": 46.28,
-   "fim": 50.64,
-   "palavras": [
-    129,
-    140
-   ]
-  },
-  {
-   "id": "chamada",
-   "inicio": 50.72,
-   "fim": 54.08,
-   "palavras": [
-    140,
-    151
+    118,
+    128
    ]
   }
  ],
@@ -114,7 +96,7 @@
   },
   {
    "t": "ditou",
-   "inicio": 0.88,
+   "inicio": 0.92,
    "fim": 1.12
   },
   {
@@ -124,743 +106,628 @@
   },
   {
    "t": "romance",
-   "inicio": 1.28,
-   "fim": 1.6
+   "inicio": 1.32,
+   "fim": 1.68
   },
   {
    "t": "inteiro",
-   "inicio": 1.68,
-   "fim": 2.16
+   "inicio": 1.88,
+   "fim": 2.24
   },
   {
    "t": "em",
-   "inicio": 2.28,
-   "fim": 2.4
+   "inicio": 2.36,
+   "fim": 2.48
   },
   {
    "t": "vinte",
-   "inicio": 2.48,
-   "fim": 2.64
+   "inicio": 2.52,
+   "fim": 2.72
   },
   {
    "t": "e",
-   "inicio": 2.72,
+   "inicio": 2.76,
    "fim": 2.8
   },
   {
    "t": "seis",
-   "inicio": 2.84,
-   "fim": 2.96
+   "inicio": 2.88,
+   "fim": 3.04
   },
   {
    "t": "dias...",
-   "inicio": 3.12,
-   "fim": 3.84
+   "inicio": 3.2,
+   "fim": 3.92
   },
   {
    "t": "e,",
-   "inicio": 3.92,
-   "fim": 4.16
+   "inicio": 4.04,
+   "fim": 4.32
   },
   {
    "t": "nem",
-   "inicio": 4.24,
-   "fim": 4.4
+   "inicio": 4.36,
+   "fim": 4.48
   },
   {
    "t": "quatro",
-   "inicio": 4.44,
-   "fim": 4.72
+   "inicio": 4.56,
+   "fim": 4.88
   },
   {
    "t": "meses",
-   "inicio": 4.8,
-   "fim": 5.04
+   "inicio": 4.96,
+   "fim": 5.2
   },
   {
    "t": "depois,",
-   "inicio": 5.12,
-   "fim": 5.68
+   "inicio": 5.28,
+   "fim": 5.84
   },
   {
    "t": "casou",
-   "inicio": 5.84,
-   "fim": 6.08
-  },
-  {
-   "t": "com",
-   "inicio": 6.16,
+   "inicio": 5.92,
    "fim": 6.24
   },
   {
+   "t": "com",
+   "inicio": 6.32,
+   "fim": 6.4
+  },
+  {
    "t": "a",
-   "inicio": 6.28,
-   "fim": 6.32
+   "inicio": 6.44,
+   "fim": 6.48
   },
   {
    "t": "moça",
-   "inicio": 6.4,
-   "fim": 6.64
+   "inicio": 6.56,
+   "fim": 6.8
   },
   {
    "t": "que",
-   "inicio": 6.68,
-   "fim": 6.72
+   "inicio": 6.84,
+   "fim": 6.88
   },
   {
    "t": "anotava.",
-   "inicio": 6.76,
-   "fim": 7.6
+   "inicio": 6.92,
+   "fim": 7.44
   },
   {
    "t": "Ele",
-   "inicio": 7.68,
-   "fim": 7.76
+   "inicio": 7.92,
+   "fim": 8.08
   },
   {
    "t": "devia",
-   "inicio": 7.88,
-   "fim": 8.16
+   "inicio": 8.2,
+   "fim": 8.48
   },
   {
    "t": "ao",
-   "inicio": 8.2,
-   "fim": 8.24
+   "inicio": 8.52,
+   "fim": 8.56
   },
   {
    "t": "editor",
-   "inicio": 8.32,
-   "fim": 8.64
+   "inicio": 8.64,
+   "fim": 8.96
   },
   {
    "t": "Stellóvski",
-   "inicio": 8.72,
-   "fim": 9.28
+   "inicio": 9.04,
+   "fim": 9.6
   },
   {
    "t": "um",
-   "inicio": 9.32,
-   "fim": 9.36
-  },
-  {
-   "t": "romance",
-   "inicio": 9.44,
+   "inicio": 9.68,
    "fim": 9.76
   },
   {
-   "t": "novo",
+   "t": "romance",
    "inicio": 9.84,
-   "fim": 10.16
+   "fim": 10.24
+  },
+  {
+   "t": "novo",
+   "inicio": 10.32,
+   "fim": 10.64
   },
   {
    "t": "até",
-   "inicio": 10.24,
-   "fim": 10.4
+   "inicio": 10.72,
+   "fim": 10.88
   },
   {
    "t": "primeiro",
-   "inicio": 10.56,
-   "fim": 10.8
+   "inicio": 10.96,
+   "fim": 11.36
   },
   {
    "t": "de",
-   "inicio": 10.88,
-   "fim": 10.92
+   "inicio": 11.44,
+   "fim": 11.48
   },
   {
    "t": "novembro",
-   "inicio": 10.96,
-   "fim": 11.44
+   "inicio": 11.52,
+   "fim": 11.92
   },
   {
    "t": "de",
-   "inicio": 11.48,
-   "fim": 11.52
+   "inicio": 12.0,
+   "fim": 12.08
   },
   {
    "t": "mil",
-   "inicio": 11.68,
-   "fim": 11.76
+   "inicio": 12.16,
+   "fim": 12.32
   },
   {
    "t": "oitocentos",
-   "inicio": 11.84,
-   "fim": 12.48
-  },
-  {
-   "t": "e",
-   "inicio": 12.52,
-   "fim": 12.56
-  },
-  {
-   "t": "sessenta",
-   "inicio": 12.68,
+   "inicio": 12.4,
    "fim": 12.96
   },
   {
    "t": "e",
-   "inicio": 13.0,
-   "fim": 13.04
+   "inicio": 13.013,
+   "fim": 13.067
   },
   {
-   "t": "seis.",
+   "t": "sessenta",
    "inicio": 13.12,
-   "fim": 13.76
-  },
-  {
-   "t": "Se",
-   "inicio": 13.84,
-   "fim": 13.88
-  },
-  {
-   "t": "atrasasse,",
-   "inicio": 13.92,
-   "fim": 14.72
-  },
-  {
-   "t": "nas",
-   "inicio": 14.8,
-   "fim": 14.88
-  },
-  {
-   "t": "palavras",
-   "inicio": 14.96,
-   "fim": 15.28
-  },
-  {
-   "t": "do",
-   "inicio": 15.4,
-   "fim": 15.52
-  },
-  {
-   "t": "próprio",
-   "inicio": 15.56,
-   "fim": 15.84
-  },
-  {
-   "t": "Dostoiévski,",
-   "inicio": 15.88,
-   "fim": 16.8
-  },
-  {
-   "t": "o",
-   "inicio": 16.84,
-   "fim": 16.88
-  },
-  {
-   "t": "editor",
-   "inicio": 17.08,
-   "fim": 17.28
-  },
-  {
-   "t": "poderia",
-   "inicio": 17.32,
-   "fim": 17.6
-  },
-  {
-   "t": "publicar",
-   "inicio": 17.68,
-   "fim": 18.08
-  },
-  {
-   "t": "de",
-   "inicio": 18.16,
-   "fim": 18.24
-  },
-  {
-   "t": "graça,",
-   "inicio": 18.32,
-   "fim": 18.88
-  },
-  {
-   "t": "por",
-   "inicio": 18.96,
-   "fim": 19.04
-  },
-  {
-   "t": "nove",
-   "inicio": 19.12,
-   "fim": 19.44
-  },
-  {
-   "t": "anos,",
-   "inicio": 19.52,
-   "fim": 20.08
-  },
-  {
-   "t": "tudo",
-   "inicio": 20.16,
-   "fim": 20.32
-  },
-  {
-   "t": "o",
-   "inicio": 20.347,
-   "fim": 20.373
-  },
-  {
-   "t": "que",
-   "inicio": 20.4,
-   "fim": 20.48
-  },
-  {
-   "t": "ele",
-   "inicio": 20.52,
-   "fim": 20.56
-  },
-  {
-   "t": "escrevesse.",
-   "inicio": 20.64,
-   "fim": 21.44
-  },
-  {
-   "t": "Em",
-   "inicio": 21.68,
-   "fim": 21.84
-  },
-  {
-   "t": "quatro",
-   "inicio": 21.88,
-   "fim": 22.08
-  },
-  {
-   "t": "de",
-   "inicio": 22.16,
-   "fim": 22.24
-  },
-  {
-   "t": "outubro,",
-   "inicio": 22.32,
-   "fim": 22.8
-  },
-  {
-   "t": "faltava",
-   "inicio": 22.88,
-   "fim": 23.28
-  },
-  {
-   "t": "menos",
-   "inicio": 23.36,
-   "fim": 23.6
-  },
-  {
-   "t": "de",
-   "inicio": 23.68,
-   "fim": 23.76
-  },
-  {
-   "t": "um",
-   "inicio": 23.8,
-   "fim": 23.84
-  },
-  {
-   "t": "mês.",
-   "inicio": 23.92,
-   "fim": 24.4
-  },
-  {
-   "t": "Contratou",
-   "inicio": 24.56,
-   "fim": 24.96
-  },
-  {
-   "t": "uma",
-   "inicio": 25.0,
-   "fim": 25.04
-  },
-  {
-   "t": "estenógrafa,",
-   "inicio": 25.12,
-   "fim": 25.92
-  },
-  {
-   "t": "Anna",
-   "inicio": 26.0,
-   "fim": 26.16
-  },
-  {
-   "t": "Snítkina.",
-   "inicio": 26.24,
-   "fim": 27.04
-  },
-  {
-   "t": "Ele",
-   "inicio": 27.12,
-   "fim": 27.28
-  },
-  {
-   "t": "ditava,",
-   "inicio": 27.4,
-   "fim": 28.0
-  },
-  {
-   "t": "ela",
-   "inicio": 28.08,
-   "fim": 28.24
-  },
-  {
-   "t": "anotava.",
-   "inicio": 28.28,
-   "fim": 29.04
-  },
-  {
-   "t": "Em",
-   "inicio": 29.12,
-   "fim": 29.28
-  },
-  {
-   "t": "vinte",
-   "inicio": 29.36,
-   "fim": 29.52
+   "fim": 13.44
   },
   {
    "t": "e",
-   "inicio": 29.6,
-   "fim": 29.68
+   "inicio": 13.493,
+   "fim": 13.547
   },
   {
-   "t": "seis",
-   "inicio": 29.72,
-   "fim": 29.84
+   "t": "seis.",
+   "inicio": 13.6,
+   "fim": 14.32
   },
   {
-   "t": "dias,",
-   "inicio": 30.0,
-   "fim": 30.4
+   "t": "Se",
+   "inicio": 14.387,
+   "fim": 14.4
   },
   {
-   "t": "O",
-   "inicio": 30.44,
-   "fim": 30.48
+   "t": "atrasasse,",
+   "inicio": 14.48,
+   "fim": 15.28
   },
   {
-   "t": "Jogador",
-   "inicio": 30.52,
-   "fim": 30.96
+   "t": "nas",
+   "inicio": 15.36,
+   "fim": 15.44
   },
   {
-   "t": "estava",
-   "inicio": 31.04,
-   "fim": 31.28
+   "t": "palavras",
+   "inicio": 15.52,
+   "fim": 15.84
   },
   {
-   "t": "pronto:",
-   "inicio": 31.44,
-   "fim": 32.08
+   "t": "do",
+   "inicio": 15.92,
+   "fim": 16.08
   },
   {
-   "t": "um",
-   "inicio": 32.12,
-   "fim": 32.16
+   "t": "próprio",
+   "inicio": 16.12,
+   "fim": 16.4
   },
   {
-   "t": "romance",
-   "inicio": 32.24,
-   "fim": 32.64
+   "t": "Dostoiévski,",
+   "inicio": 16.44,
+   "fim": 17.36
   },
   {
-   "t": "sobre",
-   "inicio": 32.72,
-   "fim": 32.88
+   "t": "o",
+   "inicio": 17.4,
+   "fim": 17.44
   },
   {
-   "t": "um",
-   "inicio": 32.96,
-   "fim": 33.0
+   "t": "editor",
+   "inicio": 17.64,
+   "fim": 17.84
   },
   {
-   "t": "homem",
-   "inicio": 33.04,
-   "fim": 33.28
+   "t": "poderia",
+   "inicio": 17.92,
+   "fim": 18.24
   },
   {
-   "t": "que",
-   "inicio": 33.36,
-   "fim": 33.44
+   "t": "publicar",
+   "inicio": 18.4,
+   "fim": 18.64
   },
   {
-   "t": "perde",
-   "inicio": 33.52,
-   "fim": 33.76
+   "t": "de",
+   "inicio": 18.72,
+   "fim": 18.88
+  },
+  {
+   "t": "graça,",
+   "inicio": 19.0,
+   "fim": 19.52
+  },
+  {
+   "t": "por",
+   "inicio": 19.6,
+   "fim": 19.68
+  },
+  {
+   "t": "nove",
+   "inicio": 19.76,
+   "fim": 20.08
+  },
+  {
+   "t": "anos,",
+   "inicio": 20.24,
+   "fim": 20.72
   },
   {
    "t": "tudo",
-   "inicio": 33.92,
-   "fim": 34.16
+   "inicio": 20.76,
+   "fim": 20.96
   },
   {
-   "t": "na",
-   "inicio": 34.2,
-   "fim": 34.24
+   "t": "o",
+   "inicio": 20.987,
+   "fim": 21.013
   },
   {
-   "t": "roleta.",
-   "inicio": 34.32,
-   "fim": 35.12
-  },
-  {
-   "t": "E,",
-   "inicio": 35.257,
-   "fim": 35.44
-  },
-  {
-   "t": "em",
-   "inicio": 35.52,
-   "fim": 35.6
-  },
-  {
-   "t": "fevereiro,",
-   "inicio": 35.68,
-   "fim": 36.32
-  },
-  {
-   "t": "Dostoiévski",
-   "inicio": 36.4,
-   "fim": 37.12
-  },
-  {
-   "t": "se",
-   "inicio": 37.2,
-   "fim": 37.28
-  },
-  {
-   "t": "casou",
-   "inicio": 37.4,
-   "fim": 37.6
-  },
-  {
-   "t": "com",
-   "inicio": 37.68,
-   "fim": 37.76
-  },
-  {
-   "t": "a",
-   "inicio": 37.8,
-   "fim": 37.84
-  },
-  {
-   "t": "estenógrafa.",
-   "inicio": 37.88,
-   "fim": 38.8
-  },
-  {
-   "t": "Vinte",
-   "inicio": 38.944,
-   "fim": 39.12
-  },
-  {
-   "t": "anos",
-   "inicio": 39.2,
-   "fim": 39.44
-  },
-  {
-   "t": "antes,",
-   "inicio": 39.52,
-   "fim": 39.92
+   "t": "que",
+   "inicio": 21.04,
+   "fim": 21.12
   },
   {
    "t": "ele",
-   "inicio": 40.0,
+   "inicio": 21.16,
+   "fim": 21.2
+  },
+  {
+   "t": "escrevesse.",
+   "inicio": 21.24,
+   "fim": 22.16
+  },
+  {
+   "t": "Em",
+   "inicio": 22.48,
+   "fim": 22.64
+  },
+  {
+   "t": "quatro",
+   "inicio": 22.68,
+   "fim": 22.88
+  },
+  {
+   "t": "de",
+   "inicio": 22.96,
+   "fim": 23.04
+  },
+  {
+   "t": "outubro,",
+   "inicio": 23.12,
+   "fim": 23.6
+  },
+  {
+   "t": "faltava",
+   "inicio": 23.64,
+   "fim": 24.08
+  },
+  {
+   "t": "menos",
+   "inicio": 24.2,
+   "fim": 24.4
+  },
+  {
+   "t": "de",
+   "inicio": 24.48,
+   "fim": 24.52
+  },
+  {
+   "t": "um",
+   "inicio": 24.56,
+   "fim": 24.6
+  },
+  {
+   "t": "mês.",
+   "inicio": 24.64,
+   "fim": 25.04
+  },
+  {
+   "t": "Contratou",
+   "inicio": 25.36,
+   "fim": 25.76
+  },
+  {
+   "t": "uma",
+   "inicio": 25.84,
+   "fim": 25.92
+  },
+  {
+   "t": "estenógrafa,",
+   "inicio": 26.0,
+   "fim": 26.8
+  },
+  {
+   "t": "Anna",
+   "inicio": 26.92,
+   "fim": 27.04
+  },
+  {
+   "t": "Snítkina.",
+   "inicio": 27.12,
+   "fim": 27.84
+  },
+  {
+   "t": "Ele",
+   "inicio": 28.0,
+   "fim": 28.16
+  },
+  {
+   "t": "ditava,",
+   "inicio": 28.24,
+   "fim": 28.96
+  },
+  {
+   "t": "ela",
+   "inicio": 29.04,
+   "fim": 29.12
+  },
+  {
+   "t": "anotava.",
+   "inicio": 29.2,
+   "fim": 29.88
+  },
+  {
+   "t": "Em",
+   "inicio": 30.08,
+   "fim": 30.24
+  },
+  {
+   "t": "vinte",
+   "inicio": 30.32,
+   "fim": 30.56
+  },
+  {
+   "t": "e",
+   "inicio": 30.6,
+   "fim": 30.64
+  },
+  {
+   "t": "seis",
+   "inicio": 30.72,
+   "fim": 30.88
+  },
+  {
+   "t": "dias,",
+   "inicio": 30.96,
+   "fim": 31.44
+  },
+  {
+   "t": "O",
+   "inicio": 31.48,
+   "fim": 31.52
+  },
+  {
+   "t": "Jogador",
+   "inicio": 31.6,
+   "fim": 32.08
+  },
+  {
+   "t": "estava",
+   "inicio": 32.16,
+   "fim": 32.4
+  },
+  {
+   "t": "pronto:",
+   "inicio": 32.56,
+   "fim": 33.2
+  },
+  {
+   "t": "um",
+   "inicio": 33.28,
+   "fim": 33.32
+  },
+  {
+   "t": "romance",
+   "inicio": 33.36,
+   "fim": 33.84
+  },
+  {
+   "t": "sobre",
+   "inicio": 33.88,
+   "fim": 34.08
+  },
+  {
+   "t": "um",
+   "inicio": 34.12,
+   "fim": 34.16
+  },
+  {
+   "t": "homem",
+   "inicio": 34.24,
+   "fim": 34.48
+  },
+  {
+   "t": "que",
+   "inicio": 34.56,
+   "fim": 34.64
+  },
+  {
+   "t": "perde",
+   "inicio": 34.72,
+   "fim": 34.96
+  },
+  {
+   "t": "tudo",
+   "inicio": 35.2,
+   "fim": 35.44
+  },
+  {
+   "t": "na",
+   "inicio": 35.48,
+   "fim": 35.52
+  },
+  {
+   "t": "roleta.",
+   "inicio": 35.6,
+   "fim": 36.2
+  },
+  {
+   "t": "E,",
+   "inicio": 36.544,
+   "fim": 36.8
+  },
+  {
+   "t": "em",
+   "inicio": 36.88,
+   "fim": 36.96
+  },
+  {
+   "t": "fevereiro,",
+   "inicio": 37.04,
+   "fim": 37.68
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 37.72,
+   "fim": 38.4
+  },
+  {
+   "t": "se",
+   "inicio": 38.48,
+   "fim": 38.56
+  },
+  {
+   "t": "casou",
+   "inicio": 38.68,
+   "fim": 38.96
+  },
+  {
+   "t": "com",
+   "inicio": 39.0,
+   "fim": 39.04
+  },
+  {
+   "t": "a",
+   "inicio": 39.067,
+   "fim": 39.093
+  },
+  {
+   "t": "estenógrafa.",
+   "inicio": 39.12,
    "fim": 40.08
   },
   {
-   "t": "tinha",
+   "t": "Um",
    "inicio": 40.16,
    "fim": 40.24
   },
   {
-   "t": "escrito",
+   "t": "prazo",
    "inicio": 40.32,
-   "fim": 40.64
+   "fim": 40.56
   },
   {
-   "t": "um",
-   "inicio": 40.68,
-   "fim": 40.72
-  },
-  {
-   "t": "pesadelo",
-   "inicio": 40.8,
+   "t": "impossível",
+   "inicio": 40.64,
    "fim": 41.44
   },
   {
-   "t": "de",
-   "inicio": 41.48,
-   "fim": 41.52
+   "t": "deu",
+   "inicio": 41.52,
+   "fim": 41.627
   },
   {
-   "t": "repartição:",
-   "inicio": 41.6,
-   "fim": 42.56
+   "t": "a",
+   "inicio": 41.653,
+   "fim": 41.68
+  },
+  {
+   "t": "Dostoiévski",
+   "inicio": 41.72,
+   "fim": 42.4
   },
   {
    "t": "um",
-   "inicio": 42.64,
-   "fim": 42.72
+   "inicio": 42.44,
+   "fim": 42.48
   },
   {
-   "t": "homem",
-   "inicio": 42.84,
-   "fim": 43.04
+   "t": "romance...",
+   "inicio": 42.6,
+   "fim": 43.36
   },
   {
-   "t": "que",
-   "inicio": 43.12,
-   "fim": 43.2
+   "t": "e",
+   "inicio": 43.387,
+   "fim": 43.413
   },
   {
-   "t": "perde",
-   "inicio": 43.28,
-   "fim": 43.44
+   "t": "uma",
+   "inicio": 43.44,
+   "fim": 43.52
+  },
+  {
+   "t": "esposa.",
+   "inicio": 43.6,
+   "fim": 44.48
+  },
+  {
+   "t": "E",
+   "inicio": 44.507,
+   "fim": 44.533
+  },
+  {
+   "t": "você:",
+   "inicio": 44.56,
+   "fim": 45.2
   },
   {
    "t": "o",
-   "inicio": 43.52,
-   "fim": 43.6
+   "inicio": 45.24,
+   "fim": 45.28
   },
   {
-   "t": "próprio",
-   "inicio": 43.68,
-   "fim": 44.0
+   "t": "que",
+   "inicio": 45.32,
+   "fim": 45.36
   },
   {
-   "t": "lugar",
-   "inicio": 44.133,
-   "fim": 44.4
+   "t": "já",
+   "inicio": 45.44,
+   "fim": 45.6
   },
   {
-   "t": "para",
-   "inicio": 44.48,
-   "fim": 44.56
-  },
-  {
-   "t": "alguém",
-   "inicio": 44.64,
-   "fim": 44.84
-  },
-  {
-   "t": "idêntico",
-   "inicio": 44.88,
-   "fim": 45.44
-  },
-  {
-   "t": "a",
-   "inicio": 45.48,
-   "fim": 45.52
-  },
-  {
-   "t": "ele.",
-   "inicio": 45.64,
-   "fim": 46.24
-  },
-  {
-   "t": "O",
-   "inicio": 46.28,
-   "fim": 46.32
-  },
-  {
-   "t": "Duplo,",
-   "inicio": 46.48,
-   "fim": 46.96
-  },
-  {
-   "t": "de",
-   "inicio": 47.04,
-   "fim": 47.12
-  },
-  {
-   "t": "Fiódor",
-   "inicio": 47.2,
-   "fim": 47.52
-  },
-  {
-   "t": "Dostoiévski,",
-   "inicio": 47.6,
-   "fim": 48.48
+   "t": "fez",
+   "inicio": 45.68,
+   "fim": 45.84
   },
   {
    "t": "em",
-   "inicio": 48.56,
-   "fim": 48.64
+   "inicio": 45.88,
+   "fim": 45.92
   },
   {
-   "t": "nova",
-   "inicio": 48.72,
-   "fim": 48.88
-  },
-  {
-   "t": "tradução",
-   "inicio": 48.96,
-   "fim": 49.44
-  },
-  {
-   "t": "direta",
-   "inicio": 49.52,
-   "fim": 49.92
-  },
-  {
-   "t": "do",
-   "inicio": 49.96,
-   "fim": 50.0
-  },
-  {
-   "t": "russo.",
-   "inicio": 50.08,
-   "fim": 50.64
-  },
-  {
-   "t": "Leia",
-   "inicio": 50.72,
-   "fim": 50.96
-  },
-  {
-   "t": "a",
-   "inicio": 51.02,
-   "fim": 51.08
-  },
-  {
-   "t": "amostra",
-   "inicio": 51.14,
-   "fim": 51.36
-  },
-  {
-   "t": "grátis:",
-   "inicio": 51.44,
-   "fim": 52.08
-  },
-  {
-   "t": "número",
-   "inicio": 52.187,
-   "fim": 52.4
-  },
-  {
-   "t": "zero",
-   "inicio": 52.48,
-   "fim": 52.64
-  },
-  {
-   "t": "um,",
-   "inicio": 52.72,
-   "fim": 53.04
-  },
-  {
-   "t": "no",
-   "inicio": 53.08,
-   "fim": 53.12
-  },
-  {
-   "t": "link",
-   "inicio": 53.2,
-   "fim": 53.36
+   "t": "cima",
+   "inicio": 46.0,
+   "fim": 46.16
   },
   {
    "t": "da",
-   "inicio": 53.44,
-   "fim": 53.52
+   "inicio": 46.2,
+   "fim": 46.24
   },
   {
-   "t": "bio.",
-   "inicio": 53.6,
-   "fim": 54.08
+   "t": "hora?",
+   "inicio": 46.32,
+   "fim": 46.8
   }
  ]
 }
