@@ -1071,13 +1071,20 @@
         "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
         "modelo": "eleven_v4"
       },
-      "_nota": "15/12/2026: série Palavras que saíram de livros, gancho 4 aprovado. O bolo: só 'segundo o dicionário' (Priberam); nenhuma fonte explica como o bolo ganhou o nome.",
+      "_nota": "15/12/2026: série Palavras que saíram de livros, gancho 4 aprovado. O bolo: só 'segundo o dicionário' (Priberam); nenhuma fonte explica como o bolo ganhou o nome. 17/12: vídeo de alcance (regra do Mestre): termina no bolo, sem Leskov, sem livro e sem chamada.",
       "roteiro": [
         {
           "id": "gancho",
           "tipo": "gancho",
           "fala": "O rocambole da padaria e a palavra rocambolesco têm o mesmo pai: um aventureiro de folhetim.",
           "insertos": [
+            {
+              "imagem": "historia/rocambole/rocambole-rua-a-noite-lampiao-1866.jpg",
+              "camadas": "ruaNoite",
+              "palavra": "rocambole",
+              "ate": "aventureiro",
+              "legenda": "Rocambole · gravura de 1866"
+            },
             {
               "imagem": "historia/rocambole/rocambole-dandi-e-fantasma-1866.jpg",
               "palavra": "aventureiro",
@@ -1120,9 +1127,16 @@
               "imagem": "historia/rocambole/ponson-du-terrail-retrato-monde-illustre-1871.jpg",
               "palavra": "Ponson",
               "legenda": "Ponson du Terrail",
-              "dur": 1.8,
+              "ate": "aventuras",
               "foco": "50% 25%",
               "mov": "sai"
+            },
+            {
+              "imagem": "historia/rocambole/rocambole-masmorra-1866.jpg",
+              "camadas": "masmorra",
+              "palavra": "aventuras",
+              "legenda": "Rocambole · gravura de 1866",
+              "dur": 2.6
             }
           ]
         },
@@ -1142,107 +1156,18 @@
           "inunda": "bolo"
         },
         {
-          "id": "russia",
-          "tipo": "contagem",
-          "fala": "Dezesseis anos depois, na Rússia, Leskov publicou uma vida tão rocambolesca quanto.",
-          "de": "1857",
-          "para": "1873",
-          "rotulo_de": "Rocambole",
-          "rotulo_para": "O Peregrino Encantado",
-          "texto": "16 anos depois",
-          "tom": "escuro",
-          "insertos": [
-            {
-              "imagem": "autores/leskov.jpg",
-              "palavra": "Leskov",
-              "legenda": "Nikolai Leskov",
-              "dur": 1.6,
-              "foco": "50% 30%",
-              "mov": "entra"
-            }
-          ]
-        },
-        {
-          "id": "homem",
-          "tipo": "gravura",
-          "fala": "Num barco no lago Ládoga, um homem enorme, de hábito de monge e bigode de hussardo, diz que a vida dele daria uma história.",
-          "imagem": "historia/ladoga/valaam-1864-sul.jpg",
-          "texto": "Hábito de monge,\nbigode de *hussardo*",
-          "insertos": [
-            {
-              "imagem": "historia/sertao-peregrino/russia-valaam-ermida-sao-nicolau-lago-1892.jpg",
-              "palavra": "barco",
-              "ate": "homem",
-              "legenda": "Lago Ládoga · gravura de 1892",
-              "mov": "esq"
-            },
-            {
-              "imagem": "historia/sertao-peregrino/russia-cossaco-do-volga-1889.jpg",
-              "palavra": "bigode",
-              "ate": "diz",
-              "legenda": "Cavaleiro russo · 1889",
-              "foco": "50% 30%",
-              "mov": "entra"
-            },
-            {
-              "imagem": "historia/sertao-peregrino/russia-troika-na-neve-sverchkov-1889.jpg",
-              "palavra": "diz",
-              "legenda": "Rússia · 1889",
-              "dur": 1.7,
-              "mov": "dir"
-            }
-          ]
-        },
-        {
-          "id": "servo",
+          "id": "fecho",
           "tipo": "cartela",
-          "fala": "Nasceu servo. Matou um monge sem querer, aos onze anos.",
-          "texto": "Matou um monge\n*aos onze anos*",
-          "tom": "claro",
-          "insertos": [
-            {
-              "imagem": "historia/sertao-peregrino/russia-mosteiro-pechersk-kiev-1889.jpg",
-              "palavra": "monge",
-              "legenda": "Mosteiro russo · 1889",
-              "dur": 2.1,
-              "mov": "sobe"
-            }
-          ]
-        },
-        {
-          "id": "profecia",
-          "tipo": "cartela",
-          "fala": "E o morto voltou em sonho para avisar: você vai perecer muitas vezes... e nunca vai perecer.",
-          "texto": "“Você vai perecer\nmuitas vezes\ne *nunca vai perecer*”",
-          "tamanho": 96,
-          "insertos": [
-            {
-              "imagem": "historia/sertao-peregrino/russia-valaam-sao-sergio-e-sao-germano-gravura-1892.jpg",
-              "palavra": "sonho",
-              "legenda": "Valaam · gravura de 1892",
-              "dur": 1.5,
-              "foco": "50% 40%",
-              "mov": "entra"
-            }
-          ]
-        },
-        {
-          "id": "cuide",
-          "tipo": "cartela",
-          "fala": "Rocambole que se cuide.",
-          "texto": "Rocambole\n*que se cuide*",
-          "tom": "claro",
+          "fala": "Da próxima vez que cortar um rocambole, lembre: ele tem nome de herói de folhetim.",
+          "texto": "nome de\n*herói de folhetim*",
           "tag": "warmly"
         },
         {
-          "id": "livro",
-          "tipo": "livro",
-          "fala": "O Peregrino Encantado, de Nikolai Leskov, em nova tradução direta do russo."
-        },
-        {
-          "id": "chamada",
-          "tipo": "chamada",
-          "fala": "Leia a amostra grátis: número zero dois, no link da bio."
+          "id": "pergunta",
+          "tipo": "cartela",
+          "fala": "Que outra palavra você usa sem saber que saiu de um livro?",
+          "texto": "que outra palavra\n*saiu de um livro*?",
+          "tom": "claro"
         }
       ],
       "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
@@ -1269,13 +1194,20 @@
         "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
         "modelo": "eleven_v4"
       },
-      "_nota": "15/12/2026: série A vida mais louca que um romance, gancho 5 aprovado. 'nem quatro meses depois': 29/10/1866 → 15/2/1867 (calendário juliano). Multa na versão da carta do próprio Dostoiévski.",
+      "_nota": "15/12/2026: série A vida mais louca que um romance, gancho 5 aprovado. 'nem quatro meses depois': 29/10/1866 → 15/2/1867 (calendário juliano). Multa na versão da carta do próprio Dostoiévski. 17/12: vídeo de alcance (regra do Mestre): termina no casamento, sem o desvio para O Duplo, sem livro e sem chamada.",
       "roteiro": [
         {
           "id": "gancho",
           "tipo": "gancho",
           "fala": "Dostoiévski ditou um romance inteiro em vinte e seis dias... e, nem quatro meses depois, casou com a moça que anotava.",
           "insertos": [
+            {
+              "imagem": "historia/jogador/roleta-interior-do-inferno-thackeray-1850.jpg",
+              "camadas": "roleta",
+              "palavra": "Dostoiévski",
+              "ate": "dias",
+              "legenda": "Roleta · gravura de 1850"
+            },
             {
               "imagem": "historia/subsolo-duplo/dostoievski-foto-1872.jpg",
               "palavra": "dias",
@@ -1359,17 +1291,10 @@
           "tom": "escuro",
           "insertos": [
             {
-              "imagem": "historia/jogador/roleta-interior-do-inferno-thackeray-1850.jpg",
-              "palavra": "romance",
-              "legenda": "Roleta · gravura de 1850",
-              "ate": "tudo",
-              "mov": "entra"
-            },
-            {
               "imagem": "historia/jogador/salao-do-kursaal-wiesbaden-1842.jpg",
-              "palavra": "tudo",
+              "palavra": "romance",
               "legenda": "Salão de jogo de Wiesbaden · 1842",
-              "dur": 1.4,
+              "dur": 2.6,
               "mov": "dir"
             }
           ]
@@ -1384,38 +1309,17 @@
           "inunda": "casou"
         },
         {
-          "id": "antes",
+          "id": "fecho",
           "tipo": "cartela",
-          "fala": "Vinte anos antes, ele tinha escrito um pesadelo de repartição:",
-          "texto": "Vinte anos antes,\num pesadelo de *repartição*",
-          "tag": "serious",
-          "insertos": [
-            {
-              "imagem": "historia/subsolo-duplo/funcionarios-reparticao-agin-1846.jpg",
-              "palavra": "pesadelo",
-              "legenda": "Ilustração de A. Ágin, 1846",
-              "dur": 1.8,
-              "mov": "sai"
-            }
-          ]
+          "fala": "Um prazo impossível deu a Dostoiévski um romance... e uma esposa.",
+          "texto": "um romance\n*e uma esposa*"
         },
         {
-          "id": "identico",
-          "tipo": "identico",
-          "fala": "um homem que perde o próprio lugar para alguém idêntico a ele.",
-          "carimbo": "Idêntico",
-          "nomeFicha": "Iákov Petróvitch Goliádkin",
-          "fonte": "sinopse do nº 01"
-        },
-        {
-          "id": "livro",
-          "tipo": "livro",
-          "fala": "O Duplo, de Fiódor Dostoiévski, em nova tradução direta do russo."
-        },
-        {
-          "id": "chamada",
-          "tipo": "chamada",
-          "fala": "Leia a amostra grátis: número zero um, no link da bio."
+          "id": "pergunta",
+          "tipo": "cartela",
+          "fala": "E você: o que já fez em cima da hora?",
+          "texto": "e você,\no que fez\n*em cima da hora*?",
+          "tom": "claro"
         }
       ]
     },
@@ -1557,20 +1461,19 @@
           "texto": "seis histórias\nde *gente comum*",
           "insertos": [
             {
-              "imagem": "historia/stifter-prefacio/avo-e-neto-no-caminho-da-floresta-kaiser-1869.jpg",
-              "palavra": "histórias",
-              "legenda": "Bunte Steine · ilustração de J. M. Kaiser, 1869",
-              "ate": "duas",
-              "foco": "50% 35%",
-              "mov": "sai"
+              "imagem": "historia/stifter-prefacio/criancas-abrigadas-da-tempestade-kaiser-1869.jpg",
+              "camadas": "criancas",
+              "particulas": "nenhuma",
+              "palavra": "duas",
+              "ate": "avó",
+              "legenda": "Bunte Steine · ilustração de J. M. Kaiser, 1869"
             },
             {
-              "imagem": "historia/stifter-prefacio/criancas-abrigadas-da-tempestade-kaiser-1869.jpg",
+              "imagem": "historia/stifter-prefacio/avo-e-neto-no-caminho-da-floresta-kaiser-1869.jpg",
+              "camadas": "avoNeto",
               "palavra": "avó",
               "legenda": "Bunte Steine · ilustração de J. M. Kaiser, 1869",
-              "dur": 2.2,
-              "foco": "50% 45%",
-              "mov": "entra"
+              "dur": 2.6
             }
           ]
         },
@@ -1625,13 +1528,20 @@
         "nome": "Jacob L. (biblioteca ElevenLabs), escolhida pelo Mestre em 29/11",
         "modelo": "eleven_v4"
       },
-      "_nota": "15/12/2026: série Palavras que saíram de livros, gancho 3 aprovado. Carta a Felice Bauer de 2/9/1913. 'Todos o amam' só no pesadelo do cap. X de O Duplo. Para não repetir o 73, aqui não entra o episódio do papel (cap. VIII).",
+      "_nota": "15/12/2026: série Palavras que saíram de livros, gancho 3 aprovado. Carta a Felice Bauer de 2/9/1913. 'Todos o amam' só no pesadelo do cap. X de O Duplo. Para não repetir o 73, aqui não entra o episódio do papel (cap. VIII). 17/12: vídeo de alcance (regra do Mestre): a segunda metade fica em Kafka e na palavra (noivado desfeito, instituto de seguros, a ordem de queimar, Brod), sem O Duplo, sem livro e sem chamada.",
       "roteiro": [
         {
           "id": "gancho",
           "tipo": "gancho",
           "fala": "Você chama de kafkiana a fila que não anda. Mas o próprio Kafka se dizia parente de sangue de outro escritor.",
           "insertos": [
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-reparticao-agin-1846.jpg",
+              "camadas": "reparticao",
+              "palavra": "Você",
+              "ate": "Kafka",
+              "legenda": "Repartição · ilustração de A. Ágin, 1846"
+            },
             {
               "imagem": "historia/kafka-parentes/praga-ponte-carlos-e-castelo-1912.jpg",
               "palavra": "Kafka",
@@ -1728,69 +1638,58 @@
           "tag": "serious"
         },
         {
-          "id": "antes",
+          "id": "noivo",
           "tipo": "cartela",
-          "fala": "Muito antes de Kafka, Dostoiévski já tinha posto um funcionário num pesadelo de repartição.",
-          "texto": "um *pesadelo*\nde repartição",
+          "fala": "Kafka também não. Ficou noivo de Felice em mil novecentos e catorze... e desmanchou o noivado seis semanas depois.",
+          "texto": "noivo em 1914,\n*seis semanas*",
           "tom": "claro",
-          "insertos": [
-            {
-              "imagem": "historia/subsolo-duplo/funcionario-escrevendo-agin-1846.jpg",
-              "palavra": "funcionário",
-              "legenda": "Ilustração de A. Ágin, 1846",
-              "dur": 2.5,
-              "mov": "sai"
-            }
-          ]
+          "fonte": "fontes.md › Séries de 15/12 › Kafkiano (17/12)"
         },
         {
-          "id": "lugar",
-          "tipo": "lugar",
-          "fala": "Petersburgo, mil oitocentos e quarenta e seis.",
-          "linha1": "Petersburgo",
-          "linha2": "1846"
-        },
-        {
-          "id": "identico",
-          "tipo": "identico",
-          "fala": "Goliádkin chega ao trabalho e encontra, na mesa em frente à dele, um homem idêntico.",
-          "carimbo": "Idêntico",
-          "nomeFicha": "Iákov Petróvitch Goliádkin",
-          "fonte": "fontes.md › O Duplo cap. VI"
-        },
-        {
-          "id": "sonho",
-          "tipo": "rosto",
-          "fala": "Num pesadelo, ele vê todos felizes com o outro. Todos o amam.",
-          "texto": "todos amam\n*o outro*",
-          "fonte": "fontes.md › O Duplo cap. X (só no sonho)",
+          "id": "seguros",
+          "tipo": "cartela",
+          "fala": "De dia, era funcionário de um instituto de seguros contra acidentes de trabalho, em Praga.",
+          "texto": "seguros contra\n*acidentes de trabalho*",
+          "fonte": "fontes.md › Séries de 15/12 › Kafkiano (17/12)",
           "insertos": [
             {
               "imagem": "historia/subsolo-duplo/funcionarios-sala-agin-1846.jpg",
-              "palavra": "Todos",
-              "legenda": "Ilustração de A. Ágin, 1846",
-              "dur": 1.3,
-              "mov": "entra"
+              "camadas": "sala",
+              "palavra": "funcionário",
+              "legenda": "Repartição · ilustração de A. Ágin, 1846",
+              "dur": 2.8
             }
           ]
         },
         {
-          "id": "isso",
+          "id": "queimar",
           "tipo": "cartela",
-          "fala": "Isso, sim, é kafkiano. Em mil oitocentos e quarenta e seis.",
-          "texto": "kafkiano,\n*em 1846*",
+          "fala": "E deixou ordem para queimar os romances que não terminou.",
+          "texto": "ordem para\n*queimar*",
+          "tag": "serious",
           "tom": "claro",
-          "tag": "warmly"
+          "fonte": "fontes.md › Séries de 15/12 › Kafkiano (17/12)"
         },
         {
-          "id": "livro",
-          "tipo": "livro",
-          "fala": "O Duplo, de Fiódor Dostoiévski, em nova tradução direta do russo."
+          "id": "brod",
+          "tipo": "cartela",
+          "fala": "O amigo Max Brod não obedeceu... e publicou.",
+          "texto": "Max Brod\n*não obedeceu*",
+          "fonte": "fontes.md › Séries de 15/12 › Kafkiano (17/12)"
         },
         {
-          "id": "chamada",
-          "tipo": "chamada",
-          "fala": "Leia a amostra grátis: número zero um, no link da bio."
+          "id": "fecho",
+          "tipo": "cartela",
+          "fala": "Sem essa desobediência, talvez nem existisse a palavra kafkiano. E hoje ela serve até para fila de banco.",
+          "texto": "*kafkiano*:\naté fila de banco",
+          "tag": "warmly",
+          "tom": "claro"
+        },
+        {
+          "id": "pergunta",
+          "tipo": "cartela",
+          "fala": "Qual foi a situação mais kafkiana que você já viveu?",
+          "texto": "a sua situação\nmais *kafkiana*?"
         }
       ],
       "_nota_voz": "15/12/2026: Mestre vetou cochicho (tag whispers); narração regravada inteira numa tomada só, sem sussurro."
