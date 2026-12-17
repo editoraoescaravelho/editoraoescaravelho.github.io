@@ -1160,7 +1160,17 @@
           "tipo": "cartela",
           "fala": "Da próxima vez que cortar um rocambole, lembre: ele tem nome de herói de folhetim.",
           "texto": "nome de\n*herói de folhetim*",
-          "tag": "warmly"
+          "tag": "warmly",
+          "insertos": [
+            {
+              "imagem": "historia/rocambole/rocambole-dandi-e-fantasma-1866.jpg",
+              "palavra": "lembre",
+              "ate": "Que",
+              "legenda": "Rocambole · gravura de 1866",
+              "foco": "50% 25%",
+              "mov": "sai"
+            }
+          ]
         },
         {
           "id": "pergunta",
@@ -1643,7 +1653,23 @@
           "fala": "Kafka também não. Ficou noivo de Felice em mil novecentos e catorze... e desmanchou o noivado seis semanas depois.",
           "texto": "noivo em 1914,\n*seis semanas*",
           "tom": "claro",
-          "fonte": "fontes.md › Séries de 15/12 › Kafkiano (17/12)"
+          "fonte": "fontes.md › Séries de 15/12 › Kafkiano (17/12)",
+          "insertos": [
+            {
+              "imagem": "historia/kafka-parentes/praga-moldava-e-torres-da-cidade-velha-1912.jpg",
+              "palavra": "Kafka",
+              "ate": "Felice",
+              "legenda": "Praga · 1912",
+              "mov": "esq"
+            },
+            {
+              "imagem": "historia/kafka-parentes/praga-rua-com-torre-medieval-1912.jpg",
+              "palavra": "desmanchou",
+              "legenda": "Praga · 1912",
+              "dur": 2.2,
+              "mov": "sobe"
+            }
+          ]
         },
         {
           "id": "seguros",
@@ -1683,7 +1709,23 @@
           "fala": "Sem essa desobediência, talvez nem existisse a palavra kafkiano. E hoje ela serve até para fila de banco.",
           "texto": "*kafkiano*:\naté fila de banco",
           "tag": "warmly",
-          "tom": "claro"
+          "tom": "claro",
+          "insertos": [
+            {
+              "imagem": "historia/kafka-parentes/praga-hradschin-castelo-e-catedral-1912.jpg",
+              "palavra": "desobediência",
+              "ate": "kafkiano",
+              "legenda": "Praga · 1912",
+              "mov": "dir"
+            },
+            {
+              "imagem": "historia/subsolo-duplo/funcionarios-reparticao-agin-1846.jpg",
+              "camadas": "reparticao",
+              "palavra": "hoje",
+              "legenda": "Repartição · ilustração de A. Ágin, 1846",
+              "ate": "Qual"
+            }
+          ]
         },
         {
           "id": "pergunta",
