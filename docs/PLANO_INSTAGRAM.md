@@ -95,9 +95,15 @@ Regras do formato daqui pra frente:
 - Cenas genéricas do formato (14/12): `contagem` (o ano rola de uma obra à outra, ou o carimbo "o mesmo ano"), `versus` (em cima, no papel, a obra famosa; embaixo, no verde, o nosso livro), `gravura` (máscara dourada ou imagem de `public/historia`), `cartela`, `retrato`; o gancho aceita `cenario` "papel" ou "neve".
 - Lote de 14/12: 69 Dom Casmurro → Turmalin, 70 A Pequena Vendedora de Fósforos → Bergkristall, 71 Grande Sertão: Veredas → O Peregrino Encantado.
 
-## Mudança de estratégia: alcance amplo, o livro do selo entra no fim (Mestre, 15/12/2026)
+## Mudança de estratégia: alcance amplo (Mestre, 15/12/2026; corrigida em 17/12)
 
 **Objetivo agora: crescer o perfil.** O assunto do vídeo parte do que o público já conhece ou já sente; o livro do selo entra no fim, como ponte, e não é o assunto.
+
+**Correção do Mestre, 17/12/2026 (substitui o "livro entra no fim, como ponte"):** "não fazer uma quebra brusca de sair do conteúdo do vídeo para anunciar O Duplo, sem sentido. Eu já venho falando disso faz um tempo, desde o início. Tem vídeos que nem precisa fazer anúncio de livro nenhum, é só para crescer o perfil. O objetivo do vídeo é alcançar pessoas, crescer o perfil, e aí a gente faz um vídeo todo dedicado a somente os livros que estão à venda."
+- **Dois tipos de vídeo, separados.** Vídeo de **alcance** (a maioria): conta a história inteira e termina nela, no fecho ou numa pergunta que puxa comentário. Sem livro do selo, sem "amostra grátis", sem número no link da bio, nem na fala nem na legenda. Vídeo de **venda**: o vídeo inteiro é sobre um livro do selo (começo do livro, o livro pop-up, a história de dentro dele), do primeiro ao último segundo.
+- **O livro só aparece num vídeo de alcance quando ele já é o assunto** (ex.: o 76, cujo tema é o próprio prefácio de Bunte Steine). Teste: se tirar o livro do fim, o vídeo continua completo? Então ele sai.
+- **Proibido o desvio para vender**: "Dezoito anos antes, Dostoiévski já tinha escrito…", "Vinte anos antes, ele tinha escrito um pesadelo de repartição…", "Muito antes de Kafka, Dostoiévski já…". Se a frase existe só para chegar no livro, ela sai.
+- Aplicado na fila em 17/12: 73 já tinha sido postado com o desvio para O Duplo; 74, 75 e 77 perdem o fim com livro; 76 mantém (o livro é o assunto); 70 e 71 (SeGostouLeia) ficam para os dias de venda.
 
 | Conteúdo | Views |
 | --- | --- |
