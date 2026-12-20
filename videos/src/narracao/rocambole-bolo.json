@@ -1,0 +1,366 @@
+{
+ "arquivo": "audio/voz/rocambole-bolo.mp3",
+ "duracao": 22.204,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "39dce3203d04",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.64,
+   "palavras": [
+    0,
+    8
+   ]
+  },
+  {
+   "id": "estreia",
+   "inicio": 3.04,
+   "fim": 7.12,
+   "palavras": [
+    8,
+    21
+   ]
+  },
+  {
+   "id": "prisao",
+   "inicio": 7.632,
+   "fim": 10.28,
+   "palavras": [
+    21,
+    28
+   ]
+  },
+  {
+   "id": "adjetivo",
+   "inicio": 10.48,
+   "fim": 15.68,
+   "palavras": [
+    28,
+    40
+   ]
+  },
+  {
+   "id": "bolo",
+   "inicio": 16.048,
+   "fim": 18.96,
+   "palavras": [
+    40,
+    48
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 19.04,
+   "fim": 22.24,
+   "palavras": [
+    48,
+    60
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Esse",
+   "inicio": 0.0,
+   "fim": 0.24
+  },
+  {
+   "t": "bolo",
+   "inicio": 0.32,
+   "fim": 0.64
+  },
+  {
+   "t": "tem",
+   "inicio": 0.72,
+   "fim": 0.8
+  },
+  {
+   "t": "nome",
+   "inicio": 0.88,
+   "fim": 1.12
+  },
+  {
+   "t": "de",
+   "inicio": 1.16,
+   "fim": 1.2
+  },
+  {
+   "t": "bandido",
+   "inicio": 1.28,
+   "fim": 1.88
+  },
+  {
+   "t": "de",
+   "inicio": 1.92,
+   "fim": 2.0
+  },
+  {
+   "t": "folhetim.",
+   "inicio": 2.08,
+   "fim": 2.64
+  },
+  {
+   "t": "Rocambole",
+   "inicio": 3.04,
+   "fim": 3.52
+  },
+  {
+   "t": "estreou",
+   "inicio": 3.68,
+   "fim": 3.92
+  },
+  {
+   "t": "num",
+   "inicio": 4.0,
+   "fim": 4.08
+  },
+  {
+   "t": "jornal",
+   "inicio": 4.12,
+   "fim": 4.4
+  },
+  {
+   "t": "de",
+   "inicio": 4.44,
+   "fim": 4.48
+  },
+  {
+   "t": "Paris,",
+   "inicio": 4.56,
+   "fim": 5.04
+  },
+  {
+   "t": "em",
+   "inicio": 5.12,
+   "fim": 5.2
+  },
+  {
+   "t": "mil",
+   "inicio": 5.28,
+   "fim": 5.44
+  },
+  {
+   "t": "oitocentos",
+   "inicio": 5.52,
+   "fim": 6.08
+  },
+  {
+   "t": "e",
+   "inicio": 6.16,
+   "fim": 6.24
+  },
+  {
+   "t": "cinquenta",
+   "inicio": 6.32,
+   "fim": 6.56
+  },
+  {
+   "t": "e",
+   "inicio": 6.64,
+   "fim": 6.72
+  },
+  {
+   "t": "sete.",
+   "inicio": 6.84,
+   "fim": 7.12
+  },
+  {
+   "t": "Passou",
+   "inicio": 7.632,
+   "fim": 7.84
+  },
+  {
+   "t": "dez",
+   "inicio": 7.92,
+   "fim": 8.16
+  },
+  {
+   "t": "anos",
+   "inicio": 8.24,
+   "fim": 8.48
+  },
+  {
+   "t": "na",
+   "inicio": 8.56,
+   "fim": 8.64
+  },
+  {
+   "t": "prisão...",
+   "inicio": 8.68,
+   "fim": 9.52
+  },
+  {
+   "t": "e",
+   "inicio": 9.56,
+   "fim": 9.6
+  },
+  {
+   "t": "fugiu.",
+   "inicio": 9.68,
+   "fim": 10.28
+  },
+  {
+   "t": "As",
+   "inicio": 10.48,
+   "fim": 10.56
+  },
+  {
+   "t": "aventuras",
+   "inicio": 10.64,
+   "fim": 11.12
+  },
+  {
+   "t": "eram",
+   "inicio": 11.16,
+   "fim": 11.44
+  },
+  {
+   "t": "tão",
+   "inicio": 11.493,
+   "fim": 11.6
+  },
+  {
+   "t": "extraordinárias",
+   "inicio": 11.68,
+   "fim": 12.48
+  },
+  {
+   "t": "que",
+   "inicio": 12.56,
+   "fim": 12.64
+  },
+  {
+   "t": "o",
+   "inicio": 12.667,
+   "fim": 12.693
+  },
+  {
+   "t": "nome",
+   "inicio": 12.72,
+   "fim": 12.88
+  },
+  {
+   "t": "dele",
+   "inicio": 12.96,
+   "fim": 13.2
+  },
+  {
+   "t": "virou",
+   "inicio": 13.28,
+   "fim": 13.44
+  },
+  {
+   "t": "adjetivo:",
+   "inicio": 13.56,
+   "fim": 14.48
+  },
+  {
+   "t": "rocambolesco.",
+   "inicio": 14.56,
+   "fim": 15.68
+  },
+  {
+   "t": "E,",
+   "inicio": 16.048,
+   "fim": 16.24
+  },
+  {
+   "t": "segundo",
+   "inicio": 16.32,
+   "fim": 16.64
+  },
+  {
+   "t": "o",
+   "inicio": 16.667,
+   "fim": 16.693
+  },
+  {
+   "t": "dicionário,",
+   "inicio": 16.72,
+   "fim": 17.52
+  },
+  {
+   "t": "o",
+   "inicio": 17.56,
+   "fim": 17.6
+  },
+  {
+   "t": "nome",
+   "inicio": 17.68,
+   "fim": 17.92
+  },
+  {
+   "t": "virou",
+   "inicio": 18.0,
+   "fim": 18.24
+  },
+  {
+   "t": "bolo.",
+   "inicio": 18.32,
+   "fim": 18.96
+  },
+  {
+   "t": "Que",
+   "inicio": 19.04,
+   "fim": 19.12
+  },
+  {
+   "t": "outra",
+   "inicio": 19.16,
+   "fim": 19.36
+  },
+  {
+   "t": "palavra",
+   "inicio": 19.44,
+   "fim": 19.68
+  },
+  {
+   "t": "você",
+   "inicio": 19.76,
+   "fim": 20.0
+  },
+  {
+   "t": "usa",
+   "inicio": 20.08,
+   "fim": 20.32
+  },
+  {
+   "t": "sem",
+   "inicio": 20.4,
+   "fim": 20.64
+  },
+  {
+   "t": "saber",
+   "inicio": 20.68,
+   "fim": 21.04
+  },
+  {
+   "t": "que",
+   "inicio": 21.08,
+   "fim": 21.12
+  },
+  {
+   "t": "saiu",
+   "inicio": 21.2,
+   "fim": 21.44
+  },
+  {
+   "t": "de",
+   "inicio": 21.52,
+   "fim": 21.56
+  },
+  {
+   "t": "um",
+   "inicio": 21.6,
+   "fim": 21.64
+  },
+  {
+   "t": "livro?",
+   "inicio": 21.68,
+   "fim": 22.24
+  }
+ ]
+}

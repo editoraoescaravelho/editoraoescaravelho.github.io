@@ -14,7 +14,7 @@ import { NARRACOES } from "../narracao";
 // Sem cartela (só "numero", para data ou número que a fala não dá conta), sem livro, sem marca d'água, sem vinheta:
 // o vídeo termina na pergunta, sobre imagem. Roteiro em src/alcance.json; voz em src/narracao/<id>.json.
 
-type Plano = Omit<Inserto, "imagem" | "palavra"> & { imagem?: string; palavra: string; numero?: string };
+type Plano = Omit<Inserto, "imagem" | "palavra"> & { imagem?: string; palavra: string; numero?: string; /** imagem ainda não gerada: placa provisória (só prévia, nunca vai para a fila) */ pendente?: boolean };
 type Batida = { id: string; fala: string; tag?: string; planos: Plano[] };
 export type ReelAlcance = { id: string; trilha: string; roteiro: Batida[] };
 
@@ -41,6 +41,17 @@ export const planoAlcance = (r: ReelAlcance) => {
   return { nar, planos, total };
 };
 
+/** Placa no lugar de uma imagem que o Mestre ainda vai gerar: só para conferir tempo e ritmo na prévia. */
+const Pendente: React.FC<{ nome: string }> = ({ nome }) => (
+  <AbsoluteFill style={{ background: "repeating-linear-gradient(135deg, #2a2418 0 40px, #221d13 40px 80px)", alignItems: "center", justifyContent: "center" }}>
+    <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 46, color: COR.douradoClaro, textAlign: "center", padding: "0 80px", marginBottom: 500 }}>
+      imagem pendente
+      <br />
+      <span style={{ fontSize: 34, opacity: 0.8 }}>{nome.split("/").pop()}</span>
+    </div>
+  </AbsoluteFill>
+);
+
 const Numero: React.FC<{ texto: string }> = ({ texto }) => {
   const f = useCurrentFrame();
   const u = interpolate(f, [0, 10], [0, 1], clamp);
@@ -60,7 +71,7 @@ export const Alcance: React.FC<{ reel: string }> = ({ reel }) => {
     <AbsoluteFill style={{ backgroundColor: "#0B0906", fontVariantNumeric: "lining-nums" }}>
       {planos.map(({ p, ini, dur }, k) => (
         <Sequence key={k} from={ini} durationInFrames={dur} name={`${k + 1} ${p.camadas ?? p.imagem}`}>
-          <Quadro i={{ ...p, imagem: p.imagem ?? "", legenda: undefined }} indice={k} clarao={k > 0} />
+          {p.pendente ? <Pendente nome={p.imagem ?? ""} /> : <Quadro i={{ ...p, imagem: p.imagem ?? "", legenda: undefined }} indice={k} clarao={k > 0} />}
           {p.numero ? <Numero texto={p.numero} /> : null}
         </Sequence>
       ))}

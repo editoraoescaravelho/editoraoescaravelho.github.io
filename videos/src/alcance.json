@@ -101,6 +101,112 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rocambole-bolo",
+      "trilha": "audio/musica/gemini/gemini-16-cravo-ironia.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Rocambolesco / rocambole (Priberam, CNRTL, La Patrie 1857, La Résurrection de Rocambole)",
+      "_nota": "20/12/2026: o 74 em versão de 25 s no molde novo, com o bolo no primeiro quadro. As três imagens do bolo são geradas pelo Mestre no ChatGPT (prompts em instagram/fila/74-reels-palavras-rocambolesco/prompts.txt); enquanto não chegam, os planos marcados 'pendente' mostram uma placa. O 74 já foi ao ar: esta versão não é repostada (referência do molde).",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Esse bolo tem nome de bandido de folhetim.",
+          "planos": [
+            {
+              "imagem": "historia/rocambole/gerado-bolo-1-cortando.png",
+              "pendente": true,
+              "palavra": "Esse",
+              "mov": "entra",
+              "cor": false
+            },
+            {
+              "imagem": "historia/rocambole/rocambole-comboio-de-forcados-1866.jpg",
+              "palavra": "bandido",
+              "foco": "45% 50%",
+              "mov": "dir"
+            }
+          ]
+        },
+        {
+          "id": "estreia",
+          "fala": "Rocambole estreou num jornal de Paris, em mil oitocentos e cinquenta e sete.",
+          "planos": [
+            {
+              "camadas": "ruaNoite",
+              "palavra": "Rocambole",
+              "particulas": "poeira",
+              "mov": "esq"
+            }
+          ]
+        },
+        {
+          "id": "prisao",
+          "fala": "Passou dez anos na prisão... e fugiu.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/rocambole/rocambole-forcados-gerlier-1866.jpg",
+              "palavra": "Passou",
+              "foco": "60% 45%",
+              "mov": "entra"
+            },
+            {
+              "camadas": "masmorra",
+              "palavra": "fugiu",
+              "particulas": "poeira",
+              "mov": "dir"
+            }
+          ]
+        },
+        {
+          "id": "adjetivo",
+          "fala": "As aventuras eram tão extraordinárias que o nome dele virou adjetivo: rocambolesco.",
+          "planos": [
+            {
+              "imagem": "historia/rocambole/rocambole-esqueleto-1866.jpg",
+              "palavra": "aventuras",
+              "foco": "50% 40%",
+              "mov": "sai"
+            },
+            {
+              "imagem": "historia/rocambole/rocambole-dandi-e-fantasma-1866.jpg",
+              "palavra": "adjetivo",
+              "foco": "45% 30%",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "bolo",
+          "fala": "E, segundo o dicionário, o nome virou bolo.",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/rocambole/gerado-bolo-2-fatia.png",
+              "pendente": true,
+              "palavra": "E",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Que outra palavra você usa sem saber que saiu de um livro?",
+          "planos": [
+            {
+              "imagem": "historia/rocambole/gerado-bolo-3-jornal.png",
+              "pendente": true,
+              "palavra": "Que",
+              "mov": "sai"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
