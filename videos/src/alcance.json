@@ -1,0 +1,106 @@
+{
+  "_leia": "Reels de alcance no molde de 20/12/2026 (docs/PLANO_INSTAGRAM.md › Diagnóstico de retenção e molde novo). Composição Alcance-<id> (src/formatos/Alcance.tsx). Cada batida tem uma fala e os planos que a mostram; cada plano entra numa palavra da fala e vai até o próximo, então a tela é sempre imagem. Um texto só na tela: a legenda. Sem cartela (só 'numero' para data ou número que a fala não dá conta), sem livro, sem vinheta: termina na pergunta, sobre imagem. Plano: imagem (recorte vertical com câmera, 'foco' e 'mov') ou camadas (chave de src/camadas/index.ts). Imagem horizontal sempre recortada, nunca com faixa borrada. Narração: python3 scripts/gerar_voz.py <id>.",
+  "reels": [
+    {
+      "id": "stifter-vida-grande",
+      "trilha": "audio/musica/gemini/gemini-15-flauta-harpa-pastoral.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Stifter › Prefácio, lei suave; Bunte Steine (seis narrativas, 1853)",
+      "_nota": "20/12/2026: o 76 refeito no molde novo. Sem livro: o prefácio não está na nossa edição e vídeo de alcance não anuncia. Gancho e 'tempestade e vulcão menores': o mesmo prefácio (Projekt Gutenberg, cap. 2; fontes.md › Stifter › Prefácio, vida simples e vulcão).",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Uma vida simples é maior que um vulcão.",
+          "planos": [
+            {
+              "camadas": "avoNeto",
+              "palavra": "Uma",
+              "particulas": "poeira",
+              "sobe": 10
+            }
+          ]
+        },
+        {
+          "id": "quem",
+          "fala": "Quem pensava assim era o escritor Adalbert Stifter.",
+          "planos": [
+            {
+              "imagem": "historia/bergkristall/stifter-retrato-hein-1904.jpg",
+              "palavra": "Quem",
+              "foco": "50% 28%",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "grande",
+          "fala": "Para ele, grande era o correr da água, o verde da terra, o cintilar dos astros.",
+          "planos": [
+            {
+              "imagem": "historia/stifter-prefacio/boemerwald-riacho-na-floresta-hein-1904.jpg",
+              "palavra": "Para",
+              "foco": "38% 70%",
+              "mov": "esq"
+            },
+            {
+              "imagem": "historia/stifter-prefacio/boemerwald-riacho-e-prado-oberplan-hein-1904.jpg",
+              "palavra": "verde",
+              "foco": "70% 45%",
+              "mov": "sobe"
+            },
+            {
+              "imagem": "historia/stifter-prefacio/stifter-pintura-noite-de-lua-na-varzea.jpg",
+              "palavra": "cintilar",
+              "foco": "63% 40%",
+              "mov": "sai"
+            }
+          ]
+        },
+        {
+          "id": "menores",
+          "fala": "A tempestade e o vulcão? Esses eram menores.",
+          "tag": "serious",
+          "planos": [
+            {
+              "camadas": "criancas",
+              "palavra": "tempestade",
+              "particulas": "neve",
+              "mov": "dir",
+              "sobe": 9
+            }
+          ]
+        },
+        {
+          "id": "gente",
+          "fala": "E ele escreveu seis histórias de gente comum.",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/stifter-prefacio/menina-e-criancas-na-colina-kaiser-1869.jpg",
+              "palavra": "escreveu",
+              "foco": "50% 45%",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Que coisa pequena da sua vida é, na verdade, grande?",
+          "planos": [
+            {
+              "camadas": "avoNeto",
+              "palavra": "Que",
+              "particulas": "poeira",
+              "mov": "dir",
+              "sobe": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

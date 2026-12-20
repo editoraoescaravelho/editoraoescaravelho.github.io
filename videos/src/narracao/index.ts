@@ -73,6 +73,7 @@ import subsoloODuplo from "./subsolo-o-duplo.json";
 import rocambolePeregrino from "./rocambole-peregrino.json";
 import jogadorODuplo from "./jogador-o-duplo.json";
 import stifterVidaComum from "./stifter-vida-comum.json";
+import stifterVidaGrande from "./stifter-vida-grande.json";
 import kafkaODuplo from "./kafka-o-duplo.json";
 import pelotaoODuplo from "./pelotao-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
@@ -154,6 +155,7 @@ export const NARRACOES: Record<string, Narracao> = {
   "rocambole-peregrino": rocambolePeregrino as Narracao,
   "jogador-o-duplo": jogadorODuplo as Narracao,
   "stifter-vida-comum": stifterVidaComum as Narracao,
+  "stifter-vida-grande": stifterVidaGrande as Narracao,
   "kafka-o-duplo": kafkaODuplo as Narracao,
   "pelotao-o-duplo": pelotaoODuplo as Narracao,
 };

@@ -30,6 +30,8 @@ export type Inserto = {
   cor?: boolean;
   camadas?: keyof typeof CENAS_CAMADAS;
   particulas?: "neve" | "poeira" | "nenhuma";
+  /** só nas camadas: sobe a cena (em % da altura) para tirar as figuras de baixo da legenda */
+  sobe?: number;
 };
 
 const MOVS = ["entra", "esq", "sai", "dir", "sobe", "desce"] as const;
@@ -52,7 +54,7 @@ const transformDe = (mov: string, u: number) => {
 };
 
 /** Uma imagem em tela cheia, com câmera em movimento contínuo, tratada como foto de época. */
-export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) => {
+export const Quadro: React.FC<{ i: Inserto; indice: number; clarao?: boolean }> = ({ i, indice, clarao = true }) => {
   const frame = useCurrentFrame();
   const { durationInFrames: dur } = useVideoConfig();
   const u = interpolate(frame, [0, Math.max(dur, 1)], [0, 1], clamp);
@@ -63,7 +65,7 @@ export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) 
   return (
     <AbsoluteFill style={{ background: "#0B0906", overflow: "hidden" }}>
       {i.camadas ? (
-        <AbsoluteFill style={{ filter: filtro }}>
+        <AbsoluteFill style={{ filter: filtro, transform: i.sobe ? `translateY(-${i.sobe}%) scale(${1 + i.sobe / 50})` : undefined, transformOrigin: "50% 0%" }}>
           <CenaCamadas cena={CENAS_CAMADAS[i.camadas]} duracao={Math.max(dur, 45)} janela={{ x: 0, y: 0, w: 1080, h: 1920 }} moldura={false} frio={0} avancam neve={i.particulas !== "nenhuma"} particulas={i.particulas === "neve" ? "neve" : "poeira"} zoom={1.12} deriva={mov === "dir" ? 40 : -40} />
         </AbsoluteFill>
       ) : inteiro ? (
@@ -84,7 +86,7 @@ export const Quadro: React.FC<{ i: Inserto; indice: number }> = ({ i, indice }) 
       {/* luz quente que atravessa devagar: a foto parece viva, não um slide */}
       <AbsoluteFill style={{ background: `linear-gradient(${110 + u * 30}deg, rgba(255,214,150,0) 30%, rgba(255,214,150,0.13) 50%, rgba(255,214,150,0) 70%)`, mixBlendMode: "screen" }} />
       {/* clarão curto só no corte, decaindo (nunca pisca) */}
-      <AbsoluteFill style={{ background: "#FFE9C4", opacity: interpolate(frame, [0, 6], [0.22, 0], clamp), mixBlendMode: "screen" }} />
+      {clarao ? <AbsoluteFill style={{ background: "#FFE9C4", opacity: interpolate(frame, [0, 6], [0.22, 0], clamp), mixBlendMode: "screen" }} /> : null}
       {i.legenda ? (
         <div style={{ position: "absolute", left: 0, right: 0, textAlign: "center", top: inteiro ? 1318 : 1300, fontFamily: TITULO, fontWeight: 600, fontSize: 24, letterSpacing: "0.26em", textTransform: "uppercase", color: COR.douradoClaro, textShadow: "0 2px 10px rgba(0,0,0,0.85)", opacity: interpolate(frame, [3, 10], [0, 1], clamp) }}>
           <span style={{ background: "rgba(6,16,12,0.62)", padding: "6px 14px 6px 20px", borderRadius: 4 }}>{i.legenda}</span>

@@ -1,0 +1,356 @@
+{
+ "arquivo": "audio/voz/stifter-vida-grande.mp3",
+ "duracao": 21.708,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "bc8deef480fe",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.68,
+   "palavras": [
+    0,
+    8
+   ]
+  },
+  {
+   "id": "quem",
+   "inicio": 2.96,
+   "fim": 5.96,
+   "palavras": [
+    8,
+    16
+   ]
+  },
+  {
+   "id": "grande",
+   "inicio": 6.16,
+   "fim": 11.88,
+   "palavras": [
+    16,
+    32
+   ]
+  },
+  {
+   "id": "menores",
+   "inicio": 12.144,
+   "fim": 15.04,
+   "palavras": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "gente",
+   "inicio": 15.28,
+   "fim": 17.76,
+   "palavras": [
+    40,
+    48
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 18.08,
+   "fim": 21.76,
+   "palavras": [
+    48,
+    58
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Uma",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "vida",
+   "inicio": 0.24,
+   "fim": 0.48
+  },
+  {
+   "t": "simples",
+   "inicio": 0.64,
+   "fim": 1.12
+  },
+  {
+   "t": "é",
+   "inicio": 1.2,
+   "fim": 1.24
+  },
+  {
+   "t": "maior",
+   "inicio": 1.28,
+   "fim": 1.68
+  },
+  {
+   "t": "que",
+   "inicio": 1.76,
+   "fim": 1.84
+  },
+  {
+   "t": "um",
+   "inicio": 1.88,
+   "fim": 1.92
+  },
+  {
+   "t": "vulcão.",
+   "inicio": 1.96,
+   "fim": 2.68
+  },
+  {
+   "t": "Quem",
+   "inicio": 2.96,
+   "fim": 3.04
+  },
+  {
+   "t": "pensava",
+   "inicio": 3.12,
+   "fim": 3.44
+  },
+  {
+   "t": "assim",
+   "inicio": 3.56,
+   "fim": 3.84
+  },
+  {
+   "t": "era",
+   "inicio": 4.0,
+   "fim": 4.08
+  },
+  {
+   "t": "o",
+   "inicio": 4.12,
+   "fim": 4.16
+  },
+  {
+   "t": "escritor",
+   "inicio": 4.24,
+   "fim": 4.64
+  },
+  {
+   "t": "Adalbert",
+   "inicio": 4.8,
+   "fim": 5.28
+  },
+  {
+   "t": "Stifter.",
+   "inicio": 5.36,
+   "fim": 5.96
+  },
+  {
+   "t": "Para",
+   "inicio": 6.16,
+   "fim": 6.32
+  },
+  {
+   "t": "ele,",
+   "inicio": 6.4,
+   "fim": 6.88
+  },
+  {
+   "t": "grande",
+   "inicio": 6.96,
+   "fim": 7.36
+  },
+  {
+   "t": "era",
+   "inicio": 7.44,
+   "fim": 7.52
+  },
+  {
+   "t": "o",
+   "inicio": 7.56,
+   "fim": 7.6
+  },
+  {
+   "t": "correr",
+   "inicio": 7.68,
+   "fim": 7.92
+  },
+  {
+   "t": "da",
+   "inicio": 8.0,
+   "fim": 8.08
+  },
+  {
+   "t": "água,",
+   "inicio": 8.16,
+   "fim": 8.72
+  },
+  {
+   "t": "o",
+   "inicio": 8.76,
+   "fim": 8.8
+  },
+  {
+   "t": "verde",
+   "inicio": 8.96,
+   "fim": 9.28
+  },
+  {
+   "t": "da",
+   "inicio": 9.32,
+   "fim": 9.36
+  },
+  {
+   "t": "terra,",
+   "inicio": 9.52,
+   "fim": 10.08
+  },
+  {
+   "t": "o",
+   "inicio": 10.12,
+   "fim": 10.16
+  },
+  {
+   "t": "cintilar",
+   "inicio": 10.24,
+   "fim": 10.88
+  },
+  {
+   "t": "dos",
+   "inicio": 11.0,
+   "fim": 11.12
+  },
+  {
+   "t": "astros.",
+   "inicio": 11.24,
+   "fim": 11.88
+  },
+  {
+   "t": "A",
+   "inicio": 12.144,
+   "fim": 12.16
+  },
+  {
+   "t": "tempestade",
+   "inicio": 12.24,
+   "fim": 12.8
+  },
+  {
+   "t": "e",
+   "inicio": 12.88,
+   "fim": 12.907
+  },
+  {
+   "t": "o",
+   "inicio": 12.933,
+   "fim": 12.96
+  },
+  {
+   "t": "vulcão?",
+   "inicio": 13.0,
+   "fim": 13.64
+  },
+  {
+   "t": "Esses",
+   "inicio": 13.84,
+   "fim": 14.08
+  },
+  {
+   "t": "eram",
+   "inicio": 14.16,
+   "fim": 14.32
+  },
+  {
+   "t": "menores.",
+   "inicio": 14.4,
+   "fim": 15.04
+  },
+  {
+   "t": "E",
+   "inicio": 15.28,
+   "fim": 15.32
+  },
+  {
+   "t": "ele",
+   "inicio": 15.36,
+   "fim": 15.44
+  },
+  {
+   "t": "escreveu",
+   "inicio": 15.52,
+   "fim": 16.0
+  },
+  {
+   "t": "seis",
+   "inicio": 16.08,
+   "fim": 16.32
+  },
+  {
+   "t": "histórias",
+   "inicio": 16.4,
+   "fim": 16.88
+  },
+  {
+   "t": "de",
+   "inicio": 16.96,
+   "fim": 17.04
+  },
+  {
+   "t": "gente",
+   "inicio": 17.12,
+   "fim": 17.28
+  },
+  {
+   "t": "comum.",
+   "inicio": 17.36,
+   "fim": 17.76
+  },
+  {
+   "t": "Que",
+   "inicio": 18.08,
+   "fim": 18.16
+  },
+  {
+   "t": "coisa",
+   "inicio": 18.2,
+   "fim": 18.4
+  },
+  {
+   "t": "pequena",
+   "inicio": 18.48,
+   "fim": 18.88
+  },
+  {
+   "t": "da",
+   "inicio": 18.96,
+   "fim": 19.04
+  },
+  {
+   "t": "sua",
+   "inicio": 19.12,
+   "fim": 19.28
+  },
+  {
+   "t": "vida",
+   "inicio": 19.44,
+   "fim": 19.76
+  },
+  {
+   "t": "é,",
+   "inicio": 19.92,
+   "fim": 20.12
+  },
+  {
+   "t": "na",
+   "inicio": 20.16,
+   "fim": 20.24
+  },
+  {
+   "t": "verdade,",
+   "inicio": 20.32,
+   "fim": 21.04
+  },
+  {
+   "t": "grande?",
+   "inicio": 21.08,
+   "fim": 21.76
+  }
+ ]
+}
