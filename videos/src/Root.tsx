@@ -16,6 +16,7 @@ import { LIVRO_VIVO_QUADROS, LivroVivo } from "./filmes/LivroVivo";
 import { IDS_REELS, ReelCurto, planoReel, reelPorId } from "./formatos/ReelCurto";
 import { A as ALTURA_CARROSSEL, CARROSSEIS, Carrossel, L as LARGURA_SLIDE, numeroDeSlides } from "./carrossel/Carrossel";
 import { SeGostouLeia, planoSeGostou, pontePorId } from "./formatos/SeGostouLeia";
+import { Alcance, REELS_ALCANCE, planoAlcance, reelAlcance } from "./formatos/Alcance";
 import { Documentario, IDS_DOCS, docPorId, planoDoc } from "./documentario/Documentario";
 import { TesteCamadas } from "./documentario/CenaCamadas";
 import { CENAS_CAMADAS } from "./camadas";
@@ -81,6 +82,10 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ ponte: "noites-brancas-o-duplo" }}
         calculateMetadata={({ props }) => ({ durationInFrames: planoSeGostou(pontePorId(props.ponte)).total })}
       />
+      {/* Reels de alcance, molde de 20/12/2026 (src/alcance.json): só imagem e legenda, termina na pergunta */}
+      {REELS_ALCANCE.map(({ id }) => (
+        <Composition key={id} id={`Alcance-${id}`} component={Alcance} durationInFrames={600} fps={30} width={1080} height={1920} defaultProps={{ reel: id }} calculateMetadata={({ props }) => ({ durationInFrames: planoAlcance(reelAlcance(props.reel)).total })} />
+      ))}
       {/* Carrosséis do Instagram (4:5): um painel por carrossel, fatiado por scripts/fatiar_carrossel.py */}
       {CARROSSEIS.map((c) => (
         <Still key={c.id} id={`Carrossel-${c.id}`} component={Carrossel} width={LARGURA_SLIDE * numeroDeSlides(c)} height={ALTURA_CARROSSEL} defaultProps={{ id: c.id }} />

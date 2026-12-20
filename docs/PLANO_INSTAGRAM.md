@@ -231,3 +231,4 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Imagem horizontal: recortar/enquadrar em vertical ou usar as camadas, nunca com faixas borradas.
 - 20 a 25 s no total. Termina na pergunta, sobre imagem, sem vinheta.
 - Imagem que não existe em gravura de época (ex.: o bolo): prompt pronto para o Mestre gerar no ChatGPT, no estilo de gravura das outras cenas.
+- Feito em 20/12: o 76 refeito neste molde (`Alcance-stifter-vida-grande`); o 74 em versão de 25 s (`Alcance-rocambole-bolo`), esperando as 3 imagens do bolo (prompts em `instagram/fila/74-reels-palavras-rocambolesco/prompts.txt`). Pautas novas no molde: `docs/pautas_alcance.md`.

@@ -1,0 +1,58 @@
+REELS 74 (rocambole), versão de 25 s no molde novo: 3 imagens para gerar no ChatGPT
+====================================================================================
+
+Para quê: o vídeo abre no bolo (primeiro quadro) e termina nele. As outras cenas são as
+gravuras francesas de 1866 de "La Résurrection de Rocambole"; o bolo precisa parecer do
+mesmo livro, senão vira colagem.
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). Eu recorto para 9:16, então deixe o assunto
+  dentro dos 80% do meio da largura (as laterais podem ser cortadas).
+- O terço de baixo da imagem fica calmo (só mesa ou toalha), porque a legenda entra ali.
+- Uma imagem por conversa nova, ou peça "mesmo estilo da anterior" para as 3 saírem iguais.
+- Sem pessoas e sem rostos. Mão só na imagem 1.
+- Mandar os arquivos no chat com o número (1, 2, 3).
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+19th-century French wood engraving, in the style of the illustrations of a Paris serial
+novel published in 1866: black ink on slightly yellowed paper, fine parallel hatching and
+cross-hatching, strong contrast between dark and light areas, crisp engraved lines, no
+color, no gray wash, no photographic look. No text, no letters, no numbers, no logos, no
+signature, no border or frame. Portrait format 2:3.
+
+------------------------------------------------------------------------------------
+1 · PRIMEIRO QUADRO: o bolo sendo cortado (cena "Esse bolo tem nome de bandido de folhetim")
+------------------------------------------------------------------------------------
+[bloco de estilo] A Swiss roll cake (a rolled sponge cake with jam filling) on a plain
+round porcelain plate, on a simple wooden kitchen table in a 19th-century Parisian home.
+Seen from slightly above, three-quarter view. A hand in a plain shirt cuff (only the hand
+and wrist, no person) is cutting the first slice with a long knife; the cut face of the
+roll shows the spiral of filling very clearly, facing the viewer. A few crumbs on the
+table. Daylight from a window on the left, casting the shadow of the cake to the right.
+The cake and the knife occupy the middle of the image, between 25% and 65% of the height;
+the bottom third is plain table surface with wood grain only.
+
+------------------------------------------------------------------------------------
+2 · A FATIA (cena "E, segundo o dicionário, o nome virou bolo")
+------------------------------------------------------------------------------------
+[bloco de estilo] Close-up of a single slice of Swiss roll cake lying flat on a small
+porcelain dessert plate, the spiral of sponge and jam filling seen from the front, filling
+most of the width of the image. A small fork beside the plate. Plain wooden table,
+soft daylight from the left. The spiral is centered at about 40% of the height; the bottom
+third is plain table surface.
+
+------------------------------------------------------------------------------------
+3 · O BOLO E O FOLHETIM (fim, sob a pergunta "Que outra palavra você usa sem saber que saiu de um livro?")
+------------------------------------------------------------------------------------
+[bloco de estilo] On a wooden table: a whole Swiss roll cake on a long serving board,
+and beside it a folded 19th-century French newspaper, its columns shown only as fine
+engraved hatching lines with no readable letters, and a cup of coffee. Still life, calm,
+seen from slightly above. Light from a window on the left. The cake and the newspaper
+occupy the middle of the image, between 25% and 65% of the height; the bottom third is
+plain table surface.
+
+------------------------------------------------------------------------------------
+Opcional: se a imagem 1 ficar boa, passar no Google Flow (Image Extract) em 3 camadas
+(fundo da cozinha · prato e bolo · mão com a faca), como as outras gravuras: aí o primeiro
+quadro ganha profundidade (a faca vem para a frente).

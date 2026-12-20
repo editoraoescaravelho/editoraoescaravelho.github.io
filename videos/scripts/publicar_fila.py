@@ -44,9 +44,13 @@ for n, item in enumerate(fila, start=1):
             qtd = f"{k} imagens" if k > 1 else "1 imagem"
         linhas.append(f"| {n:02d} | `{pasta.name}` | {item['tipo']} | {qtd} | {item.get('nota', '')} |")
         continue
+    # prompts.txt (pedidos de imagem ao Mestre) não é gerado daqui: sobrevive à remontagem da pasta
+    guardados = {a.name: a.read_bytes() for a in pasta.glob("prompts*.txt")} if pasta.exists() else {}
     if pasta.exists():
         shutil.rmtree(pasta)
     pasta.mkdir(parents=True)
+    for nome, conteudo in guardados.items():
+        (pasta / nome).write_bytes(conteudo)
     if "post" in item:
         origem = videos / "out" / "carrosseis" / item["post"]
         if "--rerender" in sys.argv or not origem.exists():
