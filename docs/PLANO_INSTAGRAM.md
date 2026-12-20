@@ -212,3 +212,22 @@ Nenhum formato novo começa por conta própria. Ideia de formato vem como propos
 5. Versões curtas (15 a 30 s) dos Reels acima de 30 s: 05 Noites Brancas (40 s), 09 Leskov (32 s), 22 Turmalin (42 s), 23 Bergkristall (43 s), 26 Dickens (31 s), 28 Granit (35 s). Pasta `instagram/fila/<post>/reels_curto.mp4`.
 6. Para os próximos Reels: entregar duas aberturas (`reels.mp4` e `reels_b.mp4`) e legenda alternativa com "mande para quem..." em `legenda_b.txt`.
 7. Carrosséis "leia este se você" para cada livro do catálogo (01 a 06), com livros de comparação.
+
+## Diagnóstico de retenção e molde novo dos Reels (20/12/2026, pedido do Mestre)
+
+Números: 78 (pelotão) 340 views, 2 s de tempo médio em ~60 s; 73 (Subsolo) 264 views, 4 s em 55 s; 75 (O Jogador) 10 views; 77 (kafkiano) 18 views; 74 (rocambolesco) 92 views, 3 s em 37 s. A distribuição para não seguidores existe (74 teve 95% de não seguidores); o que derruba é a saída nos 3 primeiros segundos. Status da conta conferido pelo Mestre: recomendação liberada.
+
+Defeitos do molde atual (vistos no 74, repetidos em 73, 75, 77):
+1. O gancho fala de uma coisa e mostra outra (74: "o rocambole da padaria" sobre uma gravura de rua parada; o bolo nunca aparece).
+2. Cartelas repetidas para encher (74: "1857 / FOLHETIM" duas vezes; "virou bolo" duas vezes, com troca de fundo bege/verde no meio da frase).
+3. Metade final em texto sobre fundo liso, com a legenda repetindo as mesmas palavras embaixo: dois textos iguais disputando o olho.
+4. Gravura horizontal encaixada no quadro vertical com faixas borradas.
+5. Vinheta do logo depois da pergunta final: tempo morto na hora em que a pessoa decide comentar.
+
+Molde novo (vale para todo Reel de alcance a partir de agora):
+- Primeiro quadro = a imagem do que a primeira fala diz, já em movimento (camadas do Flow ou recorte com câmera), nada de texto grande no primeiro segundo.
+- Primeira fala de até 2 s, com o gancho inteiro (ex.: "Esse bolo tem nome de bandido de folhetim.").
+- Cada frase com uma imagem que mostre o que ela diz; nenhuma cartela repetida; um texto só na tela (a legenda palavra a palavra). Cartela só para número ou data que a fala não dá conta.
+- Imagem horizontal: recortar/enquadrar em vertical ou usar as camadas, nunca com faixas borradas.
+- 20 a 25 s no total. Termina na pergunta, sobre imagem, sem vinheta.
+- Imagem que não existe em gravura de época (ex.: o bolo): prompt pronto para o Mestre gerar no ChatGPT, no estilo de gravura das outras cenas.
