@@ -232,3 +232,4 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - 20 a 25 s no total. Termina na pergunta, sobre imagem, sem vinheta.
 - Imagem que não existe em gravura de época (ex.: o bolo): prompt pronto para o Mestre gerar no ChatGPT, no estilo de gravura das outras cenas.
 - Feito em 20/12: o 76 refeito neste molde (`Alcance-stifter-vida-grande`); o 74 em versão de 25 s (`Alcance-rocambole-bolo`), esperando as 3 imagens do bolo (prompts em `instagram/fila/74-reels-palavras-rocambolesco/prompts.txt`). Pautas novas no molde: `docs/pautas_alcance.md`.
+- Mestre, 20/12: origem das palavras não funciona; a série "palavras que saíram de livros" para aqui. Pesquisar temas de vários livros. Formato proposto para aprovação, "a frase fora de contexto" (gancho de estranhamento com citação real conferida no original): `docs/pautas_alcance.md`.

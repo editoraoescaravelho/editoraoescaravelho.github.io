@@ -9,7 +9,62 @@ Teste de cada pauta antes de propor: a primeira frase, sozinha e sem som, faz al
 
 ---
 
-## A. Os bombeiros que foram apagar o céu (recomendada para a próxima)
+## Proposta de formato: a frase fora de contexto (para aprovação do Mestre)
+
+O Mestre (20/12): origem das palavras não funciona (fim da série "palavras que saíram de livros"); pesquisar temas de vários livros;
+gancho que causa estranhamento, no estilo do vídeo do Newton ("quanto maior a massa, maior a atração"). Da referência só se aproveita
+a mecânica, nunca a piada: uma frase real de um clássico que, solta, parece absurda ou escandalosa, atribuída a um nome famoso;
+o vídeo mostra onde ela está e o que quer dizer de verdade. Toda frase é citação conferida no original (fontes.md › Frases fora de contexto),
+na nossa tradução. Mesmo molde de alcance (20 a 25 s, imagem em todo quadro, termina na pergunta, sem livro do selo).
+Imagens: as que faltam viram prompts no estilo de gravura (nunca rosto de pessoa real gerado).
+
+### Q1. "A frase mais bonita de Dostoiévski é uma zombaria" (O Idiota)
+1. A frase mais bonita de Dostoiévski é uma zombaria. — retrato de Dostoiévski (estoque `autores/dostoievski.jpg`)
+2. Em O Idiota, um rapaz doente pergunta ao príncipe, na frente de todos: — salão do século 19 com convidados, gravura (prompt)
+3. "É verdade que o senhor disse que a beleza salvará o mundo?" — o mesmo salão, mais perto, figuras de costas (prompt)
+4. E caçoa: ele só pensa assim porque está apaixonado. — moça na janela, de costas (prompt)
+5. Depois, a moça que ele ama o proíbe de repetir a frase numa festa. — mesa de recepção com velas (prompt)
+6. Que frase famosa você já citou sem saber de onde vinha? — volta ao retrato
+Fonte: fontes.md › Frases fora de contexto (ilibrary.ru, parte 3, cap. V; parte 4, cap. VI).
+
+### Q2. "Machado de Assis dedicou um livro a um verme"
+1. Machado de Assis dedicou um livro a um verme. — página de livro antigo com um verme sobre ela, gravura (prompt; primeiro quadro)
+2. "Ao verme que primeiro roeu as frias carnes do meu cadáver." — a página da dedicatória da 1ª edição, 1881 (scan do Wikisource: pedir ao Mestre ou archive.org)
+3. Quem assina é Brás Cubas, o narrador. Quando começa a contar, ele já morreu. — cemitério do Rio no século 19, gravura (prompt)
+4. E fecha o livro fazendo as contas da vida: — mesa com livro-caixa e pena (prompt)
+5. "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria." — a mesma mesa, a vela apagando (prompt)
+6. Você leria uma história contada por um morto? — volta à página com o verme
+Retrato de Machado: domínio público, mas o Wikimedia barra a sessão; pedir ao Mestre se quiser usar.
+
+### Q3. "Kafka disse que livro bom é o que dá um soco na sua cabeça"
+1. Kafka disse que livro bom é o que dá um soco na sua cabeça. — Praga antiga (estoque `kafka-parentes/`), câmera avançando
+2. Ele tinha vinte anos e escrevia a um amigo, em mil novecentos e quatro. — rua de Praga, outra gravura do estoque
+3. "Só deveríamos ler livros que nos mordem e nos picam." — livro aberto à luz de lampião (prompt)
+4. "Se o livro não nos acorda com um soco no crânio, para que ler?" — repartição em camadas (estoque `reparticao`)
+5. "Um livro tem de ser o machado para o mar congelado dentro de nós." — mar congelado rachando, um machado cravado no gelo (prompt)
+6. Qual livro te deu esse soco? — volta ao mar congelado
+Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md).
+
+### Q4. "Dom Quixote precisou de um escrivão para provar que era ele mesmo"
+1. Dom Quixote precisou de um escrivão para provar que era ele mesmo. — Dom Quixote de Doré, 1863 (archive.org, domínio público; baixar)
+2. Em mil seiscentos e catorze, um desconhecido publicou uma continuação falsa da história. — gráfica antiga, prensa (prompt) ou outra prancha de Doré
+3. No ano seguinte, Cervantes respondeu dentro do livro verdadeiro. — Quixote e Sancho a caminho (Doré)
+4. Dom Quixote encontra numa estalagem um personagem do livro falso... — estalagem (Doré)
+5. e faz o homem declarar, diante do alcaide e de um escrivão, que nunca o tinha visto. — mesa com escrivão escrevendo (prompt ou Doré)
+6. Já copiaram alguma ideia sua? — volta ao Quixote
+Conferir a data de 1614 antes de gravar (fontes.md).
+
+### Q5. "Preso no quarto, ele escreveu um livro de viagem"
+1. Preso no quarto, ele escreveu um livro de viagem. — quarto do século 18 com mapa na parede e mala, gravura (prompt; primeiro quadro)
+2. Em mil setecentos e noventa e quatro, o oficial Xavier de Maistre ficou detido numa cidadela de Turim, por causa de um duelo. — cidadela de Turim, gravura de época (procurar no archive.org)
+3. E fez do quarto um país: o criado, o cachorro e cada objeto viraram paisagem. — o cachorro junto à poltrona (prompt)
+4. São quarenta e dois capítulos curtos. — a escrivaninha, folhas espalhadas (prompt)
+5. O título: Viagem em volta do meu quarto. — folha de rosto da 1ª edição, 1795 (archive.org)
+6. Que canto da sua casa daria um livro? — volta ao quarto
+
+### Outros temas no mesmo molde (sem a mecânica da frase)
+
+## A. Os bombeiros que foram apagar o céu
 
 Fonte: `fontes.md` › Documentário: Krakatit, o nome do vulcão ([K] en.wikipedia, 1883 eruption of Krakatoa; [R] Royal Society, 1888). Nada do livro Krakatit.
 
@@ -27,24 +82,6 @@ Prompts (no estilo das gravuras de jornal ilustrado de 1883, preto e branco, hac
 - K2: open sea, a tiny sailing ship in the foreground, a huge column of volcanic smoke on the far horizon.
 
 Ressalva: "noite após noite" vem de «thousands of colour sketches» [K]; se preferir cautela, "um pintor desenhou esse céu, esboço após esboço".
-
----
-
-## B. A palavra robô nasceu de um pincel na boca
-
-Fonte: `fontes.md` › Documentário 3 (Čapek, "O slově robot", 1933; Merriam-Webster; cs.wikipedia Robota; ed. de 1923). Nada de R.U.R. à venda.
-
-| Fala | Imagem | Origem |
-| --- | --- | --- |
-| Esta capa foi feita pelo homem que inventou a palavra robô. | a capa de 1920 de Josef Čapek, câmera avançando | estoque `rur/capa-josef-capek-1920.jpg` (forte, gráfica, já é o objeto) |
-| Em mil novecentos e vinte, o irmão dele, Karel, escrevia uma peça sobre operários artificiais. | folha de rosto da 1ª edição | estoque `rur/folha-de-rosto-1920.jpg` |
-| Não sabia que nome dar a eles. | ateliê: cavalete, tela, paleta, um pintor de costas (silhueta anônima) | **prompt R1** (Mestre) |
-| O pintor nem tirou o pincel da boca: chama de robôs. | o mesmo ateliê, mais perto da tela e da paleta | **prompt R2** (Mestre) ou R1 com outro enquadramento |
-| Em tcheco, robota era o trabalho forçado dos camponeses. | camponeses curvados num campo, gravura | **prompt R3** (Mestre) |
-| Em mil novecentos e vinte e dois, a peça chegou a Nova York, e a palavra entrou no inglês. | fotos da montagem do Theatre Guild | estoque `rur/ny1922-ato1/2/3.jpg` |
-| Que palavra você gostaria de inventar? | a capa de novo (laço) | estoque |
-
-Cuidado: Josef é pessoa real; nas imagens geradas, só ateliê e silhueta de costas, nunca rosto.
 
 ---
 
