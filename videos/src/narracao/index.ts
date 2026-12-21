@@ -77,6 +77,7 @@ import stifterVidaGrande from "./stifter-vida-grande.json";
 import rocamboleBolo from "./rocambole-bolo.json";
 import fraseVerme from "./frase-verme.json";
 import fraseQuarto from "./frase-quarto.json";
+import fraseSoco from "./frase-soco.json";
 import kafkaODuplo from "./kafka-o-duplo.json";
 import pelotaoODuplo from "./pelotao-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
@@ -162,6 +163,7 @@ export const NARRACOES: Record<string, Narracao> = {
   "rocambole-bolo": rocamboleBolo as Narracao,
   "frase-verme": fraseVerme as Narracao,
   "frase-quarto": fraseQuarto as Narracao,
+  "frase-soco": fraseSoco as Narracao,
   "kafka-o-duplo": kafkaODuplo as Narracao,
   "pelotao-o-duplo": pelotaoODuplo as Narracao,
 };
