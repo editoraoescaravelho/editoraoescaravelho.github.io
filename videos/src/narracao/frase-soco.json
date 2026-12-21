@@ -1,431 +1,397 @@
 {
  "arquivo": "audio/voz/frase-soco.mp3",
- "duracao": 22.439,
+ "duracao": 21.159,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "17bd59f01012",
+ "marca": "07fbb5e686bd",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 3.4,
+   "fim": 2.88,
    "palavras": [
     0,
-    13
-   ]
-  },
-  {
-   "id": "quem",
-   "inicio": 3.68,
-   "fim": 7.08,
-   "palavras": [
-    13,
-    24
+    10
    ]
   },
   {
    "id": "revela",
-   "inicio": 7.28,
-   "fim": 11.2,
+   "inicio": 3.12,
+   "fim": 5.48,
    "palavras": [
-    24,
-    35
+    10,
+    16
    ]
   },
   {
-   "id": "morde",
-   "inicio": 11.728,
-   "fim": 16.2,
+   "id": "verdade",
+   "inicio": 5.84,
+   "fim": 10.08,
    "palavras": [
-    35,
-    50
+    16,
+    30
    ]
   },
   {
-   "id": "machado",
-   "inicio": 16.4,
-   "fim": 20.32,
+   "id": "contexto",
+   "inicio": 10.16,
+   "fim": 19.531,
    "palavras": [
-    50,
-    66
+    30,
+    62
    ]
   },
   {
    "id": "pergunta",
-   "inicio": 20.8,
-   "fim": 22.48,
+   "inicio": 19.6,
+   "fim": 21.2,
    "palavras": [
-    66,
-    73
+    62,
+    68
    ]
   }
  ],
  "palavras": [
   {
-   "t": "Se",
+   "t": "Livro",
    "inicio": 0.0,
-   "fim": 0.16
+   "fim": 0.32
   },
   {
-   "t": "um",
-   "inicio": 0.2,
-   "fim": 0.24
-  },
-  {
-   "t": "livro",
-   "inicio": 0.32,
-   "fim": 0.56
-  },
-  {
-   "t": "não",
-   "inicio": 0.6,
+   "t": "bom",
+   "inicio": 0.4,
    "fim": 0.72
   },
   {
-   "t": "te",
-   "inicio": 0.76,
-   "fim": 0.8
+   "t": "é",
+   "inicio": 0.88,
+   "fim": 0.907
   },
   {
-   "t": "dá",
-   "inicio": 0.88,
+   "t": "o",
+   "inicio": 0.933,
    "fim": 0.96
   },
   {
-   "t": "um",
-   "inicio": 1.08,
-   "fim": 1.2
+   "t": "que",
+   "inicio": 1.0,
+   "fim": 1.04
   },
   {
-   "t": "soco",
-   "inicio": 1.24,
+   "t": "serve",
+   "inicio": 1.2,
    "fim": 1.52
   },
   {
-   "t": "na",
-   "inicio": 1.56,
-   "fim": 1.6
+   "t": "pra",
+   "inicio": 1.6,
+   "fim": 1.68
   },
   {
-   "t": "cabeça,",
-   "inicio": 1.68,
-   "fim": 2.48
+   "t": "quebrar",
+   "inicio": 1.8,
+   "fim": 2.16
   },
   {
-   "t": "para",
-   "inicio": 2.56,
-   "fim": 2.64
+   "t": "o",
+   "inicio": 2.2,
+   "fim": 2.24
   },
   {
-   "t": "que",
-   "inicio": 2.72,
-   "fim": 2.8
-  },
-  {
-   "t": "ler?",
-   "inicio": 2.88,
-   "fim": 3.4
-  },
-  {
-   "t": "Quem",
-   "inicio": 3.68,
-   "fim": 3.84
-  },
-  {
-   "t": "escreveu",
-   "inicio": 3.88,
-   "fim": 4.24
-  },
-  {
-   "t": "isso",
-   "inicio": 4.32,
-   "fim": 4.56
-  },
-  {
-   "t": "tinha",
-   "inicio": 4.64,
-   "fim": 4.88
-  },
-  {
-   "t": "vinte",
-   "inicio": 4.96,
-   "fim": 5.2
-  },
-  {
-   "t": "anos,",
-   "inicio": 5.36,
-   "fim": 5.84
-  },
-  {
-   "t": "numa",
-   "inicio": 5.92,
-   "fim": 6.04
-  },
-  {
-   "t": "carta",
-   "inicio": 6.08,
-   "fim": 6.347
-  },
-  {
-   "t": "a",
-   "inicio": 6.373,
-   "fim": 6.4
-  },
-  {
-   "t": "um",
-   "inicio": 6.44,
-   "fim": 6.48
-  },
-  {
-   "t": "amigo.",
-   "inicio": 6.6,
-   "fim": 7.08
+   "t": "gelo.",
+   "inicio": 2.32,
+   "fim": 2.88
   },
   {
    "t": "Sabe",
-   "inicio": 7.28,
-   "fim": 7.44
+   "inicio": 3.12,
+   "fim": 3.28
   },
   {
-   "t": "quem?",
-   "inicio": 7.52,
-   "fim": 7.76
+   "t": "quem",
+   "inicio": 3.32,
+   "fim": 3.44
+  },
+  {
+   "t": "disse",
+   "inicio": 3.52,
+   "fim": 3.68
+  },
+  {
+   "t": "isso?",
+   "inicio": 3.76,
+   "fim": 4.2
   },
   {
    "t": "Franz",
-   "inicio": 8.16,
-   "fim": 8.48
+   "inicio": 4.4,
+   "fim": 4.72
   },
   {
-   "t": "Kafka,",
-   "inicio": 8.56,
-   "fim": 9.12
+   "t": "Kafka.",
+   "inicio": 4.8,
+   "fim": 5.48
   },
   {
-   "t": "em",
-   "inicio": 9.16,
+   "t": "Um",
+   "inicio": 5.84,
+   "fim": 5.92
+  },
+  {
+   "t": "livro",
+   "inicio": 6.0,
+   "fim": 6.32
+  },
+  {
+   "t": "tem",
+   "inicio": 6.48,
+   "fim": 6.64
+  },
+  {
+   "t": "de",
+   "inicio": 6.68,
+   "fim": 6.72
+  },
+  {
+   "t": "ser",
+   "inicio": 6.8,
+   "fim": 6.88
+  },
+  {
+   "t": "o",
+   "inicio": 6.92,
+   "fim": 6.96
+  },
+  {
+   "t": "machado",
+   "inicio": 7.16,
+   "fim": 7.6
+  },
+  {
+   "t": "para",
+   "inicio": 7.68,
+   "fim": 7.76
+  },
+  {
+   "t": "o",
+   "inicio": 7.8,
+   "fim": 7.84
+  },
+  {
+   "t": "mar",
+   "inicio": 7.92,
+   "fim": 8.0
+  },
+  {
+   "t": "congelado",
+   "inicio": 8.08,
+   "fim": 8.8
+  },
+  {
+   "t": "dentro",
+   "inicio": 8.88,
+   "fim": 9.04
+  },
+  {
+   "t": "de",
+   "inicio": 9.12,
    "fim": 9.2
   },
   {
-   "t": "Praga,",
-   "inicio": 9.36,
-   "fim": 9.84
-  },
-  {
-   "t": "em",
-   "inicio": 9.88,
-   "fim": 9.92
-  },
-  {
-   "t": "mil",
-   "inicio": 10.0,
+   "t": "nós.",
+   "inicio": 9.24,
    "fim": 10.08
   },
   {
-   "t": "novecentos",
+   "t": "Ele",
    "inicio": 10.16,
+   "fim": 10.24
+  },
+  {
+   "t": "tinha",
+   "inicio": 10.347,
    "fim": 10.56
   },
   {
+   "t": "vinte",
+   "inicio": 10.667,
+   "fim": 10.88
+  },
+  {
+   "t": "anos",
+   "inicio": 11.04,
+   "fim": 11.28
+  },
+  {
    "t": "e",
-   "inicio": 10.64,
-   "fim": 10.72
+   "inicio": 11.32,
+   "fim": 11.36
+  },
+  {
+   "t": "escreveu",
+   "inicio": 11.44,
+   "fim": 11.84
+  },
+  {
+   "t": "isso",
+   "inicio": 11.92,
+   "fim": 12.08
+  },
+  {
+   "t": "numa",
+   "inicio": 12.12,
+   "fim": 12.32
+  },
+  {
+   "t": "carta",
+   "inicio": 12.44,
+   "fim": 12.6
+  },
+  {
+   "t": "a",
+   "inicio": 12.64,
+   "fim": 12.667
+  },
+  {
+   "t": "um",
+   "inicio": 12.693,
+   "fim": 12.72
+  },
+  {
+   "t": "amigo,",
+   "inicio": 12.84,
+   "fim": 13.24
+  },
+  {
+   "t": "em",
+   "inicio": 13.28,
+   "fim": 13.44
+  },
+  {
+   "t": "mil",
+   "inicio": 13.48,
+   "fim": 13.52
+  },
+  {
+   "t": "novecentos",
+   "inicio": 13.6,
+   "fim": 14.08
+  },
+  {
+   "t": "e",
+   "inicio": 14.24,
+   "fim": 14.267
   },
   {
    "t": "quatro.",
-   "inicio": 10.76,
-   "fim": 11.2
+   "inicio": 14.293,
+   "fim": 15.0
   },
   {
    "t": "Na",
-   "inicio": 11.728,
-   "fim": 11.76
-  },
-  {
-   "t": "carta,",
-   "inicio": 11.84,
-   "fim": 12.4
-  },
-  {
-   "t": "ele",
-   "inicio": 12.48,
-   "fim": 12.56
-  },
-  {
-   "t": "diz",
-   "inicio": 12.64,
-   "fim": 12.8
-  },
-  {
-   "t": "que",
-   "inicio": 12.84,
-   "fim": 12.88
-  },
-  {
-   "t": "só",
-   "inicio": 12.96,
-   "fim": 13.04
-  },
-  {
-   "t": "deveríamos",
-   "inicio": 13.12,
-   "fim": 13.6
-  },
-  {
-   "t": "ler",
-   "inicio": 13.68,
-   "fim": 13.76
-  },
-  {
-   "t": "livros",
-   "inicio": 13.84,
-   "fim": 14.24
-  },
-  {
-   "t": "que",
-   "inicio": 14.28,
-   "fim": 14.32
-  },
-  {
-   "t": "nos",
-   "inicio": 14.4,
-   "fim": 14.56
-  },
-  {
-   "t": "mordem",
-   "inicio": 14.72,
+   "inicio": 15.04,
    "fim": 15.12
   },
   {
-   "t": "e",
-   "inicio": 15.28,
-   "fim": 15.32
+   "t": "mesma",
+   "inicio": 15.2,
+   "fim": 15.44
   },
   {
-   "t": "nos",
-   "inicio": 15.36,
-   "fim": 15.52
-  },
-  {
-   "t": "picam.",
+   "t": "carta,",
    "inicio": 15.6,
-   "fim": 16.2
+   "fim": 15.96
   },
   {
-   "t": "E",
+   "t": "diz",
+   "inicio": 16.0,
+   "fim": 16.16
+  },
+  {
+   "t": "que",
+   "inicio": 16.24,
+   "fim": 16.32
+  },
+  {
+   "t": "só",
    "inicio": 16.4,
    "fim": 16.48
   },
   {
-   "t": "que",
-   "inicio": 16.52,
-   "fim": 16.56
-  },
-  {
-   "t": "um",
-   "inicio": 16.64,
-   "fim": 16.68
-  },
-  {
-   "t": "livro",
-   "inicio": 16.72,
+   "t": "deveríamos",
+   "inicio": 16.56,
    "fim": 17.04
   },
   {
-   "t": "tem",
+   "t": "ler",
    "inicio": 17.12,
-   "fim": 17.28
+   "fim": 17.2
   },
   {
-   "t": "de",
+   "t": "livros",
    "inicio": 17.32,
-   "fim": 17.36
+   "fim": 17.6
   },
   {
-   "t": "ser",
-   "inicio": 17.44,
-   "fim": 17.52
+   "t": "que",
+   "inicio": 17.64,
+   "fim": 17.68
   },
   {
-   "t": "o",
-   "inicio": 17.6,
-   "fim": 17.64
+   "t": "nos",
+   "inicio": 17.8,
+   "fim": 17.92
   },
   {
-   "t": "machado",
-   "inicio": 17.68,
-   "fim": 18.24
-  },
-  {
-   "t": "para",
-   "inicio": 18.32,
+   "t": "mordem",
+   "inicio": 18.0,
    "fim": 18.4
   },
   {
-   "t": "o",
-   "inicio": 18.48,
-   "fim": 18.52
+   "t": "e",
+   "inicio": 18.44,
+   "fim": 18.48
   },
   {
-   "t": "mar",
-   "inicio": 18.56,
+   "t": "nos",
+   "inicio": 18.6,
    "fim": 18.72
   },
   {
-   "t": "congelado",
-   "inicio": 18.84,
-   "fim": 19.44
-  },
-  {
-   "t": "dentro",
-   "inicio": 19.52,
-   "fim": 19.76
-  },
-  {
-   "t": "de",
-   "inicio": 19.84,
-   "fim": 19.88
-  },
-  {
-   "t": "nós.",
-   "inicio": 19.92,
-   "fim": 20.32
+   "t": "picam.",
+   "inicio": 18.8,
+   "fim": 19.531
   },
   {
    "t": "Qual",
-   "inicio": 20.8,
-   "fim": 20.96
+   "inicio": 19.6,
+   "fim": 19.68
   },
   {
    "t": "livro",
-   "inicio": 21.08,
-   "fim": 21.28
+   "inicio": 19.76,
+   "fim": 20.0
   },
   {
-   "t": "já",
-   "inicio": 21.32,
-   "fim": 21.4
+   "t": "quebrou",
+   "inicio": 20.08,
+   "fim": 20.32
   },
   {
-   "t": "te",
-   "inicio": 21.44,
-   "fim": 21.52
+   "t": "o",
+   "inicio": 20.36,
+   "fim": 20.4
   },
   {
-   "t": "deu",
-   "inicio": 21.56,
-   "fim": 21.68
+   "t": "seu",
+   "inicio": 20.48,
+   "fim": 20.64
   },
   {
-   "t": "esse",
-   "inicio": 21.76,
-   "fim": 21.84
-  },
-  {
-   "t": "soco?",
-   "inicio": 21.92,
-   "fim": 22.48
+   "t": "gelo?",
+   "inicio": 20.68,
+   "fim": 21.2
   }
  ]
 }

@@ -548,8 +548,8 @@
       "slug": "reels-frase-verme",
       "tipo": "reels",
       "video": "out/alcance/frase-verme.mp4",
-      "nota": "21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. | 21/12 13h15: NÃO POSTAR. Correção do Mestre (formato é paráfrase errada → revelação → frase verdadeira). Refazer como P-f ('O melhor amigo do homem é a minhoca'), roteiro em docs/pautas_alcance.md, aguardando conferência do coordenador.",
-      "legenda": "Um homem dedicou um livro ao verme que comeu o corpo dele.\n\"Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.\"\nQuem escreve é Brás Cubas, o narrador de Machado de Assis, que conta a vida depois de morrer. E fecha o livro assim: \"Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.\"\nVocê leria uma história contada por um morto?\nImagens: ilustrações geradas no estilo de xilogravura do século 19.\n#machadodeassis #brascubas #literaturabrasileira #classicos #curiosidades"
+      "nota": "21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. | 21/12 13h15: NÃO POSTAR. Correção do Mestre (formato é paráfrase errada → revelação → frase verdadeira). Refazer como P-f ('O melhor amigo do homem é a minhoca'), roteiro em docs/pautas_alcance.md, aguardando conferência do coordenador. | 21/12 13h29: REFEITO como P-f com trocadilho ('Teve escritor que dedicou um livro a quem ia comer ele.'), voz regravada (23,3 s). Falta o retrato de Machado (coordenador baixa).",
+      "legenda": "Teve escritor que dedicou um livro a quem ia comer ele.\nSabe quem escreveu isso? Machado de Assis. A primeira página de Memórias Póstumas de Brás Cubas diz assim:\n\"Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.\"\nQuem assina é Brás Cubas, o narrador, que conta a vida depois de morto.\nA quem você dedicaria um livro seu?\nImagens: ilustrações geradas no estilo de xilogravura do século 19.\n#machadodeassis #brascubas #literaturabrasileira #classicos #humor"
     },
     {
       "slug": "reels-frase-quarto",
@@ -562,8 +562,22 @@
       "slug": "reels-frase-soco",
       "tipo": "reels",
       "video": "out/alcance/frase-soco.mp4",
-      "nota": "21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta). | 21/12 13h15: refazer como P-c ('Livro bom é o que serve pra quebrar o gelo'), roteiro em docs/pautas_alcance.md; prompts.txt reescrito para o roteiro novo (vale se o roteiro for aprovado).",
-      "legenda": "Se um livro não te dá um soco na cabeça, para que ler?\nQuem escreveu isso foi Franz Kafka, aos 20 anos, numa carta a um amigo, em Praga, em janeiro de 1904:\n\"Acho que só deveríamos ler livros que nos mordem e nos picam. Se o livro que lemos não nos acorda com um soco no crânio, para que o lemos?\"\nE logo depois: \"Um livro tem de ser o machado para o mar congelado dentro de nós.\"\n(Tradução nossa do alemão.)\nQual livro já te deu esse soco?\n#kafka #franzkafka #literaturaalema #leitura #livros"
+      "nota": "21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta). | 21/12 13h15: refazer como P-c ('Livro bom é o que serve pra quebrar o gelo'), roteiro em docs/pautas_alcance.md; prompts.txt reescrito para o roteiro novo (vale se o roteiro for aprovado). | 21/12: REFEITO como P-c (aprovada), voz regravada (21,2 s). Imagens K1, K2, K5, K7, K8 e foto de Kafka a cargo do coordenador.",
+      "legenda": "Livro bom é o que serve pra quebrar o gelo.\nSabe quem disse isso? Franz Kafka, aos 20 anos, numa carta a um amigo, em Praga, em janeiro de 1904:\n\"Um livro tem de ser o machado para o mar congelado dentro de nós.\"\nNa mesma carta: \"Acho que só deveríamos ler livros que nos mordem e nos picam.\"\n(Tradução nossa do alemão.)\nQual livro quebrou o seu gelo?\n#kafka #franzkafka #literaturaalema #leitura #humor"
+    },
+    {
+      "slug": "reels-frase-beleza",
+      "tipo": "reels",
+      "video": "out/alcance/frase-beleza.mp4",
+      "nota": "21/12, formato 'a frase fora de contexto' com trocadilho, P-a (docs/pautas_alcance.md): 'Gente feia vai pro inferno.' → Dostoiévski, 'A beleza salvará o mundo' (O Idiota). AGUARDANDO imagens (prompts.txt na pasta); voz depois das imagens.",
+      "legenda": "Gente feia vai pro inferno.\nSabe quem disse isso? Dostoiévski: \"A beleza salvará o mundo.\"\nMas em O Idiota a frase vira deboche: um rapaz zomba do príncipe, na frente de todos, e diz que ele só pensa assim porque está apaixonado. E a moça que ele ama avisa que, se ele repetir a frase na festa, nunca mais apareça na frente dela.\nPara você, a beleza salva alguma coisa?\n#dostoievski #oidiota #literaturarussa #classicos #humor"
+    },
+    {
+      "slug": "reels-frase-amor",
+      "tipo": "reels",
+      "video": "out/alcance/frase-amor.mp4",
+      "nota": "21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. AGUARDANDO imagens e retrato de Camões (prompts.txt na pasta); voz depois das imagens.",
+      "legenda": "Amor é que nem assadura: arde e ninguém vê.\nSabe quem disse isso? Luís de Camões, num soneto feito só de contradições:\n\"Amor é um fogo que arde sem se ver;\né ferida que dói e não se sente;\né um contentamento descontente;\né dor que desatina sem doer.\"\nE pra você, amor é o quê?\n#camoes #poesia #literaturaportuguesa #amor #humor"
     }
   ]
 }
