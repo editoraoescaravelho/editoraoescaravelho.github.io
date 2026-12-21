@@ -234,11 +234,10 @@
         },
         {
           "id": "revela",
-          "fala": "Sabe quem escreveu isso? Machado de Assis.",
+          "fala": "Sabe quem foi? Machado de Assis.",
           "planos": [
             {
               "imagem": "autores/machado.jpg",
-              "pendente": true,
               "palavra": "Sabe",
               "foco": "50% 30%",
               "mov": "entra"
@@ -401,7 +400,6 @@
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/soco/k1-livro-quebrando-gelo.png",
-              "pendente": true,
               "palavra": "Livro",
               "mov": "entra"
             }
@@ -412,11 +410,10 @@
           "fala": "Sabe quem disse isso? Franz Kafka.",
           "planos": [
             {
-              "imagem": "autores/kafka.jpg",
-              "pendente": true,
+              "imagem": "historia/kafka-parentes/praga-torre-da-ponte-carlos-1912.jpg",
               "palavra": "Sabe",
-              "foco": "50% 30%",
-              "mov": "entra"
+              "mov": "entra",
+              "_reserva": "trocar por autores/kafka.jpg quando o retrato chegar"
             }
           ]
         },
@@ -427,13 +424,11 @@
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/soco/k7-mar-congelado.png",
-              "pendente": true,
               "palavra": "Um",
               "mov": "desce"
             },
             {
               "imagem": "historia/fora-de-contexto/soco/k8-machado-no-gelo.png",
-              "pendente": true,
               "palavra": "machado",
               "mov": "entra"
             }
@@ -445,7 +440,6 @@
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/soco/k2-carta-a-luz-do-lampiao.png",
-              "pendente": true,
               "palavra": "Ele",
               "mov": "entra"
             },
@@ -457,7 +451,6 @@
             },
             {
               "imagem": "historia/fora-de-contexto/soco/k5-livro-espinhos.png",
-              "pendente": true,
               "palavra": "Na",
               "mov": "sai"
             }
@@ -470,7 +463,6 @@
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/soco/k8-machado-no-gelo.png",
-              "pendente": true,
               "palavra": "Qual",
               "mov": "sai"
             }
