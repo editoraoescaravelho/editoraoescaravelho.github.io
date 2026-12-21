@@ -569,15 +569,15 @@
       "slug": "reels-frase-beleza",
       "tipo": "reels",
       "video": "out/alcance/frase-beleza.mp4",
-      "nota": "21/12, formato 'a frase fora de contexto' com trocadilho, P-a (docs/pautas_alcance.md): 'Gente feia vai pro inferno.' → Dostoiévski, 'A beleza salvará o mundo' (O Idiota). AGUARDANDO imagens (prompts.txt na pasta); voz depois das imagens.",
-      "legenda": "Gente feia vai pro inferno.\nSabe quem disse isso? Dostoiévski: \"A beleza salvará o mundo.\"\nMas em O Idiota a frase vira deboche: um rapaz zomba do príncipe, na frente de todos, e diz que ele só pensa assim porque está apaixonado. E a moça que ele ama avisa que, se ele repetir a frase na festa, nunca mais apareça na frente dela.\nPara você, a beleza salva alguma coisa?\n#dostoievski #oidiota #literaturarussa #classicos #humor"
+      "nota": "21/12, formato 'a frase fora de contexto' com trocadilho, P-a (docs/pautas_alcance.md): 'Gente feia vai pro inferno.' → Dostoiévski, 'A beleza salvará o mundo' (O Idiota). Voz (23,1 s) e imagens prontas. Trilha: gemini-02 (pizzicato, suspense). PRONTO PARA POSTAR.",
+      "legenda": "Gente feia vai pro inferno.\nSabe quem disse isso? Dostoiévski: \"A beleza salvará o mundo.\"\nMas em O Idiota a frase vira deboche: um rapaz zomba do príncipe na frente de todos e diz que ele só pensa assim porque está apaixonado. E a moça que ele ama avisa que, se ele repetir a frase na festa, nunca mais apareça na frente dela.\nPara você, a beleza salva alguma coisa?\nImagens: ilustrações geradas no estilo de xilogravura do século 19; retrato de Dostoiévski por K. Trutóvski, 1847 (domínio público).\n#dostoievski #oidiota #literaturarussa #classicos #humor"
     },
     {
       "slug": "reels-frase-amor",
       "tipo": "reels",
       "video": "out/alcance/frase-amor.mp4",
-      "nota": "21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. AGUARDANDO imagens e retrato de Camões (prompts.txt na pasta); voz depois das imagens.",
-      "legenda": "Amor é que nem assadura: arde e ninguém vê.\nSabe quem disse isso? Luís de Camões, num soneto feito só de contradições:\n\"Amor é um fogo que arde sem se ver;\né ferida que dói e não se sente;\né um contentamento descontente;\né dor que desatina sem doer.\"\nE pra você, amor é o quê?\n#camoes #poesia #literaturaportuguesa #amor #humor"
+      "nota": "21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. Voz (21,3 s) e imagens prontas. Trilha: gemini-11 (violão). Retrato de Camões cortado para o nome pintado ficar todo de fora. PRONTO PARA POSTAR.",
+      "legenda": "Amor é que nem assadura: arde e ninguém vê.\nSabe quem disse isso? Luís de Camões, num soneto feito só de contradições:\n\"Amor é um fogo que arde sem se ver;\né ferida que dói e não se sente;\né um contentamento descontente;\né dor que desatina sem doer.\"\nE pra você, amor é o quê?\nImagens: ilustrações geradas no estilo de xilogravura do século 16; retrato de Camões por Fernão Gomes, c. 1577 (domínio público).\n#camoes #poesia #literaturaportuguesa #amor #humor"
     }
   ]
 }

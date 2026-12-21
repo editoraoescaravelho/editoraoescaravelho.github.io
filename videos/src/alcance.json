@@ -474,6 +474,192 @@
           ]
         }
       ]
+    },
+    {
+      "id": "frase-beleza",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-02-cordas-suspense-pizzicato.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Dostoiévski, O Idiota (ilibrary.ru, parte 3, cap. V; parte 4, cap. VI)",
+      "_nota": "21/12/2026: P-a de docs/pautas_alcance.md, aprovada pelo coordenador. Imagens A geradas pelo coordenador.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Gente feia vai pro inferno.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a1-sapo-no-portao.png",
+              "palavra": "Gente",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Dostoiévski.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a6-rua-de-petersburgo.png",
+              "palavra": "Sabe",
+              "mov": "entra"
+            },
+            {
+              "imagem": "autores/hd/dostoievski.jpg",
+              "palavra": "Dostoiévski",
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "A beleza salvará o mundo.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a2-rosa-na-janela.png",
+              "palavra": "A",
+              "mov": "sai"
+            }
+          ]
+        },
+        {
+          "id": "deboche",
+          "fala": "Mas no romance O Idiota, a frase vira deboche: um rapaz zomba do príncipe e diz que ele só pensa assim porque está apaixonado.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a3-salao-convidados.png",
+              "palavra": "Mas",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a4-moca-na-janela.png",
+              "palavra": "diz",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "festa",
+          "fala": "E a moça que ele ama avisa: se ele repetir a frase na festa, nunca mais apareça na frente dela.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a5-mesa-de-recepcao.png",
+              "palavra": "se",
+              "mov": "dir"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Para você, a beleza salva alguma coisa?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/beleza/a2-rosa-na-janela.png",
+              "palavra": "Para",
+              "mov": "entra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frase-amor",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-11-violao-vela.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "pt.wikisource, Amor he hum fogo que arde sem se ver (Obras completas de Luis de Camões, 1843, v. II)",
+      "_nota": "21/12/2026: P-b de docs/pautas_alcance.md, aprovada pelo coordenador. Imagens B geradas pelo coordenador; retrato de Camões cortado para o nome pintado ficar todo de fora.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Amor é que nem assadura: arde e ninguém vê.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/amor/b1-talco-e-fralda.png",
+              "palavra": "Amor",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Luís de Camões.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/amor/b6-porto-de-lisboa.png",
+              "palavra": "Sabe",
+              "mov": "entra"
+            },
+            {
+              "imagem": "autores/hd/camoes.jpg",
+              "palavra": "Luís",
+              "foco": "2% 50%",
+              "origem": "100% 35%",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Amor é um fogo que arde sem se ver.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/amor/b2-chama-na-lanterna.png",
+              "palavra": "Amor",
+              "mov": "entra",
+              "semClarao": true
+            }
+          ]
+        },
+        {
+          "id": "contexto",
+          "fala": "É o começo de um soneto feito só de contradições: é ferida que dói e não se sente, é um contentamento descontente, é dor que desatina sem doer.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/amor/b3-pena-e-tinteiro.png",
+              "palavra": "É",
+              "mov": "sai",
+              "semClarao": true,
+              "acende": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/amor/b4-rosa-com-espinhos.png",
+              "palavra": "ferida",
+              "mov": "entra",
+              "foco": "100% 40%"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/amor/b5-coracao-flechado.png",
+              "palavra": "dor",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "E pra você, amor é o quê?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/amor/b2-chama-na-lanterna.png",
+              "palavra": "E",
+              "mov": "sai",
+              "semClarao": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -14,7 +14,7 @@ import { NARRACOES } from "../narracao";
 // Sem cartela (só "numero", para data ou número que a fala não dá conta), sem livro, sem marca d'água, sem vinheta:
 // o vídeo termina na pergunta, sobre imagem. Roteiro em src/alcance.json; voz em src/narracao/<id>.json.
 
-type Plano = Omit<Inserto, "imagem" | "palavra"> & { imagem?: string; palavra: string; numero?: string; /** imagem ainda não gerada: placa provisória (só prévia, nunca vai para a fila) */ pendente?: boolean };
+type Plano = Omit<Inserto, "imagem" | "palavra"> & { imagem?: string; palavra: string; numero?: string; /** corte sem o clarão curto (imagem de fundo preto ou logo depois dela) */ semClarao?: boolean; /** imagem ainda não gerada: placa provisória (só prévia, nunca vai para a fila) */ pendente?: boolean };
 type Batida = { id: string; fala: string; tag?: string; planos: Plano[] };
 export type ReelAlcance = { id: string; trilha: string; roteiro: Batida[] };
 
@@ -71,7 +71,7 @@ export const Alcance: React.FC<{ reel: string }> = ({ reel }) => {
     <AbsoluteFill style={{ backgroundColor: "#0B0906", fontVariantNumeric: "lining-nums" }}>
       {planos.map(({ p, ini, dur }, k) => (
         <Sequence key={k} from={ini} durationInFrames={dur} name={`${k + 1} ${p.camadas ?? p.imagem}`}>
-          {p.pendente ? <Pendente nome={p.imagem ?? ""} /> : <Quadro i={{ ...p, imagem: p.imagem ?? "", legenda: undefined }} indice={k} clarao={k > 0} />}
+          {p.pendente ? <Pendente nome={p.imagem ?? ""} /> : <Quadro i={{ ...p, imagem: p.imagem ?? "", legenda: undefined }} indice={k} clarao={k > 0 && !p.semClarao} />}
           {p.numero ? <Numero texto={p.numero} /> : null}
         </Sequence>
       ))}

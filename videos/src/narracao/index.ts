@@ -78,6 +78,8 @@ import rocamboleBolo from "./rocambole-bolo.json";
 import fraseVerme from "./frase-verme.json";
 import fraseQuarto from "./frase-quarto.json";
 import fraseSoco from "./frase-soco.json";
+import fraseBeleza from "./frase-beleza.json";
+import fraseAmor from "./frase-amor.json";
 import kafkaODuplo from "./kafka-o-duplo.json";
 import pelotaoODuplo from "./pelotao-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
@@ -164,6 +166,8 @@ export const NARRACOES: Record<string, Narracao> = {
   "frase-verme": fraseVerme as Narracao,
   "frase-quarto": fraseQuarto as Narracao,
   "frase-soco": fraseSoco as Narracao,
+  "frase-beleza": fraseBeleza as Narracao,
+  "frase-amor": fraseAmor as Narracao,
   "kafka-o-duplo": kafkaODuplo as Narracao,
   "pelotao-o-duplo": pelotaoODuplo as Narracao,
 };

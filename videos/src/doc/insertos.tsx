@@ -25,6 +25,10 @@ export type Inserto = {
   dur?: number;
   legenda?: string;
   foco?: string;
+  /** ponto fixo do zoom (transform-origin): prende uma borda que não pode aparecer nem fugir */
+  origem?: string;
+  /** imagem clara logo depois de uma preta: entra escurecida e acende em 10 quadros, sem ofuscar */
+  acende?: boolean;
   enquadre?: "cheio" | "inteiro";
   mov?: "entra" | "sai" | "esq" | "dir" | "sobe" | "desce";
   cor?: boolean;
@@ -80,11 +84,12 @@ export const Quadro: React.FC<{ i: Inserto; indice: number; clarao?: boolean }> 
           </div>
         </>
       ) : (
-        <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: i.foco ?? "50% 40%", filter: filtro, transform: transformDe(mov, u) }} />
+        <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: i.foco ?? "50% 40%", filter: filtro, transform: transformDe(mov, u), transformOrigin: i.origem }} />
       )}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 75% at 50% 42%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)" }} />
       {/* luz quente que atravessa devagar: a foto parece viva, não um slide */}
       <AbsoluteFill style={{ background: `linear-gradient(${110 + u * 30}deg, rgba(255,214,150,0) 30%, rgba(255,214,150,0.13) 50%, rgba(255,214,150,0) 70%)`, mixBlendMode: "screen" }} />
+      {i.acende ? <AbsoluteFill style={{ background: "#000", opacity: interpolate(frame, [0, 10], [0.6, 0], clamp) }} /> : null}
       {/* clarão curto só no corte, decaindo (nunca pisca) */}
       {clarao ? <AbsoluteFill style={{ background: "#FFE9C4", opacity: interpolate(frame, [0, 6], [0.22, 0], clamp), mixBlendMode: "screen" }} /> : null}
       {i.legenda ? (

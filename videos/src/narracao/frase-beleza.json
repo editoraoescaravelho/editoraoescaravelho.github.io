@@ -1,0 +1,396 @@
+{
+ "arquivo": "audio/voz/frase-beleza.mp3",
+ "duracao": 23.066,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "a7ec92d5dc3a",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 1.84,
+   "palavras": [
+    0,
+    5
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 2.24,
+   "fim": 4.44,
+   "palavras": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 4.704,
+   "fim": 6.76,
+   "palavras": [
+    10,
+    15
+   ]
+  },
+  {
+   "id": "deboche",
+   "inicio": 7.04,
+   "fim": 14.48,
+   "palavras": [
+    15,
+    39
+   ]
+  },
+  {
+   "id": "festa",
+   "inicio": 14.52,
+   "fim": 20.4,
+   "palavras": [
+    39,
+    59
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 20.537,
+   "fim": 23.12,
+   "palavras": [
+    59,
+    66
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Gente",
+   "inicio": 0.0,
+   "fim": 0.32
+  },
+  {
+   "t": "feia",
+   "inicio": 0.56,
+   "fim": 0.8
+  },
+  {
+   "t": "vai",
+   "inicio": 0.88,
+   "fim": 0.96
+  },
+  {
+   "t": "pro",
+   "inicio": 1.04,
+   "fim": 1.12
+  },
+  {
+   "t": "inferno.",
+   "inicio": 1.36,
+   "fim": 1.84
+  },
+  {
+   "t": "Sabe",
+   "inicio": 2.24,
+   "fim": 2.4
+  },
+  {
+   "t": "quem",
+   "inicio": 2.44,
+   "fim": 2.56
+  },
+  {
+   "t": "disse",
+   "inicio": 2.64,
+   "fim": 2.8
+  },
+  {
+   "t": "isso?",
+   "inicio": 2.88,
+   "fim": 3.28
+  },
+  {
+   "t": "Dostoiévski.",
+   "inicio": 3.44,
+   "fim": 4.44
+  },
+  {
+   "t": "A",
+   "inicio": 4.704,
+   "fim": 4.72
+  },
+  {
+   "t": "beleza",
+   "inicio": 4.8,
+   "fim": 5.36
+  },
+  {
+   "t": "salvará",
+   "inicio": 5.52,
+   "fim": 5.92
+  },
+  {
+   "t": "o",
+   "inicio": 6.0,
+   "fim": 6.04
+  },
+  {
+   "t": "mundo.",
+   "inicio": 6.08,
+   "fim": 6.76
+  },
+  {
+   "t": "Mas",
+   "inicio": 7.04,
+   "fim": 7.2
+  },
+  {
+   "t": "no",
+   "inicio": 7.28,
+   "fim": 7.36
+  },
+  {
+   "t": "romance",
+   "inicio": 7.44,
+   "fim": 7.84
+  },
+  {
+   "t": "O",
+   "inicio": 7.92,
+   "fim": 8.0
+  },
+  {
+   "t": "Idiota,",
+   "inicio": 8.08,
+   "fim": 8.72
+  },
+  {
+   "t": "a",
+   "inicio": 8.76,
+   "fim": 8.8
+  },
+  {
+   "t": "frase",
+   "inicio": 8.88,
+   "fim": 9.2
+  },
+  {
+   "t": "vira",
+   "inicio": 9.28,
+   "fim": 9.44
+  },
+  {
+   "t": "deboche:",
+   "inicio": 9.52,
+   "fim": 10.24
+  },
+  {
+   "t": "um",
+   "inicio": 10.28,
+   "fim": 10.32
+  },
+  {
+   "t": "rapaz",
+   "inicio": 10.4,
+   "fim": 10.8
+  },
+  {
+   "t": "zomba",
+   "inicio": 10.84,
+   "fim": 11.12
+  },
+  {
+   "t": "do",
+   "inicio": 11.2,
+   "fim": 11.28
+  },
+  {
+   "t": "príncipe",
+   "inicio": 11.32,
+   "fim": 11.76
+  },
+  {
+   "t": "e",
+   "inicio": 11.84,
+   "fim": 11.92
+  },
+  {
+   "t": "diz",
+   "inicio": 11.973,
+   "fim": 12.08
+  },
+  {
+   "t": "que",
+   "inicio": 12.12,
+   "fim": 12.16
+  },
+  {
+   "t": "ele",
+   "inicio": 12.24,
+   "fim": 12.32
+  },
+  {
+   "t": "só",
+   "inicio": 12.36,
+   "fim": 12.56
+  },
+  {
+   "t": "pensa",
+   "inicio": 12.64,
+   "fim": 12.8
+  },
+  {
+   "t": "assim",
+   "inicio": 12.88,
+   "fim": 13.2
+  },
+  {
+   "t": "porque",
+   "inicio": 13.28,
+   "fim": 13.44
+  },
+  {
+   "t": "está",
+   "inicio": 13.52,
+   "fim": 13.653
+  },
+  {
+   "t": "apaixonado.",
+   "inicio": 13.707,
+   "fim": 14.48
+  },
+  {
+   "t": "E",
+   "inicio": 14.52,
+   "fim": 14.56
+  },
+  {
+   "t": "a",
+   "inicio": 14.6,
+   "fim": 14.64
+  },
+  {
+   "t": "moça",
+   "inicio": 14.72,
+   "fim": 14.96
+  },
+  {
+   "t": "que",
+   "inicio": 15.0,
+   "fim": 15.04
+  },
+  {
+   "t": "ele",
+   "inicio": 15.12,
+   "fim": 15.2
+  },
+  {
+   "t": "ama",
+   "inicio": 15.28,
+   "fim": 15.44
+  },
+  {
+   "t": "avisa:",
+   "inicio": 15.52,
+   "fim": 16.24
+  },
+  {
+   "t": "se",
+   "inicio": 16.28,
+   "fim": 16.32
+  },
+  {
+   "t": "ele",
+   "inicio": 16.4,
+   "fim": 16.48
+  },
+  {
+   "t": "repetir",
+   "inicio": 16.56,
+   "fim": 16.96
+  },
+  {
+   "t": "a",
+   "inicio": 17.04,
+   "fim": 17.12
+  },
+  {
+   "t": "frase",
+   "inicio": 17.2,
+   "fim": 17.36
+  },
+  {
+   "t": "na",
+   "inicio": 17.44,
+   "fim": 17.6
+  },
+  {
+   "t": "festa,",
+   "inicio": 17.733,
+   "fim": 18.24
+  },
+  {
+   "t": "nunca",
+   "inicio": 18.28,
+   "fim": 18.64
+  },
+  {
+   "t": "mais",
+   "inicio": 18.68,
+   "fim": 18.88
+  },
+  {
+   "t": "apareça",
+   "inicio": 18.92,
+   "fim": 19.28
+  },
+  {
+   "t": "na",
+   "inicio": 19.36,
+   "fim": 19.44
+  },
+  {
+   "t": "frente",
+   "inicio": 19.52,
+   "fim": 19.76
+  },
+  {
+   "t": "dela.",
+   "inicio": 19.84,
+   "fim": 20.4
+  },
+  {
+   "t": "Para",
+   "inicio": 20.537,
+   "fim": 20.56
+  },
+  {
+   "t": "você,",
+   "inicio": 20.693,
+   "fim": 21.2
+  },
+  {
+   "t": "a",
+   "inicio": 21.24,
+   "fim": 21.28
+  },
+  {
+   "t": "beleza",
+   "inicio": 21.36,
+   "fim": 21.84
+  },
+  {
+   "t": "salva",
+   "inicio": 22.0,
+   "fim": 22.24
+  },
+  {
+   "t": "alguma",
+   "inicio": 22.32,
+   "fim": 22.56
+  },
+  {
+   "t": "coisa?",
+   "inicio": 22.6,
+   "fim": 23.12
+  }
+ ]
+}
