@@ -211,7 +211,7 @@
     },
     {
       "id": "frase-verme",
-      "formato": "a frase fora de contexto",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
       "trilha": "audio/musica/gemini/gemini-09-pizzicato-curiosidade.mp3",
       "voz": {
         "id": "09A6pRiVqoyvb0aGCjup",
@@ -219,77 +219,73 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Machado de Assis (Wikisource, ed. de 1881)",
-      "_nota": "21/12/2026: Q2 de docs/pautas_alcance.md, primeira frase sem nome (regra do Mestre). Imagens geradas pelo Mestre (prompts em instagram/fila/79-reels-frase-verme/prompts.txt); a foto de Machado é opcional (domínio público, pelo navegador).",
+      "_nota": "21/12/2026 13h29: P-f de docs/pautas_alcance.md (trocadilho em 'comer'). Imagens do verme geradas pelo coordenador; retrato de Machado baixado pelo coordenador (pendente até chegar).",
       "roteiro": [
         {
           "id": "gancho",
-          "fala": "Um homem dedicou um livro ao verme que comeu o corpo dele.",
+          "fala": "Teve escritor que dedicou um livro a quem ia comer ele.",
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/verme/v1-verme-na-pagina.png",
-              "palavra": "Um",
+              "palavra": "Teve",
               "mov": "entra"
             }
           ]
         },
         {
-          "id": "dedicatoria",
-          "fala": "Ao verme que primeiro roeu as frias carnes do meu cadáver.",
+          "id": "revela",
+          "fala": "Sabe quem escreveu isso? Machado de Assis.",
+          "planos": [
+            {
+              "imagem": "autores/machado.jpg",
+              "pendente": true,
+              "palavra": "Sabe",
+              "foco": "50% 30%",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.",
           "tag": "serious",
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/verme/v2-tumulo.png",
               "palavra": "Ao",
               "mov": "desce"
-            }
-          ]
-        },
-        {
-          "id": "revela",
-          "fala": "Sabe quem escreveu isso? Um morto.",
-          "planos": [
-            {
-              "imagem": "historia/fora-de-contexto/verme/v3-cemiterio.png",
-              "palavra": "Sabe",
-              "mov": "sai"
-            }
-          ]
-        },
-        {
-          "id": "quem",
-          "fala": "Brás Cubas, o narrador de Machado de Assis, conta a vida depois de morrer.",
-          "planos": [
-            {
-              "imagem": "historia/fora-de-contexto/verme/v4-pena-sozinha.png",
-              "palavra": "Brás",
-              "mov": "entra"
-            }
-          ]
-        },
-        {
-          "id": "filhos",
-          "fala": "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.",
-          "planos": [
-            {
-              "imagem": "historia/fora-de-contexto/verme/v6-berco-vazio.png",
-              "palavra": "Não",
-              "mov": "entra"
             },
             {
               "imagem": "historia/fora-de-contexto/verme/v7-vela-apagada.png",
-              "palavra": "transmiti",
+              "palavra": "dedico",
               "mov": "sai"
+            }
+          ]
+        },
+        {
+          "id": "contexto",
+          "fala": "É a dedicatória de Memórias Póstumas de Brás Cubas. Quem assina é o narrador, que conta a vida depois de morto.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v3-cemiterio.png",
+              "palavra": "É",
+              "mov": "sai"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/verme/v4-pena-sozinha.png",
+              "palavra": "Quem",
+              "mov": "entra"
             }
           ]
         },
         {
           "id": "pergunta",
-          "fala": "Você leria uma história contada por um morto?",
+          "fala": "A quem você dedicaria um livro seu?",
           "tag": "warmly",
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/verme/v1-verme-na-pagina.png",
-              "palavra": "Você",
+              "palavra": "quem",
               "mov": "sai"
             }
           ]
@@ -389,7 +385,7 @@
     },
     {
       "id": "frase-soco",
-      "formato": "a frase fora de contexto",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
       "trilha": "audio/musica/gemini/gemini-18-piano-violino-carta.mp3",
       "voz": {
         "id": "09A6pRiVqoyvb0aGCjup",
@@ -397,83 +393,42 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Kafka a Oskar Pollak, 27/1/1904 (tradução nossa)",
-      "_nota": "21/12/2026: Q3 de docs/pautas_alcance.md, primeira frase sem nome. Imagens geradas pelo coordenador (prompts em instagram/fila/81-reels-frase-soco/prompts.txt); Praga de 1912 do estoque.",
+      "_nota": "21/12/2026: P-c de docs/pautas_alcance.md (trocadilho em 'quebrar o gelo'), aprovada pelo coordenador. Imagens K geradas pelo coordenador (prompts em instagram/fila/81-reels-frase-soco/prompts.txt); foto de Kafka baixada pelo coordenador; Praga 1912 do estoque.",
       "roteiro": [
         {
           "id": "gancho",
-          "fala": "Se um livro não te dá um soco na cabeça, para que ler?",
+          "fala": "Livro bom é o que serve pra quebrar o gelo.",
           "planos": [
             {
-              "imagem": "historia/fora-de-contexto/soco/k1-punho-na-pagina.png",
+              "imagem": "historia/fora-de-contexto/soco/k1-livro-quebrando-gelo.png",
               "pendente": true,
-              "palavra": "Se",
+              "palavra": "Livro",
               "mov": "entra"
-            }
-          ]
-        },
-        {
-          "id": "quem",
-          "fala": "Quem escreveu isso tinha vinte anos, numa carta a um amigo.",
-          "planos": [
-            {
-              "imagem": "historia/fora-de-contexto/soco/k2-carta-a-luz-do-lampiao.png",
-              "pendente": true,
-              "palavra": "Quem",
-              "mov": "entra"
-            },
-            {
-              "imagem": "historia/fora-de-contexto/soco/k3-mao-fechando-envelope.png",
-              "pendente": true,
-              "palavra": "numa",
-              "mov": "sai"
             }
           ]
         },
         {
           "id": "revela",
-          "fala": "Sabe quem? Franz Kafka, em Praga, em mil novecentos e quatro.",
+          "fala": "Sabe quem disse isso? Franz Kafka.",
           "planos": [
             {
-              "imagem": "historia/fora-de-contexto/soco/k4-praga-janela-noite.png",
+              "imagem": "autores/kafka.jpg",
               "pendente": true,
               "palavra": "Sabe",
+              "foco": "50% 30%",
               "mov": "entra"
-            },
-            {
-              "imagem": "historia/kafka-parentes/praga-hradschin-castelo-e-catedral-1912.jpg",
-              "palavra": "Praga",
-              "mov": "esq",
-              "numero": "1904"
             }
           ]
         },
         {
-          "id": "morde",
-          "fala": "Na carta, ele diz que só deveríamos ler livros que nos mordem e nos picam.",
+          "id": "verdade",
+          "fala": "Um livro tem de ser o machado para o mar congelado dentro de nós.",
           "tag": "serious",
-          "planos": [
-            {
-              "imagem": "historia/fora-de-contexto/soco/k5-livro-espinhos.png",
-              "pendente": true,
-              "palavra": "Na",
-              "mov": "entra"
-            },
-            {
-              "imagem": "historia/fora-de-contexto/soco/k6-livro-dentes.png",
-              "pendente": true,
-              "palavra": "mordem",
-              "mov": "sai"
-            }
-          ]
-        },
-        {
-          "id": "machado",
-          "fala": "E que um livro tem de ser o machado para o mar congelado dentro de nós.",
           "planos": [
             {
               "imagem": "historia/fora-de-contexto/soco/k7-mar-congelado.png",
               "pendente": true,
-              "palavra": "E",
+              "palavra": "Um",
               "mov": "desce"
             },
             {
@@ -485,12 +440,36 @@
           ]
         },
         {
+          "id": "contexto",
+          "fala": "Ele tinha vinte anos e escreveu isso numa carta a um amigo, em mil novecentos e quatro. Na mesma carta, diz que só deveríamos ler livros que nos mordem e nos picam.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/soco/k2-carta-a-luz-do-lampiao.png",
+              "pendente": true,
+              "palavra": "Ele",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/kafka-parentes/praga-hradschin-castelo-e-catedral-1912.jpg",
+              "palavra": "mil",
+              "mov": "esq",
+              "numero": "1904"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/soco/k5-livro-espinhos.png",
+              "pendente": true,
+              "palavra": "Na",
+              "mov": "sai"
+            }
+          ]
+        },
+        {
           "id": "pergunta",
-          "fala": "Qual livro já te deu esse soco?",
+          "fala": "Qual livro quebrou o seu gelo?",
           "tag": "warmly",
           "planos": [
             {
-              "imagem": "historia/fora-de-contexto/soco/k1-punho-na-pagina.png",
+              "imagem": "historia/fora-de-contexto/soco/k8-machado-no-gelo.png",
               "pendente": true,
               "palavra": "Qual",
               "mov": "sai"

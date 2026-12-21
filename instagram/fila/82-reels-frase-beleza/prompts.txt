@@ -1,0 +1,51 @@
+REELS 82 · P-a · "Gente feia vai pro inferno." → Dostoiévski: "A beleza salvará o mundo."
+5 imagens para gerar no ChatGPT (o retrato de Dostoiévski já está no estoque)
+====================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, mesa, sombra), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum. Sem rostos humanos (figuras só de costas).
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/beleza/ com os nomes abaixo.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+19th-century Russian book illustration, wood engraving in the style of the 1860s–1880s: black ink
+on slightly yellowed paper, fine hatching and cross-hatching, strong contrast, candle and snow
+light. No color, no gray wash, no photographic look. No text, no letters, no numbers, no logos,
+no signature, no border or frame. No human faces. Portrait format 2:3.
+
+A1 · PRIMEIRO QUADRO · a1-sapo-no-portao.png
+"Gente feia vai pro inferno."
+[bloco de estilo] A vain toad wearing a lace collar, sitting on a velvet cushion and admiring
+itself in an ornate hand mirror, right in front of a tall wrought-iron gothic gate with flames
+licking up behind its bars. Ironic, fable-like humor. Toad and gate in the middle of the image
+(between 25% and 65% of the height); the bottom third is stone floor.
+
+A2 · a2-rosa-na-janela.png
+"A beleza salvará o mundo." (e a pergunta final)
+[bloco de estilo] A single rose in a thin glass on a windowsill, glowing softly in candlelight,
+and outside the window a dark snowy St. Petersburg street with a frozen canal and gas lamps.
+Rose in the middle of the image; the bottom third is the dark wall under the sill.
+
+A3 · a3-salao-convidados.png
+"Mas no romance O Idiota, a frase vira deboche…"
+[bloco de estilo] An elegant 19th-century St. Petersburg drawing room full of guests seen from
+behind, men in frock coats and women in long dresses, all turned toward one corner of the room,
+a chandelier above. No faces visible. Guests in the middle of the image; the bottom third is
+parquet floor.
+
+A4 · a4-moca-na-janela.png
+"…porque está apaixonado."
+[bloco de estilo] A young woman in a long 1860s dress standing at a tall window, seen from behind,
+one hand on the curtain, looking out at a summer garden. No face visible. Figure in the middle of
+the image; the bottom third is floor and the hem of the dress.
+
+A5 · a5-mesa-de-recepcao.png
+"…se ele repetir a frase na festa, nunca mais apareça na frente dela."
+[bloco de estilo] A long reception table set for an evening party, tall candelabra with lit
+candles, porcelain, flowers, empty chairs, and a precious Chinese vase on a pedestal at the end
+of the room. Nobody in the room. Table in the middle of the image; the bottom third is floor.
+
+Já no estoque (não gerar): retrato de Dostoiévski (videos/public/autores/dostoievski.jpg).

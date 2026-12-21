@@ -63,15 +63,16 @@ Estrutura: 1) paráfrase esdrúxula e errada de propósito (nunca entre aspas); 
 (citação real fora de contexto) ficam superados. O 80 (Xavier de Maistre) está parado: nome que ninguém conhece não serve.
 Estimativa de tempo pela voz do perfil (~3,2 palavras/s com as pausas).
 
-### P-f · 79 refeito · "O melhor amigo do homem é a minhoca." (Machado) · ~67 palavras, ~21 s
-1. O melhor amigo do homem é a minhoca. — v1 verme na página (já gerada)
-2. Sabe quem disse isso? Machado de Assis. — retrato de Machado (foto de domínio público, o coordenador baixa do Commons → `videos/public/autores/machado.jpg`); sem ela, v4 pena e cadeira vazia
+### P-f · 79 refeito · "Teve escritor que dedicou um livro a quem ia comer ele." (Machado) · VOZ GRAVADA, 23,3 s
+Trocadilho em "comer" (regra do Mestre, 13h29). Roteiro final em `videos/src/alcance.json › frase-verme`; a fala 4 perdeu a data.
+1. Teve escritor que dedicou um livro a quem ia comer ele. — v1 verme na página (já gerada)
+2. Sabe quem escreveu isso? Machado de Assis. — retrato de Machado (foto de domínio público, o coordenador baixa do Commons → `videos/public/autores/machado.jpg`); sem ela, v4 pena e cadeira vazia
 3. Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas. — v2 túmulo ("Ao"), v7 vela apagada ("dedico")
 4. É a dedicatória de Memórias Póstumas de Brás Cubas, de mil oitocentos e oitenta e um. Quem assina é o narrador, que conta a vida depois de morto. — v3 cemitério ("É"), v4 pena e cadeira vazia ("Quem")
 5. A quem você dedicaria um livro seu? — v1
 Nome revelado por volta de 4 s. Fonte: fontes.md › Machado de Assis (Wikisource, ed. de 1881). Imagens: todas já existem, exceto a foto de Machado.
 
-### P-c · 81 refeito · "Livro bom é o que serve pra quebrar o gelo." (Kafka) · ~70 palavras, ~22 s
+### P-c · 81 refeito · "Livro bom é o que serve pra quebrar o gelo." (Kafka) · APROVADA, VOZ GRAVADA, 21,2 s
 1. Livro bom é o que serve pra quebrar o gelo. — K1 nova: um livro grosso usado para quebrar uma barra de gelo num balde de festa, lascas voando
 2. Sabe quem disse isso? Franz Kafka. — foto de Kafka de domínio público (o coordenador baixa → `autores/kafka.jpg`); sem ela, Praga de 1912 do estoque
 3. Um livro tem de ser o machado para o mar congelado dentro de nós. — K7 mar congelado ("Um"), K8 machado cravado no gelo ("machado")
@@ -79,8 +80,8 @@ Nome revelado por volta de 4 s. Fonte: fontes.md › Machado de Assis (Wikisourc
 5. Qual livro quebrou o seu gelo? — K8
 Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md). Tradução nossa.
 
-### P-a · "Feio não tem salvação." (Dostoiévski) · ~62 palavras, ~20 s
-1. Feio não tem salvação. — A1: um sapo sobre uma almofada de veludo admirando-se num espelho de mão (humor, sem rosto humano)
+### P-a · fila 82 · "Gente feia vai pro inferno." (Dostoiévski) · trocadilho salvação/salvará · prompts em `instagram/fila/82-reels-frase-beleza/`
+1. Gente feia vai pro inferno. — A1: um sapo vaidoso de gola de renda se admirando no espelho, diante de um portão gótico com chamas atrás
 2. Sabe quem disse isso? Dostoiévski. — `autores/dostoievski.jpg` (estoque)
 3. A beleza salvará o mundo. — A2: uma rosa acesa no peitoril, Petersburgo escura e nevada lá fora
 4. Mas no romance O Idiota, a frase vira deboche: um rapaz zomba do príncipe, na frente de todos, e diz que ele só pensa assim porque está apaixonado. — A3 salão com convidados de costas ("Mas"), A4 moça na janela, de costas ("apaixonado")
@@ -88,13 +89,13 @@ Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md). Tradução nossa.
 6. Para você, a beleza salva alguma coisa? — A2
 Fonte: fontes.md › Dostoiévski (ilibrary.ru, parte 3, cap. V; parte 4, cap. VI). No livro a frase é sempre atribuída ao príncipe e citada por outros.
 
-### P-b · "Amor é igual vazamento de gás." (Camões) · ~60 palavras, ~20 s
-1. Amor é igual vazamento de gás. — B1: um velho bico de gás de cozinha, o gás invisível desenhado como linhas tênues em forma de coração, um fósforo prestes a riscar
+### P-b · fila 83 · "Amor é que nem assadura: arde e ninguém vê." (Camões) · trocadilho em arde sem se ver · prompts em `instagram/fila/83-reels-frase-amor/`
+1. Amor é que nem assadura: arde e ninguém vê. — B1: fralda de pano num varal ao sol e um pote de talco aberto (nada de corpo)
 2. Sabe quem disse isso? Luís de Camões. — retrato de Camões de domínio público (o coordenador baixa → `autores/camoes.jpg`); sem ele, B2
 3. Amor é um fogo que arde sem se ver. — B2: uma chama em forma de coração dentro de uma lanterna fechada, no escuro
-4. É o começo de um soneto do século dezesseis, feito só de contradições: é ferida que dói e não se sente, é um contentamento descontente, é dor que desatina sem doer. — B3 pena e tinteiro à vela ("É"), B4 rosa com espinhos ("ferida"), B5 coração atravessado por uma flecha, emblema antigo ("dor")
+4. É o começo de um soneto feito só de contradições: é ferida que dói e não se sente, é um contentamento descontente, é dor que desatina sem doer. — B3 pena e tinteiro à vela ("É"), B4 rosa com espinhos ("ferida"), B5 coração atravessado por uma flecha, emblema antigo ("dor")
 5. E pra você, amor é o quê? — B2
-Fonte: pt.wikisource, "Amor he hum fogo que arde sem se ver" (Obras completas de Luis de Camões, 1843, v. II): «Amor he hum fogo que arde sem se ver; / He ferida que doe e não se sente; / He hum contentamento descontente; / He dor que desatina sem doer;» (na fala, ortografia atual). Datas de Camões (1524?–1580): anotar a fonte antes de gravar.
+Fonte: pt.wikisource, "Amor he hum fogo que arde sem se ver" (Obras completas de Luis de Camões, 1843, v. II): «Amor he hum fogo que arde sem se ver; / He ferida que doe e não se sente; / He hum contentamento descontente; / He dor que desatina sem doer;» (na fala, ortografia atual). (Tirei "do século dezesseis" da fala para não depender de outra fonte.)
 
 ### Outros temas no mesmo molde (sem a mecânica da frase)
 

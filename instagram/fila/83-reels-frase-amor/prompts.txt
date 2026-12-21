@@ -1,0 +1,54 @@
+REELS 83 · P-b · "Amor é que nem assadura: arde e ninguém vê." → Camões: "Amor é um fogo que arde sem se ver."
+5 imagens para gerar no ChatGPT + 1 retrato para baixar
+================================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, mesa, grama, sombra), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum (nem em rótulo de pote). Sem corpo nem rosto de pessoa.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/amor/ com os nomes abaixo.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+16th-century Portuguese book illustration, woodcut style: bold black lines on warm off-white
+paper, simple parallel hatching, slightly naive Renaissance drawing, decorative but clean.
+No color, no gray wash, no photographic look. No text, no letters, no numbers, no logos,
+no signature, no border or frame. No people. Portrait format 2:3.
+
+B1 · PRIMEIRO QUADRO · b1-talco-e-fralda.png
+"Amor é que nem assadura: arde e ninguém vê."
+[bloco de estilo] A cloth diaper hanging on a clothesline in a sunny backyard, held by two
+wooden pegs, and below it, on a small stool, an old round tin of talcum powder with its lid off
+and a little puff of powder in the air. A big stylized sun with rays in the sky. Gentle, funny.
+Diaper and tin in the middle of the image (between 25% and 65% of the height); the bottom third
+is grass.
+
+B2 · b2-chama-na-lanterna.png
+"Amor é um fogo que arde sem se ver." (e a pergunta final)
+[bloco de estilo] An old closed iron lantern with small glass panes standing in total darkness,
+and inside it a flame shaped like a heart, giving almost no light around it. Lantern in the middle
+of the image; the bottom third is dark ground.
+
+B3 · b3-pena-e-tinteiro.png
+"É o começo de um soneto…"
+[bloco de estilo] A Renaissance writing desk by candlelight: a goose quill in an inkwell, a sheet
+of paper with only wavy lines instead of writing, an hourglass, a small open book. Nobody at the
+desk. Desk in the middle of the image; the bottom third is floor.
+
+B4 · b4-rosa-com-espinhos.png
+"…é ferida que dói e não se sente…"
+[bloco de estilo] A single long-stemmed rose with large sharp thorns, lying across a stone
+table, one fallen petal beside it. Rose in the middle of the image; the bottom third is the stone
+table.
+
+B5 · b5-coracao-flechado.png
+"…é dor que desatina sem doer."
+[bloco de estilo] A Renaissance emblem: a heart pierced by an arrow, floating among stylized
+clouds and rays, with a small ribbon banner around it (the banner is blank, no letters). Heart in
+the middle of the image; the bottom third is clouds.
+
+RETRATO PARA BAIXAR (não gerar): retrato de Luís de Camões de domínio público (por exemplo a
+pintura atribuída a Fernão Gomes, c. 1577, no Wikimedia Commons), baixado pelo navegador para
+videos/public/autores/camoes.jpg, com a página do Commons em videos/public/autores/FONTES.md.
+Entra só em "Sabe quem disse isso? Luís de Camões."
