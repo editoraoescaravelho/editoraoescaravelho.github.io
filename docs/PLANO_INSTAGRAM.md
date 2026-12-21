@@ -245,3 +245,13 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - O 74 já foi ao ar em 20/12: a versão de 25 s (`Alcance-rocambole-bolo`) não vai ao ar (regra de não repostar); as imagens do bolo não são mais necessárias.
 
 - **21/12, observações do coordenador a partir do 79** (frase fora de contexto): (a) a revelação tem corte próprio: em "Sabe quem disse isso?" entra uma imagem nova (nem a do gancho, nem o retrato), e o retrato corta no nome; (b) a fila (`publicar_fila.py`) agora codifica com CRF 20 e teto de 12 Mbps, porque o Instagram recomprime e o upload fica mais rápido (o 79 tinha saído com 60 MB para 23 s).
+
+## Alternância de formatos (Mestre, 21/12/2026)
+
+"A gente tá postando só Reels": entre 10/12 e 21/12 saíram 14 Reels e 1 estático. A partir de agora:
+
+- **Feed:** Reels continua sendo o post de alcance; entre um e outro, 1 estático (carrossel ou imagem) a cada 2 dias, de preferência à noite. Estático de conversa (lista, pergunta, identificação) vem antes de estático de livro.
+- **Stories:** 1 por dia. Dia de post novo: o story "novo no feed" com a figurinha de link. Dia sem estático: um story de conversa.
+- **Por onde postar:** Business Suite (`latest/composer` e `latest/story_composer`), que aponta para @editoraoescaravelho mesmo quando o Instagram do navegador está logado em outra conta. O editor de stories de lá tem figurinha de link, mas não enquete nem caixa de perguntas: story de conversa publicado por ali precisa funcionar sem a figurinha.
+- **Antes de postar pelo instagram.com, conferir a conta logada** (link "Perfil" da barra lateral). Em 21/12 estava na Vidrine.
+- Estáticos antigos da fila: abrir todos os slides antes de postar. No 46 o número caía sobre o texto e a marca sumia dos slides internos (`Marca` dentro de `Slide` soma a posição duas vezes; o 47 tem o mesmo erro).
