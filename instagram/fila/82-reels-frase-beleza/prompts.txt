@@ -1,5 +1,5 @@
 REELS 82 · P-a · "Gente feia vai pro inferno." → Dostoiévski: "A beleza salvará o mundo."
-5 imagens para gerar no ChatGPT (o retrato de Dostoiévski já está no estoque)
+6 imagens para gerar no ChatGPT (o retrato de Dostoiévski já está no estoque)
 ====================================================================================
 
 Como gerar:
@@ -22,6 +22,12 @@ A1 · PRIMEIRO QUADRO · a1-sapo-no-portao.png
 itself in an ornate hand mirror, right in front of a tall wrought-iron gothic gate with flames
 licking up behind its bars. Ironic, fable-like humor. Toad and gate in the middle of the image
 (between 25% and 65% of the height); the bottom third is stone floor.
+
+A6 · a6-rua-de-petersburgo.png
+"Sabe quem disse isso?" (corte próprio antes do retrato de Dostoiévski)
+[bloco de estilo] A narrow St. Petersburg street at night in heavy snow, a single gas lamp, tall
+dark houses, one lit window high up, footprints in the snow leading away. Nobody in the street.
+Lamp and street in the middle of the image; the bottom third is snowy pavement.
 
 A2 · a2-rosa-na-janela.png
 "A beleza salvará o mundo." (e a pergunta final)

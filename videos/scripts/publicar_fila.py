@@ -61,12 +61,12 @@ for n, item in enumerate(fila, start=1):
         qtd = f"{len(arquivos)} imagens" if len(arquivos) > 1 else "1 imagem"
     else:
         # vídeo recomprimido uma vez (H.264, CRF 19, faststart); áudio copiado sem recomprimir
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(videos / item["video"]), "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(pasta / "reels.mp4")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(videos / item["video"]), "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(pasta / "reels.mp4")], check=True)
         dur = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(pasta / "reels.mp4")]).decode().strip()
         qtd = f"MP4, {float(dur):.0f} s"
     # segunda abertura (teste A/B) e legenda alternativa, quando o item tiver
     if "video_b" in item:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(videos / item["video_b"]), "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(pasta / "reels_b.mp4")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(videos / item["video_b"]), "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(pasta / "reels_b.mp4")], check=True)
     if "legenda_b" in item:
         (pasta / "legenda_b.txt").write_text(item["legenda_b"].strip() + "\n", encoding="utf-8")
     (pasta / "legenda.txt").write_text(item["legenda"].strip() + "\n", encoding="utf-8")
