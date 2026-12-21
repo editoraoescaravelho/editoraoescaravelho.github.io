@@ -9,7 +9,9 @@ Teste de cada pauta antes de propor: a primeira frase, sozinha e sem som, faz al
 
 ---
 
-## Proposta de formato: a frase fora de contexto (para aprovação do Mestre)
+## Formato: a frase fora de contexto (aprovado pelo Mestre em 21/12/2026)
+
+**Regra da aprovação:** a primeira frase é o impacto, sem nome de autor nem de livro; o nome entra depois, como revelação, e o primeiro quadro nunca é o retrato do autor. Os ganchos de Q1 a Q4 abaixo abrem com o nome e precisam ser reescritos antes da produção (ver `PLANO_INSTAGRAM.md`, 21/12).
 
 O Mestre (20/12): origem das palavras não funciona (fim da série "palavras que saíram de livros"); pesquisar temas de vários livros;
 gancho que causa estranhamento, no estilo do vídeo do Newton ("quanto maior a massa, maior a atração"). Da referência só se aproveita
