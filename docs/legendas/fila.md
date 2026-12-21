@@ -84,6 +84,9 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 76 | `76-reels-filosofia-vida-comum` | reels | MP4, 23 s | 15/12, série Filosofia nos livros (gancho 2 aprovado). Prefácio de Bunte Steine, outono de 1852: a lista do que Stifter considera grande e a "lei suave" (Projekt Gutenberg, tradução nossa) → Bunte Steine (nº 09). Sem a zombaria de Hebbel (o 66 já usou). Trilha: gemini-15 (flauta e harpa, pastoral), banco do Gemini (trocada em 16/12 para não repetir música). 16/12: a Vorrede não está na nossa edição (só a Einleitung): fala e legenda não dizem que o prefácio está no livro; o livro entra como a coletânea das seis histórias. 17/12: mantido (o prefácio é o assunto); as duas ilustrações de Kaiser entram em camadas (Flow). 20/12: refeito no molde novo (Alcance-stifter-vida-grande, src/alcance.json): 23 s, só imagem e legenda, gancho "Uma vida simples é maior que um vulcão" (mesmo prefácio, fontes.md), sem livro e sem vinheta, termina na pergunta sobre avô e neto em camadas. |
 | 77 | `77-reels-palavras-kafkiano` | reels | MP4, 59 s | 15/12, série Palavras que saíram de livros (gancho 3 aprovado). Kafkiano (Priberam, sentido 2); carta de Kafka a Felice Bauer, 2/9/1913 (Grillparzer, Dostoiévski, Kleist, Flaubert; só Dostoiévski se casou) → O Duplo (nº 01): o sósia na mesa em frente (cap. VI) e o pesadelo em que todos o amam (cap. X, só no sonho). Trilha: gemini-12 (acordeão, Praga), banco do Gemini (trocada em 16/12 para não repetir música). 17/12: vídeo de alcance (regra do Mestre): a segunda metade fica em Kafka (noivado desfeito em 1914, instituto de seguros, a ordem de queimar, Brod) e na palavra; sem O Duplo, sem livro, sem amostra e sem número na bio. Fontes: fontes.md › Kafkiano (17/12). Voz regravada; repartição e sala em camadas (Flow). |
 | 78 | `78-reels-vida-dostoievski-pelotao` | reels | MP4, 67 s | 15/12, série A vida mais louca que um romance (gancho 6 aprovado). A falsa execução de 22/12/1849 em 60 s: carta ao irmão do mesmo dia e Петрашевцы (tabela do Documentário piloto em docs/fontes.md) → O Duplo (nº 01), publicado três anos antes. Trilha: gemini-10 (cordas graves e tímpanos), banco do Gemini (trocada em 16/12 para não repetir música). |
+| 79 | `79-reels-frase-verme` | reels | MP4, 23 s | 21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. |
+| 80 | `80-reels-frase-quarto` | reels | MP4, 25 s | 21/12, formato 'a frase fora de contexto', pauta Q5: Xavier de Maistre, Viagem em volta do meu quarto (escrito em 1794, detido na cidadela de Turim por causa de um duelo; 42 capítulos curtos; fr.wikipedia). Composição Alcance-frase-quarto (24 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. |
+| 81 | `81-reels-frase-soco` | reels | 1 imagem | 21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta). |
 
 ## Legendas
 
@@ -747,4 +750,31 @@ Naquele mesmo dia, ele escreveu: “A vida é um dom… cada minuto podia ser um
 O que você faria com um minuto a mais?
 Leia a amostra grátis: nº 01 no link da bio.
 #dostoievski #historia #literaturarussa #literaturaclassica #dicadeleitura
+
+### 79 · reels-frase-verme
+
+Um homem dedicou um livro ao verme que comeu o corpo dele.
+"Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas."
+Quem escreve é Brás Cubas, o narrador de Machado de Assis, que conta a vida depois de morrer. E fecha o livro assim: "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria."
+Você leria uma história contada por um morto?
+#machadodeassis #brascubas #literaturabrasileira #classicos #curiosidades
+Imagens: ilustrações geradas no estilo de xilogravura do século 19.
+
+### 80 · reels-frase-quarto
+
+Preso no quarto, ele escreveu um livro de viagem.
+Em 1794, o oficial Xavier de Maistre ficou detido na cidadela de Turim por causa de um duelo. E fez do quarto um país: o criado, o cachorro, a poltrona e cada objeto viraram paisagem. Deu 42 capítulos curtos, com o título Viagem em volta do meu quarto.
+Que canto da sua casa daria um livro?
+#literaturafrancesa #classicos #livros #curiosidades #leitura
+Imagens: ilustrações geradas no estilo de gravura do século 18.
+
+### 81 · reels-frase-soco
+
+Se um livro não te dá um soco na cabeça, para que ler?
+Quem escreveu isso foi Franz Kafka, aos 20 anos, numa carta a um amigo, em Praga, em janeiro de 1904:
+"Acho que só deveríamos ler livros que nos mordem e nos picam. Se o livro que lemos não nos acorda com um soco no crânio, para que o lemos?"
+E logo depois: "Um livro tem de ser o machado para o mar congelado dentro de nós."
+(Tradução nossa do alemão.)
+Qual livro já te deu esse soco?
+#kafka #franzkafka #literaturaalema #leitura #livros
 

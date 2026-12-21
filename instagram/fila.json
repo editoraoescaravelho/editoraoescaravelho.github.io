@@ -548,15 +548,22 @@
       "slug": "reels-frase-verme",
       "tipo": "reels",
       "video": "out/alcance/frase-verme.mp4",
-      "nota": "21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). AGUARDANDO as imagens do Mestre (prompts.txt na pasta). Trilha: gemini-09 (pizzicato, curiosidade).",
-      "legenda": "Um homem dedicou um livro ao verme que comeu o corpo dele.\n\"Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.\"\nQuem escreve é Brás Cubas, o narrador de Machado de Assis, que conta a vida depois de morrer. E fecha o livro assim: \"Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.\"\nVocê leria uma história contada por um morto?\n#machadodeassis #brascubas #literaturabrasileira #classicos #curiosidades"
+      "nota": "21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR.",
+      "legenda": "Um homem dedicou um livro ao verme que comeu o corpo dele.\n\"Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas.\"\nQuem escreve é Brás Cubas, o narrador de Machado de Assis, que conta a vida depois de morrer. E fecha o livro assim: \"Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.\"\nVocê leria uma história contada por um morto?\nImagens: ilustrações geradas no estilo de xilogravura do século 19.\n#machadodeassis #brascubas #literaturabrasileira #classicos #curiosidades"
     },
     {
       "slug": "reels-frase-quarto",
       "tipo": "reels",
       "video": "out/alcance/frase-quarto.mp4",
-      "nota": "21/12, formato 'a frase fora de contexto', pauta Q5: Xavier de Maistre, Viagem em volta do meu quarto (escrito em 1794, detido na cidadela de Turim por causa de um duelo; 42 capítulos curtos; fr.wikipedia). Composição Alcance-frase-quarto (24 s). AGUARDANDO as imagens do Mestre (prompts.txt na pasta). Trilha: gemini-13 (relógio, glockenspiel).",
-      "legenda": "Preso no quarto, ele escreveu um livro de viagem.\nEm 1794, o oficial Xavier de Maistre ficou detido na cidadela de Turim por causa de um duelo. E fez do quarto um país: o criado, o cachorro, a poltrona e cada objeto viraram paisagem. Deu 42 capítulos curtos, com o título Viagem em volta do meu quarto.\nQue canto da sua casa daria um livro?\n#literaturafrancesa #classicos #livros #curiosidades #leitura"
+      "nota": "21/12, formato 'a frase fora de contexto', pauta Q5: Xavier de Maistre, Viagem em volta do meu quarto (escrito em 1794, detido na cidadela de Turim por causa de um duelo; 42 capítulos curtos; fr.wikipedia). Composição Alcance-frase-quarto (24 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR.",
+      "legenda": "Preso no quarto, ele escreveu um livro de viagem.\nEm 1794, o oficial Xavier de Maistre ficou detido na cidadela de Turim por causa de um duelo. E fez do quarto um país: o criado, o cachorro, a poltrona e cada objeto viraram paisagem. Deu 42 capítulos curtos, com o título Viagem em volta do meu quarto.\nQue canto da sua casa daria um livro?\nImagens: ilustrações geradas no estilo de gravura do século 18.\n#literaturafrancesa #classicos #livros #curiosidades #leitura"
+    },
+    {
+      "slug": "reels-frase-soco",
+      "tipo": "reels",
+      "video": "out/alcance/frase-soco.mp4",
+      "nota": "21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta).",
+      "legenda": "Se um livro não te dá um soco na cabeça, para que ler?\nQuem escreveu isso foi Franz Kafka, aos 20 anos, numa carta a um amigo, em Praga, em janeiro de 1904:\n\"Acho que só deveríamos ler livros que nos mordem e nos picam. Se o livro que lemos não nos acorda com um soco no crânio, para que o lemos?\"\nE logo depois: \"Um livro tem de ser o machado para o mar congelado dentro de nós.\"\n(Tradução nossa do alemão.)\nQual livro já te deu esse soco?\n#kafka #franzkafka #literaturaalema #leitura #livros"
     }
   ]
 }

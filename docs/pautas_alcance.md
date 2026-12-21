@@ -11,7 +11,7 @@ Teste de cada pauta antes de propor: a primeira frase, sozinha e sem som, faz al
 
 ## Formato: a frase fora de contexto (aprovado pelo Mestre em 21/12/2026)
 
-**Regra da aprovação:** a primeira frase é o impacto, sem nome de autor nem de livro; o nome entra depois, como revelação, e o primeiro quadro nunca é o retrato do autor. Q1, Q3 e Q4 foram reescritas em 21/12 com a abertura sem nome; Q2 e Q5 estão produzidas, esperando as imagens do Mestre.
+**Regra da aprovação:** a primeira frase é o impacto, sem nome de autor nem de livro; o nome entra depois, como revelação, e o primeiro quadro nunca é o retrato do autor. Q1, Q3 e Q4 foram reescritas em 21/12 com a abertura sem nome; Q2 e Q5 estão prontas para postar (79 e 80); Q3 montada, esperando as imagens (81).
 
 O Mestre (20/12): origem das palavras não funciona (fim da série "palavras que saíram de livros"); pesquisar temas de vários livros;
 gancho que causa estranhamento, no estilo do vídeo do Newton ("quanto maior a massa, maior a atração"). Da referência só se aproveita
@@ -35,14 +35,9 @@ Fonte: fontes.md › Frases fora de contexto (ilibrary.ru, parte 3, cap. V; part
 Roteiro final em `videos/src/alcance.json › frase-verme` (22 s); prompts em `instagram/fila/79-reels-frase-verme/prompts.txt`.
 Gancho: "Um homem dedicou um livro ao verme que comeu o corpo dele." A revelação ("Sabe quem escreveu isso? Um morto.") vem antes do nome de Machado.
 
-### Q3. "Se um livro não te dá um soco na cabeça, para que ler?" (Kafka)
-Reescrita em 21/12, sem nome na abertura.
-1. Se um livro não te dá um soco na cabeça, para que ler? — livro aberto numa mesa, a página tremendo como se tivesse levado um golpe, gravura (prompt; primeiro quadro)
-2. Quem escreveu isso tinha vinte anos, numa carta a um amigo. — rua de Praga antiga (estoque `kafka-parentes/`), câmera avançando
-3. Sabe quem? Franz Kafka, em mil novecentos e quatro. — outra gravura de Praga do estoque (sem retrato no primeiro quadro; retrato só se o Mestre baixar)
-4. "Só deveríamos ler livros que nos mordem e nos picam." — livro aberto à luz de lampião (prompt)
-5. "Um livro tem de ser o machado para o mar congelado dentro de nós." — mar congelado rachando, um machado cravado no gelo (prompt)
-6. Qual livro te deu esse soco? — volta ao mar congelado
+### Q3. O soco (Kafka) — MONTADA, fila 81
+Roteiro final em `videos/src/alcance.json › frase-soco` (22,5 s); prompts em `instagram/fila/81-reels-frase-soco/prompts.txt` (8 imagens; Praga de 1912 do estoque, com a cartela "1904").
+Gancho: "Se um livro não te dá um soco na cabeça, para que ler?" ("soco na cabeça" cai em 1,2–1,7 s). O nome só entra em "Sabe quem? Franz Kafka, em Praga, em mil novecentos e quatro."
 Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md). Tradução nossa do alemão.
 
 ### Q4. "Um homem precisou de um escrivão para provar que era ele mesmo" (Dom Quixote)
