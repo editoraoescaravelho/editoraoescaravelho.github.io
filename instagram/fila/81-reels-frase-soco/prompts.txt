@@ -1,77 +1,60 @@
-REELS 81 · "Se um livro não te dá um soco na cabeça, para que ler?" (Kafka, carta de 1904)
-8 imagens para gerar no ChatGPT (a 9ª, Praga em 1912, já está no estoque)
-=================================================================================
+REELS 81 (REFEITO) · "Livro bom é o que serve pra quebrar o gelo." → Kafka: "Um livro tem de ser o machado para o mar congelado dentro de nós."
+5 imagens para gerar no ChatGPT + 1 foto para baixar · VALE SE O ROTEIRO P-c (docs/pautas_alcance.md) FOR APROVADO
+====================================================================================================
 
 Como gerar:
-- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura
-  (nada importante encostado nas bordas laterais).
-- O terço de baixo fica calmo (mesa, chão, água, sombra), porque a legenda entra ali.
-- Sem texto escrito em lugar nenhum (nem em carta, envelope ou livro: só linhas de hachura no lugar das letras).
-- Sem rostos. Mão e punho podem aparecer (sem rosto, sem corpo inteiro).
-- Gere todas na mesma conversa, pedindo "mesmo estilo da anterior", para saírem iguais.
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (mesa, chão, gelo, sombra), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum (nem em carta ou livro: só linhas de hachura no lugar das letras).
+- Sem rostos. Mão pode aparecer.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
 - Salvar em videos/public/historia/fora-de-contexto/soco/ com os nomes abaixo.
 
 BLOCO DE ESTILO (cole no começo de cada prompt):
 
 Early 20th-century etching, in the style of Central European book illustrations around 1905:
 black ink on slightly yellowed paper, dense fine hatching and cross-hatching, deep shadows,
-strong contrast, a quiet and slightly uncanny mood. No color, no gray wash, no photographic look.
+strong contrast, a quiet and slightly ironic mood. No color, no gray wash, no photographic look.
 No text, no letters, no numbers, no logos, no signature, no border or frame. No faces.
 Portrait format 2:3.
 
-K1 · PRIMEIRO QUADRO (e o fim) · k1-punho-na-pagina.png
-"Se um livro não te dá um soco na cabeça, para que ler?"
-[bloco de estilo] A clenched fist bursting up through the middle of an open old book lying on a
-desk, the paper tearing around the knuckles, torn scraps of pages flying outward, dust in the
-lamplight. Only the hand and forearm in a dark sleeve, coming from below the book. Strong,
-sudden, dramatic. The fist and the book fill the middle of the image (between 25% and 65% of the
-height); the bottom third is dark desk surface.
+K1 · PRIMEIRO QUADRO · k1-livro-quebrando-gelo.png
+"Livro bom é o que serve pra quebrar o gelo."
+[bloco de estilo] A hand in a dark sleeve slamming a thick old leather-bound book down onto a
+large block of ice in a silver ice bucket on a party table, ice chips flying in every direction,
+champagne glasses and a candelabra around it. Funny and energetic. Book and ice bucket in the
+middle of the image (between 25% and 65% of the height); the bottom third is the tablecloth.
+
+K7 · k7-mar-congelado.png
+"Um livro tem de ser o machado…"
+[bloco de estilo] A vast frozen sea under a low winter sky, a flat white plain of ice stretching
+to the horizon, a few dark ice ridges, a lone ship trapped in the ice far away. Cold and silent.
+Horizon at about one third from the top; the bottom third is plain ice.
+
+K8 · k8-machado-no-gelo.png
+"…para o mar congelado dentro de nós." (e a pergunta final)
+[bloco de estilo] Close-up of an old woodcutter's axe driven into thick sea ice, long cracks
+spreading out from the blade in every direction, dark water starting to show through the cracks.
+The axe in the middle of the image (between 25% and 65% of the height); the bottom third is
+cracked ice.
 
 K2 · k2-carta-a-luz-do-lampiao.png
-"Quem escreveu isso tinha vinte anos…"
+"Ele tinha vinte anos e escreveu isso numa carta a um amigo…"
 [bloco de estilo] A narrow student desk at night: a handwritten letter half written (the
 handwriting is only scribbled lines), a steel-nib pen, an inkwell, a small oil lamp, a stack of
-books. Nobody at the desk, the chair pulled back. Desk in the middle of the image; the bottom
-third is dark floor.
-
-K3 · k3-mao-fechando-envelope.png
-"…numa carta a um amigo."
-[bloco de estilo] Close-up of a young man's hand, seen from above, folding a letter into an
-envelope on a desk, a wax stick and a postage stamp beside it (the stamp has no letters or
-numbers, only a tiny pattern). Hand and envelope in the middle of the image; the bottom third is
-desk.
-
-K4 · k4-praga-janela-noite.png
-"Sabe quem? Franz Kafka…"
-[bloco de estilo] View from inside a dark room through a tall window at night: the old roofs,
-chimneys and Gothic towers of Prague under a pale moon, a single lit window across the street.
-Inside, on the sill, a closed book and a coat hanging nearby. No person. Window in the middle of
-the image; the bottom third is the dark wall under the sill.
+books, an envelope. Nobody at the desk, the chair pulled back. Desk in the middle of the image;
+the bottom third is dark floor.
 
 K5 · k5-livro-espinhos.png
-"…só deveríamos ler livros que nos mordem…"
+"…só deveríamos ler livros que nos mordem e nos picam."
 [bloco de estilo] A closed old book lying on a table whose cover and edges sprout sharp thorny
 brambles and nettles curling outward, as if the book itself were a thorn bush. Unsettling but
 beautiful. Book in the middle of the image; the bottom third is table and shadow.
 
-K6 · k6-livro-dentes.png
-"…e nos picam."
-[bloco de estilo] An old book opening by itself on a table like a mouth, its page edges shaped
-like rows of small sharp teeth, a few loose pages floating above it. Surreal, in the spirit of a
-fable illustration, not gory. Book in the middle of the image; the bottom third is table.
+FOTO PARA BAIXAR (não gerar): retrato fotográfico de Franz Kafka de domínio público (por exemplo
+o de c. 1906 ou o de 1910 no Wikimedia Commons), baixado pelo navegador para
+videos/public/autores/kafka.jpg, com a página do Commons anotada em videos/public/autores/FONTES.md.
+Entra só em "Sabe quem disse isso? Franz Kafka." Sem ela, uso a foto de Praga de 1912 do estoque.
 
-K7 · k7-mar-congelado.png
-"E que um livro tem de ser o machado…"
-[bloco de estilo] A vast frozen sea under a low winter sky, a flat white plain of ice stretching
-to the horizon, a few dark ice ridges, a lone ship trapped in the ice far away. Cold and silent.
-Horizon at about one third from the top; the ice fills the rest, the bottom third is plain ice.
-
-K8 · k8-machado-no-gelo.png
-"…para o mar congelado dentro de nós."
-[bloco de estilo] Close-up of an old woodcutter's axe driven into thick sea ice, long cracks
-spreading out from the blade in every direction, dark water just starting to show through the
-cracks. The axe in the middle of the image (between 25% and 65% of the height); the bottom third
-is cracked ice.
-
-Já no estoque (não gerar): Praga, castelo e catedral, foto de 1912
-(historia/kafka-parentes/praga-hradschin-castelo-e-catedral-1912.jpg), com a cartela "1904".
+Já no estoque (não gerar): Praga, castelo e catedral, foto de 1912, com a cartela "1904".
+(As imagens k3, k4 e k6 do prompts antigo saíram do roteiro.)
