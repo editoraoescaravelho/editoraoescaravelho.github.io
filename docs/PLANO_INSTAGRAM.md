@@ -240,5 +240,6 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
   3. A frase verdadeira que a piada distorceu: "Quanto maior a massa, maior a atração."
   4. Contexto curto e verdadeiro (o que a frase quer dizer, onde está), com fonte em `docs/fontes.md`.
   5. A pergunta final.
+  **Mestre, 21/12 (aprovado): a primeira frase tem trocadilho.** A piada se apoia numa palavra da frase verdadeira lida no outro sentido (massa = corpo, atração = desejo), e pode ser politicamente incorreta: o espanto é o gancho. Limite: provocação de duplo sentido e ironia, nunca ataque a grupo (raça, religião, deficiência etc.) nem conteúdo sexual explícito, que a Meta tira da recomendação e derruba o alcance.
   Regras: a paráfrase errada é claramente piada e nunca aparece entre aspas como citação; a frase verdadeira é conferida no original; o nome tem que ser conhecido de quem não lê (Newton, Dostoiévski, Kafka, Camões, Tolstói, Machado, Sócrates); nome que ninguém conhece (Xavier de Maistre) não serve para este formato, porque a revelação não tem graça. A revelação vem até uns 5 s. Humor de duplo sentido leve, sem baixaria. Não copiar a piada do Newton do outro canal: ela é só o modelo.
 - O 74 já foi ao ar em 20/12: a versão de 25 s (`Alcance-rocambole-bolo`) não vai ao ar (regra de não repostar); as imagens do bolo não são mais necessárias.
