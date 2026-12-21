@@ -16,4 +16,4 @@ Legenda usada no vídeo de O Duplo: "Dostoiévski em 1847, desenho de K. Trutóv
 Karel Čapek (Krakatit, em breve): ainda sem retrato; conferir a situação de direitos antes de usar fotos dele.
 
 `hd/`: os mesmos retratos ampliados (Lanczos + leve nitidez, 1500 px de largura) para tela cheia nos Reels "lista e segredo" (03/12/2026). Faltam, para o ranking dos finais russos e a lista dos clássicos curtos: Gógol, Turguêniev, Tolstói, Melville, Kafka e Machado de Assis (pedir ao Mestre, o Wikimedia barra downloads desta sessão).
-
+`hd/camoes.jpg` (21/12/2026): mesma ampliação, do original de 640x714. O nome pintado no alto à direita começa logo depois da orelha: em 9:16 usar `foco` "2% 50%" e `origem` "100% 35%" (o nome fica todo de fora).

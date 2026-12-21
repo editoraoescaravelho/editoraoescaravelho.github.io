@@ -461,4 +461,6 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 
 **Xavier de Maistre, Voyage autour de ma chambre** — https://fr.wikipedia.org/wiki/Voyage_autour_de_ma_chambre : «un jeune officier, mis aux arrêts dans la citadelle de Turin, à la suite d'une affaire de duel» ; «récit de voyage autour de sa chambre en quarante-deux courts chapitres, où le domestique de l'auteur, son chien et les divers objets autour de lui inspirent des réflexions» ; «écrit en 1794 et publié en 1795». (São 42 capítulos; não usar "42 dias", que não está na fonte.)
 
+**Camões, "Amor é um fogo que arde sem se ver"** — https://pt.wikisource.org/wiki/Amor_%C3%A9_fogo_que_arde_sem_se_ver (Obras completas de Luis de Camões, 1843, v. II): «Amor he hum fogo que arde sem se ver; / He ferida que doe e não se sente; / He hum contentamento descontente; / He dor que desatina sem doer;». Na fala e na legenda, ortografia atual.
+
 **Não confirmado, fora das pautas**: a carta de Kafka de 25/10/1915 proibindo desenhar o inseto de A Metamorfose (só achei citações em inglês, sem o texto alemão).
