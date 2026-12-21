@@ -1,5 +1,5 @@
 REELS 83 · P-b · "Amor é que nem assadura: arde e ninguém vê." → Camões: "Amor é um fogo que arde sem se ver."
-5 imagens para gerar no ChatGPT + 1 retrato para baixar
+6 imagens para gerar no ChatGPT + 1 retrato para baixar
 ================================================================================================
 
 Como gerar:
@@ -23,6 +23,12 @@ wooden pegs, and below it, on a small stool, an old round tin of talcum powder w
 and a little puff of powder in the air. A big stylized sun with rays in the sky. Gentle, funny.
 Diaper and tin in the middle of the image (between 25% and 65% of the height); the bottom third
 is grass.
+
+B6 · b6-porto-de-lisboa.png
+"Sabe quem disse isso?" (corte próprio antes do retrato de Camões; sem o retrato, fica até a frase verdadeira)
+[bloco de estilo] The harbor of Lisbon in the 16th century: caravels and a carrack with square
+sails at anchor on the Tagus, the Tower of Belém at the side, seagulls, a few small boats.
+No people in the foreground. Ships in the middle of the image; the bottom third is calm water.
 
 B2 · b2-chama-na-lanterna.png
 "Amor é um fogo que arde sem se ver." (e a pergunta final)

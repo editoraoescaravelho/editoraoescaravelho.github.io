@@ -412,8 +412,13 @@
             {
               "imagem": "historia/kafka-parentes/praga-torre-da-ponte-carlos-1912.jpg",
               "palavra": "Sabe",
-              "mov": "entra",
-              "_reserva": "trocar por autores/kafka.jpg quando o retrato chegar"
+              "mov": "entra"
+            },
+            {
+              "imagem": "autores/kafka.jpg",
+              "palavra": "Franz",
+              "foco": "50% 30%",
+              "mov": "entra"
             }
           ]
         },

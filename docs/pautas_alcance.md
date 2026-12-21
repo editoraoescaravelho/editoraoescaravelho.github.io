@@ -82,7 +82,7 @@ Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md). Tradução nossa.
 
 ### P-a · fila 82 · "Gente feia vai pro inferno." (Dostoiévski) · trocadilho salvação/salvará · prompts em `instagram/fila/82-reels-frase-beleza/`
 1. Gente feia vai pro inferno. — A1: um sapo vaidoso de gola de renda se admirando no espelho, diante de um portão gótico com chamas atrás
-2. Sabe quem disse isso? Dostoiévski. — `autores/dostoievski.jpg` (estoque)
+2. Sabe quem disse isso? Dostoiévski. — A6 rua de Petersburgo na neve ("Sabe"), `autores/dostoievski.jpg` ("Dostoiévski"): a revelação tem corte próprio
 3. A beleza salvará o mundo. — A2: uma rosa acesa no peitoril, Petersburgo escura e nevada lá fora
 4. Mas no romance O Idiota, a frase vira deboche: um rapaz zomba do príncipe, na frente de todos, e diz que ele só pensa assim porque está apaixonado. — A3 salão com convidados de costas ("Mas"), A4 moça na janela, de costas ("apaixonado")
 5. E a moça que ele ama avisa: se ele repetir a frase na festa, nunca mais apareça na frente dela. — A5 mesa de recepção com velas
@@ -91,7 +91,7 @@ Fonte: fontes.md › Dostoiévski (ilibrary.ru, parte 3, cap. V; parte 4, cap. V
 
 ### P-b · fila 83 · "Amor é que nem assadura: arde e ninguém vê." (Camões) · trocadilho em arde sem se ver · prompts em `instagram/fila/83-reels-frase-amor/`
 1. Amor é que nem assadura: arde e ninguém vê. — B1: fralda de pano num varal ao sol e um pote de talco aberto (nada de corpo)
-2. Sabe quem disse isso? Luís de Camões. — retrato de Camões de domínio público (o coordenador baixa → `autores/camoes.jpg`); sem ele, B2
+2. Sabe quem disse isso? Luís de Camões. — B6 porto de Lisboa com caravelas ("Sabe"), retrato de Camões ("Luís"; `autores/camoes.jpg`, pendente; sem ele, B6 segue até a frase verdadeira)
 3. Amor é um fogo que arde sem se ver. — B2: uma chama em forma de coração dentro de uma lanterna fechada, no escuro
 4. É o começo de um soneto feito só de contradições: é ferida que dói e não se sente, é um contentamento descontente, é dor que desatina sem doer. — B3 pena e tinteiro à vela ("É"), B4 rosa com espinhos ("ferida"), B5 coração atravessado por uma flecha, emblema antigo ("dor")
 5. E pra você, amor é o quê? — B2
