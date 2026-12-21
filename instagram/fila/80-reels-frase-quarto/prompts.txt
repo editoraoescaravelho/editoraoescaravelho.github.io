@@ -1,0 +1,62 @@
+REELS 80 · "Preso no quarto, ele escreveu um livro de viagem." (Xavier de Maistre, 1794)
+8 imagens para gerar no ChatGPT
+=================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). Eu recorto para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, tapete, sombra), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum (nem em mapa, livro ou folha: só hachura no lugar das letras).
+- Sem rostos. Figuras só pequenas, de costas ou em silhueta (só na M3).
+- Gere todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Mande os arquivos no chat com o número (M1, M2…).
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+Late 18th-century French copperplate engraving, in the style of book illustrations from the
+1790s: black ink on cream paper, delicate parallel hatching and stippling, elegant and light,
+gently humorous mood, no color, no gray wash, no photographic look. No text, no letters, no
+numbers, no logos, no signature, no border or frame. Portrait format 2:3.
+
+M1 · PRIMEIRO QUADRO (e o fim): o quarto de quem vai viajar
+[bloco de estilo] A small 18th-century bedroom in a fortress, stone walls with a barred window:
+an open leather travel trunk on the floor, a walking cane, a tricorn hat on the trunk, a large
+map pinned to the wall (the map shows only coastlines, no writing), a narrow bed and an armchair.
+Nobody in the room. Trunk and map in the middle of the image (between 25% and 65% of the height);
+the bottom third is wooden floor.
+
+M7 · "Sabe quem? … um oficial"
+[bloco de estilo] An 18th-century military officer's uniform coat with large cuffs and buttons
+hung over the back of a wooden chair, a sword in its scabbard leaning against the chair, boots on
+the floor. Nobody wearing them. Chair in the middle of the image; the bottom third is floor.
+
+M2 · "detido numa cidadela de Turim"
+[bloco de estilo] A star-shaped 18th-century fortress citadel seen from a hill, thick sloping
+walls, bastions, a sentry box, the roofs of an Italian city and the Alps far behind. Citadel in
+the middle of the image; the bottom third is grassy slope.
+
+M3 · "por causa de um duelo"
+[bloco de estilo] Two 18th-century officers fighting a sword duel at dawn in a misty field,
+seen from far away and from the side, small figures in silhouette, no faces visible, a carriage
+waiting near the trees. Duel in the middle of the image; the bottom third is grass and mist.
+
+M4 · "E fez do quarto um país"
+[bloco de estilo] The same small bedroom drawn as if it were a map seen from directly above:
+the bed, armchair, table and trunk like islands and mountains, dotted travel lines connecting
+them, a small compass rose drawn on the floorboards (no letters on the compass). Playful. The
+room fills the middle of the image; the bottom third is floor pattern.
+
+M5 · "o criado, o cachorro e cada objeto viraram paisagem"
+[bloco de estilo] A small spaniel dog curled asleep on a cushion beside a large upholstered
+armchair, a pair of slippers, a pastel portrait in an oval frame on the wall (the portrait is a
+blurred landscape, no face). Dog and armchair in the middle of the image; the bottom third is rug.
+
+M6 · "Deu quarenta e dois capítulos curtos"
+[bloco de estilo] An 18th-century writing desk covered with many loose handwritten sheets (the
+handwriting is only fine scribbled lines, nothing readable), a quill in an inkwell, a candle, a
+small stack of sheets tied with a ribbon. Desk in the middle of the image; the bottom third is
+floor.
+
+M8 · "com o título Viagem em volta do meu quarto"
+[bloco de estilo] An armchair next to a tall window with an open book resting face down on its
+seat, light coming through the window over the fortress walls, a travel cloak thrown over the
+arm of the chair. Armchair in the middle of the image; the bottom third is floor.

@@ -1,0 +1,57 @@
+REELS 79 · "Um homem dedicou um livro ao verme que comeu o corpo dele." (Brás Cubas, Machado de Assis)
+7 imagens para gerar no ChatGPT (+ 1 foto opcional)
+=========================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). Eu recorto para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, mesa, sombra), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum (nem em página, lápide ou livro: só linhas de hachura no lugar das letras).
+- Sem pessoas e sem rostos.
+- Gere todas na mesma conversa, pedindo "mesmo estilo da anterior", para saírem iguais.
+- Mande os arquivos no chat com o número (V1, V2…).
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+19th-century wood engraving, in the style of the illustrations of a Brazilian or Portuguese book
+from the 1880s: black ink on slightly yellowed paper, fine parallel hatching and cross-hatching,
+strong contrast, crisp engraved lines, no color, no gray wash, no photographic look. Dark and
+ironic mood, never gory. No text, no letters, no numbers, no logos, no signature, no border or
+frame. No people, no faces. Portrait format 2:3.
+
+V1 · PRIMEIRO QUADRO (e o fim): o verme na página
+[bloco de estilo] Close-up of an old open book lying on a dark wooden table; a single earthworm
+crawls across the right-hand page, curving like a question mark. The printed lines of the page are
+only rows of fine hatching, nothing readable. Candle light from the left. The worm and the open
+book fill the middle of the image (between 25% and 65% of the height); the bottom third is dark
+tabletop.
+
+V2 · "Ao verme que primeiro roeu as frias carnes do meu cadáver"
+[bloco de estilo] A simple grave in a 19th-century Rio de Janeiro cemetery seen from slightly
+above: fresh earth, a plain stone slab with no inscription, a wilted bunch of flowers, a worm
+emerging from the soil in the foreground. Tropical palm leaves at the edge of the image. Grave in
+the middle of the image; the bottom third is earth.
+
+V3 · "Sabe quem escreveu isso? Um morto."
+[bloco de estilo] A 19th-century cemetery on a hillside at night, rows of white tombs and
+crosses, a full moon behind clouds, the city of Rio de Janeiro and the bay far below. Wide view,
+quiet and eerie. Tombs in the middle of the image; the bottom third is a dark path.
+
+V4 · "Brás Cubas … conta a vida depois de morrer"
+[bloco de estilo] A writing desk in a 19th-century study at night: a quill pen standing upright
+over a sheet of paper as if writing by itself, the lines on the paper only hatching, an inkwell,
+a candle, and an empty armchair pushed back from the desk. Ghostly, calm. Desk in the middle of
+the image; the bottom third is dark floor.
+
+V6 · "Não tive filhos…"
+[bloco de estilo] An empty wooden cradle in a dim 19th-century bedroom, a folded small blanket
+inside it, moonlight from a tall window falling across the floor. Cradle in the middle of the
+image; the bottom third is floorboards in shadow.
+
+V7 · "…não transmiti a nenhuma criatura o legado da nossa miséria."
+[bloco de estilo] Close-up of a single candle in a brass holder that has just been snuffed out,
+a thin line of smoke rising and curling, the dark room behind it. Candle in the middle of the
+image; the bottom third is the dark table.
+
+FOTO OPCIONAL (não é para gerar): retrato de Machado de Assis, fotografia de domínio público
+(ex.: a de Marc Ferrez ou a de 1904 no Wikimedia Commons), baixada pelo navegador. Entra por
+1 segundo quando a voz diz "Machado de Assis". Sem ela, o plano V4 continua.
