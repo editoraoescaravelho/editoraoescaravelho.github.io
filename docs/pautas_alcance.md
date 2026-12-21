@@ -11,7 +11,7 @@ Teste de cada pauta antes de propor: a primeira frase, sozinha e sem som, faz al
 
 ## Formato: a frase fora de contexto (aprovado pelo Mestre em 21/12/2026)
 
-**Regra da aprovação:** a primeira frase é o impacto, sem nome de autor nem de livro; o nome entra depois, como revelação, e o primeiro quadro nunca é o retrato do autor. Os ganchos de Q1 a Q4 abaixo abrem com o nome e precisam ser reescritos antes da produção (ver `PLANO_INSTAGRAM.md`, 21/12).
+**Regra da aprovação:** a primeira frase é o impacto, sem nome de autor nem de livro; o nome entra depois, como revelação, e o primeiro quadro nunca é o retrato do autor. Q1, Q3 e Q4 foram reescritas em 21/12 com a abertura sem nome; Q2 e Q5 estão produzidas, esperando as imagens do Mestre.
 
 O Mestre (20/12): origem das palavras não funciona (fim da série "palavras que saíram de livros"); pesquisar temas de vários livros;
 gancho que causa estranhamento, no estilo do vídeo do Newton ("quanto maior a massa, maior a atração"). Da referência só se aproveita
@@ -20,49 +20,45 @@ o vídeo mostra onde ela está e o que quer dizer de verdade. Toda frase é cita
 na nossa tradução. Mesmo molde de alcance (20 a 25 s, imagem em todo quadro, termina na pergunta, sem livro do selo).
 Imagens: as que faltam viram prompts no estilo de gravura (nunca rosto de pessoa real gerado).
 
-### Q1. "A frase mais bonita de Dostoiévski é uma zombaria" (O Idiota)
-1. A frase mais bonita de Dostoiévski é uma zombaria. — retrato de Dostoiévski (estoque `autores/dostoievski.jpg`)
-2. Em O Idiota, um rapaz doente pergunta ao príncipe, na frente de todos: — salão do século 19 com convidados, gravura (prompt)
-3. "É verdade que o senhor disse que a beleza salvará o mundo?" — o mesmo salão, mais perto, figuras de costas (prompt)
+### Q1. "A beleza vai salvar o mundo" era deboche (O Idiota)
+Reescrita em 21/12, sem nome na abertura.
+1. A beleza vai salvar o mundo. Essa frase nasceu como deboche. — rosa ou flor de estufa brilhando num salão escuro, gravura (prompt; primeiro quadro, nada de retrato)
+2. Num romance russo, um rapaz doente pergunta ao príncipe, na frente de todos: — salão do século 19 com convidados de costas (prompt)
+3. "É verdade que o senhor disse que a beleza salvará o mundo?" — o mesmo salão, mais perto (prompt)
 4. E caçoa: ele só pensa assim porque está apaixonado. — moça na janela, de costas (prompt)
-5. Depois, a moça que ele ama o proíbe de repetir a frase numa festa. — mesa de recepção com velas (prompt)
-6. Que frase famosa você já citou sem saber de onde vinha? — volta ao retrato
+5. Sabe de quem é o livro? Dostoiévski, O Idiota. — retrato de Dostoiévski (estoque `autores/dostoievski.jpg`; só aqui, na revelação)
+6. Depois, a moça que ele ama o proíbe de repetir a frase numa festa. — mesa de recepção com velas (prompt)
+7. Que frase famosa você já citou sem saber de onde vinha? — volta à flor
 Fonte: fontes.md › Frases fora de contexto (ilibrary.ru, parte 3, cap. V; parte 4, cap. VI).
 
-### Q2. "Machado de Assis dedicou um livro a um verme"
-1. Machado de Assis dedicou um livro a um verme. — página de livro antigo com um verme sobre ela, gravura (prompt; primeiro quadro)
-2. "Ao verme que primeiro roeu as frias carnes do meu cadáver." — a página da dedicatória da 1ª edição, 1881 (scan do Wikisource: pedir ao Mestre ou archive.org)
-3. Quem assina é Brás Cubas, o narrador. Quando começa a contar, ele já morreu. — cemitério do Rio no século 19, gravura (prompt)
-4. E fecha o livro fazendo as contas da vida: — mesa com livro-caixa e pena (prompt)
-5. "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria." — a mesma mesa, a vela apagando (prompt)
-6. Você leria uma história contada por um morto? — volta à página com o verme
-Retrato de Machado: domínio público, mas o Wikimedia barra a sessão; pedir ao Mestre se quiser usar.
+### Q2. O verme (Machado de Assis) — PRODUZIDA, fila 79
+Roteiro final em `videos/src/alcance.json › frase-verme` (22 s); prompts em `instagram/fila/79-reels-frase-verme/prompts.txt`.
+Gancho: "Um homem dedicou um livro ao verme que comeu o corpo dele." A revelação ("Sabe quem escreveu isso? Um morto.") vem antes do nome de Machado.
 
-### Q3. "Kafka disse que livro bom é o que dá um soco na sua cabeça"
-1. Kafka disse que livro bom é o que dá um soco na sua cabeça. — Praga antiga (estoque `kafka-parentes/`), câmera avançando
-2. Ele tinha vinte anos e escrevia a um amigo, em mil novecentos e quatro. — rua de Praga, outra gravura do estoque
-3. "Só deveríamos ler livros que nos mordem e nos picam." — livro aberto à luz de lampião (prompt)
-4. "Se o livro não nos acorda com um soco no crânio, para que ler?" — repartição em camadas (estoque `reparticao`)
+### Q3. "Se um livro não te dá um soco na cabeça, para que ler?" (Kafka)
+Reescrita em 21/12, sem nome na abertura.
+1. Se um livro não te dá um soco na cabeça, para que ler? — livro aberto numa mesa, a página tremendo como se tivesse levado um golpe, gravura (prompt; primeiro quadro)
+2. Quem escreveu isso tinha vinte anos, numa carta a um amigo. — rua de Praga antiga (estoque `kafka-parentes/`), câmera avançando
+3. Sabe quem? Franz Kafka, em mil novecentos e quatro. — outra gravura de Praga do estoque (sem retrato no primeiro quadro; retrato só se o Mestre baixar)
+4. "Só deveríamos ler livros que nos mordem e nos picam." — livro aberto à luz de lampião (prompt)
 5. "Um livro tem de ser o machado para o mar congelado dentro de nós." — mar congelado rachando, um machado cravado no gelo (prompt)
 6. Qual livro te deu esse soco? — volta ao mar congelado
-Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md).
+Fonte: carta a Oskar Pollak, 27/1/1904 (fontes.md). Tradução nossa do alemão.
 
-### Q4. "Dom Quixote precisou de um escrivão para provar que era ele mesmo"
-1. Dom Quixote precisou de um escrivão para provar que era ele mesmo. — Dom Quixote de Doré, 1863 (archive.org, domínio público; baixar)
-2. Em mil seiscentos e catorze, um desconhecido publicou uma continuação falsa da história. — gráfica antiga, prensa (prompt) ou outra prancha de Doré
-3. No ano seguinte, Cervantes respondeu dentro do livro verdadeiro. — Quixote e Sancho a caminho (Doré)
-4. Dom Quixote encontra numa estalagem um personagem do livro falso... — estalagem (Doré)
-5. e faz o homem declarar, diante do alcaide e de um escrivão, que nunca o tinha visto. — mesa com escrivão escrevendo (prompt ou Doré)
-6. Já copiaram alguma ideia sua? — volta ao Quixote
-Conferir a data de 1614 antes de gravar (fontes.md).
+### Q4. "Um homem precisou de um escrivão para provar que era ele mesmo" (Dom Quixote)
+Reescrita em 21/12, sem nome na abertura.
+1. Um homem precisou de um escrivão para provar que era ele mesmo. — escrivão escrevendo à mesa, um homem de pé ao lado, de costas (prompt ou prancha de Doré; primeiro quadro)
+2. É que um desconhecido tinha publicado uma continuação falsa da vida dele. — prensa de gráfica antiga (prompt)
+3. Sabe quem era ele? Dom Quixote. — Dom Quixote de Doré, 1863 (archive.org, domínio público)
+4. No ano seguinte, Cervantes respondeu dentro do livro verdadeiro. — Quixote e Sancho a caminho (Doré)
+5. Dom Quixote encontra numa estalagem um personagem do livro falso... — estalagem (Doré)
+6. e faz o homem declarar, diante do alcaide e de um escrivão, que nunca o tinha visto. — volta ao escrivão
+7. Já copiaram alguma ideia sua? — Quixote de Doré
+Conferir a data do livro de Avellaneda (1614) antes de gravar (fontes.md).
 
-### Q5. "Preso no quarto, ele escreveu um livro de viagem"
-1. Preso no quarto, ele escreveu um livro de viagem. — quarto do século 18 com mapa na parede e mala, gravura (prompt; primeiro quadro)
-2. Em mil setecentos e noventa e quatro, o oficial Xavier de Maistre ficou detido numa cidadela de Turim, por causa de um duelo. — cidadela de Turim, gravura de época (procurar no archive.org)
-3. E fez do quarto um país: o criado, o cachorro e cada objeto viraram paisagem. — o cachorro junto à poltrona (prompt)
-4. São quarenta e dois capítulos curtos. — a escrivaninha, folhas espalhadas (prompt)
-5. O título: Viagem em volta do meu quarto. — folha de rosto da 1ª edição, 1795 (archive.org)
-6. Que canto da sua casa daria um livro? — volta ao quarto
+### Q5. O quarto (Xavier de Maistre) — PRODUZIDA, fila 80
+Roteiro final em `videos/src/alcance.json › frase-quarto` (24 s); prompts em `instagram/fila/80-reels-frase-quarto/prompts.txt`.
+Gancho: "Preso no quarto, ele escreveu um livro de viagem." O nome entra depois ("Sabe quem? Xavier de Maistre…").
 
 ### Outros temas no mesmo molde (sem a mecânica da frase)
 

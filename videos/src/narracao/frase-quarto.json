@@ -1,0 +1,412 @@
+{
+ "arquivo": "audio/voz/frase-quarto.mp3",
+ "duracao": 24.111,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "b2813e51e574",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.88,
+   "palavras": [
+    0,
+    9
+   ]
+  },
+  {
+   "id": "quem",
+   "inicio": 3.04,
+   "fim": 10.88,
+   "palavras": [
+    9,
+    33
+   ]
+  },
+  {
+   "id": "pais",
+   "inicio": 11.04,
+   "fim": 16.56,
+   "palavras": [
+    33,
+    48
+   ]
+  },
+  {
+   "id": "capitulos",
+   "inicio": 16.72,
+   "fim": 21.6,
+   "palavras": [
+    48,
+    63
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 22.053,
+   "fim": 24.16,
+   "palavras": [
+    63,
+    71
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Preso",
+   "inicio": 0.0,
+   "fim": 0.32
+  },
+  {
+   "t": "no",
+   "inicio": 0.4,
+   "fim": 0.48
+  },
+  {
+   "t": "quarto,",
+   "inicio": 0.52,
+   "fim": 1.12
+  },
+  {
+   "t": "ele",
+   "inicio": 1.2,
+   "fim": 1.28
+  },
+  {
+   "t": "escreveu",
+   "inicio": 1.32,
+   "fim": 1.64
+  },
+  {
+   "t": "um",
+   "inicio": 1.68,
+   "fim": 1.76
+  },
+  {
+   "t": "livro",
+   "inicio": 1.84,
+   "fim": 2.04
+  },
+  {
+   "t": "de",
+   "inicio": 2.08,
+   "fim": 2.16
+  },
+  {
+   "t": "viagem.",
+   "inicio": 2.24,
+   "fim": 2.88
+  },
+  {
+   "t": "Sabe",
+   "inicio": 3.04,
+   "fim": 3.28
+  },
+  {
+   "t": "quem?",
+   "inicio": 3.32,
+   "fim": 3.72
+  },
+  {
+   "t": "Xavier",
+   "inicio": 3.92,
+   "fim": 4.4
+  },
+  {
+   "t": "de",
+   "inicio": 4.48,
+   "fim": 4.56
+  },
+  {
+   "t": "Maistre,",
+   "inicio": 4.64,
+   "fim": 5.28
+  },
+  {
+   "t": "um",
+   "inicio": 5.32,
+   "fim": 5.36
+  },
+  {
+   "t": "oficial",
+   "inicio": 5.44,
+   "fim": 5.84
+  },
+  {
+   "t": "detido",
+   "inicio": 5.96,
+   "fim": 6.32
+  },
+  {
+   "t": "numa",
+   "inicio": 6.4,
+   "fim": 6.52
+  },
+  {
+   "t": "cidadela",
+   "inicio": 6.56,
+   "fim": 7.04
+  },
+  {
+   "t": "de",
+   "inicio": 7.08,
+   "fim": 7.12
+  },
+  {
+   "t": "Turim,",
+   "inicio": 7.2,
+   "fim": 7.68
+  },
+  {
+   "t": "em",
+   "inicio": 7.76,
+   "fim": 7.84
+  },
+  {
+   "t": "mil",
+   "inicio": 7.92,
+   "fim": 8.0
+  },
+  {
+   "t": "setecentos",
+   "inicio": 8.16,
+   "fim": 8.72
+  },
+  {
+   "t": "e",
+   "inicio": 8.8,
+   "fim": 8.84
+  },
+  {
+   "t": "noventa",
+   "inicio": 8.88,
+   "fim": 9.12
+  },
+  {
+   "t": "e",
+   "inicio": 9.2,
+   "fim": 9.28
+  },
+  {
+   "t": "quatro,",
+   "inicio": 9.32,
+   "fim": 9.68
+  },
+  {
+   "t": "por",
+   "inicio": 9.72,
+   "fim": 9.76
+  },
+  {
+   "t": "causa",
+   "inicio": 9.84,
+   "fim": 10.08
+  },
+  {
+   "t": "de",
+   "inicio": 10.16,
+   "fim": 10.187
+  },
+  {
+   "t": "um",
+   "inicio": 10.213,
+   "fim": 10.24
+  },
+  {
+   "t": "duelo.",
+   "inicio": 10.32,
+   "fim": 10.88
+  },
+  {
+   "t": "E",
+   "inicio": 11.04,
+   "fim": 11.12
+  },
+  {
+   "t": "fez",
+   "inicio": 11.2,
+   "fim": 11.36
+  },
+  {
+   "t": "do",
+   "inicio": 11.44,
+   "fim": 11.52
+  },
+  {
+   "t": "quarto",
+   "inicio": 11.6,
+   "fim": 11.92
+  },
+  {
+   "t": "um",
+   "inicio": 12.0,
+   "fim": 12.08
+  },
+  {
+   "t": "país:",
+   "inicio": 12.16,
+   "fim": 12.88
+  },
+  {
+   "t": "o",
+   "inicio": 12.92,
+   "fim": 12.96
+  },
+  {
+   "t": "criado,",
+   "inicio": 13.08,
+   "fim": 13.6
+  },
+  {
+   "t": "o",
+   "inicio": 13.64,
+   "fim": 13.68
+  },
+  {
+   "t": "cachorro",
+   "inicio": 13.76,
+   "fim": 14.32
+  },
+  {
+   "t": "e",
+   "inicio": 14.4,
+   "fim": 14.48
+  },
+  {
+   "t": "cada",
+   "inicio": 14.64,
+   "fim": 14.8
+  },
+  {
+   "t": "objeto",
+   "inicio": 14.88,
+   "fim": 15.36
+  },
+  {
+   "t": "viraram",
+   "inicio": 15.44,
+   "fim": 15.76
+  },
+  {
+   "t": "paisagem.",
+   "inicio": 15.92,
+   "fim": 16.56
+  },
+  {
+   "t": "Deu",
+   "inicio": 16.72,
+   "fim": 16.96
+  },
+  {
+   "t": "quarenta",
+   "inicio": 17.0,
+   "fim": 17.387
+  },
+  {
+   "t": "e",
+   "inicio": 17.413,
+   "fim": 17.44
+  },
+  {
+   "t": "dois",
+   "inicio": 17.48,
+   "fim": 17.6
+  },
+  {
+   "t": "capítulos",
+   "inicio": 17.68,
+   "fim": 18.16
+  },
+  {
+   "t": "curtos,",
+   "inicio": 18.24,
+   "fim": 18.8
+  },
+  {
+   "t": "com",
+   "inicio": 18.88,
+   "fim": 18.96
+  },
+  {
+   "t": "o",
+   "inicio": 18.987,
+   "fim": 19.013
+  },
+  {
+   "t": "título",
+   "inicio": 19.04,
+   "fim": 19.44
+  },
+  {
+   "t": "Viagem",
+   "inicio": 19.76,
+   "fim": 20.24
+  },
+  {
+   "t": "em",
+   "inicio": 20.32,
+   "fim": 20.48
+  },
+  {
+   "t": "volta",
+   "inicio": 20.56,
+   "fim": 20.8
+  },
+  {
+   "t": "do",
+   "inicio": 20.88,
+   "fim": 20.96
+  },
+  {
+   "t": "meu",
+   "inicio": 21.0,
+   "fim": 21.12
+  },
+  {
+   "t": "quarto.",
+   "inicio": 21.2,
+   "fim": 21.6
+  },
+  {
+   "t": "Que",
+   "inicio": 22.053,
+   "fim": 22.08
+  },
+  {
+   "t": "canto",
+   "inicio": 22.16,
+   "fim": 22.48
+  },
+  {
+   "t": "da",
+   "inicio": 22.52,
+   "fim": 22.56
+  },
+  {
+   "t": "sua",
+   "inicio": 22.64,
+   "fim": 22.8
+  },
+  {
+   "t": "casa",
+   "inicio": 22.88,
+   "fim": 23.12
+  },
+  {
+   "t": "daria",
+   "inicio": 23.16,
+   "fim": 23.36
+  },
+  {
+   "t": "um",
+   "inicio": 23.44,
+   "fim": 23.48
+  },
+  {
+   "t": "livro?",
+   "inicio": 23.52,
+   "fim": 24.16
+  }
+ ]
+}

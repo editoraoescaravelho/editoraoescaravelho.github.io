@@ -1,0 +1,386 @@
+{
+ "arquivo": "audio/voz/frase-verme.mp3",
+ "duracao": 21.969,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "d262f4d45aca",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 3.4,
+   "palavras": [
+    0,
+    12
+   ]
+  },
+  {
+   "id": "dedicatoria",
+   "inicio": 3.728,
+   "fim": 7.48,
+   "palavras": [
+    12,
+    23
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 7.76,
+   "fim": 10.0,
+   "palavras": [
+    23,
+    29
+   ]
+  },
+  {
+   "id": "quem",
+   "inicio": 10.24,
+   "fim": 14.52,
+   "palavras": [
+    29,
+    43
+   ]
+  },
+  {
+   "id": "filhos",
+   "inicio": 14.72,
+   "fim": 19.4,
+   "palavras": [
+    43,
+    56
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 19.8,
+   "fim": 22.0,
+   "palavras": [
+    56,
+    64
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Um",
+   "inicio": 0.0,
+   "fim": 0.16
+  },
+  {
+   "t": "homem",
+   "inicio": 0.24,
+   "fim": 0.48
+  },
+  {
+   "t": "dedicou",
+   "inicio": 0.56,
+   "fim": 0.88
+  },
+  {
+   "t": "um",
+   "inicio": 0.92,
+   "fim": 0.96
+  },
+  {
+   "t": "livro",
+   "inicio": 1.12,
+   "fim": 1.36
+  },
+  {
+   "t": "ao",
+   "inicio": 1.44,
+   "fim": 1.52
+  },
+  {
+   "t": "verme",
+   "inicio": 1.6,
+   "fim": 2.0
+  },
+  {
+   "t": "que",
+   "inicio": 2.04,
+   "fim": 2.08
+  },
+  {
+   "t": "comeu",
+   "inicio": 2.16,
+   "fim": 2.48
+  },
+  {
+   "t": "o",
+   "inicio": 2.52,
+   "fim": 2.56
+  },
+  {
+   "t": "corpo",
+   "inicio": 2.64,
+   "fim": 2.88
+  },
+  {
+   "t": "dele.",
+   "inicio": 2.96,
+   "fim": 3.4
+  },
+  {
+   "t": "Ao",
+   "inicio": 3.728,
+   "fim": 3.76
+  },
+  {
+   "t": "verme",
+   "inicio": 3.84,
+   "fim": 4.16
+  },
+  {
+   "t": "que",
+   "inicio": 4.24,
+   "fim": 4.32
+  },
+  {
+   "t": "primeiro",
+   "inicio": 4.48,
+   "fim": 4.8
+  },
+  {
+   "t": "roeu",
+   "inicio": 4.88,
+   "fim": 5.12
+  },
+  {
+   "t": "as",
+   "inicio": 5.24,
+   "fim": 5.36
+  },
+  {
+   "t": "frias",
+   "inicio": 5.52,
+   "fim": 5.84
+  },
+  {
+   "t": "carnes",
+   "inicio": 6.0,
+   "fim": 6.32
+  },
+  {
+   "t": "do",
+   "inicio": 6.4,
+   "fim": 6.44
+  },
+  {
+   "t": "meu",
+   "inicio": 6.48,
+   "fim": 6.56
+  },
+  {
+   "t": "cadáver.",
+   "inicio": 6.64,
+   "fim": 7.48
+  },
+  {
+   "t": "Sabe",
+   "inicio": 7.76,
+   "fim": 7.92
+  },
+  {
+   "t": "quem",
+   "inicio": 7.96,
+   "fim": 8.08
+  },
+  {
+   "t": "escreveu",
+   "inicio": 8.12,
+   "fim": 8.44
+  },
+  {
+   "t": "isso?",
+   "inicio": 8.48,
+   "fim": 8.92
+  },
+  {
+   "t": "Um",
+   "inicio": 9.12,
+   "fim": 9.2
+  },
+  {
+   "t": "morto.",
+   "inicio": 9.28,
+   "fim": 10.0
+  },
+  {
+   "t": "Brás",
+   "inicio": 10.24,
+   "fim": 10.48
+  },
+  {
+   "t": "Cubas,",
+   "inicio": 10.56,
+   "fim": 11.04
+  },
+  {
+   "t": "o",
+   "inicio": 11.08,
+   "fim": 11.12
+  },
+  {
+   "t": "narrador",
+   "inicio": 11.16,
+   "fim": 11.52
+  },
+  {
+   "t": "de",
+   "inicio": 11.6,
+   "fim": 11.64
+  },
+  {
+   "t": "Machado",
+   "inicio": 11.68,
+   "fim": 12.0
+  },
+  {
+   "t": "de",
+   "inicio": 12.08,
+   "fim": 12.12
+  },
+  {
+   "t": "Assis,",
+   "inicio": 12.16,
+   "fim": 12.64
+  },
+  {
+   "t": "conta",
+   "inicio": 12.76,
+   "fim": 12.907
+  },
+  {
+   "t": "a",
+   "inicio": 12.933,
+   "fim": 12.96
+  },
+  {
+   "t": "vida",
+   "inicio": 13.12,
+   "fim": 13.36
+  },
+  {
+   "t": "depois",
+   "inicio": 13.48,
+   "fim": 13.76
+  },
+  {
+   "t": "de",
+   "inicio": 13.84,
+   "fim": 13.88
+  },
+  {
+   "t": "morrer.",
+   "inicio": 13.92,
+   "fim": 14.52
+  },
+  {
+   "t": "Não",
+   "inicio": 14.72,
+   "fim": 14.88
+  },
+  {
+   "t": "tive",
+   "inicio": 14.96,
+   "fim": 15.12
+  },
+  {
+   "t": "filhos,",
+   "inicio": 15.2,
+   "fim": 15.92
+  },
+  {
+   "t": "não",
+   "inicio": 16.0,
+   "fim": 16.08
+  },
+  {
+   "t": "transmiti",
+   "inicio": 16.16,
+   "fim": 16.64
+  },
+  {
+   "t": "a",
+   "inicio": 16.68,
+   "fim": 16.72
+  },
+  {
+   "t": "nenhuma",
+   "inicio": 16.84,
+   "fim": 17.2
+  },
+  {
+   "t": "criatura",
+   "inicio": 17.28,
+   "fim": 17.76
+  },
+  {
+   "t": "o",
+   "inicio": 17.8,
+   "fim": 17.84
+  },
+  {
+   "t": "legado",
+   "inicio": 18.0,
+   "fim": 18.32
+  },
+  {
+   "t": "da",
+   "inicio": 18.36,
+   "fim": 18.4
+  },
+  {
+   "t": "nossa",
+   "inicio": 18.48,
+   "fim": 18.64
+  },
+  {
+   "t": "miséria.",
+   "inicio": 18.72,
+   "fim": 19.4
+  },
+  {
+   "t": "Você",
+   "inicio": 19.8,
+   "fim": 19.84
+  },
+  {
+   "t": "leria",
+   "inicio": 19.92,
+   "fim": 20.16
+  },
+  {
+   "t": "uma",
+   "inicio": 20.24,
+   "fim": 20.32
+  },
+  {
+   "t": "história",
+   "inicio": 20.44,
+   "fim": 20.72
+  },
+  {
+   "t": "contada",
+   "inicio": 20.8,
+   "fim": 21.12
+  },
+  {
+   "t": "por",
+   "inicio": 21.2,
+   "fim": 21.28
+  },
+  {
+   "t": "um",
+   "inicio": 21.32,
+   "fim": 21.36
+  },
+  {
+   "t": "morto?",
+   "inicio": 21.44,
+   "fim": 22.0
+  }
+ ]
+}

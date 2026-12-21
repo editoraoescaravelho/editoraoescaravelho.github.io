@@ -206,6 +206,213 @@
             }
           ]
         }
+      ],
+      "cancelado": "21/12/2026: o 74 já foi ao ar em 20/12 e não se reposta; imagens do bolo canceladas. Fica só como referência do molde."
+    },
+    {
+      "id": "frase-verme",
+      "formato": "a frase fora de contexto",
+      "trilha": "audio/musica/gemini/gemini-09-pizzicato-curiosidade.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Machado de Assis (Wikisource, ed. de 1881)",
+      "_nota": "21/12/2026: Q2 de docs/pautas_alcance.md, primeira frase sem nome (regra do Mestre). Imagens geradas pelo Mestre (prompts em instagram/fila/79-reels-frase-verme/prompts.txt); a foto de Machado é opcional (domínio público, pelo navegador).",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Um homem dedicou um livro ao verme que comeu o corpo dele.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v1-verme-na-pagina.png",
+              "pendente": true,
+              "palavra": "Um",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "dedicatoria",
+          "fala": "Ao verme que primeiro roeu as frias carnes do meu cadáver.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v2-tumulo.png",
+              "pendente": true,
+              "palavra": "Ao",
+              "mov": "desce"
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem escreveu isso? Um morto.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v3-cemiterio.png",
+              "pendente": true,
+              "palavra": "Sabe",
+              "mov": "sai"
+            }
+          ]
+        },
+        {
+          "id": "quem",
+          "fala": "Brás Cubas, o narrador de Machado de Assis, conta a vida depois de morrer.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v4-pena-sozinha.png",
+              "pendente": true,
+              "palavra": "Brás",
+              "mov": "entra"
+            },
+            {
+              "imagem": "autores/machado.jpg",
+              "pendente": true,
+              "palavra": "Machado",
+              "foco": "50% 30%",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/verme/v4-pena-sozinha.png",
+              "pendente": true,
+              "palavra": "conta",
+              "mov": "esq"
+            }
+          ]
+        },
+        {
+          "id": "filhos",
+          "fala": "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v6-berco-vazio.png",
+              "pendente": true,
+              "palavra": "Não",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/verme/v7-vela-apagada.png",
+              "pendente": true,
+              "palavra": "transmiti",
+              "mov": "sai"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Você leria uma história contada por um morto?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/verme/v1-verme-na-pagina.png",
+              "pendente": true,
+              "palavra": "Você",
+              "mov": "sai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frase-quarto",
+      "formato": "a frase fora de contexto",
+      "trilha": "audio/musica/gemini/gemini-13-relogio-glockenspiel.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Xavier de Maistre (fr.wikipedia)",
+      "_nota": "21/12/2026: Q5 de docs/pautas_alcance.md. Imagens geradas pelo Mestre (prompts em instagram/fila/80-reels-frase-quarto/prompts.txt). São 42 capítulos; nunca dizer '42 dias'.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Preso no quarto, ele escreveu um livro de viagem.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m1-quarto-mala-mapa.png",
+              "pendente": true,
+              "palavra": "Preso",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "quem",
+          "fala": "Sabe quem? Xavier de Maistre, um oficial detido numa cidadela de Turim, em mil setecentos e noventa e quatro, por causa de um duelo.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m7-farda-na-cadeira.png",
+              "pendente": true,
+              "palavra": "Sabe",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m2-cidadela.png",
+              "pendente": true,
+              "palavra": "cidadela",
+              "mov": "esq"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m3-duelo.png",
+              "pendente": true,
+              "palavra": "por",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "pais",
+          "fala": "E fez do quarto um país: o criado, o cachorro e cada objeto viraram paisagem.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m4-quarto-como-mapa.png",
+              "pendente": true,
+              "palavra": "E",
+              "mov": "sai"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m5-cachorro-poltrona.png",
+              "pendente": true,
+              "palavra": "cachorro",
+              "mov": "dir"
+            }
+          ]
+        },
+        {
+          "id": "capitulos",
+          "fala": "Deu quarenta e dois capítulos curtos, com o título Viagem em volta do meu quarto.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m6-escrivaninha.png",
+              "pendente": true,
+              "palavra": "Deu",
+              "mov": "sobe"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m8-poltrona-livro-aberto.png",
+              "pendente": true,
+              "palavra": "título",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Que canto da sua casa daria um livro?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/quarto/m1-quarto-mala-mapa.png",
+              "pendente": true,
+              "palavra": "Que",
+              "mov": "sai"
+            }
+          ]
+        }
       ]
     }
   ]
