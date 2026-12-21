@@ -158,8 +158,8 @@ export const CincoCoisasDostoievski: React.FC = () => (
         <div style={{ position: "absolute", inset: 0, background: `linear-gradient(180deg, rgba(4,21,15,0) 45%, ${COR.verdeFundo} 100%)` }} />
       </div>
       <div style={{ position: "absolute", left: M, right: M, top: 720 }}>
-        <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 230, lineHeight: 0.8, color: COR.dourado }}>5</div>
-        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 82, lineHeight: 1.02, color: COR.papel, marginTop: 10 }}>
+        <div style={{ fontFamily: TITULO, fontWeight: 700, fontSize: 250, lineHeight: 0.8, fontVariantNumeric: "lining-nums", color: COR.dourado }}>5</div>
+        <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 88, lineHeight: 1.02, color: COR.papel, marginTop: 28 }}>
           sintomas de quem <i style={{ color: COR.dourado }}>já leu Dostoiévski</i>
         </div>
       </div>
@@ -167,13 +167,13 @@ export const CincoCoisasDostoievski: React.FC = () => (
     </Slide>
     {COISAS.map(([frase, depois], k) => (
       <Slide key={k} i={k + 1}>
-        <div style={{ position: "absolute", left: M - 10, top: 70, fontFamily: TITULO, fontWeight: 700, fontSize: 520, lineHeight: 0.8, color: "rgba(215,165,91,0.12)" }}>{k + 1}</div>
-        <div style={{ position: "absolute", left: M, right: M, top: 470 }}>
-          <div style={{ width: 120, height: 4, background: COR.dourado, marginBottom: 40 }} />
-          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 82, lineHeight: 1.06, color: COR.papel }}>{frase}</div>
-          <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 44, lineHeight: 1.3, color: COR.dourado, marginTop: 36 }}>{depois}</div>
+        <div style={{ position: "absolute", left: M - 10, top: 130, fontFamily: TITULO, fontWeight: 700, fontSize: 420, lineHeight: 0.8, fontVariantNumeric: "lining-nums", color: "rgba(215,165,91,0.42)" }}>{k + 1}</div>
+        <div style={{ position: "absolute", left: M, right: M, top: 560 }}>
+          <div style={{ width: 120, height: 4, background: COR.dourado, marginBottom: 44 }} />
+          <div style={{ fontFamily: TITULO, fontWeight: 600, fontSize: 96, lineHeight: 1.04, textWrap: "balance", color: COR.papel }}>{frase}</div>
+          <div style={{ fontFamily: TEXTO, fontStyle: "italic", fontSize: 52, lineHeight: 1.3, color: COR.dourado, marginTop: 40 }}>{depois}</div>
         </div>
-        <Marca n={k + 2} total={N2} />
+        <div style={{ position: "absolute", left: -(k + 1) * L, top: 0, width: L, height: A }}><Marca n={k + 2} total={N2} /></div>
       </Slide>
     ))}
     <Slide i={N2 - 1}>
@@ -184,7 +184,7 @@ export const CincoCoisasDostoievski: React.FC = () => (
         </div>
         <div style={{ fontFamily: TEXTO, fontSize: 40, lineHeight: 1.4, color: "rgba(239,230,210,0.85)", marginTop: 50 }}>E qual livro dele foi o culpado?</div>
       </div>
-      <Marca n={N2} total={N2} />
+      <div style={{ position: "absolute", left: -(N2 - 1) * L, top: 0, width: L, height: A }}><Marca n={N2} total={N2} /></div>
     </Slide>
     <Grao forca={0.1} />
   </AbsoluteFill>
