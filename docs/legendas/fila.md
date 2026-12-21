@@ -84,9 +84,11 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 76 | `76-reels-filosofia-vida-comum` | reels | MP4, 23 s | 15/12, série Filosofia nos livros (gancho 2 aprovado). Prefácio de Bunte Steine, outono de 1852: a lista do que Stifter considera grande e a "lei suave" (Projekt Gutenberg, tradução nossa) → Bunte Steine (nº 09). Sem a zombaria de Hebbel (o 66 já usou). Trilha: gemini-15 (flauta e harpa, pastoral), banco do Gemini (trocada em 16/12 para não repetir música). 16/12: a Vorrede não está na nossa edição (só a Einleitung): fala e legenda não dizem que o prefácio está no livro; o livro entra como a coletânea das seis histórias. 17/12: mantido (o prefácio é o assunto); as duas ilustrações de Kaiser entram em camadas (Flow). 20/12: refeito no molde novo (Alcance-stifter-vida-grande, src/alcance.json): 23 s, só imagem e legenda, gancho "Uma vida simples é maior que um vulcão" (mesmo prefácio, fontes.md), sem livro e sem vinheta, termina na pergunta sobre avô e neto em camadas. |
 | 77 | `77-reels-palavras-kafkiano` | reels | MP4, 59 s | 15/12, série Palavras que saíram de livros (gancho 3 aprovado). Kafkiano (Priberam, sentido 2); carta de Kafka a Felice Bauer, 2/9/1913 (Grillparzer, Dostoiévski, Kleist, Flaubert; só Dostoiévski se casou) → O Duplo (nº 01): o sósia na mesa em frente (cap. VI) e o pesadelo em que todos o amam (cap. X, só no sonho). Trilha: gemini-12 (acordeão, Praga), banco do Gemini (trocada em 16/12 para não repetir música). 17/12: vídeo de alcance (regra do Mestre): a segunda metade fica em Kafka (noivado desfeito em 1914, instituto de seguros, a ordem de queimar, Brod) e na palavra; sem O Duplo, sem livro, sem amostra e sem número na bio. Fontes: fontes.md › Kafkiano (17/12). Voz regravada; repartição e sala em camadas (Flow). |
 | 78 | `78-reels-vida-dostoievski-pelotao` | reels | MP4, 67 s | 15/12, série A vida mais louca que um romance (gancho 6 aprovado). A falsa execução de 22/12/1849 em 60 s: carta ao irmão do mesmo dia e Петрашевцы (tabela do Documentário piloto em docs/fontes.md) → O Duplo (nº 01), publicado três anos antes. Trilha: gemini-10 (cordas graves e tímpanos), banco do Gemini (trocada em 16/12 para não repetir música). |
-| 79 | `79-reels-frase-verme` | reels | MP4, 23 s | 21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. |
-| 80 | `80-reels-frase-quarto` | reels | MP4, 25 s | 21/12, formato 'a frase fora de contexto', pauta Q5: Xavier de Maistre, Viagem em volta do meu quarto (escrito em 1794, detido na cidadela de Turim por causa de um duelo; 42 capítulos curtos; fr.wikipedia). Composição Alcance-frase-quarto (24 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. |
-| 81 | `81-reels-frase-soco` | reels | 1 imagem | 21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta). |
+| 79 | `79-reels-frase-verme` | reels | MP4, 24 s | 21/12, formato 'a frase fora de contexto' (aprovado pelo Mestre), pauta Q2: dedicatória de Memórias Póstumas de Brás Cubas (Machado de Assis, 1881) e a última frase do livro. Primeira frase sem nome de autor. Composição Alcance-frase-verme (22 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. | 21/12 13h15: NÃO POSTAR. Correção do Mestre (formato é paráfrase errada → revelação → frase verdadeira). Refazer como P-f ('O melhor amigo do homem é a minhoca'), roteiro em docs/pautas_alcance.md, aguardando conferência do coordenador. | 21/12 13h29: REFEITO como P-f com trocadilho ('Teve escritor que dedicou um livro a quem ia comer ele.'), voz regravada (23,3 s). Falta o retrato de Machado (coordenador baixa). | 21/12: fala 2 trocada por 'Sabe quem foi?' (coordenador), voz regravada (22,6 s); retrato de Machado (Marc Ferrez, 1890) no lugar. |
+| 80 | `80-reels-frase-quarto` | reels | MP4, 25 s | 21/12, formato 'a frase fora de contexto', pauta Q5: Xavier de Maistre, Viagem em volta do meu quarto (escrito em 1794, detido na cidadela de Turim por causa de um duelo; 42 capítulos curtos; fr.wikipedia). Composição Alcance-frase-quarto (24 s). Imagens geradas pelo coordenador no ChatGPT do Mestre (21/12; FONTES.md na pasta das imagens). Render final e acabamento em 21/12: PRONTO PARA POSTAR. | 21/12 13h15: PARADO, NÃO POSTAR. Xavier de Maistre não é nome conhecido; não serve ao formato corrigido. |
+| 81 | `81-reels-frase-soco` | reels | MP4, 22 s | 21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta). | 21/12 13h15: refazer como P-c ('Livro bom é o que serve pra quebrar o gelo'), roteiro em docs/pautas_alcance.md; prompts.txt reescrito para o roteiro novo (vale se o roteiro for aprovado). | 21/12: REFEITO como P-c (aprovada), voz regravada (21,2 s). Imagens K1, K2, K5, K7, K8 e foto de Kafka a cargo do coordenador. | 21/12: imagens K no lugar; sem retrato de Kafka, a revelação usa a foto da torre da Ponte Carlos (Praga, 1912) como reserva. |
+| 82 | `82-reels-frase-beleza` | reels | 1 imagem | 21/12, formato 'a frase fora de contexto' com trocadilho, P-a (docs/pautas_alcance.md): 'Gente feia vai pro inferno.' → Dostoiévski, 'A beleza salvará o mundo' (O Idiota). AGUARDANDO imagens (prompts.txt na pasta); voz depois das imagens. |
+| 83 | `83-reels-frase-amor` | reels | 1 imagem | 21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. AGUARDANDO imagens e retrato de Camões (prompts.txt na pasta); voz depois das imagens. |
 
 ## Legendas
 
@@ -753,28 +755,49 @@ Leia a amostra grátis: nº 01 no link da bio.
 
 ### 79 · reels-frase-verme
 
-Um homem dedicou um livro ao verme que comeu o corpo dele.
+Teve escritor que dedicou um livro a quem ia comer ele.
+Sabe quem foi? Machado de Assis. A primeira página de Memórias Póstumas de Brás Cubas diz assim:
 "Ao verme que primeiro roeu as frias carnes do meu cadáver dedico como saudosa lembrança estas memórias póstumas."
-Quem escreve é Brás Cubas, o narrador de Machado de Assis, que conta a vida depois de morrer. E fecha o livro assim: "Não tive filhos, não transmiti a nenhuma criatura o legado da nossa miséria."
-Você leria uma história contada por um morto?
-#machadodeassis #brascubas #literaturabrasileira #classicos #curiosidades
-Imagens: ilustrações geradas no estilo de xilogravura do século 19.
+Quem assina é Brás Cubas, o narrador, que conta a vida depois de morto.
+A quem você dedicaria um livro seu?
+Imagens: ilustrações geradas no estilo de xilogravura do século 19; retrato de Machado de Assis por Marc Ferrez, 1890 (domínio público).
+#machadodeassis #brascubas #literaturabrasileira #classicos #humor
 
 ### 80 · reels-frase-quarto
 
 Preso no quarto, ele escreveu um livro de viagem.
 Em 1794, o oficial Xavier de Maistre ficou detido na cidadela de Turim por causa de um duelo. E fez do quarto um país: o criado, o cachorro, a poltrona e cada objeto viraram paisagem. Deu 42 capítulos curtos, com o título Viagem em volta do meu quarto.
 Que canto da sua casa daria um livro?
-#literaturafrancesa #classicos #livros #curiosidades #leitura
 Imagens: ilustrações geradas no estilo de gravura do século 18.
+#literaturafrancesa #classicos #livros #curiosidades #leitura
 
 ### 81 · reels-frase-soco
 
-Se um livro não te dá um soco na cabeça, para que ler?
-Quem escreveu isso foi Franz Kafka, aos 20 anos, numa carta a um amigo, em Praga, em janeiro de 1904:
-"Acho que só deveríamos ler livros que nos mordem e nos picam. Se o livro que lemos não nos acorda com um soco no crânio, para que o lemos?"
-E logo depois: "Um livro tem de ser o machado para o mar congelado dentro de nós."
+Livro bom é o que serve pra quebrar o gelo.
+Sabe quem disse isso? Franz Kafka, aos 20 anos, numa carta a um amigo, em Praga, em janeiro de 1904:
+"Um livro tem de ser o machado para o mar congelado dentro de nós."
+Na mesma carta: "Acho que só deveríamos ler livros que nos mordem e nos picam."
 (Tradução nossa do alemão.)
-Qual livro já te deu esse soco?
-#kafka #franzkafka #literaturaalema #leitura #livros
+Qual livro quebrou o seu gelo?
+Imagens: ilustrações geradas no estilo de gravura do início do século 20; fotos de Praga publicadas em J. Neuwirth, Prag (1912), domínio público.
+#kafka #franzkafka #literaturaalema #leitura #humor
+
+### 82 · reels-frase-beleza
+
+Gente feia vai pro inferno.
+Sabe quem disse isso? Dostoiévski: "A beleza salvará o mundo."
+Mas em O Idiota a frase vira deboche: um rapaz zomba do príncipe, na frente de todos, e diz que ele só pensa assim porque está apaixonado. E a moça que ele ama avisa que, se ele repetir a frase na festa, nunca mais apareça na frente dela.
+Para você, a beleza salva alguma coisa?
+#dostoievski #oidiota #literaturarussa #classicos #humor
+
+### 83 · reels-frase-amor
+
+Amor é que nem assadura: arde e ninguém vê.
+Sabe quem disse isso? Luís de Camões, num soneto feito só de contradições:
+"Amor é um fogo que arde sem se ver;
+é ferida que dói e não se sente;
+é um contentamento descontente;
+é dor que desatina sem doer."
+E pra você, amor é o quê?
+#camoes #poesia #literaturaportuguesa #amor #humor
 

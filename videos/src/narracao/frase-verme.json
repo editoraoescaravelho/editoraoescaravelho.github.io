@@ -1,15 +1,15 @@
 {
  "arquivo": "audio/voz/frase-verme.mp3",
- "duracao": 23.327,
+ "duracao": 22.596,
  "voz": "09A6pRiVqoyvb0aGCjup",
  "modelo": "eleven_v4",
- "marca": "17cdea541b09",
+ "marca": "34cbd3ae0556",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "gancho",
    "inicio": 0.0,
-   "fim": 3.04,
+   "fim": 3.16,
    "palavras": [
     0,
     11
@@ -17,38 +17,38 @@
   },
   {
    "id": "revela",
-   "inicio": 3.44,
-   "fim": 6.24,
+   "inicio": 3.36,
+   "fim": 5.84,
    "palavras": [
     11,
-    18
+    17
    ]
   },
   {
    "id": "verdade",
-   "inicio": 6.688,
-   "fim": 14.24,
+   "inicio": 6.208,
+   "fim": 13.52,
    "palavras": [
-    18,
-    36
+    17,
+    35
    ]
   },
   {
    "id": "contexto",
-   "inicio": 14.56,
-   "fim": 21.16,
+   "inicio": 13.84,
+   "fim": 20.44,
    "palavras": [
-    36,
-    57
+    35,
+    56
    ]
   },
   {
    "id": "pergunta",
-   "inicio": 21.427,
-   "fim": 23.36,
+   "inicio": 20.707,
+   "fim": 22.64,
    "palavras": [
-    57,
-    64
+    56,
+    63
    ]
   }
  ],
@@ -56,322 +56,317 @@
   {
    "t": "Teve",
    "inicio": 0.0,
-   "fim": 0.24
+   "fim": 0.16
   },
   {
    "t": "escritor",
-   "inicio": 0.32,
-   "fim": 0.8
+   "inicio": 0.24,
+   "fim": 0.72
   },
   {
    "t": "que",
-   "inicio": 0.88,
-   "fim": 0.96
+   "inicio": 0.8,
+   "fim": 0.88
   },
   {
    "t": "dedicou",
-   "inicio": 1.04,
+   "inicio": 0.96,
+   "fim": 1.28
+  },
+  {
+   "t": "um",
+   "inicio": 1.32,
    "fim": 1.36
   },
   {
-   "t": "um",
-   "inicio": 1.4,
-   "fim": 1.44
+   "t": "livro",
+   "inicio": 1.44,
+   "fim": 1.76
   },
   {
-   "t": "livro",
-   "inicio": 1.52,
+   "t": "a",
+   "inicio": 1.8,
    "fim": 1.84
   },
   {
-   "t": "a",
-   "inicio": 1.88,
-   "fim": 1.92
-  },
-  {
    "t": "quem",
-   "inicio": 2.0,
-   "fim": 2.16
+   "inicio": 1.92,
+   "fim": 2.08
   },
   {
    "t": "ia",
-   "inicio": 2.24,
-   "fim": 2.32
+   "inicio": 2.16,
+   "fim": 2.24
   },
   {
    "t": "comer",
-   "inicio": 2.4,
-   "fim": 2.72
+   "inicio": 2.32,
+   "fim": 2.64
   },
   {
    "t": "ele.",
-   "inicio": 2.84,
-   "fim": 3.04
+   "inicio": 2.72,
+   "fim": 3.16
   },
   {
    "t": "Sabe",
-   "inicio": 3.44,
-   "fim": 3.6
+   "inicio": 3.36,
+   "fim": 3.52
   },
   {
    "t": "quem",
-   "inicio": 3.64,
-   "fim": 3.76
+   "inicio": 3.56,
+   "fim": 3.68
   },
   {
-   "t": "escreveu",
-   "inicio": 3.8,
-   "fim": 4.08
-  },
-  {
-   "t": "isso?",
-   "inicio": 4.16,
-   "fim": 4.48
+   "t": "foi?",
+   "inicio": 3.76,
+   "fim": 4.0
   },
   {
    "t": "Machado",
-   "inicio": 4.8,
-   "fim": 5.28
+   "inicio": 4.4,
+   "fim": 4.96
   },
   {
    "t": "de",
-   "inicio": 5.32,
-   "fim": 5.36
+   "inicio": 5.0,
+   "fim": 5.04
   },
   {
    "t": "Assis.",
-   "inicio": 5.48,
-   "fim": 6.24
+   "inicio": 5.16,
+   "fim": 5.84
   },
   {
    "t": "Ao",
-   "inicio": 6.688,
-   "fim": 6.72
+   "inicio": 6.208,
+   "fim": 6.24
   },
   {
    "t": "verme",
-   "inicio": 6.8,
-   "fim": 7.2
+   "inicio": 6.32,
+   "fim": 6.72
   },
   {
    "t": "que",
-   "inicio": 7.28,
-   "fim": 7.36
+   "inicio": 6.8,
+   "fim": 6.88
   },
   {
    "t": "primeiro",
-   "inicio": 7.52,
-   "fim": 7.84
+   "inicio": 7.0,
+   "fim": 7.2
   },
   {
    "t": "roeu",
-   "inicio": 7.92,
-   "fim": 8.16
+   "inicio": 7.28,
+   "fim": 7.6
   },
   {
    "t": "as",
-   "inicio": 8.28,
-   "fim": 8.4
+   "inicio": 7.72,
+   "fim": 7.84
   },
   {
    "t": "frias",
-   "inicio": 8.48,
-   "fim": 8.8
+   "inicio": 7.92,
+   "fim": 8.24
   },
   {
    "t": "carnes",
-   "inicio": 8.88,
-   "fim": 9.28
+   "inicio": 8.32,
+   "fim": 8.72
   },
   {
    "t": "do",
-   "inicio": 9.32,
-   "fim": 9.36
+   "inicio": 8.76,
+   "fim": 8.8
   },
   {
    "t": "meu",
-   "inicio": 9.44,
-   "fim": 9.52
+   "inicio": 8.84,
+   "fim": 8.96
   },
   {
    "t": "cadáver",
-   "inicio": 9.6,
-   "fim": 10.08
+   "inicio": 9.08,
+   "fim": 9.52
   },
   {
    "t": "dedico",
-   "inicio": 10.4,
-   "fim": 10.8
+   "inicio": 9.76,
+   "fim": 10.16
   },
   {
    "t": "como",
-   "inicio": 10.92,
-   "fim": 11.04
+   "inicio": 10.28,
+   "fim": 10.4
   },
   {
    "t": "saudosa",
-   "inicio": 11.12,
-   "fim": 11.6
+   "inicio": 10.44,
+   "fim": 10.96
   },
   {
    "t": "lembrança",
-   "inicio": 11.68,
-   "fim": 12.16
+   "inicio": 11.08,
+   "fim": 11.6
   },
   {
    "t": "estas",
-   "inicio": 12.4,
-   "fim": 12.72
+   "inicio": 11.76,
+   "fim": 12.0
   },
   {
    "t": "memórias",
-   "inicio": 12.8,
-   "fim": 13.2
+   "inicio": 12.08,
+   "fim": 12.48
   },
   {
    "t": "póstumas.",
-   "inicio": 13.28,
-   "fim": 14.24
+   "inicio": 12.56,
+   "fim": 13.52
   },
   {
    "t": "É",
-   "inicio": 14.56,
-   "fim": 14.64
+   "inicio": 13.84,
+   "fim": 13.92
   },
   {
    "t": "a",
-   "inicio": 14.667,
-   "fim": 14.693
+   "inicio": 13.96,
+   "fim": 14.0
   },
   {
    "t": "dedicatória",
-   "inicio": 14.72,
-   "fim": 15.44
+   "inicio": 14.08,
+   "fim": 14.72
   },
   {
    "t": "de",
-   "inicio": 15.48,
-   "fim": 15.52
+   "inicio": 14.76,
+   "fim": 14.8
   },
   {
    "t": "Memórias",
-   "inicio": 15.64,
-   "fim": 16.0
+   "inicio": 14.92,
+   "fim": 15.28
   },
   {
    "t": "Póstumas",
-   "inicio": 16.08,
-   "fim": 16.56
+   "inicio": 15.36,
+   "fim": 15.84
   },
   {
    "t": "de",
-   "inicio": 16.6,
-   "fim": 16.64
+   "inicio": 15.88,
+   "fim": 15.92
   },
   {
    "t": "Brás",
-   "inicio": 16.72,
-   "fim": 16.96
+   "inicio": 16.0,
+   "fim": 16.24
   },
   {
    "t": "Cubas.",
-   "inicio": 17.0,
-   "fim": 17.6
+   "inicio": 16.28,
+   "fim": 16.84
   },
   {
    "t": "Quem",
-   "inicio": 17.76,
-   "fim": 17.84
+   "inicio": 16.96,
+   "fim": 17.12
   },
   {
    "t": "assina",
-   "inicio": 17.92,
-   "fim": 18.4
+   "inicio": 17.24,
+   "fim": 17.6
   },
   {
    "t": "é",
-   "inicio": 18.48,
-   "fim": 18.507
+   "inicio": 17.68,
+   "fim": 17.76
   },
   {
    "t": "o",
-   "inicio": 18.533,
-   "fim": 18.56
+   "inicio": 17.8,
+   "fim": 17.84
   },
   {
    "t": "narrador,",
-   "inicio": 18.6,
-   "fim": 19.28
+   "inicio": 17.893,
+   "fim": 18.48
   },
   {
    "t": "que",
-   "inicio": 19.32,
-   "fim": 19.36
+   "inicio": 18.52,
+   "fim": 18.56
   },
   {
    "t": "conta",
-   "inicio": 19.52,
-   "fim": 19.76
+   "inicio": 18.64,
+   "fim": 18.907
   },
   {
    "t": "a",
-   "inicio": 19.8,
-   "fim": 19.84
+   "inicio": 18.933,
+   "fim": 18.96
   },
   {
    "t": "vida",
-   "inicio": 19.92,
-   "fim": 20.16
+   "inicio": 19.04,
+   "fim": 19.28
   },
   {
    "t": "depois",
-   "inicio": 20.24,
-   "fim": 20.48
+   "inicio": 19.36,
+   "fim": 19.68
   },
   {
    "t": "de",
-   "inicio": 20.52,
-   "fim": 20.56
+   "inicio": 19.76,
+   "fim": 19.84
   },
   {
    "t": "morto.",
-   "inicio": 20.64,
-   "fim": 21.16
+   "inicio": 20.0,
+   "fim": 20.44
   },
   {
    "t": "A",
-   "inicio": 21.427,
-   "fim": 21.44
+   "inicio": 20.707,
+   "fim": 20.72
   },
   {
    "t": "quem",
-   "inicio": 21.48,
-   "fim": 21.6
+   "inicio": 20.76,
+   "fim": 20.88
   },
   {
    "t": "você",
-   "inicio": 21.64,
-   "fim": 21.84
+   "inicio": 20.92,
+   "fim": 21.12
   },
   {
    "t": "dedicaria",
-   "inicio": 21.92,
-   "fim": 22.4
+   "inicio": 21.2,
+   "fim": 21.68
   },
   {
    "t": "um",
-   "inicio": 22.44,
-   "fim": 22.48
+   "inicio": 21.72,
+   "fim": 21.76
   },
   {
    "t": "livro",
-   "inicio": 22.56,
-   "fim": 22.8
+   "inicio": 21.84,
+   "fim": 22.0
   },
   {
    "t": "seu?",
-   "inicio": 22.88,
-   "fim": 23.36
+   "inicio": 22.08,
+   "fim": 22.64
   }
  ]
 }
