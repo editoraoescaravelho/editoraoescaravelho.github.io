@@ -267,3 +267,12 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - 76 e 79 têm o mesmo molde de imagem e saíram no mesmo dia; muda o gancho (e também o autor conhecido e o horário). Um vídeo só não prova, mas a direção é o gancho: seguir com 81, 82 e 83 no mesmo formato e comparar.
 - Falha a resolver: 580 pessoas, nenhum comentário e nenhum seguidor novo.
 
+### Leitura de 22/12, 15h50 (insights do Instagram)
+
+| Reel | Horas no ar | Visualizadores | Visualizações | Tempo médio | Curtidas | Salvos | Comentários | Visitas ao perfil |
+|---|---|---|---|---|---|---|---|---|
+| 79 Machado (verme) | ~25 | 1.059 | 1.259 | 5 s | 84 | 11 | 1 | 0 |
+| 81 Kafka (gelo) | ~6 | 188 | 235 | 4 s | 13 | 3 | 0 | 0 |
+
+- 97% a 99% de não seguidores: o gancho abre a porta para gente nova. Mas nenhuma visita ao perfil em mais de 1.200 pessoas: falta motivo para ir ver quem fez.
+- Business Suite: em 22/12 o Instagram do selo apareceu desconectado da Página (e o portfólio, restrito para anúncios). Até reconectar, postar e ler números pelo instagram.com, na conta editoraoescaravelho, e devolver o navegador para a vidrinestudio no fim.
