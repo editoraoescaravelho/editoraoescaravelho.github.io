@@ -251,6 +251,21 @@ export const StoryConversa: React.FC<{ id: string }> = ({ id }) => {
   );
 };
 
+// ---------------------------------------------------------------- data do dia: 22 de dezembro de 1849 (não anuncia livro)
+export const StoryDataPelotao: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0B0A08", fontVariantNumeric: "lining-nums" }}>
+    <Img src={staticFile("historia/pelotao/fortaleza-pedro-e-paulo-neva-congelado-1889.jpg")} style={{ position: "absolute", left: 0, top: 0, width: W, height: 820, objectFit: "cover", filter: "sepia(0.35) contrast(1.1) brightness(0.8)" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(11,10,8,0.55) 0%, rgba(11,10,8,0.1) 18%, rgba(11,10,8,0.1) 32%, #0B0A08 42.6%)" }} />
+    <div style={{ position: "absolute", left: 80, right: 80, top: 850, fontFamily: TITULO, fontWeight: 600, fontSize: 40, letterSpacing: "0.22em", textTransform: "uppercase", color: COR.dourado }}>22 de dezembro de 1849</div>
+    <div style={{ position: "absolute", left: 80, right: 80, top: 920, fontFamily: TITULO, fontWeight: 600, fontSize: 86, lineHeight: 1.04, color: COR.papel, textWrap: "balance" }}>Ele ouviu a própria sentença de morte.</div>
+    <div style={{ position: "absolute", left: 80, right: 80, top: 1130, fontFamily: TEXTO, fontSize: 44, lineHeight: 1.34, color: "rgba(239,230,210,0.92)", textWrap: "balance" }}>
+      No mesmo dia, perdoado, escreveu ao irmão: <i style={{ color: COR.douradoClaro }}>“Cada minuto podia ser um século de felicidade.”</i>
+    </div>
+    <Grao forca={0.09} />
+    <Rodape />
+  </AbsoluteFill>
+);
+
 export const IDS_STORY_LIVRO = ["01", "02", "03", "04", "05", "06"];
 export const IDS_DESTAQUE = [...IDS_STORY_LIVRO, "catalogo"];
 
@@ -266,6 +281,7 @@ export const StoriesStills: React.FC = () => (
     {IDS_CONVERSA.map((id) => (
       <Still key={id} id={`Story-conversa-${id}`} component={StoryConversa} width={W} height={H} defaultProps={{ id }} />
     ))}
+    <Still id="Story-data-pelotao" component={StoryDataPelotao} width={W} height={H} />
     <Still id="Story-doc-dickens" component={StoryDocDickens} width={W} height={H} />
     {IDS_DESTAQUE.map((n) => (
       <Still key={n} id={`Destaque-${n}`} component={Destaque} width={W} height={H} defaultProps={{ id: n }} />

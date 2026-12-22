@@ -255,3 +255,15 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - **Por onde postar:** Business Suite (`latest/composer` e `latest/story_composer`), que aponta para @editoraoescaravelho mesmo quando o Instagram do navegador está logado em outra conta. O editor de stories de lá tem figurinha de link, mas não enquete nem caixa de perguntas: story de conversa publicado por ali precisa funcionar sem a figurinha.
 - **Antes de postar pelo instagram.com, conferir a conta logada** (link "Perfil" da barra lateral). Em 21/12 estava na Vidrine.
 - Estáticos antigos da fila: abrir todos os slides antes de postar. No 46 o número caía sobre o texto e a marca sumia dos slides internos (`Marca` dentro de `Slide` soma a posição duas vezes; o 47 tem o mesmo erro).
+
+## Resultado do formato da paráfrase (22/12/2026, Business Suite, 18 h depois)
+
+| Reel | Alcance | Views | Tempo médio | Curtidas | Salvos | Compart. | Seguidores |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 79 (Machado, paráfrase errada) | 580 | 819 | 7 s de 24 | 62 | 9 | 4 | 0 |
+| 76 (Stifter, mesmo molde visual, sem paráfrase) | 58 | 69 | 5 s de 23 | 1 | 1 | 0 | 1 |
+| 74 (rocambole) | 123 | 146 | 6 s de 37 | 5 | 2 | 0 | 0 |
+
+- 76 e 79 têm o mesmo molde de imagem e saíram no mesmo dia; muda o gancho (e também o autor conhecido e o horário). Um vídeo só não prova, mas a direção é o gancho: seguir com 81, 82 e 83 no mesmo formato e comparar.
+- Falha a resolver: 580 pessoas, nenhum comentário e nenhum seguidor novo.
+
