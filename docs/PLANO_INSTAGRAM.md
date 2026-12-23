@@ -282,3 +282,10 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Reel 81 (Kafka), 24 h: 893 visualizadores, 1.075 visualizações, 66 curtidas, 10 salvos, 6 envios, tempo médio 5 s, 0 visitas ao perfil. Reel 79 (Machado), 2 dias: 1.063 visualizadores, 84 curtidas, 3 comentários. O formato repetiu o alcance em dois vídeos seguidos.
 - Reel 82 (Dostoiévski) postado em 23/12 às 9h pelo instagram.com: https://www.instagram.com/reel/DhSkD53KpYN/. Vídeo igual ao da fila; a legenda ganhou "Amanhã: o poeta que explicou o amor pela assadura. Segue o perfil para não perder." Teste: ver se a promessa na legenda gera visita ao perfil. Compromisso: o 83 (Camões) sai em 24/12.
 - O Instagram do selo está ligado ao Facebook pessoal do Mestre, não à Página: por isso sumiu do Business Suite. Ao postar pelo instagram.com, conferir que "Compartilhar em Facebook" está desligado.
+
+### Leitura de 23/12, 14h50
+
+- Reel 82 (Dostoiévski): 6 visualizações, 4 visualizadores em ~6 h (o 81 tinha 188 visualizadores no mesmo tempo). Público, visível de outra conta e sem aviso na página. Não é retenção: não foi distribuído. Causa não confirmada. Diferenças em relação ao 79 e ao 81: gancho com "gente feia" e "inferno", "Segue o perfil" na legenda e, uns minutos depois de postar, a tentativa de religar a Página, recusada pela Meta. O rótulo de IA não explica sozinho: o 79 também tem.
+- Já houve Reels com 12 e 20 visualizações antes: ver se o 82 destrava em 24 a 48 h antes de concluir. Não apagar nem repostar por enquanto.
+- Reel 81 (Kafka), ~30 h: 951 visualizadores, 69 curtidas, 11 salvos, 7 envios.
+- Reel 83 (Camões) em 24/12: legenda sem "Segue o perfil", para tirar essa variável.
