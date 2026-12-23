@@ -276,3 +276,9 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 
 - 97% a 99% de não seguidores: o gancho abre a porta para gente nova. Mas nenhuma visita ao perfil em mais de 1.200 pessoas: falta motivo para ir ver quem fez.
 - Business Suite: em 22/12 o Instagram do selo apareceu desconectado da Página (e o portfólio, restrito para anúncios). Até reconectar, postar e ler números pelo instagram.com, na conta editoraoescaravelho, e devolver o navegador para a vidrinestudio no fim.
+
+### Leitura de 23/12, 9h
+
+- Reel 81 (Kafka), 24 h: 893 visualizadores, 1.075 visualizações, 66 curtidas, 10 salvos, 6 envios, tempo médio 5 s, 0 visitas ao perfil. Reel 79 (Machado), 2 dias: 1.063 visualizadores, 84 curtidas, 3 comentários. O formato repetiu o alcance em dois vídeos seguidos.
+- Reel 82 (Dostoiévski) postado em 23/12 às 9h pelo instagram.com: https://www.instagram.com/reel/DhSkD53KpYN/. Vídeo igual ao da fila; a legenda ganhou "Amanhã: o poeta que explicou o amor pela assadura. Segue o perfil para não perder." Teste: ver se a promessa na legenda gera visita ao perfil. Compromisso: o 83 (Camões) sai em 24/12.
+- O Instagram do selo está ligado ao Facebook pessoal do Mestre, não à Página: por isso sumiu do Business Suite. Ao postar pelo instagram.com, conferir que "Compartilhar em Facebook" está desligado.
