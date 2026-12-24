@@ -27,6 +27,8 @@ export type Inserto = {
   foco?: string;
   /** ponto fixo do zoom (transform-origin): prende uma borda que não pode aparecer nem fugir */
   origem?: string;
+  /** aproximação própria, do início ao fim do plano (1 = imagem cobrindo o quadro), em torno de "origem"; vale no lugar de "mov" */
+  zoom?: [number, number];
   /** imagem clara logo depois de uma preta: entra escurecida e acende em 10 quadros, sem ofuscar */
   acende?: boolean;
   enquadre?: "cheio" | "inteiro";
@@ -63,6 +65,8 @@ export const Quadro: React.FC<{ i: Inserto; indice: number; clarao?: boolean }> 
   const { durationInFrames: dur } = useVideoConfig();
   const u = interpolate(frame, [0, Math.max(dur, 1)], [0, 1], clamp);
   const mov = i.mov ?? MOVS[indice % MOVS.length];
+  // zoom em escala geométrica (parece velocidade constante), freando no fim
+  const transform = i.zoom ? `scale(${i.zoom[0] * Math.pow(i.zoom[1] / i.zoom[0], 1 - Math.pow(1 - u, 1.6))})` : transformDe(mov, u);
   const src = staticFile(i.imagem);
   const filtro = i.cor ? "contrast(1.06) saturate(0.85)" : "grayscale(1) sepia(0.42) contrast(1.12) brightness(0.98)";
   const inteiro = i.enquadre === "inteiro";
@@ -84,7 +88,7 @@ export const Quadro: React.FC<{ i: Inserto; indice: number; clarao?: boolean }> 
           </div>
         </>
       ) : (
-        <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: i.foco ?? "50% 40%", filter: filtro, transform: transformDe(mov, u), transformOrigin: i.origem }} />
+        <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: i.foco ?? "50% 40%", filter: filtro, transform, transformOrigin: i.origem }} />
       )}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 75% at 50% 42%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.55) 100%)" }} />
       {/* luz quente que atravessa devagar: a foto parece viva, não um slide */}

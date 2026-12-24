@@ -89,6 +89,9 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 81 | `81-reels-frase-soco` | reels | MP4, 22 s | 21/12, formato 'a frase fora de contexto', pauta Q3: carta de Kafka a Oskar Pollak, 27/1/1904 (Briefe, ed. Brod, p. 27–28; tradução nossa). Primeira frase sem nome. Composição Alcance-frase-soco (22,5 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-18 (piano e violino, carta). | 21/12 13h15: refazer como P-c ('Livro bom é o que serve pra quebrar o gelo'), roteiro em docs/pautas_alcance.md; prompts.txt reescrito para o roteiro novo (vale se o roteiro for aprovado). | 21/12: REFEITO como P-c (aprovada), voz regravada (21,2 s). Imagens K1, K2, K5, K7, K8 e foto de Kafka a cargo do coordenador. | 21/12: imagens K no lugar; sem retrato de Kafka, a revelação usa a foto da torre da Ponte Carlos (Praga, 1912) como reserva. | 21/12: render final e acabamento OK (régua, flicker, folha de quadros). PRONTO PARA POSTAR. | 21/12 15h: retrato de Kafka (1923) no nome, Praga no 'Sabe' (revelação com corte próprio); re-render. Render final e acabamento OK (21,6 quebras/min). PRONTO PARA POSTAR. |
 | 82 | `82-reels-frase-beleza` | reels | MP4, 24 s | 21/12, formato 'a frase fora de contexto' com trocadilho, P-a (docs/pautas_alcance.md): 'Gente feia vai pro inferno.' → Dostoiévski, 'A beleza salvará o mundo' (O Idiota). Voz (23,1 s) e imagens prontas. Trilha: gemini-02 (pizzicato, suspense). PRONTO PARA POSTAR. |
 | 83 | `83-reels-frase-amor` | reels | MP4, 22 s | 21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. Voz (21,3 s) e imagens prontas. Trilha: gemini-11 (violão). Retrato de Camões cortado para o nome pintado ficar todo de fora. PRONTO PARA POSTAR. |
+| 84 | `84-reels-frase-pena` | reels | MP4, 18 s | 24/12, formato 'a frase fora de contexto', PRIORIDADE 1 (postar 25/12 de manhã): 'Galinha pequena não vale a pena.' → Fernando Pessoa, 'Tudo vale a pena se a alma não é pequena' (Mar Português, Mensagem, 1934). Voz (16,5 s), 8 imagens, vídeo de 18,1 s; no nome entram objetos de Pessoa, sem retrato. Trilha: gemini-22 (jazz noturno). PRONTO PARA POSTAR. |
+| 85 | `85-reels-frase-burro` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Burro não existe.' → Descartes, 'Penso, logo existo' (Discurso do método, 1637). Voz gravada (18,1 s). AGUARDANDO 7 imagens (prompts.txt na pasta); no nome entram objetos de Descartes, sem retrato. Trilha: gemini-24 (pizzicato e celesta). |
+| 86 | `86-reels-frase-peixe` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). Voz gravada (17,4 s). AGUARDANDO 8 imagens (prompts.txt na pasta); no nome entram objetos de Nietzsche, sem retrato. Trilha: gemini-20 (trompa e cordas). |
 
 ## Legendas
 
@@ -802,4 +805,37 @@ Sabe quem disse isso? Luís de Camões, num soneto feito só de contradições:
 E pra você, amor é o quê?
 Imagens: ilustrações geradas no estilo de xilogravura do século 16; retrato de Camões por Fernão Gomes, c. 1577 (domínio público).
 #camoes #poesia #literaturaportuguesa #amor #humor
+
+### 84 · reels-frase-pena
+
+Galinha pequena não vale a pena.
+Sabe quem disse isso? Fernando Pessoa:
+"Tudo vale a pena
+se a alma não é pequena."
+É do poema Mar Português, do livro Mensagem (1934). No mesmo ano, o livro concorreu ao Prémio Antero de Quental e o júri o passou para a segunda categoria: achou que não chegava a cem páginas.
+E o seu ano, valeu a pena? Sim ou não.
+Imagens: ilustrações geradas no estilo de xilogravura do século 19.
+#fernandopessoa #mensagem #poesia #literaturaportuguesa #humor
+
+### 85 · reels-frase-burro
+
+Burro não existe.
+Sabe quem disse isso? René Descartes, no Discurso do método (1637):
+"Penso, logo existo."
+Para chegar aí, ele decidiu fingir que tudo o que já tinha entrado na cabeça dele era tão falso quanto um sonho. Só não conseguiu negar que alguém estava pensando aquilo.
+E você, às seis da manhã, existe? Sim ou não.
+(Tradução nossa do francês.)
+Imagens: ilustrações geradas no estilo de gravura do século 17.
+#descartes #filosofia #pensologoexisto #classicos #humor
+
+### 86 · reels-frase-peixe
+
+Comida estragada deixa a pessoa mais forte.
+Sabe quem disse isso? Nietzsche, em Crepúsculo dos ídolos:
+"O que não me mata me fortalece."
+Só que ele mesmo tinha o estômago fraco. Em Ecce homo, reclama da cozinha alemã e conclui: "O espírito alemão é uma indigestão."
+(Peixe suspeito continua indo para o lixo. Tradução nossa do alemão.)
+Qual comida você não encara de jeito nenhum? Uma palavra.
+Imagens: ilustrações geradas no estilo de gravura satírica do século 19.
+#nietzsche #filosofia #crepusculodosidolos #classicos #humor
 

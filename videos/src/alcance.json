@@ -671,7 +671,7 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Fernando Pessoa (arquivopessoa.net; Barreto, Pessoa Plural 14, 2018)",
-      "_nota": "24/12/2026: encomenda do coordenador (prioridade 1). Aguardando imagens G1 a G7 e a foto de Pessoa; tirar \"pendente\" quando chegarem.",
+      "_nota": "24/12/2026: encomenda do coordenador (prioridade 1). Voz de 16,5 s. O plano da galinha abre fechado nela e recua até o trono; no nome entram objetos de Pessoa (g8), sem retrato.",
       "roteiro": [
         {
           "id": "gancho",
@@ -681,7 +681,12 @@
               "imagem": "historia/fora-de-contexto/pena/g1-galinha-no-trono.png",
               "palavra": "Galinha",
               "mov": "entra",
-              "pendente": true
+              "foco": "41% 50%",
+              "origem": "50% 45%",
+              "zoom": [
+                3.15,
+                1.08
+              ]
             }
           ]
         },
@@ -692,14 +697,18 @@
             {
               "imagem": "historia/fora-de-contexto/pena/g2-lisboa-eletrico.png",
               "palavra": "Sabe",
-              "mov": "entra",
-              "pendente": true
+              "mov": "entra"
             },
             {
-              "imagem": "autores/hd/pessoa.jpg",
+              "imagem": "historia/fora-de-contexto/pena/g8-cavalheiro-invisivel.png",
               "palavra": "Fernando",
               "mov": "entra",
-              "pendente": true
+              "foco": "39% 50%",
+              "origem": "50% 40%",
+              "zoom": [
+                1.0,
+                1.04
+              ]
             }
           ]
         },
@@ -711,14 +720,13 @@
             {
               "imagem": "historia/fora-de-contexto/pena/g3-caravela-na-onda.png",
               "palavra": "Tudo",
-              "mov": "entra",
-              "pendente": true
+              "mov": "entra"
             },
             {
               "imagem": "historia/fora-de-contexto/pena/g4-barquinho-de-papel.png",
               "palavra": "alma",
               "mov": "entra",
-              "pendente": true
+              "semClarao": true
             }
           ]
         },
@@ -729,20 +737,28 @@
             {
               "imagem": "historia/fora-de-contexto/pena/g5-livrinho-entre-livroes.png",
               "palavra": "O",
-              "mov": "sai",
-              "pendente": true
+              "mov": "sai"
             },
             {
               "imagem": "historia/fora-de-contexto/pena/g6-podio.png",
               "palavra": "rebaixado",
               "mov": "entra",
-              "pendente": true
+              "zoom": [
+                1.0,
+                1.32
+              ],
+              "origem": "74% 56%"
             },
             {
               "imagem": "historia/fora-de-contexto/pena/g7-galinha-e-livro.png",
               "palavra": "Motivo",
               "mov": "entra",
-              "pendente": true
+              "foco": "100% 50%",
+              "origem": "100% 62%",
+              "zoom": [
+                1.0,
+                1.045
+              ]
             }
           ]
         },
@@ -754,12 +770,12 @@
             {
               "imagem": "historia/fora-de-contexto/pena/g3-caravela-na-onda.png",
               "palavra": "E",
-              "mov": "sai",
-              "pendente": true
+              "mov": "sai"
             }
           ]
         }
-      ]
+      ],
+      "cauda": 48
     },
     {
       "id": "frase-burro",
@@ -771,7 +787,7 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Descartes (Discours de la méthode, 4ª parte)",
-      "_nota": "24/12/2026: encomenda do coordenador. Aguardando imagens D1 a D6 e o retrato; tirar \"pendente\" quando chegarem.",
+      "_nota": "24/12/2026: encomenda do coordenador. Voz gravada. Aguardando as imagens (prompts.txt na pasta da fila); tirar \"pendente\" quando chegarem. No nome entram objetos do autor, sem retrato.",
       "roteiro": [
         {
           "id": "gancho",
@@ -796,7 +812,7 @@
               "pendente": true
             },
             {
-              "imagem": "autores/hd/descartes.jpg",
+              "imagem": "historia/fora-de-contexto/burro/d7-filosofo-invisivel.png",
               "palavra": "René",
               "mov": "entra",
               "pendente": true
@@ -859,7 +875,7 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Nietzsche (Götzen-Dämmerung, Sprüche und Pfeile 8; Ecce homo)",
-      "_nota": "24/12/2026: encomenda do coordenador. Aguardando imagens N1 a N7 e a foto; tirar \"pendente\" quando chegarem.",
+      "_nota": "24/12/2026: encomenda do coordenador. Voz gravada. Aguardando as imagens (prompts.txt na pasta da fila); tirar \"pendente\" quando chegarem. No nome entram objetos do autor, sem retrato.",
       "roteiro": [
         {
           "id": "gancho",
@@ -884,7 +900,7 @@
               "pendente": true
             },
             {
-              "imagem": "autores/nietzsche.jpg",
+              "imagem": "historia/fora-de-contexto/peixe/n8-bigode-invisivel.png",
               "palavra": "Nietzsche",
               "mov": "entra",
               "pendente": true

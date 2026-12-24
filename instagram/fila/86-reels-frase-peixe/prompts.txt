@@ -1,5 +1,5 @@
 REELS 86 · "Comida estragada deixa a pessoa mais forte." → Nietzsche: "O que não me mata me fortalece."
-7 imagens para gerar no ChatGPT + 1 retrato para baixar
+8 imagens para gerar no ChatGPT (sem retrato: no nome entra a N8)
 ================================================================================
 
 Como gerar:
@@ -59,6 +59,11 @@ N7 · FINAL · n7-redoma.png
 leaking out from under it and one fly in the air hesitating to land. Mysterious candlelight. Dome in the
 middle of the image; the bottom third is white tablecloth.
 
-RETRATO PARA BAIXAR (não gerar): Friedrich Nietzsche, foto de F. H. Hartmann, c. 1875.
-https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg (1464 × 1986, domínio público)
-Salvar o original em videos/public/autores/nietzsche.jpg. Eu anoto em FONTES.md.
+N8 · n8-bigode-invisivel.png
+"Nietzsche." (no lugar do retrato; entra logo depois da N2)
+[bloco de estilo] An invisible gentleman of the 1880s, only his belongings floating in the air exactly
+where he would be: one single gigantic bushy walrus moustache, absurdly large, hovering above a stiff
+white collar, a dark cravat and the empty shoulders of a dark frock coat. Empty dark space above the
+moustache: no face, no head, no eyes, no hair, no hands. Dark plain study behind. Moustache and collar in
+the middle of the image, large, all inside the central 70% of the width (between 20% and 65% of the
+height); the bottom third is a plain wooden table.
