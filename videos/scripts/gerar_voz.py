@@ -43,10 +43,15 @@ if "--abertura" in args:
         proxima = roteiro[1 if ab.get("substitui") else 0]["fala"]
         roteiro = [{"id": "gancho", "fala": ab["fala"], **({"tag": ab["tag"]} if ab.get("tag") else {})}]
     ident = f"{ident}-abertura-{ab['id']}"
+# "entonacao" (opcional): a mesma fala, palavra por palavra, escrita para a voz (maiúsculas na palavra que pede ênfase,
+# reticências para o fôlego); a legenda continua mostrando a "fala"
+for b in roteiro:
+    if "entonacao" in b and len(b["entonacao"].split()) != len(b["fala"].split()):
+        sys.exit(f"entonacao da batida {b['id']} precisa ter as mesmas palavras da fala")
 # tags de entrega do eleven_v4/v3 (pontes.json › roteiro › tag): valem até a próxima, então só onde a entrega muda
 if any("whisper" in str(b.get("tag", "")).lower() for b in roteiro):
     sys.exit("tag 'whispers' vetada pelo Mestre (15/12/2026): sem cochicho na narração")
-texto = " ".join((f"[{b['tag']}] " if b.get("tag") else "") + b["fala"] for b in roteiro)
+texto = " ".join((f"[{b['tag']}] " if b.get("tag") else "") + b.get("entonacao", b["fala"]) for b in roteiro)
 marca = hashlib.sha1((voz + modelo + texto).encode()).hexdigest()[:12]
 mp3 = raiz / "public" / "audio" / "voz" / f"{ident}.mp3"
 indice = raiz / "src" / "narracao" / f"{ident}.json"
@@ -96,6 +101,9 @@ batidas, k = [], 0
 for b in roteiro:
     n = len(b["fala"].split())
     grupo = palavras[k:k + n]
+    if "entonacao" in b and len(grupo) == n:
+        for w, escrita in zip(grupo, b["fala"].split()):
+            w["t"] = escrita
     k += n
     batidas.append({"id": b["id"], "inicio": grupo[0]["inicio"], "fim": grupo[-1]["fim"], "palavras": [k - n, k]})
 if k != len(palavras):

@@ -969,7 +969,7 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Machado de Assis, Soneto de Natal",
-      "_nota": "24/12/2026: especial de Natal pedido pelo Mestre, roteiro do coordenador. No nome entram objetos de época, sem retrato.",
+      "_nota": "24/12/2026: especial de Natal pedido pelo Mestre, roteiro do coordenador. No nome entram objetos de época, sem retrato. Voz de 18,6 s, regravada com ênfase em \"engordei\" (campo entonacao e tag amused).",
       "roteiro": [
         {
           "id": "gancho",
@@ -980,7 +980,9 @@
               "palavra": "Foi",
               "mov": "entra"
             }
-          ]
+          ],
+          "entonacao": "Foi a calça que encolheu... ou fui eu que ENGORDEI?",
+          "tag": "amused"
         },
         {
           "id": "revela",
