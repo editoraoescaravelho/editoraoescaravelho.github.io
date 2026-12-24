@@ -266,6 +266,18 @@ export const StoryDataPelotao: React.FC = () => (
   </AbsoluteFill>
 );
 
+/** 25/12: especial de Natal. A faixa y 1240–1660 fica livre para a enquete ("Mudou o Natal" / "Mudei eu"). */
+export const StoryNatalMachado: React.FC = () => (
+  <AbsoluteFill style={{ background: "#0B0908", fontVariantNumeric: "lining-nums" }}>
+    <Img src={staticFile("historia/fora-de-contexto/natal/c4-sapatinho-e-botina.png")} style={{ position: "absolute", left: 0, top: -170, width: W, height: 1620, objectFit: "cover" }} />
+    <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(11,9,8,0) 42%, rgba(11,9,8,0.8) 51%, #0B0908 72%)" }} />
+    <div style={{ position: "absolute", left: 70, right: 70, top: 945, textAlign: "center", fontFamily: TITULO, fontWeight: 600, fontSize: 84, lineHeight: 1.06, color: COR.douradoClaro, textWrap: "balance" }}>“Mudaria o Natal ou mudei eu?”</div>
+    <div style={{ position: "absolute", left: 70, right: 70, top: 1148, textAlign: "center", fontFamily: TEXTO, fontStyle: "italic", fontSize: 40, color: "rgba(239,230,210,0.85)" }}>Machado de Assis, Soneto de Natal</div>
+    <Grao forca={0.08} />
+    <Rodape />
+  </AbsoluteFill>
+);
+
 export const IDS_STORY_LIVRO = ["01", "02", "03", "04", "05", "06"];
 export const IDS_DESTAQUE = [...IDS_STORY_LIVRO, "catalogo"];
 
@@ -282,6 +294,7 @@ export const StoriesStills: React.FC = () => (
       <Still key={id} id={`Story-conversa-${id}`} component={StoryConversa} width={W} height={H} defaultProps={{ id }} />
     ))}
     <Still id="Story-data-pelotao" component={StoryDataPelotao} width={W} height={H} />
+    <Still id="Story-natal-machado" component={StoryNatalMachado} width={W} height={H} />
     <Still id="Story-doc-dickens" component={StoryDocDickens} width={W} height={H} />
     {IDS_DESTAQUE.map((n) => (
       <Still key={n} id={`Destaque-${n}`} component={Destaque} width={W} height={H} defaultProps={{ id: n }} />
