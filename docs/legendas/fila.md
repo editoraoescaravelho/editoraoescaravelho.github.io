@@ -92,6 +92,7 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 84 | `84-reels-frase-pena` | reels | MP4, 18 s | 24/12, formato 'a frase fora de contexto', PRIORIDADE 1 (postar 25/12 de manhã): 'Galinha pequena não vale a pena.' → Fernando Pessoa, 'Tudo vale a pena se a alma não é pequena' (Mar Português, Mensagem, 1934). Voz (16,5 s), 8 imagens, vídeo de 18,1 s; no nome entram objetos de Pessoa, sem retrato. Trilha: gemini-22 (jazz noturno). PRONTO PARA POSTAR. |
 | 85 | `85-reels-frase-burro` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Burro não existe.' → Descartes, 'Penso, logo existo' (Discurso do método, 1637). Voz gravada (18,1 s). AGUARDANDO 7 imagens (prompts.txt na pasta); no nome entram objetos de Descartes, sem retrato. Trilha: gemini-24 (pizzicato e celesta). |
 | 86 | `86-reels-frase-peixe` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). Voz gravada (17,4 s). AGUARDANDO 8 imagens (prompts.txt na pasta); no nome entram objetos de Nietzsche, sem retrato. Trilha: gemini-20 (trompa e cordas). |
+| 87 | `87-reels-frase-natal` | reels | MP4, 20 s | 24/12, ESPECIAL DE NATAL, PRIORIDADE 1 (postar 25/12 de manhã; o 84 passa para 26/12). Trilha: gemini-21 (piano antigo com chiado de vinil, inédita). Voz gravada (18,6 s; vídeo de 20,2 s). 6 imagens prontas. PRONTO PARA POSTAR. |
 
 ## Legendas
 
@@ -838,4 +839,15 @@ Só que ele mesmo tinha o estômago fraco. Em Ecce homo, reclama da cozinha alem
 Qual comida você não encara de jeito nenhum? Uma palavra.
 Imagens: ilustrações geradas no estilo de gravura satírica do século 19.
 #nietzsche #filosofia #crepusculodosidolos #classicos #humor
+
+### 87 · reels-frase-natal
+
+Foi a calça que encolheu ou fui eu que engordei?
+Sabe quem disse isso? Machado de Assis:
+"Mudaria o Natal ou mudei eu?"
+É o último verso do Soneto de Natal (Poesias completas, 1901). Um homem quer pôr no papel os Natais de quando era pequeno. A folha fica em branco, a pena não ajuda, e só sai essa linha.
+E aí: mudou o Natal ou mudou você?
+Feliz Natal!
+Imagens: ilustrações geradas por IA no estilo de xilogravura do século 19.
+#machadodeassis #natal #poesia #literaturabrasileira #humor
 

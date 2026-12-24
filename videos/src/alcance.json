@@ -962,7 +962,7 @@
     {
       "id": "frase-natal",
       "formato": "a frase fora de contexto (paráfrase com trocadilho)",
-      "trilha": "audio/musica/gemini/gemini-03-celesta-natal-alpes.mp3",
+      "trilha": "audio/musica/gemini/gemini-21-piano-vinil-arquivo.mp3",
       "voz": {
         "id": "09A6pRiVqoyvb0aGCjup",
         "nome": "Jacob L.",
@@ -978,7 +978,13 @@
             {
               "imagem": "historia/fora-de-contexto/natal/c1-calca-e-peru.png",
               "palavra": "Foi",
-              "mov": "entra"
+              "mov": "entra",
+              "foco": "50% 50%",
+              "origem": "50% 0%",
+              "zoom": [
+                1.2,
+                1.0
+              ]
             }
           ],
           "entonacao": "Foi a calça que encolheu... ou fui eu que ENGORDEI?",
@@ -996,7 +1002,13 @@
             {
               "imagem": "historia/fora-de-contexto/natal/c3-cartola-e-pincene.png",
               "palavra": "Machado",
-              "mov": "entra"
+              "mov": "entra",
+              "foco": "27% 50%",
+              "origem": "50% 40%",
+              "zoom": [
+                1.0,
+                1.05
+              ]
             }
           ]
         },
@@ -1008,7 +1020,14 @@
             {
               "imagem": "historia/fora-de-contexto/natal/c4-sapatinho-e-botina.png",
               "palavra": "Mudaria",
-              "mov": "entra"
+              "mov": "entra",
+              "foco": "50% 50%",
+              "origem": "2.6% 67.7%",
+              "zoom": [
+                2.0,
+                1.0
+              ],
+              "semClarao": true
             }
           ]
         },
@@ -1019,12 +1038,25 @@
             {
               "imagem": "historia/fora-de-contexto/natal/c6-lembrancas-do-tinteiro.png",
               "palavra": "É",
-              "mov": "entra"
+              "mov": "entra",
+              "foco": "50% 50%",
+              "origem": "50% 79%",
+              "zoom": [
+                1.7,
+                1.0
+              ],
+              "semClarao": true
             },
             {
               "imagem": "historia/fora-de-contexto/natal/c5-folha-em-branco.png",
               "palavra": "folha",
-              "mov": "entra"
+              "mov": "entra",
+              "foco": "50% 50%",
+              "origem": "50% 45%",
+              "zoom": [
+                1.0,
+                1.16
+              ]
             }
           ]
         },
@@ -1036,7 +1068,14 @@
             {
               "imagem": "historia/fora-de-contexto/natal/c4-sapatinho-e-botina.png",
               "palavra": "E",
-              "mov": "sai"
+              "mov": "sai",
+              "foco": "50% 50%",
+              "origem": "50% 45%",
+              "zoom": [
+                1.0,
+                1.14
+              ],
+              "semClarao": true
             }
           ]
         }
