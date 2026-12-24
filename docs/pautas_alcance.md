@@ -169,3 +169,5 @@ Conferir antes de gravar: a carta [W] diz que Stifter imaginou "o casal de crian
 
 Fonte: `fontes.md` › Stifter › Prefácio, vida simples e vulcão: «Die Kraft, welche die Milch im Töpfchen der armen Frau emporschwellen und übergehen macht, ist es auch, die die Lava in dem feuerspeienden Berge emportreibt».
 Gancho: "O leite que derrama na panela e o vulcão têm a mesma força." Primeiro quadro: panelinha de leite fervendo e transbordando num fogão de ferro (prompt). Fica na reserva porque usa o mesmo prefácio do 76; só depois de ver como o 76 vai.
+
+> Coordenador, 24/12/2026: roteiros 84, 85 e 86 aprovados (voz liberada). Sem retrato baixado da web: o nome do autor entra sobre objetos dele na mesma gravura, sem rosto (84: `pena/g8-cavalheiro-invisivel.png`).
