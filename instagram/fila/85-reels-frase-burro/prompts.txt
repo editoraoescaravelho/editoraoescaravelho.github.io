@@ -1,0 +1,61 @@
+REELS 85 · "Burro não existe." → Descartes: "Penso, logo existo."
+6 imagens para gerar no ChatGPT + 1 retrato para baixar
+================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, mesa, água), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum. Sem rosto nem corpo de pessoa.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/burro/ com os nomes abaixo.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+17th-century Dutch and French copperplate engraving, like the plates of an old book of natural history:
+fine black burin lines on warm off-white paper, delicate hatching, soft stippling, strong contrast,
+quiet absurd humor. No color, no gray wash, no photographic look. No text, no letters, no numbers, no
+logos, no signature, no border or frame. No people, no human faces. Portrait format 2:3.
+
+D1 · PRIMEIRO QUADRO · d1-burro-sumindo.png
+"Burro não existe."
+[bloco de estilo] A donkey standing in an open field, seen from the side, looking at the viewer with a
+puzzled expression, while it vanishes into thin air: the head, ears and front legs are perfectly solid,
+but the back half of the body is breaking up into dots, little puffs and loose engraved lines that drift
+away in the wind. Dark cloudy sky behind so the donkey stands out. Donkey in the middle of the image
+(between 25% and 65% of the height); the bottom third is grass.
+
+D2 · d2-cidade-holandesa.png
+"Sabe quem disse isso?" (corte próprio antes do retrato de Descartes)
+[bloco de estilo] A 17th-century Dutch town on a canal: stepped gables, a stone bridge, a windmill, a
+moored barge, big sky with clouds. Nobody in sight. Town in the middle of the image; the bottom third is
+calm water.
+
+D3 · d3-vela-no-espelho.png
+"Penso, logo existo."
+[bloco de estilo] A single lit candle standing in front of an old framed mirror in a completely dark
+room, its flame reflected again and again, smaller and smaller, into infinity. Candle in the middle of
+the image; the bottom third is a dark tabletop.
+
+D4 · d4-cama-nas-nuvens.png
+"Ele chegou nisso fingindo que tudo o que já tinha passado pela cabeça dele era sonho."
+[bloco de estilo] An old four-poster bed with open curtains floating among night clouds; around it, also
+floating, a little town, a sailing ship, a globe, a clock with no numerals, a tree with its roots in the
+air, all like a dream. The bed is empty, the sheets unmade. Bed in the middle of the image; the bottom
+third is clouds.
+
+D5 · d5-janela-acesa.png
+"Só uma coisa não deu pra negar: que alguém ali estava pensando."
+[bloco de estilo] A vast dark night where everything has been erased: almost all black, and in the middle
+one single tall narrow house with one small window lit, light streaming out of it. Nothing else exists
+around it. House in the middle of the image; the bottom third is black ground.
+
+D6 · FINAL · d6-burro-dormindo.png
+"E você, às seis da manhã, existe?"
+[bloco de estilo] The same donkey lying in the four-poster bed, wearing a nightcap, sound asleep, blanket
+up to the neck, while its hind part under the blanket dissolves into dots and little puffs. A rooster
+crows on the windowsill, first light of dawn. Donkey in the middle of the image; the bottom third is the
+wooden floor.
+
+RETRATO PARA BAIXAR (não gerar): René Descartes, pintura segundo Frans Hals (Louvre).
+https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg (817 × 1000, domínio público)
+Salvar o original em videos/public/autores/descartes.jpg. Eu amplio e anoto em FONTES.md.

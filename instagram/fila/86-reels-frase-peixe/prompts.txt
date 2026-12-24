@@ -1,0 +1,64 @@
+REELS 86 · "Comida estragada deixa a pessoa mais forte." → Nietzsche: "O que não me mata me fortalece."
+7 imagens para gerar no ChatGPT + 1 retrato para baixar
+================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, mesa, água), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum. Sem rosto nem corpo de pessoa.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/peixe/ com os nomes abaixo.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+19th-century German satirical magazine engraving, 1880s: black ink on slightly yellowed paper, lively
+expressive line, dense cross-hatching, exaggerated comic objects, strong contrast. No color, no gray wash,
+no photographic look. No text, no letters, no numbers, no logos, no signature, no border or frame. No
+people, no human faces. Portrait format 2:3.
+
+N1 · PRIMEIRO QUADRO · n1-peixe-suspeito.png
+"Comida estragada deixa a pessoa mais forte."
+[bloco de estilo] An opulent old banquet table: on a huge silver platter lies a very suspicious old fish,
+one eye swollen, scales falling off, wavy stink lines rising, two flies circling, and a proud laurel
+wreath on its head as if it were a champion. Candlesticks and grapes around. Obviously a joke. Fish in
+the middle of the image (between 30% and 60% of the height); the bottom third is white tablecloth.
+
+N2 · n2-vila-nos-alpes.png
+"Sabe quem disse isso?" (corte próprio antes do retrato de Nietzsche)
+[bloco de estilo] A small village by a lake high in the Swiss Alps, steep snowy peaks, a narrow path, dark
+fir trees, dramatic clouds. Nobody in sight. Village in the middle of the image; the bottom third is the
+lake.
+
+N3 · n3-pinheiro-na-tempestade.png
+"O que não me mata me fortalece."
+[bloco de estilo] A single old twisted pine tree on top of a bare rocky crest, bent by a furious storm but
+not broken, thick roots gripping the rock, lightning in the sky. Heroic. Tree in the middle of the image;
+the bottom third is rock.
+
+N4 · n4-remedios.png
+"Só que ele mesmo tinha o estômago fraco…"
+[bloco de estilo] A small bedside table crowded with medicine: glass bottles with blank labels, a spoon, a
+steaming cup of herbal tea, a hot-water bottle, a plain dry piece of toast on a plate. Night, one oil lamp.
+Table in the middle of the image; the bottom third is floor.
+
+N5 · n5-mesa-alema.png
+"…e falava mal da cozinha alemã."
+[bloco de estilo] A dinner table groaning under a monstrous mountain of heavy German food: giant sausages,
+dumplings like cannonballs, a pork knuckle, sauerkraut, a foaming beer stein as tall as a tower; the table
+legs bend under the weight. Food in the middle of the image; the bottom third is wooden floor.
+
+N6 · n6-sopeira-vulcao.png
+"Escreveu que o espírito alemão é uma indigestão."
+[bloco de estilo] A gigantic soup tureen erupting like a volcano above a small old German town, lid flying
+into the air, sausages and dumplings shooting out, steam covering the sky. Absurd and grand. Tureen in the
+middle of the image; the bottom third is rooftops in shadow.
+
+N7 · FINAL · n7-redoma.png
+"Qual comida você não encara de jeito nenhum?"
+[bloco de estilo] A closed silver dome cover on a platter, alone on a long table, with wavy stink lines
+leaking out from under it and one fly in the air hesitating to land. Mysterious candlelight. Dome in the
+middle of the image; the bottom third is white tablecloth.
+
+RETRATO PARA BAIXAR (não gerar): Friedrich Nietzsche, foto de F. H. Hartmann, c. 1875.
+https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg (1464 × 1986, domínio público)
+Salvar o original em videos/public/autores/nietzsche.jpg. Eu anoto em FONTES.md.
