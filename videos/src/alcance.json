@@ -660,6 +660,106 @@
           ]
         }
       ]
+    },
+    {
+      "id": "frase-pena",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-22-jazz-noturno-cidade.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Fernando Pessoa (arquivopessoa.net; Barreto, Pessoa Plural 14, 2018)",
+      "_nota": "24/12/2026: encomenda do coordenador (prioridade 1). Aguardando imagens G1 a G7 e a foto de Pessoa; tirar \"pendente\" quando chegarem.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Galinha pequena não vale a pena.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pena/g1-galinha-no-trono.png",
+              "palavra": "Galinha",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Fernando Pessoa.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pena/g2-lisboa-eletrico.png",
+              "palavra": "Sabe",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "autores/hd/pessoa.jpg",
+              "palavra": "Fernando",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Tudo vale a pena se a alma não é pequena.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pena/g3-caravela-na-onda.png",
+              "palavra": "Tudo",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/pena/g4-barquinho-de-papel.png",
+              "palavra": "alma",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "premio",
+          "fala": "O livro com esse verso concorreu a um prêmio e foi rebaixado pra segunda categoria. Motivo? Pro júri, ele era pequeno.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pena/g5-livrinho-entre-livroes.png",
+              "palavra": "O",
+              "mov": "sai",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/pena/g6-podio.png",
+              "palavra": "rebaixado",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/pena/g7-galinha-e-livro.png",
+              "palavra": "Motivo",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "E o seu ano, valeu a pena?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pena/g3-caravela-na-onda.png",
+              "palavra": "E",
+              "mov": "sai",
+              "pendente": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }
