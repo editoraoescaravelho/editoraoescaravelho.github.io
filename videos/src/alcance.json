@@ -760,6 +760,188 @@
           ]
         }
       ]
+    },
+    {
+      "id": "frase-burro",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-24-conto-de-fadas-sombrio.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Descartes (Discours de la méthode, 4ª parte)",
+      "_nota": "24/12/2026: encomenda do coordenador. Aguardando imagens D1 a D6 e o retrato; tirar \"pendente\" quando chegarem.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Burro não existe.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/burro/d1-burro-sumindo.png",
+              "palavra": "Burro",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? René Descartes.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/burro/d2-cidade-holandesa.png",
+              "palavra": "Sabe",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "autores/hd/descartes.jpg",
+              "palavra": "René",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Penso, logo existo.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/burro/d3-vela-no-espelho.png",
+              "palavra": "Penso",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "sonho",
+          "fala": "Ele chegou nisso fingindo que tudo o que já tinha passado pela cabeça dele era sonho. Só uma coisa não deu pra negar: que alguém ali estava pensando.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/burro/d4-cama-nas-nuvens.png",
+              "palavra": "Ele",
+              "mov": "sai",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/burro/d5-janela-acesa.png",
+              "palavra": "Só",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "E você, às seis da manhã, existe?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/burro/d6-burro-dormindo.png",
+              "palavra": "E",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frase-peixe",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-20-trompa-montanha.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Nietzsche (Götzen-Dämmerung, Sprüche und Pfeile 8; Ecce homo)",
+      "_nota": "24/12/2026: encomenda do coordenador. Aguardando imagens N1 a N7 e a foto; tirar \"pendente\" quando chegarem.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Comida estragada deixa a pessoa mais forte.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n1-peixe-suspeito.png",
+              "palavra": "Comida",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Nietzsche.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n2-vila-nos-alpes.png",
+              "palavra": "Sabe",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "autores/nietzsche.jpg",
+              "palavra": "Nietzsche",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "O que não me mata me fortalece.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n3-pinheiro-na-tempestade.png",
+              "palavra": "O",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "estomago",
+          "fala": "Só que ele mesmo tinha o estômago fraco e falava mal da cozinha alemã. Escreveu que o espírito alemão é uma indigestão.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n4-remedios.png",
+              "palavra": "Só",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n5-mesa-alema.png",
+              "palavra": "falava",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n6-sopeira-vulcao.png",
+              "palavra": "Escreveu",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Qual comida você não encara de jeito nenhum?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/peixe/n7-redoma.png",
+              "palavra": "Qual",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }

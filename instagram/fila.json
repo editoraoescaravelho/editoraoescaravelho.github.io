@@ -585,6 +585,20 @@
       "video": "out/alcance/frase-pena.mp4",
       "nota": "24/12, formato 'a frase fora de contexto', PRIORIDADE 1 (postar 25/12 de manhã): 'Galinha pequena não vale a pena.' → Fernando Pessoa, 'Tudo vale a pena se a alma não é pequena' (Mar Português, Mensagem, 1934). AGUARDANDO 7 imagens e a foto de Pessoa (prompts.txt na pasta). Trilha: gemini-22 (jazz noturno).",
       "legenda": "Galinha pequena não vale a pena.\nSabe quem disse isso? Fernando Pessoa:\n\"Tudo vale a pena\nse a alma não é pequena.\"\nÉ do poema Mar Português, do livro Mensagem (1934). No mesmo ano, o livro concorreu ao Prémio Antero de Quental e o júri o passou para a segunda categoria: achou que não chegava a cem páginas.\nE o seu ano, valeu a pena? Sim ou não.\nImagens: ilustrações geradas no estilo de xilogravura do século 19; retrato de Fernando Pessoa, foto do bilhete de identidade, 1928 (domínio público).\n#fernandopessoa #mensagem #poesia #literaturaportuguesa #humor"
+    },
+    {
+      "slug": "reels-frase-burro",
+      "tipo": "reels",
+      "video": "out/alcance/frase-burro.mp4",
+      "nota": "24/12, formato 'a frase fora de contexto': 'Burro não existe.' → Descartes, 'Penso, logo existo' (Discurso do método, 1637). AGUARDANDO 6 imagens e o retrato (prompts.txt na pasta). Trilha: gemini-24 (pizzicato e celesta).",
+      "legenda": "Burro não existe.\nSabe quem disse isso? René Descartes, no Discurso do método (1637):\n\"Penso, logo existo.\"\nPara chegar aí, ele decidiu fingir que tudo o que já tinha entrado na cabeça dele era tão falso quanto um sonho. Só não conseguiu negar que alguém estava pensando aquilo.\nE você, às seis da manhã, existe? Sim ou não.\n(Tradução nossa do francês.)\nImagens: ilustrações geradas no estilo de gravura do século 17; retrato de Descartes segundo Frans Hals (domínio público).\n#descartes #filosofia #pensologoexisto #classicos #humor"
+    },
+    {
+      "slug": "reels-frase-peixe",
+      "tipo": "reels",
+      "video": "out/alcance/frase-peixe.mp4",
+      "nota": "24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). AGUARDANDO 7 imagens e a foto (prompts.txt na pasta). Trilha: gemini-20 (trompa e cordas).",
+      "legenda": "Comida estragada deixa a pessoa mais forte.\nSabe quem disse isso? Nietzsche, em Crepúsculo dos ídolos:\n\"O que não me mata me fortalece.\"\nSó que ele mesmo tinha o estômago fraco. Em Ecce homo, reclama da cozinha alemã e conclui: \"O espírito alemão é uma indigestão.\"\n(Peixe suspeito continua indo para o lixo. Tradução nossa do alemão.)\nQual comida você não encara de jeito nenhum? Uma palavra.\nImagens: ilustrações geradas no estilo de gravura satírica do século 19; foto de Nietzsche por F. H. Hartmann, c. 1875 (domínio público).\n#nietzsche #filosofia #crepusculodosidolos #classicos #humor"
     }
   ]
 }
