@@ -1,5 +1,5 @@
 REELS 85 · "Burro não existe." → Descartes: "Penso, logo existo."
-6 imagens para gerar no ChatGPT + 1 retrato para baixar
+7 imagens para gerar no ChatGPT (sem retrato: no nome entra a D7)
 ================================================================================
 
 Como gerar:
@@ -56,6 +56,12 @@ up to the neck, while its hind part under the blanket dissolves into dots and li
 crows on the windowsill, first light of dawn. Donkey in the middle of the image; the bottom third is the
 wooden floor.
 
-RETRATO PARA BAIXAR (não gerar): René Descartes, pintura segundo Frans Hals (Louvre).
-https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg (817 × 1000, domínio público)
-Salvar o original em videos/public/autores/descartes.jpg. Eu amplio e anoto em FONTES.md.
+D7 · d7-filosofo-invisivel.png
+"René Descartes." (no lugar do retrato; entra logo depois da D2)
+[bloco de estilo] An invisible 17th-century philosopher, only his belongings floating in the air exactly
+where he would be sitting: a black wide-brimmed hat on top, below it a broad flat white linen collar over
+the empty shoulders of a dark cloak, and beside it a long goose quill held in mid-air by nobody, as if
+writing on a sheet of paper that shows only wavy lines. Empty dark space between hat and collar: no face,
+no head, no hair, no hands. Dark study behind. Hat and collar in the middle of the image, large, all
+inside the central 70% of the width (between 15% and 65% of the height); the bottom third is a plain
+wooden table.

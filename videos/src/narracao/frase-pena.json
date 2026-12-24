@@ -1,0 +1,307 @@
+{
+ "arquivo": "audio/voz/frase-pena.mp3",
+ "duracao": 16.509,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "1a33776dcbd6",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.0,
+   "palavras": [
+    0,
+    6
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 2.4,
+   "fim": 4.72,
+   "palavras": [
+    6,
+    12
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 5.12,
+   "fim": 7.36,
+   "palavras": [
+    12,
+    22
+   ]
+  },
+  {
+   "id": "premio",
+   "inicio": 7.6,
+   "fim": 14.52,
+   "palavras": [
+    22,
+    43
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 14.8,
+   "fim": 16.56,
+   "palavras": [
+    43,
+    50
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Galinha",
+   "inicio": 0.0,
+   "fim": 0.4
+  },
+  {
+   "t": "pequena",
+   "inicio": 0.48,
+   "fim": 0.88
+  },
+  {
+   "t": "não",
+   "inicio": 1.04,
+   "fim": 1.12
+  },
+  {
+   "t": "vale",
+   "inicio": 1.28,
+   "fim": 1.44
+  },
+  {
+   "t": "a",
+   "inicio": 1.48,
+   "fim": 1.52
+  },
+  {
+   "t": "pena.",
+   "inicio": 1.6,
+   "fim": 2.0
+  },
+  {
+   "t": "Sabe",
+   "inicio": 2.4,
+   "fim": 2.56
+  },
+  {
+   "t": "quem",
+   "inicio": 2.6,
+   "fim": 2.72
+  },
+  {
+   "t": "disse",
+   "inicio": 2.8,
+   "fim": 2.96
+  },
+  {
+   "t": "isso?",
+   "inicio": 3.04,
+   "fim": 3.28
+  },
+  {
+   "t": "Fernando",
+   "inicio": 3.6,
+   "fim": 4.0
+  },
+  {
+   "t": "Pessoa.",
+   "inicio": 4.04,
+   "fim": 4.72
+  },
+  {
+   "t": "Tudo",
+   "inicio": 5.12,
+   "fim": 5.2
+  },
+  {
+   "t": "vale",
+   "inicio": 5.28,
+   "fim": 5.44
+  },
+  {
+   "t": "a",
+   "inicio": 5.493,
+   "fim": 5.547
+  },
+  {
+   "t": "pena",
+   "inicio": 5.6,
+   "fim": 5.84
+  },
+  {
+   "t": "se",
+   "inicio": 6.0,
+   "fim": 6.08
+  },
+  {
+   "t": "a",
+   "inicio": 6.12,
+   "fim": 6.16
+  },
+  {
+   "t": "alma",
+   "inicio": 6.24,
+   "fim": 6.4
+  },
+  {
+   "t": "não",
+   "inicio": 6.48,
+   "fim": 6.56
+  },
+  {
+   "t": "é",
+   "inicio": 6.6,
+   "fim": 6.64
+  },
+  {
+   "t": "pequena.",
+   "inicio": 6.72,
+   "fim": 7.36
+  },
+  {
+   "t": "O",
+   "inicio": 7.6,
+   "fim": 7.68
+  },
+  {
+   "t": "livro",
+   "inicio": 7.76,
+   "fim": 7.92
+  },
+  {
+   "t": "com",
+   "inicio": 7.96,
+   "fim": 8.0
+  },
+  {
+   "t": "esse",
+   "inicio": 8.12,
+   "fim": 8.24
+  },
+  {
+   "t": "verso",
+   "inicio": 8.4,
+   "fim": 8.64
+  },
+  {
+   "t": "concorreu",
+   "inicio": 8.72,
+   "fim": 9.04
+  },
+  {
+   "t": "a",
+   "inicio": 9.08,
+   "fim": 9.12
+  },
+  {
+   "t": "um",
+   "inicio": 9.2,
+   "fim": 9.28
+  },
+  {
+   "t": "prêmio",
+   "inicio": 9.36,
+   "fim": 9.76
+  },
+  {
+   "t": "e",
+   "inicio": 9.8,
+   "fim": 9.84
+  },
+  {
+   "t": "foi",
+   "inicio": 9.92,
+   "fim": 10.0
+  },
+  {
+   "t": "rebaixado",
+   "inicio": 10.04,
+   "fim": 10.56
+  },
+  {
+   "t": "pra",
+   "inicio": 10.64,
+   "fim": 10.72
+  },
+  {
+   "t": "segunda",
+   "inicio": 10.8,
+   "fim": 11.04
+  },
+  {
+   "t": "categoria.",
+   "inicio": 11.12,
+   "fim": 12.0
+  },
+  {
+   "t": "Motivo?",
+   "inicio": 12.16,
+   "fim": 12.8
+  },
+  {
+   "t": "Pro",
+   "inicio": 12.88,
+   "fim": 12.96
+  },
+  {
+   "t": "júri,",
+   "inicio": 13.04,
+   "fim": 13.52
+  },
+  {
+   "t": "ele",
+   "inicio": 13.6,
+   "fim": 13.68
+  },
+  {
+   "t": "era",
+   "inicio": 13.76,
+   "fim": 13.84
+  },
+  {
+   "t": "pequeno.",
+   "inicio": 13.92,
+   "fim": 14.52
+  },
+  {
+   "t": "E",
+   "inicio": 14.8,
+   "fim": 14.827
+  },
+  {
+   "t": "o",
+   "inicio": 14.853,
+   "fim": 14.88
+  },
+  {
+   "t": "seu",
+   "inicio": 14.96,
+   "fim": 15.12
+  },
+  {
+   "t": "ano,",
+   "inicio": 15.2,
+   "fim": 15.6
+  },
+  {
+   "t": "valeu",
+   "inicio": 15.68,
+   "fim": 15.92
+  },
+  {
+   "t": "a",
+   "inicio": 15.96,
+   "fim": 16.0
+  },
+  {
+   "t": "pena?",
+   "inicio": 16.08,
+   "fim": 16.56
+  }
+ ]
+}

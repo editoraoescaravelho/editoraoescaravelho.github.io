@@ -1,0 +1,302 @@
+{
+ "arquivo": "audio/voz/frase-peixe.mp3",
+ "duracao": 17.398,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "356808237808",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.64,
+   "palavras": [
+    0,
+    7
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 3.04,
+   "fim": 5.0,
+   "palavras": [
+    7,
+    12
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 5.264,
+   "fim": 7.44,
+   "palavras": [
+    12,
+    19
+   ]
+  },
+  {
+   "id": "estomago",
+   "inicio": 7.52,
+   "fim": 14.24,
+   "palavras": [
+    19,
+    41
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 14.773,
+   "fim": 17.44,
+   "palavras": [
+    41,
+    49
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Comida",
+   "inicio": 0.0,
+   "fim": 0.4
+  },
+  {
+   "t": "estragada",
+   "inicio": 0.48,
+   "fim": 1.04
+  },
+  {
+   "t": "deixa",
+   "inicio": 1.12,
+   "fim": 1.28
+  },
+  {
+   "t": "a",
+   "inicio": 1.32,
+   "fim": 1.36
+  },
+  {
+   "t": "pessoa",
+   "inicio": 1.4,
+   "fim": 1.68
+  },
+  {
+   "t": "mais",
+   "inicio": 1.84,
+   "fim": 2.08
+  },
+  {
+   "t": "forte.",
+   "inicio": 2.16,
+   "fim": 2.64
+  },
+  {
+   "t": "Sabe",
+   "inicio": 3.04,
+   "fim": 3.2
+  },
+  {
+   "t": "quem",
+   "inicio": 3.24,
+   "fim": 3.36
+  },
+  {
+   "t": "disse",
+   "inicio": 3.44,
+   "fim": 3.6
+  },
+  {
+   "t": "isso?",
+   "inicio": 3.68,
+   "fim": 4.12
+  },
+  {
+   "t": "Nietzsche.",
+   "inicio": 4.32,
+   "fim": 5.0
+  },
+  {
+   "t": "O",
+   "inicio": 5.264,
+   "fim": 5.28
+  },
+  {
+   "t": "que",
+   "inicio": 5.36,
+   "fim": 5.44
+  },
+  {
+   "t": "não",
+   "inicio": 5.52,
+   "fim": 5.6
+  },
+  {
+   "t": "me",
+   "inicio": 5.68,
+   "fim": 5.76
+  },
+  {
+   "t": "mata",
+   "inicio": 5.84,
+   "fim": 6.16
+  },
+  {
+   "t": "me",
+   "inicio": 6.24,
+   "fim": 6.32
+  },
+  {
+   "t": "fortalece.",
+   "inicio": 6.44,
+   "fim": 7.44
+  },
+  {
+   "t": "Só",
+   "inicio": 7.52,
+   "fim": 7.6
+  },
+  {
+   "t": "que",
+   "inicio": 7.68,
+   "fim": 7.76
+  },
+  {
+   "t": "ele",
+   "inicio": 7.84,
+   "fim": 8.0
+  },
+  {
+   "t": "mesmo",
+   "inicio": 8.08,
+   "fim": 8.4
+  },
+  {
+   "t": "tinha",
+   "inicio": 8.44,
+   "fim": 8.56
+  },
+  {
+   "t": "o",
+   "inicio": 8.6,
+   "fim": 8.64
+  },
+  {
+   "t": "estômago",
+   "inicio": 8.72,
+   "fim": 9.04
+  },
+  {
+   "t": "fraco",
+   "inicio": 9.12,
+   "fim": 9.52
+  },
+  {
+   "t": "e",
+   "inicio": 9.6,
+   "fim": 9.68
+  },
+  {
+   "t": "falava",
+   "inicio": 9.72,
+   "fim": 10.0
+  },
+  {
+   "t": "mal",
+   "inicio": 10.08,
+   "fim": 10.24
+  },
+  {
+   "t": "da",
+   "inicio": 10.28,
+   "fim": 10.32
+  },
+  {
+   "t": "cozinha",
+   "inicio": 10.4,
+   "fim": 10.64
+  },
+  {
+   "t": "alemã.",
+   "inicio": 10.72,
+   "fim": 11.36
+  },
+  {
+   "t": "Escreveu",
+   "inicio": 11.44,
+   "fim": 11.84
+  },
+  {
+   "t": "que",
+   "inicio": 11.88,
+   "fim": 11.92
+  },
+  {
+   "t": "o",
+   "inicio": 11.96,
+   "fim": 12.0
+  },
+  {
+   "t": "espírito",
+   "inicio": 12.12,
+   "fim": 12.48
+  },
+  {
+   "t": "alemão",
+   "inicio": 12.6,
+   "fim": 12.96
+  },
+  {
+   "t": "é",
+   "inicio": 13.0,
+   "fim": 13.04
+  },
+  {
+   "t": "uma",
+   "inicio": 13.12,
+   "fim": 13.2
+  },
+  {
+   "t": "indigestão.",
+   "inicio": 13.36,
+   "fim": 14.24
+  },
+  {
+   "t": "Qual",
+   "inicio": 14.773,
+   "fim": 14.8
+  },
+  {
+   "t": "comida",
+   "inicio": 14.88,
+   "fim": 15.12
+  },
+  {
+   "t": "você",
+   "inicio": 15.2,
+   "fim": 15.44
+  },
+  {
+   "t": "não",
+   "inicio": 15.6,
+   "fim": 15.76
+  },
+  {
+   "t": "encara",
+   "inicio": 15.88,
+   "fim": 16.16
+  },
+  {
+   "t": "de",
+   "inicio": 16.24,
+   "fim": 16.32
+  },
+  {
+   "t": "jeito",
+   "inicio": 16.48,
+   "fim": 16.8
+  },
+  {
+   "t": "nenhum?",
+   "inicio": 16.88,
+   "fim": 17.44
+  }
+ ]
+}

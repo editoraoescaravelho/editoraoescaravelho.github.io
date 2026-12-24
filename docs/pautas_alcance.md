@@ -103,7 +103,7 @@ Regras novas do coordenador: gancho sem ofensa a grupo ou aparência, sem infern
 
 ### Fila 84 · "Galinha pequena não vale a pena." (Pessoa) · trocadilho em pena · prompts em `instagram/fila/84-reels-frase-pena/`
 1. Galinha pequena não vale a pena. — G1 galinha minúscula e imponente num trono enorme
-2. Sabe quem disse isso? Fernando Pessoa. — G2 elétrico numa ladeira de Lisboa ("Sabe"), `autores/hd/pessoa.jpg` ("Fernando")
+2. Sabe quem disse isso? Fernando Pessoa. — G2 elétrico numa ladeira de Lisboa ("Sabe"), G8 chapéu, óculos e gravata-borboleta no ar ("Fernando")
 3. Tudo vale a pena se a alma não é pequena. — G3 caravela na onda ("Tudo"), G4 barquinho de papel ("alma")
 4. O livro com esse verso concorreu a um prêmio e foi rebaixado pra segunda categoria. Motivo? Pro júri, ele era pequeno. — G5 livrinho entre livrões ("O"), G6 pódio ("rebaixado"), G7 a galinha em cima do livrinho ("Motivo")
 5. E o seu ano, valeu a pena? — G3
@@ -111,7 +111,7 @@ Fonte: fontes.md › Fernando Pessoa (arquivopessoa.net; ata do júri em Barreto
 
 ### Fila 85 · "Burro não existe." (Descartes) · trocadilho em burro/pensar · prompts em `instagram/fila/85-reels-frase-burro/`
 1. Burro não existe. — D1 burro (o animal) sumindo no ar
-2. Sabe quem disse isso? René Descartes. — D2 cidade holandesa ("Sabe"), `autores/hd/descartes.jpg` ("René")
+2. Sabe quem disse isso? René Descartes. — D2 cidade holandesa ("Sabe"), D7 chapéu, gola branca e pena de escrever no ar ("René")
 3. Penso, logo existo. — D3 vela no espelho
 4. Ele chegou nisso fingindo que tudo o que já tinha passado pela cabeça dele era sonho. Só uma coisa não deu pra negar: que alguém ali estava pensando. — D4 cama nas nuvens ("Ele"), D5 janela acesa ("Só")
 5. E você, às seis da manhã, existe? — D6 burro dormindo de touca
@@ -119,7 +119,7 @@ Fonte: fontes.md › Descartes (Gutenberg 13846).
 
 ### Fila 86 · "Comida estragada deixa a pessoa mais forte." (Nietzsche) · prompts em `instagram/fila/86-reels-frase-peixe/`
 1. Comida estragada deixa a pessoa mais forte. — N1 peixe suspeito de coroa de louros num banquete antigo
-2. Sabe quem disse isso? Nietzsche. — N2 vila nos Alpes ("Sabe"), `autores/nietzsche.jpg` ("Nietzsche")
+2. Sabe quem disse isso? Nietzsche. — N2 vila nos Alpes ("Sabe"), N8 bigode enorme flutuando sobre a gola ("Nietzsche")
 3. O que não me mata me fortalece. — N3 pinheiro na tempestade
 4. Só que ele mesmo tinha o estômago fraco e falava mal da cozinha alemã. Escreveu que o espírito alemão é uma indigestão. — N4 remédios ("Só"), N5 mesa alemã ("falava"), N6 sopeira em erupção ("Escreveu")
 5. Qual comida você não encara de jeito nenhum? — N7 redoma de prata com cheiro escapando

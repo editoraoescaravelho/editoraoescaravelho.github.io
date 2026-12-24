@@ -1,0 +1,292 @@
+{
+ "arquivo": "audio/voz/frase-burro.mp3",
+ "duracao": 18.051,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "ca1eb8c1e329",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 1.6,
+   "palavras": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 1.84,
+   "fim": 4.08,
+   "palavras": [
+    3,
+    9
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 4.672,
+   "fim": 6.36,
+   "palavras": [
+    9,
+    12
+   ]
+  },
+  {
+   "id": "sonho",
+   "inicio": 6.64,
+   "fim": 15.24,
+   "palavras": [
+    12,
+    40
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 15.52,
+   "fim": 18.08,
+   "palavras": [
+    40,
+    47
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Burro",
+   "inicio": 0.0,
+   "fim": 0.4
+  },
+  {
+   "t": "não",
+   "inicio": 0.56,
+   "fim": 0.72
+  },
+  {
+   "t": "existe.",
+   "inicio": 0.84,
+   "fim": 1.6
+  },
+  {
+   "t": "Sabe",
+   "inicio": 1.84,
+   "fim": 2.0
+  },
+  {
+   "t": "quem",
+   "inicio": 2.08,
+   "fim": 2.16
+  },
+  {
+   "t": "disse",
+   "inicio": 2.24,
+   "fim": 2.48
+  },
+  {
+   "t": "isso?",
+   "inicio": 2.56,
+   "fim": 2.8
+  },
+  {
+   "t": "René",
+   "inicio": 3.12,
+   "fim": 3.44
+  },
+  {
+   "t": "Descartes.",
+   "inicio": 3.56,
+   "fim": 4.08
+  },
+  {
+   "t": "Penso,",
+   "inicio": 4.672,
+   "fim": 5.08
+  },
+  {
+   "t": "logo",
+   "inicio": 5.28,
+   "fim": 5.52
+  },
+  {
+   "t": "existo.",
+   "inicio": 5.64,
+   "fim": 6.36
+  },
+  {
+   "t": "Ele",
+   "inicio": 6.64,
+   "fim": 6.72
+  },
+  {
+   "t": "chegou",
+   "inicio": 6.8,
+   "fim": 7.04
+  },
+  {
+   "t": "nisso",
+   "inicio": 7.12,
+   "fim": 7.44
+  },
+  {
+   "t": "fingindo",
+   "inicio": 7.52,
+   "fim": 7.84
+  },
+  {
+   "t": "que",
+   "inicio": 7.92,
+   "fim": 8.16
+  },
+  {
+   "t": "tudo",
+   "inicio": 8.2,
+   "fim": 8.4
+  },
+  {
+   "t": "o",
+   "inicio": 8.44,
+   "fim": 8.48
+  },
+  {
+   "t": "que",
+   "inicio": 8.52,
+   "fim": 8.56
+  },
+  {
+   "t": "já",
+   "inicio": 8.6,
+   "fim": 8.72
+  },
+  {
+   "t": "tinha",
+   "inicio": 8.8,
+   "fim": 8.96
+  },
+  {
+   "t": "passado",
+   "inicio": 9.08,
+   "fim": 9.36
+  },
+  {
+   "t": "pela",
+   "inicio": 9.413,
+   "fim": 9.52
+  },
+  {
+   "t": "cabeça",
+   "inicio": 9.6,
+   "fim": 9.92
+  },
+  {
+   "t": "dele",
+   "inicio": 10.0,
+   "fim": 10.24
+  },
+  {
+   "t": "era",
+   "inicio": 10.36,
+   "fim": 10.48
+  },
+  {
+   "t": "sonho.",
+   "inicio": 10.56,
+   "fim": 11.36
+  },
+  {
+   "t": "Só",
+   "inicio": 11.4,
+   "fim": 11.52
+  },
+  {
+   "t": "uma",
+   "inicio": 11.6,
+   "fim": 11.76
+  },
+  {
+   "t": "coisa",
+   "inicio": 11.84,
+   "fim": 12.08
+  },
+  {
+   "t": "não",
+   "inicio": 12.12,
+   "fim": 12.24
+  },
+  {
+   "t": "deu",
+   "inicio": 12.28,
+   "fim": 12.36
+  },
+  {
+   "t": "pra",
+   "inicio": 12.4,
+   "fim": 12.48
+  },
+  {
+   "t": "negar:",
+   "inicio": 12.6,
+   "fim": 13.2
+  },
+  {
+   "t": "que",
+   "inicio": 13.24,
+   "fim": 13.28
+  },
+  {
+   "t": "alguém",
+   "inicio": 13.4,
+   "fim": 13.68
+  },
+  {
+   "t": "ali",
+   "inicio": 13.76,
+   "fim": 14.08
+  },
+  {
+   "t": "estava",
+   "inicio": 14.16,
+   "fim": 14.48
+  },
+  {
+   "t": "pensando.",
+   "inicio": 14.56,
+   "fim": 15.24
+  },
+  {
+   "t": "E",
+   "inicio": 15.52,
+   "fim": 15.56
+  },
+  {
+   "t": "você,",
+   "inicio": 15.6,
+   "fim": 16.24
+  },
+  {
+   "t": "às",
+   "inicio": 16.28,
+   "fim": 16.4
+  },
+  {
+   "t": "seis",
+   "inicio": 16.44,
+   "fim": 16.56
+  },
+  {
+   "t": "da",
+   "inicio": 16.64,
+   "fim": 16.72
+  },
+  {
+   "t": "manhã,",
+   "inicio": 16.8,
+   "fim": 17.28
+  },
+  {
+   "t": "existe?",
+   "inicio": 17.4,
+   "fim": 18.08
+  }
+ ]
+}

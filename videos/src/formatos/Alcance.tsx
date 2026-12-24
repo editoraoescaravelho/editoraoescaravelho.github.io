@@ -16,7 +16,7 @@ import { NARRACOES } from "../narracao";
 
 type Plano = Omit<Inserto, "imagem" | "palavra"> & { imagem?: string; palavra: string; numero?: string; /** corte sem o clarão curto (imagem de fundo preto ou logo depois dela) */ semClarao?: boolean; /** imagem ainda não gerada: placa provisória (só prévia, nunca vai para a fila) */ pendente?: boolean };
 type Batida = { id: string; fala: string; tag?: string; planos: Plano[] };
-export type ReelAlcance = { id: string; trilha: string; roteiro: Batida[] };
+export type ReelAlcance = { id: string; trilha: string; /** quadros no ar depois da última palavra (padrão: FIM_NO_AR) */ cauda?: number; roteiro: Batida[] };
 
 export const REELS_ALCANCE = (dados as unknown as { reels: ReelAlcance[] }).reels;
 export const reelAlcance = (id: string): ReelAlcance => {
@@ -30,7 +30,7 @@ const FIM_NO_AR = 30;
 
 export const planoAlcance = (r: ReelAlcance) => {
   const nar = NARRACOES[r.id] as Narracao;
-  const total = Math.round(nar.duracao * FPS) + FIM_NO_AR;
+  const total = Math.round(nar.duracao * FPS) + (r.cauda ?? FIM_NO_AR);
   // cada plano procura a sua palavra a partir do início da própria batida (palavras repetidas não se confundem)
   const lista = r.roteiro.flatMap((b, k) => {
     const de = nar.batidas[k].inicio - 0.05;
@@ -75,7 +75,7 @@ export const Alcance: React.FC<{ reel: string }> = ({ reel }) => {
           {p.numero ? <Numero texto={p.numero} /> : null}
         </Sequence>
       ))}
-      <Legenda narracao={nar} tarja />
+      <Legenda narracao={nar} tarja pontas />
       <Pelicula grao={0.1} vinheta={0.45} />
       <Trilha arquivo={r.trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} saida={24} />
       <Som arquivo={nar.arquivo} em={0} />

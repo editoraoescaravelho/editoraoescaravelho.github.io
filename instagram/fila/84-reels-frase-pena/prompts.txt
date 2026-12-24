@@ -1,5 +1,5 @@
 REELS 84 · "Galinha pequena não vale a pena." → Fernando Pessoa: "Tudo vale a pena se a alma não é pequena."
-7 imagens para gerar no ChatGPT + 1 retrato para baixar · PRIORIDADE 1 (postar em 25/12 de manhã)
+8 imagens geradas no ChatGPT (24/12) · PRIORIDADE 1 (postar em 25/12 de manhã)
 ==========================================================================================================
 
 Como gerar:
@@ -64,7 +64,4 @@ one feather falling. Hen and booklet in the middle of the image; the bottom thir
 
 O final ("E o seu ano, valeu a pena?") volta para a G3.
 
-RETRATO PARA BAIXAR (não gerar): Fernando Pessoa, foto do bilhete de identidade, 1928.
-https://commons.wikimedia.org/wiki/File:Pessoa_1928_Foto_BI.png (551 × 698, domínio público)
-Salvar o original em videos/public/autores/pessoa.png. Eu amplio e anoto em videos/public/autores/FONTES.md.
-Entra só no nome ("Fernando Pessoa"), por cerca de 1 segundo.
+No nome ("Fernando Pessoa") entra g8-cavalheiro-invisivel.png (chapéu, óculos redondos e gravata-borboleta no ar), gerada pelo coordenador em 24/12. Sem retrato.

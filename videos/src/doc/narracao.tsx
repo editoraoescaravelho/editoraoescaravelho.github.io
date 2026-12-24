@@ -58,15 +58,15 @@ export const blocosDeLegenda = (n: Narracao, max = 3): { palavras: Palavra[]; in
 };
 
 /** Legenda sincronizada: bloco curto, a palavra dita acende em dourado. */
-export const Legenda: React.FC<{ narracao: Narracao; y?: number; ate?: number; ocultar?: [number, number][]; tarja?: boolean }> = ({ narracao, y = 1400, ate, ocultar = [], tarja = false }) => {
+export const Legenda: React.FC<{ narracao: Narracao; y?: number; ate?: number; ocultar?: [number, number][]; tarja?: boolean; /** Reels de alcance: legenda já nítida no quadro 0 e a última fica até o fim */ pontas?: boolean }> = ({ narracao, y = 1400, ate, ocultar = [], tarja = false, pontas = false }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const blocos = React.useMemo(() => blocosDeLegenda(narracao), [narracao]);
-  const bloco = blocos.find((b) => t >= b.inicio - 0.04 && t < b.fim);
+  const bloco = blocos.find((b, k) => t >= b.inicio - 0.04 && (t < b.fim || (pontas && k === blocos.length - 1)));
   if (!bloco || (ate !== undefined && frame > ate) || ocultar.some(([a, b]) => frame >= a && frame < b)) {
     return null;
   }
-  const entra = interpolate(t, [bloco.inicio - 0.04, bloco.inicio + 0.1], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const entra = pontas && bloco === blocos[0] ? 1 : interpolate(t, [bloco.inicio - 0.04, bloco.inicio + 0.1], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div
