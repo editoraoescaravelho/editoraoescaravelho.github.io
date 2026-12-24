@@ -1,0 +1,347 @@
+{
+ "arquivo": "audio/voz/frase-natal.mp3",
+ "duracao": 18.599,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "7bc8d479ef5c",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.16,
+   "fim": 3.44,
+   "palavras": [
+    0,
+    10
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 3.92,
+   "fim": 6.28,
+   "palavras": [
+    10,
+    17
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 6.56,
+   "fim": 8.72,
+   "palavras": [
+    17,
+    23
+   ]
+  },
+  {
+   "id": "contexto",
+   "inicio": 8.96,
+   "fim": 15.92,
+   "palavras": [
+    23,
+    50
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 16.0,
+   "fim": 18.64,
+   "palavras": [
+    50,
+    58
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Foi",
+   "inicio": 0.16,
+   "fim": 0.4
+  },
+  {
+   "t": "a",
+   "inicio": 0.44,
+   "fim": 0.48
+  },
+  {
+   "t": "calça",
+   "inicio": 0.56,
+   "fim": 0.96
+  },
+  {
+   "t": "que",
+   "inicio": 1.0,
+   "fim": 1.04
+  },
+  {
+   "t": "encolheu,",
+   "inicio": 1.16,
+   "fim": 2.0
+  },
+  {
+   "t": "ou",
+   "inicio": 2.12,
+   "fim": 2.24
+  },
+  {
+   "t": "fui",
+   "inicio": 2.4,
+   "fim": 2.56
+  },
+  {
+   "t": "eu",
+   "inicio": 2.64,
+   "fim": 2.72
+  },
+  {
+   "t": "que",
+   "inicio": 2.76,
+   "fim": 2.8
+  },
+  {
+   "t": "engordei?",
+   "inicio": 2.88,
+   "fim": 3.44
+  },
+  {
+   "t": "Sabe",
+   "inicio": 3.92,
+   "fim": 4.08
+  },
+  {
+   "t": "quem",
+   "inicio": 4.12,
+   "fim": 4.24
+  },
+  {
+   "t": "disse",
+   "inicio": 4.32,
+   "fim": 4.48
+  },
+  {
+   "t": "isso?",
+   "inicio": 4.56,
+   "fim": 4.8
+  },
+  {
+   "t": "Machado",
+   "inicio": 5.04,
+   "fim": 5.52
+  },
+  {
+   "t": "de",
+   "inicio": 5.56,
+   "fim": 5.6
+  },
+  {
+   "t": "Assis.",
+   "inicio": 5.72,
+   "fim": 6.28
+  },
+  {
+   "t": "Mudaria",
+   "inicio": 6.56,
+   "fim": 6.96
+  },
+  {
+   "t": "o",
+   "inicio": 7.0,
+   "fim": 7.04
+  },
+  {
+   "t": "Natal",
+   "inicio": 7.08,
+   "fim": 7.6
+  },
+  {
+   "t": "ou",
+   "inicio": 7.84,
+   "fim": 7.92
+  },
+  {
+   "t": "mudei",
+   "inicio": 7.96,
+   "fim": 8.24
+  },
+  {
+   "t": "eu?",
+   "inicio": 8.36,
+   "fim": 8.72
+  },
+  {
+   "t": "É",
+   "inicio": 8.96,
+   "fim": 9.04
+  },
+  {
+   "t": "de",
+   "inicio": 9.08,
+   "fim": 9.12
+  },
+  {
+   "t": "um",
+   "inicio": 9.16,
+   "fim": 9.2
+  },
+  {
+   "t": "soneto",
+   "inicio": 9.28,
+   "fim": 9.68
+  },
+  {
+   "t": "sobre",
+   "inicio": 9.76,
+   "fim": 9.92
+  },
+  {
+   "t": "um",
+   "inicio": 9.96,
+   "fim": 10.0
+  },
+  {
+   "t": "homem",
+   "inicio": 10.08,
+   "fim": 10.32
+  },
+  {
+   "t": "que",
+   "inicio": 10.4,
+   "fim": 10.48
+  },
+  {
+   "t": "tenta",
+   "inicio": 10.533,
+   "fim": 10.64
+  },
+  {
+   "t": "escrever",
+   "inicio": 10.72,
+   "fim": 11.12
+  },
+  {
+   "t": "sobre",
+   "inicio": 11.2,
+   "fim": 11.36
+  },
+  {
+   "t": "os",
+   "inicio": 11.4,
+   "fim": 11.44
+  },
+  {
+   "t": "Natais",
+   "inicio": 11.48,
+   "fim": 11.84
+  },
+  {
+   "t": "de",
+   "inicio": 11.92,
+   "fim": 11.96
+  },
+  {
+   "t": "quando",
+   "inicio": 12.0,
+   "fim": 12.16
+  },
+  {
+   "t": "era",
+   "inicio": 12.24,
+   "fim": 12.32
+  },
+  {
+   "t": "menino.",
+   "inicio": 12.4,
+   "fim": 13.04
+  },
+  {
+   "t": "A",
+   "inicio": 13.08,
+   "fim": 13.12
+  },
+  {
+   "t": "folha",
+   "inicio": 13.2,
+   "fim": 13.44
+  },
+  {
+   "t": "fica",
+   "inicio": 13.493,
+   "fim": 13.6
+  },
+  {
+   "t": "em",
+   "inicio": 13.68,
+   "fim": 13.76
+  },
+  {
+   "t": "branco,",
+   "inicio": 13.8,
+   "fim": 14.32
+  },
+  {
+   "t": "e",
+   "inicio": 14.4,
+   "fim": 14.48
+  },
+  {
+   "t": "só",
+   "inicio": 14.52,
+   "fim": 14.64
+  },
+  {
+   "t": "sai",
+   "inicio": 14.72,
+   "fim": 14.88
+  },
+  {
+   "t": "essa",
+   "inicio": 14.96,
+   "fim": 15.04
+  },
+  {
+   "t": "pergunta.",
+   "inicio": 15.12,
+   "fim": 15.92
+  },
+  {
+   "t": "E",
+   "inicio": 16.0,
+   "fim": 16.04
+  },
+  {
+   "t": "aí:",
+   "inicio": 16.08,
+   "fim": 16.56
+  },
+  {
+   "t": "mudou",
+   "inicio": 16.6,
+   "fim": 16.88
+  },
+  {
+   "t": "o",
+   "inicio": 16.907,
+   "fim": 16.933
+  },
+  {
+   "t": "Natal",
+   "inicio": 16.96,
+   "fim": 17.44
+  },
+  {
+   "t": "ou",
+   "inicio": 17.6,
+   "fim": 17.68
+  },
+  {
+   "t": "mudou",
+   "inicio": 17.76,
+   "fim": 17.96
+  },
+  {
+   "t": "você?",
+   "inicio": 18.0,
+   "fim": 18.64
+  }
+ ]
+}
