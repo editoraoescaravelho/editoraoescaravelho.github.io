@@ -62,7 +62,7 @@ export const Legenda: React.FC<{ narracao: Narracao; y?: number; ate?: number; o
   const frame = useCurrentFrame();
   const t = frame / FPS;
   const blocos = React.useMemo(() => blocosDeLegenda(narracao), [narracao]);
-  const bloco = blocos.find((b, k) => t >= b.inicio - 0.04 && (t < b.fim || (pontas && k === blocos.length - 1)));
+  const bloco = blocos.find((b, k) => (t >= b.inicio - 0.04 || (pontas && k === 0)) && (t < b.fim || (pontas && k === blocos.length - 1)));
   if (!bloco || (ate !== undefined && frame > ate) || ocultar.some(([a, b]) => frame >= a && frame < b)) {
     return null;
   }
