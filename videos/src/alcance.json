@@ -958,6 +958,88 @@
           ]
         }
       ]
+    },
+    {
+      "id": "frase-natal",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-03-celesta-natal-alpes.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Machado de Assis, Soneto de Natal",
+      "_nota": "24/12/2026: especial de Natal pedido pelo Mestre, roteiro do coordenador. No nome entram objetos de época, sem retrato.",
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Foi a calça que encolheu, ou fui eu que engordei?",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/natal/c1-calca-e-peru.png",
+              "palavra": "Foi",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Machado de Assis.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/natal/c2-rio-a-noite.png",
+              "palavra": "Sabe",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/natal/c3-cartola-e-pincene.png",
+              "palavra": "Machado",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Mudaria o Natal ou mudei eu?",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/natal/c4-sapatinho-e-botina.png",
+              "palavra": "Mudaria",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "contexto",
+          "fala": "É de um soneto sobre um homem que tenta escrever sobre os Natais de quando era menino. A folha fica em branco, e só sai essa pergunta.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/natal/c6-lembrancas-do-tinteiro.png",
+              "palavra": "É",
+              "mov": "entra"
+            },
+            {
+              "imagem": "historia/fora-de-contexto/natal/c5-folha-em-branco.png",
+              "palavra": "folha",
+              "mov": "entra"
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "E aí: mudou o Natal ou mudou você?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/natal/c4-sapatinho-e-botina.png",
+              "palavra": "E",
+              "mov": "sai"
+            }
+          ]
+        }
+      ],
+      "cauda": 48
     }
   ]
 }

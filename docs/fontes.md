@@ -470,3 +470,9 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 **Nietzsche, "O que não me mata me fortalece" (Crepúsculo dos ídolos, Máximas e flechas, 8)** — https://www.gutenberg.org/ebooks/7203 (*Götzen-Dämmerung*, «Sprüche und Pfeile», 8): «Aus der Kriegsschule des Lebens. - Was mich nicht umbringt, macht mich stärker.» Estômago e cozinha: https://www.gutenberg.org/ebooks/7202 (*Ecce homo*), «Warum ich so weise bin», 1: «die tiefste Schwäche des gastrischen Systems»; «Warum ich so klug bin», 1: «Aber die deutsche Küche überhaupt - was hat sie nicht Alles auf dem Gewissen!» e «Der deutsche Geist ist eine Indigestion, er wird mit Nichts fertig.» Tradução nossa. Não dizer que a cozinha causou a doença: ele atribui a fraqueza do estômago ao esgotamento geral.
 
 **Não confirmado, fora das pautas**: a carta de Kafka de 25/10/1915 proibindo desenhar o inseto de A Metamorfose (só achei citações em inglês, sem o texto alemão).
+
+### Machado de Assis, Soneto de Natal (Reel 87, especial de Natal)
+
+- Poema de *Ocidentais*, em *Poesias completas* (1901). Texto conferido em 24/12/2026 em uai.com.br/app/noticia/pensar/2013/12/21/noticias-pensar,149756 (artigo de Letícia Malard, UFMG, com o poema) e na edição da Biblioteca Nacional, projetos.uel.br/bibliotecacomum/bc-texto/obras/bn000085.pdf (*Ocidentais*). Últimos versos: «E, em vão lutando contra o metro adverso, / Só lhe saiu este pequeno verso: / "Mudaria o Natal ou mudei eu?"».
+- «Ao relembrar os dias de pequeno» sustenta "os Natais de quando era menino"; «A folha branca / Pede-lhe a inspiração; mas, frouxa e manca, / A pena não acode ao gesto seu» sustenta "a folha fica em branco".
+- A pergunta do gancho ("Foi a calça que encolheu, ou fui eu que engordei?") é paráfrase nossa, errada de propósito.
