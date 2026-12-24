@@ -1,0 +1,70 @@
+REELS 84 · "Galinha pequena não vale a pena." → Fernando Pessoa: "Tudo vale a pena se a alma não é pequena."
+7 imagens para gerar no ChatGPT + 1 retrato para baixar · PRIORIDADE 1 (postar em 25/12 de manhã)
+==========================================================================================================
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto dentro dos 80% do meio da largura.
+- O terço de baixo fica calmo (chão, mesa, água), porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum (nem em lombada, medalha ou página: só hachura). Sem rosto nem corpo de pessoa.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/pena/ com os nomes abaixo.
+- Se faltar tempo, a ordem de importância é G1, G6, G5, G3, G2, G4, G7.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+Late 19th-century Portuguese wood engraving, like an illustrated magazine from Lisbon: black ink on
+slightly yellowed paper, fine parallel hatching and cross-hatching, strong contrast, crisp engraved
+lines, dry deadpan humor. No color, no gray wash, no photographic look. No text, no letters, no
+numbers, no logos, no signature, no border or frame. No people, no human faces. Portrait format 2:3.
+
+G1 · PRIMEIRO QUADRO · g1-galinha-no-trono.png
+"Galinha pequena não vale a pena."
+[bloco de estilo] A ridiculously tiny hen standing on the velvet seat of an enormous carved royal
+throne, chest puffed out, head high, staring straight at the viewer with total dignity, as if she
+ruled an empire. The throne is so big that she looks minuscule, but she is sharply lit and stands out
+clearly against the dark back of the throne. One single feather floats in the air beside her. Hen in
+the middle of the image (around 45% of the height); the bottom third is a plain stone step.
+
+G2 · g2-lisboa-eletrico.png
+"Sabe quem disse isso?" (corte próprio antes do retrato de Pessoa)
+[bloco de estilo] A steep narrow street in old Lisbon around 1915: an electric tram climbing the hill,
+iron balconies, laundry lines, wet cobblestones, a strip of the Tagus river far below. Nobody in the
+street. Tram in the middle of the image; the bottom third is cobblestones.
+
+G3 · g3-caravela-na-onda.png
+"Tudo vale a pena…"
+[bloco de estilo] A small Portuguese caravel with a cross on its sail climbing a gigantic wave in a
+storm, near a dark rocky cape, one ray of light breaking through the clouds. Heroic scale. Ship in the
+middle of the image; the bottom third is dark sea.
+
+G4 · g4-barquinho-de-papel.png
+"…se a alma não é pequena."
+[bloco de estilo] A little folded paper boat sailing alone and upright on an immense calm ocean at
+night, casting on the water the long reflection of a great caravel with full sails. Vast starry sky.
+Paper boat in the middle of the image; the reflection right below it; the bottom quarter is dark water.
+
+G5 · g5-livrinho-entre-livroes.png
+"O livro com esse verso concorreu a um prêmio…"
+[bloco de estilo] A jury table covered with a dark cloth: a row of huge, thick, pompous leather-bound
+books standing upright, and squeezed between them one very thin, small, plain booklet. A laurel wreath
+and a blank rosette lie on the table. Books in the middle of the image; the bottom third is the cloth.
+
+G6 · g6-podio.png
+"…e foi rebaixado pra segunda categoria."
+[bloco de estilo] A winners' podium with two steps in an empty ceremonial hall: on the high step a
+fat, gigantic leather-bound book wearing a laurel wreath; on the low step the same thin little booklet,
+all alone, with a tiny laurel wreath. Curtains behind, spotlight from above. Podium in the middle of the
+image; the bottom third is wooden floor. No numbers on the podium.
+
+G7 · g7-galinha-e-livro.png
+"Motivo? Pro júri, ele era pequeno."
+[bloco de estilo] The same tiny hen from the first image, now standing proudly on top of the thin little
+booklet as if it were a mountain peak, chest puffed out, a long heroic shadow on the wall behind her and
+one feather falling. Hen and booklet in the middle of the image; the bottom third is a plain table.
+
+O final ("E o seu ano, valeu a pena?") volta para a G3.
+
+RETRATO PARA BAIXAR (não gerar): Fernando Pessoa, foto do bilhete de identidade, 1928.
+https://commons.wikimedia.org/wiki/File:Pessoa_1928_Foto_BI.png (551 × 698, domínio público)
+Salvar o original em videos/public/autores/pessoa.png. Eu amplio e anoto em videos/public/autores/FONTES.md.
+Entra só no nome ("Fernando Pessoa"), por cerca de 1 segundo.

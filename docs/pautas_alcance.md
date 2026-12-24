@@ -97,6 +97,18 @@ Fonte: fontes.md › Dostoiévski (ilibrary.ru, parte 3, cap. V; parte 4, cap. V
 5. E pra você, amor é o quê? — B2
 Fonte: pt.wikisource, "Amor he hum fogo que arde sem se ver" (Obras completas de Luis de Camões, 1843, v. II): «Amor he hum fogo que arde sem se ver; / He ferida que doe e não se sente; / He hum contentamento descontente; / He dor que desatina sem doer;» (na fala, ortografia atual). (Tirei "do século dezesseis" da fala para não depender de outra fonte.)
 
+## Encomenda de 24/12/2026 (84 a 86): 18 a 22 s, pergunta que se responde em uma palavra
+
+Regras novas do coordenador: gancho sem ofensa a grupo ou aparência, sem inferno, morte ou palavrão; contexto só se for surpreendente; legenda sem "segue o perfil". Voz só depois do sim ao roteiro.
+
+### Fila 84 · "Galinha pequena não vale a pena." (Pessoa) · trocadilho em pena · prompts em `instagram/fila/84-reels-frase-pena/`
+1. Galinha pequena não vale a pena. — G1 galinha minúscula e imponente num trono enorme
+2. Sabe quem disse isso? Fernando Pessoa. — G2 elétrico numa ladeira de Lisboa ("Sabe"), `autores/hd/pessoa.jpg` ("Fernando")
+3. Tudo vale a pena se a alma não é pequena. — G3 caravela na onda ("Tudo"), G4 barquinho de papel ("alma")
+4. O livro com esse verso concorreu a um prêmio e foi rebaixado pra segunda categoria. Motivo? Pro júri, ele era pequeno. — G5 livrinho entre livrões ("O"), G6 pódio ("rebaixado"), G7 a galinha em cima do livrinho ("Motivo")
+5. E o seu ano, valeu a pena? — G3
+Fonte: fontes.md › Fernando Pessoa (arquivopessoa.net; ata do júri em Barreto, 2018).
+
 ### Outros temas no mesmo molde (sem a mecânica da frase)
 
 ## A. Os bombeiros que foram apagar o céu
