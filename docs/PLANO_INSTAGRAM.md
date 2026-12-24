@@ -289,3 +289,11 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Já houve Reels com 12 e 20 visualizações antes: ver se o 82 destrava em 24 a 48 h antes de concluir. Não apagar nem repostar por enquanto.
 - Reel 81 (Kafka), ~30 h: 951 visualizadores, 69 curtidas, 11 salvos, 7 envios.
 - Reel 83 (Camões) em 24/12: legenda sem "Segue o perfil", para tirar essa variável.
+
+### Leitura de 24/12, 9h
+
+- Reel 82 (Dostoiévski), 24 h: 13 visualizações, 9 visualizadores, 0 curtidas. Não distribuído. Até entender, gancho sem ofensa a pessoas nem "inferno".
+- Reel 81 (Kafka), 48 h: 955 visualizadores, 69 curtidas. Estabilizou.
+- Reel 83 (Camões) postado às 9h: https://www.instagram.com/reel/DhVJdBzKMZS/. Legenda sem "Segue o perfil"; rótulo de IA ligado, como no 79.
+- Comentário bom em perfil pequeno do nicho rende seguidor: arquivos.das.letras seguiu depois do comentário sobre o soneto de Camões (23/12). 54 seguidores.
+- Encomendados ao produtor: 84 (Pessoa, "Galinha pequena não vale a pena"), 85 (Descartes, "Burro não existe"), 86 (Nietzsche, "Comida estragada deixa a pessoa mais forte").
