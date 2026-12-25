@@ -297,3 +297,11 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Reel 83 (Camões) postado às 9h: https://www.instagram.com/reel/DhVJdBzKMZS/. Legenda sem "Segue o perfil"; rótulo de IA ligado, como no 79.
 - Comentário bom em perfil pequeno do nicho rende seguidor: arquivos.das.letras seguiu depois do comentário sobre o soneto de Camões (23/12). 54 seguidores.
 - Encomendados ao produtor: 84 (Pessoa, "Galinha pequena não vale a pena"), 85 (Descartes, "Burro não existe"), 86 (Nietzsche, "Comida estragada deixa a pessoa mais forte").
+
+### Leitura de 25/12, 10h30
+
+- Reel 83 (Camões), 25 h: 104 visualizadores, 119 visualizações, 1 curtida, tempo médio 4 s. Foi distribuído (97% não seguidores), mas não segurou. A conta está entregando; o 82 continua em 14 visualizações.
+- Reel 87 (especial de Natal, Machado) postado às 10h40: https://www.instagram.com/reel/DhX5JHRKYdZ/.
+- Comentário nosso sobre Ivan Ilitch no ziggur.app (6/12) chegou a 24 curtidas: observação concreta sobre uma cena rende mais que elogio.
+- Religar o Instagram à Página: segunda tentativa recusada em 25/12 ("temporarily restricted"). Não tentar de novo sem combinar com o Mestre.
+- Post 88 (imagem do soneto) para 25/12 à noite.
