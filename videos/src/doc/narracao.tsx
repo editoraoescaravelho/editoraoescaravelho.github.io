@@ -19,8 +19,10 @@ const limpa = (s: string) =>
 
 /** Quadro em que uma palavra é dita (primeira ocorrência a partir de `de`, em segundos). */
 export const quadroDaPalavra = (n: Narracao, palavra: string, de = 0): number => {
-  const alvo = limpa(palavra);
-  const p = n.palavras.find((w) => w.inicio >= de && limpa(w.t).startsWith(alvo));
+  // "=Só" casa só com a palavra inteira (sem o "=", basta o começo: "Só" também acharia "sonho")
+  const exata = palavra.startsWith("=");
+  const alvo = limpa(exata ? palavra.slice(1) : palavra);
+  const p = n.palavras.find((w) => w.inicio >= de && (exata ? limpa(w.t) === alvo : limpa(w.t).startsWith(alvo)));
   return Math.round((p ? p.inicio : de) * FPS);
 };
 

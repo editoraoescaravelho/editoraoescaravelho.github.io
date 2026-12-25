@@ -90,9 +90,10 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 82 | `82-reels-frase-beleza` | reels | MP4, 24 s | 21/12, formato 'a frase fora de contexto' com trocadilho, P-a (docs/pautas_alcance.md): 'Gente feia vai pro inferno.' → Dostoiévski, 'A beleza salvará o mundo' (O Idiota). Voz (23,1 s) e imagens prontas. Trilha: gemini-02 (pizzicato, suspense). PRONTO PARA POSTAR. |
 | 83 | `83-reels-frase-amor` | reels | MP4, 22 s | 21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. Voz (21,3 s) e imagens prontas. Trilha: gemini-11 (violão). Retrato de Camões cortado para o nome pintado ficar todo de fora. PRONTO PARA POSTAR. |
 | 84 | `84-reels-frase-pena` | reels | MP4, 18 s | 24/12, formato 'a frase fora de contexto', PRIORIDADE 1 (postar 25/12 de manhã): 'Galinha pequena não vale a pena.' → Fernando Pessoa, 'Tudo vale a pena se a alma não é pequena' (Mar Português, Mensagem, 1934). Voz (16,5 s), 8 imagens, vídeo de 18,1 s; no nome entram objetos de Pessoa, sem retrato. Trilha: gemini-22 (jazz noturno). PRONTO PARA POSTAR. |
-| 85 | `85-reels-frase-burro` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Burro não existe.' → Descartes, 'Penso, logo existo' (Discurso do método, 1637). Voz gravada (18,1 s). AGUARDANDO 7 imagens (prompts.txt na pasta); no nome entram objetos de Descartes, sem retrato. Trilha: gemini-24 (pizzicato e celesta). |
+| 85 | `85-reels-frase-burro` | reels | MP4, 20 s | 24/12, formato 'a frase fora de contexto': 'Burro não existe.' → Descartes, 'Penso, logo existo' (Discurso do método, 1637). Voz gravada (18,1 s). Vídeo de 19,7 s, 7 imagens prontas; no nome entram objetos de Descartes, sem retrato. PRONTO PARA POSTAR em 27/12. Trilha: gemini-24 (pizzicato e celesta). |
 | 86 | `86-reels-frase-peixe` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). Voz gravada (17,4 s). AGUARDANDO 8 imagens (prompts.txt na pasta); no nome entram objetos de Nietzsche, sem retrato. Trilha: gemini-20 (trompa e cordas). |
 | 87 | `87-reels-frase-natal` | reels | MP4, 20 s | 24/12, ESPECIAL DE NATAL, PRIORIDADE 1 (postar 25/12 de manhã; o 84 passa para 26/12). Trilha: gemini-21 (piano antigo com chiado de vinil, inédita). Voz gravada (18,6 s; vídeo de 20,2 s). 6 imagens prontas. PRONTO PARA POSTAR. |
+| 88 | `88-post-natal-machado` | imagem | 1 imagem | Especial de Natal, imagem única para 25/12 à noite (post 88). |
 
 ## Legendas
 
@@ -826,7 +827,7 @@ Sabe quem disse isso? René Descartes, no Discurso do método (1637):
 Para chegar aí, ele decidiu fingir que tudo o que já tinha entrado na cabeça dele era tão falso quanto um sonho. Só não conseguiu negar que alguém estava pensando aquilo.
 E você, às seis da manhã, existe? Sim ou não.
 (Tradução nossa do francês.)
-Imagens: ilustrações geradas no estilo de gravura do século 17.
+Imagens: ilustrações geradas por IA no estilo de gravura do século 17.
 #descartes #filosofia #pensologoexisto #classicos #humor
 
 ### 86 · reels-frase-peixe
@@ -850,4 +851,13 @@ E aí: mudou o Natal ou mudou você?
 Feliz Natal!
 Imagens: ilustrações geradas por IA no estilo de xilogravura do século 19.
 #machadodeassis #natal #poesia #literaturabrasileira #humor
+
+### 88 · post-natal-machado
+
+Machado de Assis quis escrever sobre os Natais da infância e terminou com uma pergunta.
+No Soneto de Natal, um homem tenta pôr no papel as noites de quando era pequeno. A folha fica em branco, a pena não obedece, e só sai esse verso.
+E para você: mudou o Natal ou mudou você?
+Feliz Natal!
+Imagem: ilustração gerada por IA no estilo de xilogravura do século 19.
+#machadodeassis #natal #poesia #literaturabrasileira #leitores
 
