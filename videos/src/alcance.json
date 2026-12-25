@@ -787,7 +787,7 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Descartes (Discours de la méthode, 4ª parte)",
-      "_nota": "24/12/2026: encomenda do coordenador. Voz gravada. Aguardando as imagens (prompts.txt na pasta da fila); tirar \"pendente\" quando chegarem. No nome entram objetos do autor, sem retrato.",
+      "_nota": "24/12/2026: encomenda do coordenador. Voz de 18,1 s. O burro abre perto e a câmera recua para mostrar o corpo se desfazendo; no nome entram objetos de Descartes (d7), sem retrato.",
       "roteiro": [
         {
           "id": "gancho",
@@ -797,7 +797,12 @@
               "imagem": "historia/fora-de-contexto/burro/d1-burro-sumindo.png",
               "palavra": "Burro",
               "mov": "entra",
-              "pendente": true
+              "foco": "0% 50%",
+              "origem": "0% 20%",
+              "zoom": [
+                1.1,
+                1.0
+              ]
             }
           ]
         },
@@ -809,13 +814,24 @@
               "imagem": "historia/fora-de-contexto/burro/d2-cidade-holandesa.png",
               "palavra": "Sabe",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "50% 50%",
+              "zoom": [
+                1.0,
+                1.06
+              ]
             },
             {
               "imagem": "historia/fora-de-contexto/burro/d7-filosofo-invisivel.png",
               "palavra": "René",
               "mov": "entra",
-              "pendente": true
+              "foco": "60% 50%",
+              "origem": "50% 45%",
+              "zoom": [
+                1.0,
+                1.04
+              ],
+              "semClarao": true
             }
           ]
         },
@@ -828,7 +844,13 @@
               "imagem": "historia/fora-de-contexto/burro/d3-vela-no-espelho.png",
               "palavra": "Penso",
               "mov": "entra",
-              "pendente": true
+              "foco": "40% 50%",
+              "origem": "81% 51%",
+              "zoom": [
+                1.0,
+                1.2
+              ],
+              "semClarao": true
             }
           ]
         },
@@ -840,13 +862,24 @@
               "imagem": "historia/fora-de-contexto/burro/d4-cama-nas-nuvens.png",
               "palavra": "Ele",
               "mov": "sai",
-              "pendente": true
+              "foco": "40% 50%",
+              "origem": "48% 49%",
+              "zoom": [
+                1.5,
+                1.0
+              ]
             },
             {
               "imagem": "historia/fora-de-contexto/burro/d5-janela-acesa.png",
-              "palavra": "Só",
+              "palavra": "=Só",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "50% 60%",
+              "zoom": [
+                1.6,
+                2.3
+              ],
+              "semClarao": true
             }
           ]
         },
@@ -859,11 +892,18 @@
               "imagem": "historia/fora-de-contexto/burro/d6-burro-dormindo.png",
               "palavra": "E",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "23% 70%",
+              "zoom": [
+                1.55,
+                1.0
+              ],
+              "semClarao": true
             }
           ]
         }
-      ]
+      ],
+      "cauda": 48
     },
     {
       "id": "frase-peixe",
