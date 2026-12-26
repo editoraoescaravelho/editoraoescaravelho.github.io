@@ -1,4 +1,4 @@
-REELS 89 · "Deixou homem e livro sozinhos, nasce um país." → Monteiro Lobato: "Um país se faz com homens e livros."
+REELS 89 · "Livro é melhor que tijolo." → Monteiro Lobato: "Um país se faz com homens e livros."
 7 imagens para gerar no ChatGPT (sem retrato: no nome entra a L3)
 ================================================================================
 
@@ -20,13 +20,14 @@ Brazilian illustrated magazine engraving of the 1920s: black ink wood engraving 
 confident lines, fine hatching, strong contrast, warm absurd humor. No color, no gray wash, no photographic look. No text, no
 letters, no numbers, no logos, no signature, no border or frame. No people, no human faces. Portrait format 2:3.
 
-L1 · PRIMEIRO QUADRO · l1-berco-do-pais.png
-"Deixou homem e livro sozinhos, nasce um país."
-[bloco de estilo] A cozy bedroom at night, a comic newborn scene: in the center, very large, a wicker baby cradle with a
-small round globe of the Earth tucked under the blanket like a newborn baby, wearing a frilly baby bonnet.
-Leaning over the cradle like two proud parents: on the left, an old felt hat floating in the air with a bow
-tie under it, nobody inside; on the right, a big open leather book standing upright, its pages blank. Soft
-lamp light on the cradle. Obviously a joke. The bottom third is plain wooden floor.
+L1 · PRIMEIRO QUADRO · l1-parede-de-livros.png
+"Livro é melhor que tijolo."
+[bloco de estilo] A brick wall half built, seen from the front and very large: the lower rows are ordinary bricks, and
+from the middle up every brick has been replaced by a thick old leather book, laid flat in neat rows with fresh
+mortar dripping between them. On top of the wall, a trowel with mortar stuck in it, a plumb line hanging, and a
+straw hat resting on the last book, as if the bricklayer had just left. Bright sky behind. All covers and spines
+blank. Obviously a joke, understood at first glance. The bottom third is bare earth with a small pile of
+leftover bricks.
 
 L2 · l2-sitio.png
 "Sabe quem disse isso?" (corte próprio antes do nome)
