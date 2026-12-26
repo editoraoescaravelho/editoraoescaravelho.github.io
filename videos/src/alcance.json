@@ -915,17 +915,22 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Nietzsche (Götzen-Dämmerung, Sprüche und Pfeile 8; Ecce homo)",
-      "_nota": "24/12/2026: encomenda do coordenador. Voz gravada. Aguardando as imagens (prompts.txt na pasta da fila); tirar \"pendente\" quando chegarem. No nome entram objetos do autor, sem retrato.",
+      "_nota": "24/12/2026: encomenda do coordenador. Voz de 17,4 s. No nome entram objetos de Nietzsche (n8), sem retrato. n1 e n8 em versão 9:16 para o peixe e o bigode aparecerem inteiros.",
       "roteiro": [
         {
           "id": "gancho",
           "fala": "Comida estragada deixa a pessoa mais forte.",
           "planos": [
             {
-              "imagem": "historia/fora-de-contexto/peixe/n1-peixe-suspeito.png",
+              "imagem": "historia/fora-de-contexto/peixe/n1-peixe-suspeito-916.png",
               "palavra": "Comida",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "22% 40%",
+              "zoom": [
+                1.0,
+                1.14
+              ]
             }
           ]
         },
@@ -937,13 +942,24 @@
               "imagem": "historia/fora-de-contexto/peixe/n2-vila-nos-alpes.png",
               "palavra": "Sabe",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "60% 50%",
+              "zoom": [
+                1.0,
+                1.08
+              ]
             },
             {
-              "imagem": "historia/fora-de-contexto/peixe/n8-bigode-invisivel.png",
+              "imagem": "historia/fora-de-contexto/peixe/n8-bigode-invisivel-916.png",
               "palavra": "Nietzsche",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "50% 42%",
+              "zoom": [
+                1.0,
+                1.05
+              ],
+              "semClarao": true
             }
           ]
         },
@@ -956,7 +972,12 @@
               "imagem": "historia/fora-de-contexto/peixe/n3-pinheiro-na-tempestade.png",
               "palavra": "O",
               "mov": "entra",
-              "pendente": true
+              "foco": "65% 50%",
+              "origem": "45% 45%",
+              "zoom": [
+                1.0,
+                1.12
+              ]
             }
           ]
         },
@@ -968,19 +989,36 @@
               "imagem": "historia/fora-de-contexto/peixe/n4-remedios.png",
               "palavra": "Só",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "48% 38%",
+              "zoom": [
+                1.0,
+                1.22
+              ],
+              "semClarao": true
             },
             {
               "imagem": "historia/fora-de-contexto/peixe/n5-mesa-alema.png",
               "palavra": "falava",
               "mov": "entra",
-              "pendente": true
+              "foco": "30% 50%",
+              "origem": "35% 38%",
+              "zoom": [
+                1.35,
+                1.0
+              ],
+              "semClarao": true
             },
             {
               "imagem": "historia/fora-de-contexto/peixe/n6-sopeira-vulcao.png",
               "palavra": "Escreveu",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "50% 60%",
+              "zoom": [
+                1.5,
+                1.0
+              ]
             }
           ]
         },
@@ -993,11 +1031,18 @@
               "imagem": "historia/fora-de-contexto/peixe/n7-redoma.png",
               "palavra": "Qual",
               "mov": "entra",
-              "pendente": true
+              "foco": "50% 50%",
+              "origem": "55% 35%",
+              "zoom": [
+                1.3,
+                1.0
+              ],
+              "semClarao": true
             }
           ]
         }
-      ]
+      ],
+      "cauda": 48
     },
     {
       "id": "frase-natal",
