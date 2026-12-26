@@ -91,7 +91,7 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 83 | `83-reels-frase-amor` | reels | MP4, 22 s | 21/12, formato 'a frase fora de contexto' com trocadilho, P-b (docs/pautas_alcance.md): 'Amor é que nem assadura: arde e ninguém vê.' → Camões, 'Amor é um fogo que arde sem se ver'. Voz (21,3 s) e imagens prontas. Trilha: gemini-11 (violão). Retrato de Camões cortado para o nome pintado ficar todo de fora. PRONTO PARA POSTAR. |
 | 84 | `84-reels-frase-pena` | reels | MP4, 18 s | 24/12, formato 'a frase fora de contexto', PRIORIDADE 1 (postar 25/12 de manhã): 'Galinha pequena não vale a pena.' → Fernando Pessoa, 'Tudo vale a pena se a alma não é pequena' (Mar Português, Mensagem, 1934). Voz (16,5 s), 8 imagens, vídeo de 18,1 s; no nome entram objetos de Pessoa, sem retrato. Trilha: gemini-22 (jazz noturno). PRONTO PARA POSTAR. |
 | 85 | `85-reels-frase-burro` | reels | MP4, 20 s | 24/12, formato 'a frase fora de contexto': 'Burro não existe.' → Descartes, 'Penso, logo existo' (Discurso do método, 1637). Voz gravada (18,1 s). Vídeo de 19,7 s, 7 imagens prontas; no nome entram objetos de Descartes, sem retrato. PRONTO PARA POSTAR em 27/12. Trilha: gemini-24 (pizzicato e celesta). |
-| 86 | `86-reels-frase-peixe` | reels | 1 imagem | 24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). Voz gravada (17,4 s). AGUARDANDO 8 imagens (prompts.txt na pasta); no nome entram objetos de Nietzsche, sem retrato. Trilha: gemini-20 (trompa e cordas). |
+| 86 | `86-reels-frase-peixe` | reels | MP4, 19 s | 24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). Voz gravada (17,4 s). Vídeo de 19 s, 8 imagens prontas; no nome entram objetos de Nietzsche, sem retrato. PRONTO PARA POSTAR em 28/12. Trilha: gemini-20 (trompa e cordas). |
 | 87 | `87-reels-frase-natal` | reels | MP4, 20 s | 24/12, ESPECIAL DE NATAL, PRIORIDADE 1 (postar 25/12 de manhã; o 84 passa para 26/12). Trilha: gemini-21 (piano antigo com chiado de vinil, inédita). Voz gravada (18,6 s; vídeo de 20,2 s). 6 imagens prontas. PRONTO PARA POSTAR. |
 | 88 | `88-post-natal-machado` | imagem | 1 imagem | Especial de Natal, imagem única para 25/12 à noite (post 88). |
 
@@ -816,7 +816,7 @@ Sabe quem disse isso? Fernando Pessoa:
 se a alma não é pequena."
 É do poema Mar Português, do livro Mensagem (1934). No mesmo ano, o livro concorreu ao Prémio Antero de Quental e o júri o passou para a segunda categoria: achou que não chegava a cem páginas.
 E o seu ano, valeu a pena? Sim ou não.
-Imagens: ilustrações geradas no estilo de xilogravura do século 19.
+Imagens: ilustrações geradas por IA no estilo de xilogravura do século 19.
 #fernandopessoa #mensagem #poesia #literaturaportuguesa #humor
 
 ### 85 · reels-frase-burro
@@ -838,7 +838,7 @@ Sabe quem disse isso? Nietzsche, em Crepúsculo dos ídolos:
 Só que ele mesmo tinha o estômago fraco. Em Ecce homo, reclama da cozinha alemã e conclui: "O espírito alemão é uma indigestão."
 (Peixe suspeito continua indo para o lixo. Tradução nossa do alemão.)
 Qual comida você não encara de jeito nenhum? Uma palavra.
-Imagens: ilustrações geradas no estilo de gravura satírica do século 19.
+Imagens: ilustrações geradas por IA no estilo de gravura satírica do século 19.
 #nietzsche #filosofia #crepusculodosidolos #classicos #humor
 
 ### 87 · reels-frase-natal

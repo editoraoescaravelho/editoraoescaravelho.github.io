@@ -68,7 +68,10 @@ export const Legenda: React.FC<{ narracao: Narracao; y?: number; ate?: number; o
   if (!bloco || (ate !== undefined && frame > ate) || ocultar.some(([a, b]) => frame >= a && frame < b)) {
     return null;
   }
-  const entra = pontas && bloco === blocos[0] ? 1 : interpolate(t, [bloco.inicio - 0.04, bloco.inicio + 0.1], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  // nos Reels de alcance, legenda que emenda na anterior troca seca: com fade, a tarja some por 1 quadro e pisca sobre fundo claro
+  const antes = blocos[blocos.indexOf(bloco) - 1];
+  const emenda = pontas && (!antes || bloco.inicio - 0.04 - antes.fim < 0.02);
+  const entra = emenda ? 1 : interpolate(t, [bloco.inicio - 0.04, bloco.inicio + 0.1], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div
