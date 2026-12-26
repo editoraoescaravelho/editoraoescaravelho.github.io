@@ -28,6 +28,10 @@ linhas = [
     "| --- | --- | --- | --- | --- |",
 ]
 # --so 28,35,41: refaz só esses posts; os outros (já postados ou sem mudança) ficam como estão na pasta
+# argumento desconhecido (até --help) não pode cair no padrão, que regrava a fila inteira
+args = [a for i, a in enumerate(sys.argv[1:], 1) if a not in ("--rerender", "--so") and sys.argv[i - 1] != "--so"]
+if args:
+    sys.exit(__doc__)
 so = None
 if "--so" in sys.argv:
     so = {int(x) for x in sys.argv[sys.argv.index("--so") + 1].split(",")}

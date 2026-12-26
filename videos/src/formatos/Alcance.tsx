@@ -18,7 +18,7 @@ type Plano = Omit<Inserto, "imagem" | "palavra"> & { imagem?: string; palavra: s
 type Batida = { id: string; fala: string; tag?: string; planos: Plano[] };
 export type ReelAlcance = { id: string; trilha: string; /** quadros no ar depois da última palavra (padrão: FIM_NO_AR) */ cauda?: number; roteiro: Batida[] };
 
-export const REELS_ALCANCE = (dados as unknown as { reels: ReelAlcance[] }).reels;
+export const REELS_ALCANCE = (dados as unknown as { reels: ReelAlcance[] }).reels.filter((r) => NARRACOES[r.id]); // roteiro sem voz gravada ainda não vira composição
 export const reelAlcance = (id: string): ReelAlcance => {
   const r = REELS_ALCANCE.find((x) => x.id === id);
   if (!r) throw new Error(`Reel de alcance "${id}" não existe em alcance.json`);

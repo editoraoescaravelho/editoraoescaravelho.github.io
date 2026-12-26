@@ -125,6 +125,24 @@ Fonte: fontes.md › Descartes (Gutenberg 13846).
 5. Qual comida você não encara de jeito nenhum? — N7 redoma de prata com cheiro escapando
 Fonte: fontes.md › Nietzsche (Gutenberg 7203 e 7202).
 
+## Encomenda de 26/12/2026 (89 e 90): teste da palavra "livro" na primeira frase, 16 a 19 s — ROTEIROS PARA APROVAR
+
+### Fila 89 · "Deixou homem e livro sozinhos, nasce um país." · trocadilho em "se faz"; surpresa: o país elogiado eram os Estados Unidos · prompts em `instagram/fila/89-reels-frase-pais/`
+1. Deixou homem e livro sozinhos, nasce um país. — l1-berco-do-pais (em "Deixou")
+2. Sabe quem disse isso? Monteiro Lobato. — l2-sitio (em "Sabe"), l3-boneca-e-sabugo (em "Monteiro")
+3. Um país se faz com homens e livros. — l4-pais-de-livros (em "Um")
+4. E ele não estava elogiando o Brasil. Estava elogiando os Estados Unidos. — l5-navio-saindo (em "E"), l6-monumentos (em "os")
+5. E aqui, o que anda faltando: homem ou livro? — l7-balanca (em "E")
+
+### Fila 90 · "Livro bom é o que você não lê." · surpresa: era Paraíso Perdido, e ele pôs a definição na conta de um professor · prompts em `instagram/fila/90-reels-frase-classico/`
+1. Livro bom é o que você não lê. — t1-aranha-no-livro (em "Livro")
+2. Sabe quem disse isso? Mark Twain. — t2-barco-no-mississippi (em "Sabe"), t3-paleto-branco-e-sapo (em "Mark")
+3. Clássico é aquilo que todo mundo quer ter lido e ninguém quer ler. — t4-trofeu (em "Clássico"), t5-livro-calco-de-mesa (em "ninguém")
+4. Falava de Paraíso Perdido, e pôs a frase na conta de um professor. — t6-paraiso (em "Falava"), t7-professor (em "pôs")
+5. Qual você vai prometer ler em 2027? — t8-reveillon (em "Qual")
+
+O 90 abre com as mesmas palavras do 81 ("Livro bom é o que…"). Se quiser variar sem perder "livro": "Livro bom mesmo, ninguém lê."
+
 ### Outros temas no mesmo molde (sem a mecânica da frase)
 
 ## A. Os bombeiros que foram apagar o céu

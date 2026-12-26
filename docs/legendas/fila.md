@@ -94,6 +94,8 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 86 | `86-reels-frase-peixe` | reels | MP4, 19 s | 24/12, formato 'a frase fora de contexto': 'Comida estragada deixa a pessoa mais forte.' → Nietzsche, 'O que não me mata me fortalece' (Crepúsculo dos ídolos, Máximas e flechas, 8). Voz gravada (17,4 s). Vídeo de 19 s, 8 imagens prontas; no nome entram objetos de Nietzsche, sem retrato. PRONTO PARA POSTAR em 28/12. Trilha: gemini-20 (trompa e cordas). |
 | 87 | `87-reels-frase-natal` | reels | MP4, 20 s | 24/12, ESPECIAL DE NATAL, PRIORIDADE 1 (postar 25/12 de manhã; o 84 passa para 26/12). Trilha: gemini-21 (piano antigo com chiado de vinil, inédita). Voz gravada (18,6 s; vídeo de 20,2 s). 6 imagens prontas. PRONTO PARA POSTAR. |
 | 88 | `88-post-natal-machado` | imagem | 1 imagem | Especial de Natal, imagem única para 25/12 à noite (post 88). |
+| 89 | `89-reels-frase-pais` | reels | 1 imagem | 26/12, para 29/12. Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Deixou homem e livro sozinhos, nasce um país.' → Monteiro Lobato (América, 1932). ROTEIRO PARA APROVAR; voz não gravada; aguardando 7 imagens e a música (prompts.txt na pasta). |
+| 90 | `90-reels-frase-classico` | reels | 1 imagem | 26/12, para 30/12 (Ano Novo). Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Livro bom é o que você não lê.' → Mark Twain (discurso The Disappearance of Literature, 20/11/1900). ROTEIRO PARA APROVAR; voz não gravada; aguardando 8 imagens (prompts.txt na pasta). Trilha: gemini-23 (lo-fi). |
 
 ## Legendas
 
@@ -860,4 +862,25 @@ E para você: mudou o Natal ou mudou você?
 Feliz Natal!
 Imagem: ilustração gerada por IA no estilo de xilogravura do século 19.
 #machadodeassis #natal #poesia #literaturabrasileira #leitores
+
+### 89 · reels-frase-pais
+
+Deixou homem e livro sozinhos, nasce um país.
+Sabe quem disse isso? Monteiro Lobato, em América (1932):
+"Um país se faz com homens e livros."
+A frase que o Brasil adotou nasceu num elogio aos Estados Unidos, onde Lobato tinha morado. Logo depois dela, ele conta que os monumentos a Washington e a Lincoln provaram que aquele país tinha homens.
+E aqui, o que anda faltando: homem ou livro? Uma palavra.
+Imagens: ilustrações geradas por IA no estilo de gravura de revista dos anos 1920.
+#monteirolobato #livros #leitura #literaturabrasileira #humor
+
+### 90 · reels-frase-classico
+
+Livro bom é o que você não lê.
+Sabe quem disse isso? Mark Twain, num jantar em Nova York, em 20 de novembro de 1900. Para ele, um clássico é
+"algo que todo mundo quer ter lido e ninguém quer ler."
+O livro em questão era Paraíso Perdido, de Milton. Twain disse duvidar que alguém ali tivesse lido, e ainda pôs a definição na conta do professor Winchester, que estava no jantar.
+Qual clássico você vai prometer ler em 2027? Só o título.
+(Tradução nossa do inglês.)
+Imagens: ilustrações geradas por IA no estilo de xilogravura americana do século 19.
+#marktwain #classicos #livros #metasdeleitura #anonovo
 

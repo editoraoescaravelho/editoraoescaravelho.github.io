@@ -1166,6 +1166,190 @@
         }
       ],
       "cauda": 48
+    },
+    {
+      "id": "frase-pais",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-01-piano-petersburgo-inverno.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Monteiro Lobato (América, 1932)",
+      "_nota": "26/12/2026: encomenda do coordenador (teste da palavra \"livro\" no gancho). ROTEIRO PARA APROVAR: voz ainda não gravada. Imagens em prompts.txt na pasta da fila. Trilha provisória: trocar pela gemini-25 (choro) quando chegar.",
+      "cauda": 36,
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Deixou homem e livro sozinhos, nasce um país.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pais/l1-berco-do-pais.png",
+              "palavra": "Deixou",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Monteiro Lobato.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pais/l2-sitio.png",
+              "palavra": "Sabe",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/pais/l3-boneca-e-sabugo.png",
+              "palavra": "Monteiro",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Um país se faz com homens e livros.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pais/l4-pais-de-livros.png",
+              "palavra": "Um",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "contexto",
+          "fala": "E ele não estava elogiando o Brasil. Estava elogiando os Estados Unidos.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pais/l5-navio-saindo.png",
+              "palavra": "E",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/pais/l6-monumentos.png",
+              "palavra": "=os",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "E aqui, o que anda faltando: homem ou livro?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/pais/l7-balanca.png",
+              "palavra": "E",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frase-classico",
+      "formato": "a frase fora de contexto (paráfrase com trocadilho)",
+      "trilha": "audio/musica/gemini/gemini-23-lofi-estudo.mp3",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Frases fora de contexto › Mark Twain (Disappearance of Literature, 1900)",
+      "_nota": "26/12/2026: encomenda do coordenador (teste da palavra \"livro\" no gancho). ROTEIRO PARA APROVAR: voz ainda não gravada. Imagens em prompts.txt na pasta da fila.",
+      "cauda": 36,
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Livro bom é o que você não lê.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/classico/t1-aranha-no-livro.png",
+              "palavra": "Livro",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Mark Twain.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/classico/t2-barco-no-mississippi.png",
+              "palavra": "Sabe",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/classico/t3-paleto-branco-e-sapo.png",
+              "palavra": "Mark",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "verdade",
+          "fala": "Clássico é aquilo que todo mundo quer ter lido e ninguém quer ler.",
+          "tag": "serious",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/classico/t4-trofeu.png",
+              "palavra": "Clássico",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/classico/t5-livro-calco-de-mesa.png",
+              "palavra": "ninguém",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "contexto",
+          "fala": "Falava de Paraíso Perdido, e pôs a frase na conta de um professor.",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/classico/t6-paraiso.png",
+              "palavra": "Falava",
+              "mov": "entra",
+              "pendente": true
+            },
+            {
+              "imagem": "historia/fora-de-contexto/classico/t7-professor.png",
+              "palavra": "pôs",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        },
+        {
+          "id": "pergunta",
+          "fala": "Qual você vai prometer ler em 2027?",
+          "tag": "warmly",
+          "planos": [
+            {
+              "imagem": "historia/fora-de-contexto/classico/t8-reveillon.png",
+              "palavra": "Qual",
+              "mov": "entra",
+              "pendente": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }
