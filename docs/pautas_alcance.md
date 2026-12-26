@@ -127,8 +127,8 @@ Fonte: fontes.md › Nietzsche (Gutenberg 7203 e 7202).
 
 ## Encomenda de 26/12/2026 (89 e 90): teste da palavra "livro" na primeira frase, 16 a 19 s — ROTEIROS PARA APROVAR
 
-### Fila 89 · "Deixou homem e livro sozinhos, nasce um país." · trocadilho em "se faz"; surpresa: o país elogiado eram os Estados Unidos · prompts em `instagram/fila/89-reels-frase-pais/`
-1. Deixou homem e livro sozinhos, nasce um país. — l1-berco-do-pais (em "Deixou")
+### Fila 89 · "Livro é melhor que tijolo." · trocadilho em "se faz" (construir); gancho trocado em 26/12, o do berço era confuso; surpresa: o país elogiado eram os Estados Unidos · prompts em `instagram/fila/89-reels-frase-pais/`
+1. Livro é melhor que tijolo. — l1-parede-de-livros (em "Livro")
 2. Sabe quem disse isso? Monteiro Lobato. — l2-sitio (em "Sabe"), l3-boneca-e-sabugo (em "Monteiro")
 3. Um país se faz com homens e livros. — l4-pais-de-livros (em "Um")
 4. E ele não estava elogiando o Brasil. Estava elogiando os Estados Unidos. — l5-navio-saindo (em "E"), l6-monumentos (em "os")

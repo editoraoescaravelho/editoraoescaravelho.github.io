@@ -1182,11 +1182,11 @@
       "roteiro": [
         {
           "id": "gancho",
-          "fala": "Deixou homem e livro sozinhos, nasce um país.",
+          "fala": "Livro é melhor que tijolo.",
           "planos": [
             {
-              "imagem": "historia/fora-de-contexto/pais/l1-berco-do-pais.png",
-              "palavra": "Deixou",
+              "imagem": "historia/fora-de-contexto/pais/l1-parede-de-livros.png",
+              "palavra": "Livro",
               "mov": "entra",
               "pendente": true
             }
