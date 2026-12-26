@@ -1,0 +1,71 @@
+REELS 89 · "Deixou homem e livro sozinhos, nasce um país." → Monteiro Lobato: "Um país se faz com homens e livros."
+7 imagens para gerar no ChatGPT (sem retrato: no nome entra a L3)
+================================================================================
+
+MÚSICA (gerar no Gemini, modo Instrumental; nenhuma das faixas livres do banco tem cara de Brasil):
+"Instrumental choro lento e bem-humorado, violão de sete cordas, flauta e cavaquinho baixinhos, clima de varanda de
+fazenda no interior de São Paulo em 1930, tom maior, por volta de 88 bpm, começa direto no tema, sem crescendo no final."
+Salvar em videos/public/audio/musica/gemini/gemini-25-choro-varanda.mp3 (sem ela, uso a gemini-01, piano, também inédita).
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto inteiro dentro dos 75% do meio da largura.
+- O assunto fica grande, entre 15% e 65% da altura. O terço de baixo fica calmo, porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum: livro sempre com capa e lombada lisas. Sem rosto nem corpo de pessoa.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/pais/ com os nomes abaixo.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+Brazilian illustrated magazine engraving of the 1920s: black ink wood engraving on warm off-white paper, clean
+confident lines, fine hatching, strong contrast, warm absurd humor. No color, no gray wash, no photographic look. No text, no
+letters, no numbers, no logos, no signature, no border or frame. No people, no human faces. Portrait format 2:3.
+
+L1 · PRIMEIRO QUADRO · l1-berco-do-pais.png
+"Deixou homem e livro sozinhos, nasce um país."
+[bloco de estilo] A cozy bedroom at night, a comic newborn scene: in the center, very large, a wicker baby cradle with a
+small round globe of the Earth tucked under the blanket like a newborn baby, wearing a frilly baby bonnet.
+Leaning over the cradle like two proud parents: on the left, an old felt hat floating in the air with a bow
+tie under it, nobody inside; on the right, a big open leather book standing upright, its pages blank. Soft
+lamp light on the cradle. Obviously a joke. The bottom third is plain wooden floor.
+
+L2 · l2-sitio.png
+"Sabe quem disse isso?" (corte próprio antes do nome)
+[bloco de estilo] An old Brazilian country farmhouse in the hills of the Paraíba valley: whitewashed walls, a wide veranda with
+an empty hammock, clay roof tiles, a big mango tree, a chicken yard, soft round hills behind, late afternoon
+light. Nobody in sight. House in the middle of the image; the bottom third is a dirt yard.
+
+L3 · l3-boneca-e-sabugo.png
+"Monteiro Lobato." (no lugar do retrato; entra logo depois da L2)
+[bloco de estilo] A writer's desk without the writer: an old black typewriter with blank paper, and sitting on top of it, as if
+they owned the place, two homemade toys: a patched rag doll with yarn hair and button eyes, legs dangling, and
+a dry corn cob wearing a tiny top hat and tiny spectacles. An original design, handmade and rustic, not a
+television character. Dark study behind. Toys and typewriter large, in the middle of the image; the bottom
+third is the plain desk top.
+
+L4 · l4-pais-de-livros.png
+"Um país se faz com homens e livros."
+[bloco de estilo] A whole town under construction, and every building is made of giant books: walls of stacked books, a bridge of
+open books, a tower of books wrapped in wooden scaffolding with ropes and pulleys. Straw hats, trowels and
+old work jackets are left hanging on the scaffolding, as if the workers had just gone to lunch.
+Nobody in sight. Grand and bright, big sky. All covers and spines blank. The bottom third is bare earth.
+
+L5 · l5-navio-saindo.png
+"E ele não estava elogiando o Brasil…"
+[bloco de estilo] A 1920s ocean liner seen from behind, sailing out of Guanabara Bay in Rio de Janeiro, Sugarloaf Mountain on one
+side, long smoke trail, one single leather suitcase in the foreground standing on the pier with a felt hat on
+top of it. Nobody in sight. Dusk sky. Ship and mountain in the middle of the image; the bottom third is the
+stone pier and calm water.
+
+L6 · l6-monumentos.png
+"…estava elogiando os Estados Unidos."
+[bloco de estilo] Washington, D.C., around 1930: the tall white obelisk of the Washington Monument in the center, its reflection in
+a long pool, and at one side the Greek-temple columns of the Lincoln Memorial, seen from outside, no statue
+visible. Dramatic clouds with rays of light behind the obelisk. Nobody in sight. The bottom third is the calm
+water of the pool.
+
+L7 · FINAL · l7-balanca.png
+"E aqui, o que anda faltando: homem ou livro?"
+[bloco de estilo] A large old brass balance scale on a table, seen from the front: on the left dish, an old felt hat; on the
+right dish, a thick closed leather book with a blank cover. The two dishes hang at exactly the same height.
+Dark plain background, warm light on the scale, comic seriousness. Scale very large, in the middle of the
+image, both dishes well inside the frame; the bottom third is plain table.

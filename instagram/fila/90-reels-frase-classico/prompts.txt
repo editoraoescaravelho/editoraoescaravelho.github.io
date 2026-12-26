@@ -1,0 +1,75 @@
+REELS 90 · "Livro bom é o que você não lê." → Mark Twain: "Clássico é aquilo que todo mundo quer ter lido e ninguém quer ler."
+8 imagens para gerar no ChatGPT (sem retrato: no nome entra a T3)
+================================================================================
+
+Música: gemini-23 (lo-fi de piano elétrico, estudo à noite), do banco, inédita. Não precisa gerar.
+
+Como gerar:
+- Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto inteiro dentro dos 75% do meio da largura.
+- O assunto fica grande, entre 15% e 65% da altura. O terço de baixo fica calmo, porque a legenda entra ali.
+- Sem texto escrito em lugar nenhum: livro sempre com capa e lombada lisas. Sem rosto nem corpo de pessoa.
+- Todas na mesma conversa, pedindo "mesmo estilo da anterior".
+- Salvar em videos/public/historia/fora-de-contexto/classico/ com os nomes abaixo.
+
+BLOCO DE ESTILO (cole no começo de cada prompt):
+
+American wood engraving for an illustrated weekly, 1880s-1900: black ink on warm off-white paper, crisp parallel
+lines, rich cross-hatching, deep blacks, dry comic timing. No color, no gray wash, no photographic look. No text, no
+letters, no numbers, no logos, no signature, no border or frame. No people, no human faces. Portrait format 2:3.
+
+T1 · PRIMEIRO QUADRO · t1-aranha-no-livro.png
+"Livro bom é o que você não lê."
+[bloco de estilo] One gigantic, magnificent old book standing closed on a velvet cushion on a pedestal, ornate metal corners and
+clasps, blank cover, completely covered in cobwebs and dust, a small laurel wreath hanging from one corner. In
+the biggest web, a fat happy spider is napping in a tiny hammock, wearing a tiny nightcap: nobody has opened
+this book in a hundred years. Strong light on the book, dark background. Book very large, in the middle of the
+image; the bottom third is the plain pedestal in shadow.
+
+T2 · t2-barco-no-mississippi.png
+"Sabe quem disse isso?" (corte próprio antes do nome)
+[bloco de estilo] A Mississippi paddle steamboat of the 1850s at night, two tall chimneys with sparks and smoke, lights reflected on
+the wide river, big full moon behind clouds. Nobody in sight. Boat in the middle of the image; the bottom third
+is dark water with reflections.
+
+T3 · t3-paleto-branco-e-sapo.png
+"Mark Twain." (no lugar do retrato; entra logo depois da T2)
+[bloco de estilo] A writer's belongings without the writer: a white linen suit jacket and vest hanging over the back of a rocking
+chair, a corncob pipe floating in the air above the collar with a curl of smoke, and on the seat, on a pile of
+blank books, a big smug bullfrog wearing a bow tie. No moustache, no face, no head, no hair, no hands. Dark
+veranda at night behind. Jacket, pipe and frog large, in the middle of the image; the bottom third is wooden
+floorboards.
+
+T4 · t4-trofeu.png
+"Clássico é aquilo que todo mundo quer ter lido…"
+[bloco de estilo] A single thick leather book with a blank cover displayed like a priceless trophy: under a glass dome, on a marble
+column, with light rays around it, and velvet ropes in front. Around the ropes, dozens of top hats and bonnets
+crowd together in the air, tilted toward the book in admiration, nobody inside them. Obviously a joke. Dome in
+the middle of the image, large; the bottom third is a polished floor.
+
+T5 · t5-livro-calco-de-mesa.png
+"…e ninguém quer ler."
+[bloco de estilo] The same thick leather book, now forgotten: it is wedged under the short leg of a wobbly round table to keep it
+level, squashed and dusty. On top of the table a cat sleeps curled up next to a steaming cup. Close view, low
+angle, book very visible and large. Dark cozy room. Table leg and book in the middle of the image; the bottom
+third is wooden floor.
+
+T6 · t6-paraiso.png
+"Falava de Paraíso Perdido…"
+[bloco de estilo] A lush garden of paradise seen through a tall closed iron gate: giant trees, one tree full of shining apples, a
+snake coiled on a branch wearing tiny reading spectacles, rays of light. The gate is locked with a padlock and
+overgrown with ivy, like a place nobody visits. Garden and gate in the middle of the image; the bottom third is
+a path covered with fallen leaves.
+
+T7 · t7-professor.png
+"…e pôs a frase na conta de um professor."
+[bloco de estilo] A long banquet table in an elegant New York restaurant, around 1900, candelabra and glasses. At the end of the
+table an academic gown and a square mortarboard cap sit upright on a chair, nobody inside. All around the
+table, empty white evening gloves float in the air, every one of them pointing at the gown. Obviously a joke.
+Gown and gloves in the middle of the image, large; the bottom third is white tablecloth.
+
+T8 · FINAL · t8-reveillon.png
+"Qual você vai prometer ler em 2027?"
+[bloco de estilo] New Year's Eve: a tall stack of thick old books with blank covers and spines on a table by a window, tied with a
+festive ribbon, a champagne glass balanced on top, bubbles rising. Outside the window, big fireworks over
+snowy rooftops. A small round clock with no numbers on the wall, both hands almost at the top. Joyful, warm.
+Stack of books very large, in the middle of the image; the bottom third is the plain table top.

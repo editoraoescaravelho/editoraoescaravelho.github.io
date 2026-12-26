@@ -476,3 +476,21 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 - Poema de *Ocidentais*, em *Poesias completas* (1901). Texto conferido em 24/12/2026 em uai.com.br/app/noticia/pensar/2013/12/21/noticias-pensar,149756 (artigo de Letícia Malard, UFMG, com o poema) e na edição da Biblioteca Nacional, projetos.uel.br/bibliotecacomum/bc-texto/obras/bn000085.pdf (*Ocidentais*). Últimos versos: «E, em vão lutando contra o metro adverso, / Só lhe saiu este pequeno verso: / "Mudaria o Natal ou mudei eu?"».
 - «Ao relembrar os dias de pequeno» sustenta "os Natais de quando era menino"; «A folha branca / Pede-lhe a inspiração; mas, frouxa e manca, / A pena não acode ao gesto seu» sustenta "a folha fica em branco".
 - A pergunta do gancho ("Foi a calça que encolheu, ou fui eu que engordei?") é paráfrase nossa, errada de propósito.
+
+### Monteiro Lobato, "Um país se faz com homens e livros" (Reel 89, conferido em 26/12/2026)
+
+- Livro: *América* (1ª ed., São Paulo, Companhia Editora Nacional, 1932), narrado em primeira pessoa, com Mr. Slang.
+- **Não vi a página do livro** (não achei fac-símile aberto). A frase está conferida por duas transcrições independentes:
+  1. Wikiquote em português, https://pt.wikiquote.org/wiki/Monteiro_Lobato : *América: os Estados Unidos de 1929*, Brasiliense, 1948, p. 45: «Um país se faz com homens e livros. Minha visita aos monumentos de George Washington e Lincoln provou-me que a América tinha homens. Ter homens, para um país, é ter Washingtons e Lincolns…».
+  2. Míriam Porfírio da Silva, *O americanismo de Monteiro Lobato* (dissertação, Unicamp, 2018), https://monteirolobato.com/documentos/2023/030523-AMERICANISMO.pdf : «sua frase mais conhecida foi criada em celebração a este país. Um país se faz com homens e livros. Esta frase Lobato escreveu em seu livro "América"»; em seguida transcreve a continuação pela edição de 1932, p. 37 e 38: «Ter homens, para um país, é ter Washingtons e Lincolns, individualidades tão marcantes que sobre seus vincos não pode a morte.»
+- As duas edições divergem em palavras da continuação ("forças"/"individualidades"): não citar a continuação entre aspas; a frase principal é igual nas duas.
+- Sustenta "não estava elogiando o Brasil, estava elogiando os Estados Unidos". Não dizer que a frase exclui o Brasil: é uma regra geral, dita sobre os Estados Unidos.
+- Morou nos Estados Unidos como adido comercial em Nova York: partiu em 25/5/1927 e voltou em 1931 (mesma dissertação, seção 1.7).
+- O gancho é paráfrase nossa, errada de propósito (trocadilho em "se faz").
+
+### Mark Twain, "clássico" (Reel 90, conferido em 26/12/2026)
+
+- Fonte primária: discurso "Disappearance of Literature", jantar do Nineteenth Century Club, no Sherry's, Nova York, 20/11/1900, em *Mark Twain's Speeches*, https://www.gutenberg.org/ebooks/3188 : «Professor Winchester also said something about there being no modern epics like Paradise Lost. I guess he's right. He talked as if he was pretty familiar with that piece of literary work, and nobody would suppose that he never had read it. I don't believe any of you have ever read Paradise Lost, and you don't want to. That's something that you just want to take on trust. It's a classic, just as Professor Winchester says, and it meets his definition of a classic—something that everybody wants to have read and nobody wants to read.» Tradução nossa.
+- Era mesmo *Paraíso Perdido*, e ele atribui a definição ao professor Winchester, presente no jantar («Professor Winchester here»). Se o professor disse isso ou se é piada de Twain, o texto não diz: por isso a fala é "pôs a frase na conta de um professor", nunca "a frase é do professor".
+- Parecida e anterior, e aí é dele: *Following the Equator* (1897), epígrafe do cap. XXV, https://www.gutenberg.org/ebooks/2895 : «"Classic." A book which people praise and don't read.» (Pudd'nhead Wilson's New Calendar). Boa para resposta em comentário.
+- O gancho é paráfrase nossa, errada de propósito.
