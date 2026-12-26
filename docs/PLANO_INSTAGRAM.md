@@ -305,3 +305,11 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Comentário nosso sobre Ivan Ilitch no ziggur.app (6/12) chegou a 24 curtidas: observação concreta sobre uma cena rende mais que elogio.
 - Religar o Instagram à Página: segunda tentativa recusada em 25/12 ("temporarily restricted"). Não tentar de novo sem combinar com o Mestre.
 - Post 88 (imagem do soneto) para 25/12 à noite.
+
+### Leitura de 26/12, 9h
+
+- Reel 87 (Natal, Machado), 22 h: 106 visualizadores, 132 visualizações, 4 curtidas, 1 comentário, 1 visita ao perfil e **1 seguidor atribuído ao Reel** (o primeiro da série). Tempo médio 4 s.
+- Reel 83 (Camões), 48 h: parou em 119 visualizações.
+- Quadro da série: 79 e 81 passaram de 890 visualizadores em 24 h; 83 e 87 pararam por volta de 105; o 82 nem foi distribuído.
+- Reel 84 (Pessoa) postado às 9h: https://www.instagram.com/reel/DhaT7gIKrnM/. Post 88 (imagem do soneto) publicado meia hora depois, com a legenda adaptada para depois do Natal.
+- 55 seguidores.
