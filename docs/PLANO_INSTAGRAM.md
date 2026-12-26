@@ -313,3 +313,5 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Quadro da série: 79 e 81 passaram de 890 visualizadores em 24 h; 83 e 87 pararam por volta de 105; o 82 nem foi distribuído.
 - Reel 84 (Pessoa) postado às 9h: https://www.instagram.com/reel/DhaT7gIKrnM/. Post 88 (imagem do soneto) publicado meia hora depois, com a legenda adaptada para depois do Natal.
 - 55 seguidores.
+- **Hipótese a testar (26/12):** os dois Reels que passaram de 890 em 24 h têm "livro" na primeira frase ("Teve escritor que dedicou um livro a quem ia comer ele", "Livro bom é o que serve pra quebrar o gelo"); 82, 83 e 87, sem livro no gancho, ficaram abaixo de 110. Pode ser que o Instagram entenda mais cedo para quem mostrar. São só cinco vídeos: testar com 89 e 90 (gancho com "livro") contra 84 a 86 (sem).
+- Encomendados: 89 (Lobato, "homens e livros", 29/12) e 90 (Mark Twain, sobre clássicos, 30 ou 31/12, com pergunta de Ano Novo).
