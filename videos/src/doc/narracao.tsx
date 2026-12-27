@@ -27,16 +27,20 @@ export const quadroDaPalavra = (n: Narracao, palavra: string, de = 0): number =>
 };
 
 /** Agrupa as palavras em legendas curtas (até `max` palavras, quebrando na pontuação). */
-export const blocosDeLegenda = (n: Narracao, max = 3): { palavras: Palavra[]; inicio: number; fim: number }[] => {
+export const blocosDeLegenda = (n: Narracao, max = 3, ganchoInteiro = false): { palavras: Palavra[]; inicio: number; fim: number }[] => {
   const blocos: Palavra[][] = [];
   let atual: Palavra[] = [];
   const cortes = new Set(n.batidas.map((b) => b.palavras[0]));
+  // gancho curto (até 32 letras) vai inteiro numa legenda só: quem vê sem som lê a frase toda no quadro 0
+  const primeira = cortes.size > 1 ? Math.min(...[...cortes].filter((c) => c > 0)) : 0;
+  const inteiro = ganchoInteiro && n.palavras.slice(0, primeira).map((w) => w.t).join(" ").length <= 32 ? primeira : 0;
   n.palavras.forEach((w, i) => {
     if (atual.length && cortes.has(i)) {
       blocos.push(atual);
       atual = [];
     }
     atual.push(w);
+    if (i < inteiro) return;
     if (atual.length >= max || /[.,:;!?…]$/.test(w.t)) {
       blocos.push(atual);
       atual = [];
@@ -63,7 +67,7 @@ export const blocosDeLegenda = (n: Narracao, max = 3): { palavras: Palavra[]; in
 export const Legenda: React.FC<{ narracao: Narracao; y?: number; ate?: number; ocultar?: [number, number][]; tarja?: boolean; /** Reels de alcance: legenda já nítida no quadro 0 e a última fica até o fim */ pontas?: boolean }> = ({ narracao, y = 1400, ate, ocultar = [], tarja = false, pontas = false }) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
-  const blocos = React.useMemo(() => blocosDeLegenda(narracao), [narracao]);
+  const blocos = React.useMemo(() => blocosDeLegenda(narracao, 3, pontas), [narracao, pontas]);
   const bloco = blocos.find((b, k) => (t >= b.inicio - 0.04 || (pontas && k === 0)) && (t < b.fim || (pontas && k === blocos.length - 1)));
   if (!bloco || (ate !== undefined && frame > ate) || ocultar.some(([a, b]) => frame >= a && frame < b)) {
     return null;
