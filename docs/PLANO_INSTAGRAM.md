@@ -316,3 +316,12 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - **Hipótese a testar (26/12):** os dois Reels que passaram de 890 em 24 h têm "livro" na primeira frase ("Teve escritor que dedicou um livro a quem ia comer ele", "Livro bom é o que serve pra quebrar o gelo"); 82, 83 e 87, sem livro no gancho, ficaram abaixo de 110. Pode ser que o Instagram entenda mais cedo para quem mostrar. São só cinco vídeos: testar com 89 e 90 (gancho com "livro") contra 84 a 86 (sem).
 - **Em toda legenda (26/12): "ilustrações geradas por IA"**, nunca só "geradas".
 - Encomendados: 89 (Lobato, "homens e livros", 29/12) e 90 (Mark Twain, sobre clássicos, 30 ou 31/12, com pergunta de Ano Novo).
+
+### Leitura de 27/12, 9h: a hipótese do "livro" contra o histórico
+
+- Reel 84 (Pessoa), 24 h: 5 visualizações. Parecia bloqueio; o histórico mostra que não é novidade: de 29 Reels publicados entre 1 e 26/12 com número lido, uns 10 ficaram abaixo de 30 visualizações, espalhados pelo mês todo. O Instagram às vezes não distribui, com ou sem religação da Página.
+- Rótulo de IA: dos 20 Reels conferidos (8 a 26/12), só o 81 (Kafka) e o 74 (rocambole) estão sem. Não explica: o 81 passou de mil sem rótulo e o 79 com. Desde 2/12 a regra do Instagram vale para imagem, vídeo e **voz** realistas de IA: manter o rótulo sempre ligado (a narração é de IA).
+- Os três Reels acima de mil visualizações: "Se você gostou de O Homem Duplicado" (12/12, 1.198), "Teve escritor que dedicou um livro a quem ia comer ele" (21/12, 1.275), "Livro bom é o que serve pra quebrar o gelo" (22/12, 1.146). Os três falam com leitor na primeira frase. Contraexemplos: "Você chama de kafkiana…" (20) e "Dostoiévski ditou um romance inteiro em 26 dias" (13).
+- Ganchos de assunto geral (amor, gente feia, calça, galinha): 14 a 132 e 5.
+- Reel 85 (Descartes) postado às 9h20, grupo "sem livro" do teste.
+- 54 seguidores.
