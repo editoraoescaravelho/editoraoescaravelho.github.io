@@ -1171,13 +1171,14 @@
       "id": "frase-pais",
       "formato": "a frase fora de contexto (paráfrase com trocadilho)",
       "trilha": "audio/musica/gemini/gemini-01-piano-petersburgo-inverno.mp3",
+      "trilhaPula": 1.0,
       "voz": {
         "id": "09A6pRiVqoyvb0aGCjup",
         "nome": "Jacob L.",
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Monteiro Lobato (América, 1932)",
-      "_nota": "26/12/2026: encomenda do coordenador (teste da palavra \"livro\" no gancho). ROTEIRO PARA APROVAR: voz ainda não gravada. Imagens em prompts.txt na pasta da fila. Trilha provisória: trocar pela gemini-25 (choro) quando chegar.",
+      "_nota": "26/12/2026: encomenda do coordenador (teste da palavra \"livro\" no gancho). Aprovado em 27/12, voz gravada. Aguardando as imagens (prompts.txt na pasta da fila); tirar o pendente quando chegarem.",
       "cauda": 36,
       "roteiro": [
         {
@@ -1203,7 +1204,7 @@
               "pendente": true
             },
             {
-              "imagem": "historia/fora-de-contexto/pais/l3-boneca-e-sabugo.png",
+              "imagem": "historia/fora-de-contexto/pais/l3-sobrancelhas.png",
               "palavra": "Monteiro",
               "mov": "entra",
               "pendente": true
@@ -1266,7 +1267,7 @@
         "modelo": "eleven_v4"
       },
       "fonte": "fontes.md › Frases fora de contexto › Mark Twain (Disappearance of Literature, 1900)",
-      "_nota": "26/12/2026: encomenda do coordenador (teste da palavra \"livro\" no gancho). ROTEIRO PARA APROVAR: voz ainda não gravada. Imagens em prompts.txt na pasta da fila.",
+      "_nota": "26/12/2026: encomenda do coordenador (teste da palavra \"livro\" no gancho). Aprovado em 27/12, voz gravada. Aguardando as imagens (prompts.txt na pasta da fila); tirar o pendente quando chegarem.",
       "cauda": 36,
       "roteiro": [
         {

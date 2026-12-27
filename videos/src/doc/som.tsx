@@ -18,12 +18,15 @@ export const Trilha: React.FC<{
   sobVoz?: number;
   /** Quadros de fade no fim. */
   saida?: number;
-}> = ({ arquivo, falas = [], volume = 0.55, sobVoz = 0.38, saida = 45 }) => {
+  /** Quadros pulados no começo do arquivo (faixa que abre em silêncio). */
+  pula?: number;
+}> = ({ arquivo, falas = [], volume = 0.55, sobVoz = 0.38, saida = 45, pula = 0 }) => {
   const { durationInFrames } = useVideoConfig();
   return (
     <Audio
       src={staticFile(arquivo)}
       loop
+      trimBefore={pula || undefined}
       volume={(f) => {
         const entra = interpolate(f, [0, 20], [0, 1], clamp);
         const sai = interpolate(f, [durationInFrames - saida, durationInFrames - 2], [1, 0], clamp);

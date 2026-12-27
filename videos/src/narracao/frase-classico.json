@@ -1,0 +1,292 @@
+{
+ "arquivo": "audio/voz/frase-classico.mp3",
+ "duracao": 16.118,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "a92b7971b94d",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 2.08,
+   "palavras": [
+    0,
+    8
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 2.56,
+   "fim": 4.64,
+   "palavras": [
+    8,
+    14
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 5.248,
+   "fim": 9.16,
+   "palavras": [
+    14,
+    27
+   ]
+  },
+  {
+   "id": "contexto",
+   "inicio": 9.44,
+   "fim": 12.96,
+   "palavras": [
+    27,
+    40
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 13.504,
+   "fim": 16.16,
+   "palavras": [
+    40,
+    47
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Livro",
+   "inicio": 0.0,
+   "fim": 0.32
+  },
+  {
+   "t": "bom",
+   "inicio": 0.4,
+   "fim": 0.72
+  },
+  {
+   "t": "é",
+   "inicio": 0.88,
+   "fim": 0.96
+  },
+  {
+   "t": "o",
+   "inicio": 0.987,
+   "fim": 1.013
+  },
+  {
+   "t": "que",
+   "inicio": 1.04,
+   "fim": 1.12
+  },
+  {
+   "t": "você",
+   "inicio": 1.2,
+   "fim": 1.44
+  },
+  {
+   "t": "não",
+   "inicio": 1.6,
+   "fim": 1.76
+  },
+  {
+   "t": "lê.",
+   "inicio": 1.84,
+   "fim": 2.08
+  },
+  {
+   "t": "Sabe",
+   "inicio": 2.56,
+   "fim": 2.72
+  },
+  {
+   "t": "quem",
+   "inicio": 2.76,
+   "fim": 2.88
+  },
+  {
+   "t": "disse",
+   "inicio": 2.96,
+   "fim": 3.12
+  },
+  {
+   "t": "isso?",
+   "inicio": 3.2,
+   "fim": 3.44
+  },
+  {
+   "t": "Mark",
+   "inicio": 3.84,
+   "fim": 4.08
+  },
+  {
+   "t": "Twain.",
+   "inicio": 4.16,
+   "fim": 4.64
+  },
+  {
+   "t": "Clássico",
+   "inicio": 5.248,
+   "fim": 5.68
+  },
+  {
+   "t": "é",
+   "inicio": 5.84,
+   "fim": 5.92
+  },
+  {
+   "t": "aquilo",
+   "inicio": 6.0,
+   "fim": 6.16
+  },
+  {
+   "t": "que",
+   "inicio": 6.24,
+   "fim": 6.48
+  },
+  {
+   "t": "todo",
+   "inicio": 6.6,
+   "fim": 6.72
+  },
+  {
+   "t": "mundo",
+   "inicio": 6.8,
+   "fim": 6.96
+  },
+  {
+   "t": "quer",
+   "inicio": 7.04,
+   "fim": 7.12
+  },
+  {
+   "t": "ter",
+   "inicio": 7.2,
+   "fim": 7.36
+  },
+  {
+   "t": "lido",
+   "inicio": 7.44,
+   "fim": 7.68
+  },
+  {
+   "t": "e",
+   "inicio": 7.92,
+   "fim": 8.0
+  },
+  {
+   "t": "ninguém",
+   "inicio": 8.12,
+   "fim": 8.4
+  },
+  {
+   "t": "quer",
+   "inicio": 8.48,
+   "fim": 8.64
+  },
+  {
+   "t": "ler.",
+   "inicio": 8.76,
+   "fim": 9.16
+  },
+  {
+   "t": "Falava",
+   "inicio": 9.44,
+   "fim": 9.76
+  },
+  {
+   "t": "de",
+   "inicio": 9.84,
+   "fim": 9.92
+  },
+  {
+   "t": "Paraíso",
+   "inicio": 10.0,
+   "fim": 10.24
+  },
+  {
+   "t": "Perdido,",
+   "inicio": 10.32,
+   "fim": 11.04
+  },
+  {
+   "t": "e",
+   "inicio": 11.08,
+   "fim": 11.12
+  },
+  {
+   "t": "pôs",
+   "inicio": 11.2,
+   "fim": 11.36
+  },
+  {
+   "t": "a",
+   "inicio": 11.4,
+   "fim": 11.44
+  },
+  {
+   "t": "frase",
+   "inicio": 11.52,
+   "fim": 11.76
+  },
+  {
+   "t": "na",
+   "inicio": 11.84,
+   "fim": 12.0
+  },
+  {
+   "t": "conta",
+   "inicio": 12.08,
+   "fim": 12.24
+  },
+  {
+   "t": "de",
+   "inicio": 12.28,
+   "fim": 12.32
+  },
+  {
+   "t": "um",
+   "inicio": 12.347,
+   "fim": 12.373
+  },
+  {
+   "t": "professor.",
+   "inicio": 12.4,
+   "fim": 12.96
+  },
+  {
+   "t": "Qual",
+   "inicio": 13.504,
+   "fim": 13.52
+  },
+  {
+   "t": "você",
+   "inicio": 13.6,
+   "fim": 13.76
+  },
+  {
+   "t": "vai",
+   "inicio": 13.84,
+   "fim": 13.92
+  },
+  {
+   "t": "prometer",
+   "inicio": 14.0,
+   "fim": 14.32
+  },
+  {
+   "t": "ler",
+   "inicio": 14.4,
+   "fim": 14.56
+  },
+  {
+   "t": "em",
+   "inicio": 14.64,
+   "fim": 14.8
+  },
+  {
+   "t": "2027?",
+   "inicio": 14.84,
+   "fim": 16.16
+  }
+ ]
+}
