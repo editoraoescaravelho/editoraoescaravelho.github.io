@@ -1,0 +1,257 @@
+{
+ "arquivo": "audio/voz/frase-pais.mp3",
+ "duracao": 15.151,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "04deab648156",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.0,
+   "fim": 1.96,
+   "palavras": [
+    0,
+    5
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 2.16,
+   "fim": 4.56,
+   "palavras": [
+    5,
+    11
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 4.944,
+   "fim": 7.52,
+   "palavras": [
+    11,
+    19
+   ]
+  },
+  {
+   "id": "contexto",
+   "inicio": 7.68,
+   "fim": 11.84,
+   "palavras": [
+    19,
+    31
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 12.08,
+   "fim": 15.2,
+   "palavras": [
+    31,
+    40
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Livro",
+   "inicio": 0.0,
+   "fim": 0.4
+  },
+  {
+   "t": "é",
+   "inicio": 0.56,
+   "fim": 0.64
+  },
+  {
+   "t": "melhor",
+   "inicio": 0.76,
+   "fim": 1.04
+  },
+  {
+   "t": "que",
+   "inicio": 1.12,
+   "fim": 1.2
+  },
+  {
+   "t": "tijolo.",
+   "inicio": 1.24,
+   "fim": 1.96
+  },
+  {
+   "t": "Sabe",
+   "inicio": 2.16,
+   "fim": 2.32
+  },
+  {
+   "t": "quem",
+   "inicio": 2.4,
+   "fim": 2.48
+  },
+  {
+   "t": "disse",
+   "inicio": 2.56,
+   "fim": 2.72
+  },
+  {
+   "t": "isso?",
+   "inicio": 2.8,
+   "fim": 3.12
+  },
+  {
+   "t": "Monteiro",
+   "inicio": 3.44,
+   "fim": 3.92
+  },
+  {
+   "t": "Lobato.",
+   "inicio": 4.0,
+   "fim": 4.56
+  },
+  {
+   "t": "Um",
+   "inicio": 4.944,
+   "fim": 4.96
+  },
+  {
+   "t": "país",
+   "inicio": 5.04,
+   "fim": 5.36
+  },
+  {
+   "t": "se",
+   "inicio": 5.44,
+   "fim": 5.52
+  },
+  {
+   "t": "faz",
+   "inicio": 5.6,
+   "fim": 5.84
+  },
+  {
+   "t": "com",
+   "inicio": 5.96,
+   "fim": 6.08
+  },
+  {
+   "t": "homens",
+   "inicio": 6.2,
+   "fim": 6.56
+  },
+  {
+   "t": "e",
+   "inicio": 6.72,
+   "fim": 6.8
+  },
+  {
+   "t": "livros.",
+   "inicio": 6.92,
+   "fim": 7.52
+  },
+  {
+   "t": "E",
+   "inicio": 7.68,
+   "fim": 7.76
+  },
+  {
+   "t": "ele",
+   "inicio": 7.84,
+   "fim": 7.92
+  },
+  {
+   "t": "não",
+   "inicio": 8.08,
+   "fim": 8.16
+  },
+  {
+   "t": "estava",
+   "inicio": 8.24,
+   "fim": 8.56
+  },
+  {
+   "t": "elogiando",
+   "inicio": 8.68,
+   "fim": 9.04
+  },
+  {
+   "t": "o",
+   "inicio": 9.067,
+   "fim": 9.093
+  },
+  {
+   "t": "Brasil.",
+   "inicio": 9.12,
+   "fim": 9.68
+  },
+  {
+   "t": "Estava",
+   "inicio": 9.84,
+   "fim": 10.08
+  },
+  {
+   "t": "elogiando",
+   "inicio": 10.24,
+   "fim": 10.56
+  },
+  {
+   "t": "os",
+   "inicio": 10.6,
+   "fim": 10.64
+  },
+  {
+   "t": "Estados",
+   "inicio": 10.72,
+   "fim": 11.12
+  },
+  {
+   "t": "Unidos.",
+   "inicio": 11.2,
+   "fim": 11.84
+  },
+  {
+   "t": "E",
+   "inicio": 12.08,
+   "fim": 12.12
+  },
+  {
+   "t": "aqui,",
+   "inicio": 12.16,
+   "fim": 12.6
+  },
+  {
+   "t": "o",
+   "inicio": 12.72,
+   "fim": 12.76
+  },
+  {
+   "t": "que",
+   "inicio": 12.8,
+   "fim": 12.88
+  },
+  {
+   "t": "anda",
+   "inicio": 12.96,
+   "fim": 13.04
+  },
+  {
+   "t": "faltando:",
+   "inicio": 13.12,
+   "fim": 13.92
+  },
+  {
+   "t": "homem",
+   "inicio": 14.0,
+   "fim": 14.32
+  },
+  {
+   "t": "ou",
+   "inicio": 14.48,
+   "fim": 14.56
+  },
+  {
+   "t": "livro?",
+   "inicio": 14.64,
+   "fim": 15.2
+  }
+ ]
+}

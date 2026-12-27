@@ -84,6 +84,8 @@ import frasePena from "./frase-pena.json";
 import fraseBurro from "./frase-burro.json";
 import frasePeixe from "./frase-peixe.json";
 import fraseNatal from "./frase-natal.json";
+import fraseClassico from "./frase-classico.json";
+import frasePais from "./frase-pais.json";
 import kafkaODuplo from "./kafka-o-duplo.json";
 import pelotaoODuplo from "./pelotao-o-duplo.json";
 import type { Narracao } from "../doc/narracao";
@@ -176,6 +178,8 @@ export const NARRACOES: Record<string, Narracao> = {
   "frase-burro": fraseBurro as Narracao,
   "frase-peixe": frasePeixe as Narracao,
   "frase-natal": fraseNatal as Narracao,
+  "frase-classico": fraseClassico as Narracao,
+  "frase-pais": frasePais as Narracao,
   "kafka-o-duplo": kafkaODuplo as Narracao,
   "pelotao-o-duplo": pelotaoODuplo as Narracao,
 };

@@ -2,10 +2,7 @@ REELS 89 · "Livro é melhor que tijolo." → Monteiro Lobato: "Um país se faz 
 7 imagens para gerar no ChatGPT (sem retrato: no nome entra a L3)
 ================================================================================
 
-MÚSICA (gerar no Gemini, modo Instrumental; nenhuma das faixas livres do banco tem cara de Brasil):
-"Instrumental choro lento e bem-humorado, violão de sete cordas, flauta e cavaquinho baixinhos, clima de varanda de
-fazenda no interior de São Paulo em 1930, tom maior, por volta de 88 bpm, começa direto no tema, sem crescendo no final."
-Salvar em videos/public/audio/musica/gemini/gemini-25-choro-varanda.mp3 (sem ela, uso a gemini-01, piano, também inédita).
+Música: gemini-01 (piano solo), do banco, inédita. Não precisa gerar.
 
 Como gerar:
 - Formato retrato 2:3 (1024 × 1536). O vídeo recorta para 9:16: deixe o assunto inteiro dentro dos 75% do meio da largura.
@@ -35,13 +32,14 @@ L2 · l2-sitio.png
 an empty hammock, clay roof tiles, a big mango tree, a chicken yard, soft round hills behind, late afternoon
 light. Nobody in sight. House in the middle of the image; the bottom third is a dirt yard.
 
-L3 · l3-boneca-e-sabugo.png
+L3 · l3-sobrancelhas.png
 "Monteiro Lobato." (no lugar do retrato; entra logo depois da L2)
-[bloco de estilo] A writer's desk without the writer: an old black typewriter with blank paper, and sitting on top of it, as if
-they owned the place, two homemade toys: a patched rag doll with yarn hair and button eyes, legs dangling, and
-a dry corn cob wearing a tiny top hat and tiny spectacles. An original design, handmade and rustic, not a
-television character. Dark study behind. Toys and typewriter large, in the middle of the image; the bottom
-third is the plain desk top.
+[bloco de estilo] An invisible gentleman of the 1920s, only his belongings floating in the air exactly where he would be: two
+gigantic bushy black eyebrows, absurdly large and expressive, hovering side by side in the empty air, and well below
+them a stiff white collar, a dark necktie and the empty shoulders of a dark suit jacket. Between the eyebrows and the
+collar there is only empty dark background: no face, no head, no eyes, no nose, no moustache, no hair, no hands. Dark
+plain study behind. Eyebrows and necktie very large, all inside the central 70% of the width (between 15% and 65% of
+the height); the bottom third is a plain wooden desk.
 
 L4 · l4-pais-de-livros.png
 "Um país se faz com homens e livros."
