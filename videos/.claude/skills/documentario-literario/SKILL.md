@@ -15,6 +15,16 @@ Não confundir com o plugin "aiTrends 2D" que existe no V-deos: é de terceiros,
 Leia também: `docs/PLANO_INSTAGRAM.md` (formatos e regras de conteúdo), `docs/fontes.md` (fatos),
 `CLAUDE.md` (regras do selo), e as skills oficiais `remotion-*` para a API.
 
+## 0. Régua de qualidade: o anúncio de Krakatit
+O Mestre aprovou o anúncio em 28/12/2026 e disse: "Esse é o nível que quero agora". Referência: `instagram/fila/91-anuncio-krakatit/reels.mp4`; roteiro e decisões em `docs/anuncios/krakatit/ROTEIRO.md`. O que faz esse nível (leitura da equipe, a partir do que foi pedido e aprovado):
+- **Uma ideia visual conduz o filme inteiro.** Lá, um círculo escuro é relógio, lua e fundo da capa, e o vídeo todo monta a capa.
+- **Nada de corte seco nem fusão:** cada forma vira a próxima. Escrever a cadeia de passagens antes de animar e conferir cada passagem quadro a quadro.
+- **Movimento com peso:** antecipação, arco, chegada que assenta (até 4%), desfoque de movimento com 8 a 16 subamostras. Nada boiando.
+- **Imagem e som são a mesma coisa:** o ponteiro anda no tique, o golpe da orquestra cai na palavra, a última peça encaixa no acorde final. Silêncio antes e espaço depois do momento forte.
+- **Poucas cores chapadas e formas desenhadas para aquele livro**, com textura presa à forma. Texto palavra a palavra em área lisa.
+- **Objeto que gira é 3D de verdade.**
+Ferramentas prontas: `src/anuncios/krakatit/base.ts` (curvas, texturas, `vira` para uma forma virar outra) e `livro3d.ts` (livro com lombada e peça solta).
+
 ## 1. Identidade do selo (as 9 respostas)
 1. **Paleta:** verde `#08271D` (fundo), verde profundo `#04150F`, verde médio `#0F3A2B`, dourado `#D7A55B` (assinatura), dourado claro `#F1D7A6`, papel `#EFE6D2`. A "noite branca" (cinza-lilás e ouro pálido) só para mundos de outros livros.
 2. **Tipografia:** Cormorant Garamond (títulos, versaletes espaçados) e EB Garamond (texto, itálico nos destaques), locais em `public/fontes/`. Números sempre `lining-nums`.
