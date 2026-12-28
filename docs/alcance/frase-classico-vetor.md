@@ -1,6 +1,6 @@
-# Reels 90 no nível do anúncio de Krakatit (proposta de 28/12/2026)
+# Reels 90 no nível do anúncio de Krakatit (28/12/2026)
 
-**Situação: proposta, esperando o sim do Mestre.** A versão aprovada em 27/12 (8 gravuras geradas) continua valendo até lá.
+**Situação: rascunho 1 feito em 28/12 ("Faça para eu ver como fica", Mestre), esperando a aprovação dele.** Composição `Vetor-frase-classico`, vídeo em `instagram/fila/90-reels-frase-classico/reels.mp4`. A versão com 8 gravuras, aprovada em 27/12, fica de reserva.
 
 Mesma fala, mesma voz já gravada (16,1 s) e mesma música (gemini-23). Muda só a imagem: em vez de 8 gravuras com corte, um filme em vetor sem corte, com voz a partir de 0,3 s.
 
@@ -8,13 +8,13 @@ Mesma fala, mesma voz já gravada (16,1 s) e mesma música (gemini-23). Muda só
 
 | Fala | Imagem | Como vira a próxima |
 |---|---|---|
-| Livro bom é o que você não lê. | Livro enorme, fechado, com teia de aranha; a aranha cochila numa rede | A aranha acorda e desce; o fio puxa o livro, que deita |
-| Sabe quem disse isso? | O livro deitado é o casco de um barco a vapor; o fio virou a linha da água | A fumaça das chaminés se junta num fio só |
-| Mark Twain. | A fumaça sai de um cachimbo sobre um paletó branco vazio, com um sapo de gravata | As lapelas se fecham e viram a capa do livro |
-| Clássico é aquilo que todo mundo quer ter lido | O livro numa redoma, cartolas em volta | A redoma sobe; um tampo de mesa cai no lugar dela |
-| e ninguém quer ler. | O mesmo livro calçando a mesa bamba, com o gato dormindo em cima | A perna da mesa se divide em barras |
-| Falava de Paraíso Perdido, | As barras são o portão trancado de um jardim, com a serpente e a maçã | A maçã cai e rola |
-| e pôs a frase na conta de um professor. | A maçã para sobre um capelo; luvas brancas apontam para ele | O capelo gira de frente e vira o mostrador de um relógio |
-| Qual você vai prometer ler em 2027? | Meia-noite: o livro enfim se abre e os fogos sobem das páginas | Fim, com a pergunta na tela |
+| Livro bom é o que você não lê. | Livro vermelho fechado numa coluna, com teia; a aranha dorme numa rede, de gorro | A aranha acorda, o livro tomba, a água sobe |
+| Sabe quem disse isso? | O livro é o casco de um barco a vapor; a teia virou a roda de pás e o medalhão da capa virou a lua | A fumaça se divide em duas e o livro se levanta |
+| Mark Twain. | A fumaça é o paletó branco vazio, o livro é o colete, a lua fica no lugar da cabeça, a chaminé é o cachimbo de milho, a aranha é a gravata | A lua volta para a capa e o dourado abre a tela |
+| Clássico é aquilo que todo mundo quer ter lido | O livro numa redoma, com cartolas pulando embaixo | A mesa cai do alto e a redoma desce |
+| e ninguém quer ler. | O mesmo livro calça a mesa bamba; o gato dorme | A sombra da mesa se abre em barras; o gato vira copa, o rabo vira cobra, a xícara vira maçã |
+| Falava de Paraíso Perdido, | O livro é o cadeado do jardim | O cadeado solta, o portão abre e a câmera entra na árvore |
+| e pôs a frase na conta de um professor. | A maçã é a cabeça do professor, o livro é o capelo, a cobra é a borla; luvas apontam | A beca sobe e vira noite |
+| Qual você vai prometer ler em 2027? | O medalhão é um relógio; à meia-noite o livro enfim se abre, solta fogos e a aranha fica para ler | Fim, com a pergunta na tela |
 
 Sem retrato, sem livro do selo, sem texto escrito nas imagens. Legenda do post: trocar "ilustrações geradas por IA" por "ilustrações geradas por código e voz por IA".
