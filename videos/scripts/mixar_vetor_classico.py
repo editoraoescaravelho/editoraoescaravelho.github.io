@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Som do Reels em vetor "Livro bom é o que você não lê." -> public/audio/vetor/frase-classico.wav (-14 LUFS, pico até -1 dBTP).
-Rodar em videos/ (numpy, scipy, librosa, soundfile). Voz intocada (só ganho), 0,3 s depois da imagem. A batida da gemini-23 entra
-junto com o medalhão (T.trofeu). Os tempos dos efeitos são os do objeto T de src/vetor/classico/filme.ts: mudou lá, muda aqui."""
-import os, re, subprocess, tempfile
+Rodar em videos/ (numpy, scipy, librosa, soundfile). Voz intocada (só ganho), 0,3 s depois da imagem. Música: "Maple Leaf Rag"
+(Scott Joplin, 1899); opção "sun" = "Sun Flower Slow Drag" (1901). Uso: mixar_vetor_classico.py [maple|sun] [saida.wav]. Os tempos dos efeitos são os do objeto T de src/vetor/classico/filme.ts: mudou lá, muda aqui."""
+import os, re, subprocess, sys, tempfile
 import librosa, numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 
@@ -13,14 +13,15 @@ N = int(DUR * SR)
 db = lambda g: 10 ** (g / 20)
 tt = np.arange(N) / SR
 
-# música: o primeiro golpe da bateria (perto de 12 s da faixa) cai em 5,47 s
-mu, _ = librosa.load(os.path.join(A, "musica/gemini/gemini-23-lofi-estudo.mp3"), sr=SR, mono=False)
-trecho = np.abs(mu[:, int(11.6 * SR): int(12.7 * SR)]).max(0)
-golpe = 11.6 + np.argmax(trecho > 0.5 * trecho.max()) / SR
-ini = int((golpe - 5.47) * SR)
-mu = mu[:, ini: ini + N].copy()
-mu *= np.interp(tt, [0, 0.02, DUR - 0.7, DUR - 0.02], [0, 1, 1, 0])
-mu *= db(np.interp(tt, [0, 5.2, 5.47], [8, 8, 0]))  # o começo é só piano, bem mais baixo que a batida
+# música: a última parte do rag, inteira e sem emenda. Começa num acorde (quadro 0), tem um tempo forte em 5,47 s (o medalhão)
+# e termina no acorde final da própria peça, com os fogos.
+TRILHAS = {"maple": ("joplin-maple-leaf-rag.mp3", 138.58 - 5.47), "sun": ("joplin-sun-flower-slow-drag.mp3", 181.32 - 5.47)}
+qual = sys.argv[1] if len(sys.argv) > 1 else "maple"
+saida = sys.argv[2] if len(sys.argv) > 2 else os.path.join(A, "vetor", "frase-classico.wav")
+arq, ini = TRILHAS[qual]
+mu, _ = librosa.load(os.path.join(A, "musica", arq), sr=SR, mono=False, offset=ini - 0.02, duration=DUR)
+mu = np.pad(mu, ((0, 0), (0, max(0, N - mu.shape[1]))))[:, :N]
+mu *= np.interp(tt, [0, 0.01, DUR - 0.35, DUR - 0.02], [0, 1, 1, 0])
 
 fx = np.zeros((2, N))
 
@@ -79,7 +80,7 @@ for p, q in zip(ix, ix[1:]):
 passo = SR // 200; env = np.zeros(len(fala[::passo])); g = 0.0
 for j, v in enumerate(fala[::passo]):
     g += (v - g) * (1 - np.exp(-1 / (200 * (0.05 if v > g else 0.22)))); env[j] = g
-duck = db(-8 * np.interp(tt, np.arange(len(env)) * passo / SR, env))
+duck = db(-9.5 * np.interp(tt, np.arange(len(env)) * passo / SR, env))
 
 
 def lufs(x):
@@ -104,8 +105,8 @@ for _ in range(4):
     x = x * db(-14 - lufs(limita(x, db(-1.3)))[0])
 y = limita(x, db(-1.3))
 os.makedirs(os.path.join(A, "vetor"), exist_ok=True)
-sf.write(os.path.join(A, "vetor", "frase-classico.wav"), y.T, SR, subtype="PCM_16")
-print("golpe da bateria na faixa: %.2f s | final: %.1f LUFS, pico %.1f dBTP" % ((golpe,) + lufs(y)))
+sf.write(saida, y.T, SR, subtype="PCM_16")
+print(qual, "| final: %.1f LUFS, pico %.1f dBTP" % lufs(y))
 r = lambda z, a, b: 20 * np.log10(np.sqrt((z[:, int(a * SR): int(b * SR)] ** 2).mean()) + 1e-6)
 for a, b, n in ((0, 0.3, "folga"), (0.3, 2.4, "gancho"), (2.45, 2.85, "tomba"), (5, 5.45, "antes da batida"), (5.55, 8, "classico"), (8.35, 8.75, "calco"), (12.6, 13.3, "professor"), (15.2, 16.2, "2027"), (16.5, 18, "fogos")):
     print(f"{n:16s} voz {r(partes[0], a, b):6.1f}  musica {r(partes[1], a, b):6.1f}  efeitos {r(partes[2], a, b):6.1f}")

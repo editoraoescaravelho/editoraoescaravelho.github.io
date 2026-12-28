@@ -1,8 +1,8 @@
 # Reels 90 no nível do anúncio de Krakatit (28/12/2026)
 
-**Situação: rascunho 1 feito em 28/12 ("Faça para eu ver como fica", Mestre), esperando a aprovação dele.** Composição `Vetor-frase-classico`, vídeo em `instagram/fila/90-reels-frase-classico/reels.mp4`. A versão com 8 gravuras, aprovada em 27/12, fica de reserva.
+**Situação: imagem aprovada pelo Mestre em 28/12; ele estranhou a música (lo-fi, gemini-23), trocada por "Maple Leaf Rag" (Joplin, 1899), que espera o ok dele.** Composição `Vetor-frase-classico`, vídeo em `instagram/fila/90-reels-frase-classico/reels.mp4`. A versão com 8 gravuras foi descartada.
 
-Mesma fala, mesma voz já gravada (16,1 s) e mesma música (gemini-23). Muda só a imagem: em vez de 8 gravuras com corte, um filme em vetor sem corte, com voz a partir de 0,3 s.
+Mesma fala, mesma voz já gravada (16,1 s) e música nova ("Maple Leaf Rag"). Muda só a imagem: em vez de 8 gravuras com corte, um filme em vetor sem corte, com voz a partir de 0,3 s.
 
 **Ideia que conduz:** um único livro grosso, que ninguém abre. Ele serve para tudo, menos para ler. Só no fim ele se abre.
 
