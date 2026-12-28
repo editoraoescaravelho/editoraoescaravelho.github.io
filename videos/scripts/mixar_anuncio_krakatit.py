@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Mixagem final do anúncio de Krakatit: voz + música cortada + efeitos, em -14 LUFS e pico de até -1 dBTP.
 Rodar numa pasta de trabalho, nesta ordem (precisa de numpy, scipy, librosa e soundfile):
-  montar_trilha_krakatit.py <gemini-25.mp3> corte.wav --explode 4.67 --fim 29.4 --acorde 1.43
+  montar_trilha_krakatit.py <gemini-25.mp3> corte.wav --explode 4.97 --fim 30.5 --acorde 1.4415
   mix_efeitos_krakatit.py 1.3 1.7
   mixar_anuncio_krakatit.py            -> videos/public/audio/anuncios/krakatit.wav
-Os tempos dos efeitos são os do objeto T de src/anuncios/krakatit/filme.ts: mudou lá, muda aqui.
-A voz entra sem tratamento (só ganho); os dois respiros caem no silêncio que a gravação já tem."""
+Os tempos dos efeitos são os do objeto T de src/anuncios/krakatit/filme.ts (tempo da cena): mudou lá, muda aqui.
+A voz entra sem tratamento (só ganho). Os respiros caem em silêncio da gravação; o de "explode | sozinho" cai entre a vogal e o "s"."""
 import json, os, re, subprocess
 import librosa, numpy as np, soundfile as sf
 from scipy.signal import resample_poly
@@ -13,7 +13,9 @@ from scipy.signal import resample_poly
 SR = 48000
 V = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 A = os.path.join(V, "public", "audio")
-RESPIROS = [(4.2, 0.35), (20.58, 0.45)]
+FOLGA, PAUSA = 0.3, 0.7885  # iguais às de filme.ts
+RESPIROS = [(-1, FOLGA), (4.2, 0.35), (4.893, PAUSA), (20.58, 0.45)]
+no_video = lambda t: FOLGA + (t if t <= 4.95 else t + PAUSA if t >= 7.4 else 4.95 + (t - 4.95) * (2.45 + PAUSA) / 2.45)  # tempo da cena -> segundo do vídeo
 filme = lambda t: t + sum(s for e, s in RESPIROS if t > e)
 db = lambda g: 10 ** (g / 20)
 
@@ -29,7 +31,7 @@ def poe(arq, t, pico, at=0.0, ate=None):
     y[:k] *= np.linspace(0, 1, k)
     y[-l:] *= np.linspace(1, 0, l)
     y *= db(pico) / np.abs(y).max()
-    i = int(t * SR)
+    i = int(no_video(t) * SR)
     n = min(len(y), N - i)
     fx[:, i: i + n] += y[:n]
 
@@ -37,7 +39,7 @@ def poe(arq, t, pico, at=0.0, ate=None):
 def poe_no_pico(arq, t, pico, **k):
     """O pico do som cai no tempo t (o golpe visível)."""
     y, _ = librosa.load(os.path.join(A, "sfx", arq), sr=SR)
-    poe(arq, max(0, t - np.abs(y).argmax() / SR), pico, **k)
+    poe(arq, t - np.abs(y).argmax() / SR, pico, **k)
 
 
 gelo = [f"doc/gelo-estala-{i}.ogg" for i in (1, 2, 3)]
@@ -63,10 +65,12 @@ poe_no_pico("anuncio/ceramica-3.ogg", 27.97, -9)  # e encaixa no acorde final: a
 # voz: trechos nos seus lugares
 bruta, _ = librosa.load(os.path.join(A, "voz", "anuncio-krakatit.mp3"), sr=SR)
 voz = np.zeros(N)
-cortes = [0.0] + [e for e, _ in RESPIROS] + [len(bruta) / SR]
+cortes = [0.0] + [e for e, _ in RESPIROS if e > 0] + [len(bruta) / SR]
 for a, b in zip(cortes, cortes[1:]):
-    y = bruta[int(a * SR): int(b * SR)]
-    i = int((filme(a + 1e-4) if a else 0) * SR)
+    y = bruta[int(a * SR): int(b * SR)].copy()
+    if a: y[:480] *= np.linspace(0, 1, 480)  # 10 ms, sem estalo no corte
+    if b < cortes[-1]: y[-960:] *= np.linspace(1, 0, 960)
+    i = int(filme(a + 1e-4) * SR)
     voz[i: i + len(y)] += y[: N - i]
 
 # a música cede 9 dB sob a fala (menos no golpe da orquestra) e volta cheia nas pausas
@@ -79,7 +83,8 @@ i = np.where(fala > 0)[0]
 for p, q in zip(i, i[1:]):  # não solta entre uma palavra e outra
     if 1 < q - p < 0.34 * SR:
         fala[p:q] = 1
-fala[(tt > 4.6) & (tt < 5.05)] = 0
+fala[(tt > 4.9) & (tt < 5.35)] = 0
+fala[(tt > 6.22) & (tt < 7.15)] = 1.5  # "sozinho" é dito baixinho e a orquestra ainda está alta: cede mais
 passo = SR // 200
 env, g = np.zeros(len(fala[::passo])), 0.0
 for j, v in enumerate(fala[::passo]):
@@ -107,6 +112,7 @@ def limita(x, teto):
 
 
 v2 = np.vstack([voz, voz])
+sf.write("voz.wav", voz, SR)  # só para conferir os cortes
 gv = db(-15.2 - lufs(v2)[0])  # voz bem à frente
 x = v2 * gv + mu * duck * db(-3) + fx * db(-1.5)
 for _ in range(4):  # chega em -14 LUFS com o teto fechado
@@ -118,5 +124,5 @@ os.makedirs(os.path.join(A, "anuncios"), exist_ok=True)
 sf.write(os.path.join(A, "anuncios", "krakatit.wav"), y.T, SR, subtype="PCM_16")
 print("final: %.1f LUFS, pico %.1f dBTP" % lufs(y), "| ganho da voz %.1f dB" % (20 * np.log10(gv)))
 r = lambda z, a, b: 20 * np.log10(np.sqrt((z[..., int(a * SR): int(b * SR)] ** 2).mean()) + 1e-6)
-for a, b, n in ((0.1, 1.8, "terca e sexta"), (4.05, 4.62, "silencio"), (4.67, 4.95, "explode"), (5.3, 5.9, "sozinho"), (9, 9.8, "gramas"), (11.6, 12.4, "arrebenta"), (19, 20.6, "so ele"), (24, 25.9, "escritor"), (26.1, 27.6, "amostra"), (28, 28.8, "acorde")):
+for a, b, n in ((0.0, 0.3, "folga"), (0.4, 2.1, "terca e sexta"), (4.35, 4.9, "silencio"), (4.97, 5.5, "explode"), (5.55, 6.3, "so a explosao"), (6.35, 7.0, "sozinho"), (7.1, 8.5, "ninguem"), (20.1, 21.7, "so ele"), (25.1, 27, "escritor"), (27.2, 28.7, "amostra"), (29.05, 29.8, "acorde")):
     print(f"{n:14s} voz {r(voz * gv, a, b):6.1f}  musica {r(mu * duck * db(-3), a, b):6.1f}  efeitos {r(fx * db(-1.5), a, b):6.1f}")

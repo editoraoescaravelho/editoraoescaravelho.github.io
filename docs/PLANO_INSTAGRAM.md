@@ -46,7 +46,7 @@ Estudo completo (com fontes): https://claude.ai/artifact/Ry2iDL3AtcFSFc3GNJAA1C
 
 1. **O quadro 1 já é o melhor quadro.** Nada de tela escura, fade de entrada ou título do selo antes do conteúdo. Texto grande e legível no quadro 0, que também vira a capa no feed.
 2. **Em até 1,5 s o espectador sabe o conflito ou a promessa**, numa frase concreta e estranha ("Ele chegou ao trabalho e encontrou outro homem igual a ele, sentado na mesa dele."). Contexto (data, cidade, autor) vem depois.
-3. **Voz ou som desde o segundo 0**, sem introdução musical.
+3. **Som desde o segundo 0, sem introdução musical, e a voz a partir de 0,3 s** (Mestre, 28/12/2026: o Instagram sempre corta a primeira sílaba).
 4. **A duração serve ao vídeo, não o contrário.** O Mestre, depois de ver os Reels refeitos (01/12): "não é nem sobre duração, é sobre gancho; a gente precisa de duração para construir um vídeo e fazer com que quem veja queira comprar o livro". Um Reels de livro costuma caber em 15 a 30 s, mas pode passar disso quando o tempo a mais constrói vontade de ler (teto geral: 3 minutos). Termina de um jeito que convide a rever (loop) ou com a pergunta da legenda. A vinheta do besouro sai do fim desses Reels: o logo entra pequeno no quadro da chamada.
 5. **Movimento ou mudança visual a cada 2 a 3 s nos primeiros 6 s.**
 6. **Duas aberturas por Reels** (`reels.mp4` e `reels_b.mp4`), marcando qual é a recomendada.

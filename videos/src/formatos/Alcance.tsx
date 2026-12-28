@@ -28,8 +28,15 @@ export const reelAlcance = (id: string): ReelAlcance => {
 /** Depois da última palavra, a pergunta fica no ar sobre a imagem (tempo de comentar), sem vinheta. */
 const FIM_NO_AR = 30;
 
+/** Folga antes da primeira palavra (Mestre, 28/12/2026: o Instagram come a primeira sílaba). A imagem e a música já começam no quadro 0. */
+const FOLGA = 0.3;
+const comFolga = (n: Narracao): Narracao => {
+  const vai = <T extends { inicio: number; fim: number }>(x: T): T => ({ ...x, inicio: x.inicio + FOLGA, fim: x.fim + FOLGA });
+  return { ...n, duracao: n.duracao + FOLGA, batidas: n.batidas.map(vai), palavras: n.palavras.map(vai) };
+};
+
 export const planoAlcance = (r: ReelAlcance) => {
-  const nar = NARRACOES[r.id] as Narracao;
+  const nar = comFolga(NARRACOES[r.id] as Narracao);
   const total = Math.round(nar.duracao * FPS) + (r.cauda ?? FIM_NO_AR);
   // cada plano procura a sua palavra a partir do início da própria batida (palavras repetidas não se confundem)
   const lista = r.roteiro.flatMap((b, k) => {
@@ -77,8 +84,8 @@ export const Alcance: React.FC<{ reel: string }> = ({ reel }) => {
       ))}
       <Legenda narracao={nar} tarja pontas />
       <Pelicula grao={0.1} vinheta={0.45} />
-      <Trilha arquivo={r.trilha} falas={[{ inicio: 0, fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} saida={24} pula={Math.round((r.trilhaPula ?? 0) * FPS)} />
-      <Som arquivo={nar.arquivo} em={0} />
+      <Trilha arquivo={r.trilha} falas={[{ inicio: Math.round(FOLGA * FPS), fim: Math.round(nar.duracao * FPS) }]} volume={0.55} sobVoz={0.3} saida={24} pula={Math.round((r.trilhaPula ?? 0) * FPS)} />
+      <Som arquivo={nar.arquivo} em={Math.round(FOLGA * FPS)} />
       {planos.slice(1).map(({ ini }, k) => (
         <Som key={k} arquivo={SFX.sopro} em={Math.max(0, ini - 2)} volume={0.1} />
       ))}
