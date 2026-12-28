@@ -1,0 +1,31 @@
+# Anúncio de Krakatit (vídeo de venda, linguagem do showreel da Vidrine)
+
+Pedido do Mestre em 27/12/2026. Situação: **roteiro e quadros aguardando aprovação dele. Não produzir antes.**
+Postar só depois de 31/12 (teste do "livro"). Melhor dia: **terça 05/01/2027, 22h30**, a hora em que o pó explode no livro.
+
+## Ideia
+O filme inteiro é montado com as formas da capa: o círculo escuro é o relógio, depois a lua sobre Praga, depois o fundo do livro. O último quadro é a capa pronta, em 3D.
+
+## Formato
+1080x1920, 30 qps, cerca de 28 s, voz do perfil (Jacob L., `scripts/gerar_voz.py`), legenda palavra a palavra. Nenhum corte seco: o único golpe é a explosão. Quadros-guia em `quadros.jpg` (gerados por `quadros.py`).
+
+| # | Fala | Imagem | Passagem para a próxima |
+|---|---|---|---|
+| 1 | Toda terça e toda sexta, às dez e meia da noite, este pó | Relógio de 10h29 para 10h30. O ponteiro dos minutos cai na vertical e aponta para o pó, logo abaixo | a ponta do ponteiro toca o pó |
+| 2 | explode sozinho. Ninguém encosta nele. | O relógio estoura em facetas, feixes laranja | as facetas voltam e se encaixam |
+| 3 | O inventor guardou cento e cinquenta gramas num pote de porcelana. "Isso arrebenta Praga inteira." | As facetas formam o pote; o círculo vira lua; Praga embaixo se parte pela luz | a câmera entra no pote, as paredes dele viram perfis |
+| 4 | Aí, com febre, ele contou para o colega errado. | O pote é o vazio entre dois rostos | os rostos se afastam e o pote some |
+| 5 | Levaram o pote. Levaram a fórmula. Mas só ele sabe como se faz. | O feixe laranja cai sobre Prokop sozinho; chapéu-coco, coroa e quepe surgem na frente | o disco de luz sobe e vira o círculo da capa |
+| 6 | Krakatit, de Karel Čapek, o escritor que deu ao mundo a palavra robô. | Círculo, feixe, pedestal e frasco se montam na capa; a capa ganha espessura e gira em 3D | fica |
+| 7 | Amostra grátis no link da bio. | Livro + "Tradução direta do tcheco, 20 ilustrações" (até 2,5 s) | fim |
+
+## Som
+- **Música: Gemini (Lyria), instrumental, faixa nova.** Nunca ElevenLabs. Pedido: "Instrumental only, no vocals. Dark playful spy waltz for a 1920s Prague thriller, 112 bpm, 3/4. Starts with a dry clock-like pizzicato and prepared piano for 4 bars, one full stop, then low clarinet, cimbalom and double bass drive forward with growing tension, a short silence before the last section, and a confident brass and strings ending with a clean final hit. Real acoustic instruments, close and dry. No electronic drums, no trailer booms, no choir."
+- **Efeitos: do banco gravado.** Já temos: `doc/relogio.ogg`, `doc/gelo-estala-*.ogg` (porcelana e facetas), `papel/bookOpen.ogg`, `papel/bookPlace*.ogg`. Falta no banco do selo: explosão e vidro quebrando gravados; pegar do banco da Vidrine (CC0). `sint/estouro.wav` é feito por código: não usar.
+- ElevenLabs só na voz. Voz bem à frente da música.
+
+## Fontes (nossa tradução)
+- Terça e sexta, dez e meia, sem ninguém tocar: cap. XVIII, Carson: "Deixamos solto um miligrama de Krakatit e vigiamos dia e noite. Explodia na terça e na sexta, às dez e meia."
+- 150 gramas no pote de porcelana e "Rapaz, isso arrebenta Praga inteira": cap. I.
+- Com febre, conta a Tomeš, antigo colega: cap. I. Levaram o pó e a fórmula, mas não o método: Carson, "Trouxe cento e cinquenta gramas e a fórmula. Infelizmente não trouxe também o método."
+- Palavra robô: `docs/fontes.md`, Documentário 3.
