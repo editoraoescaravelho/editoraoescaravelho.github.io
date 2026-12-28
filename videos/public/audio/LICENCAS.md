@@ -64,4 +64,16 @@ uma linha nesta tabela com origem, autor e licença, e o arquivo de licença do 
 
 | Arquivo | Origem | Licença | Uso |
 | --- | --- | --- | --- |
-| `musica/gemini/gemini-01..24-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre em 15/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
+| `musica/gemini/gemini-01..25-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre em 15/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
+
+## Efeitos gravados do anúncio de Krakatit — `sfx/anuncio/` (27/12/2026)
+
+Mesmo banco da Vidrine: https://github.com/Robj1925/free-sfx-library (pasta `lavender-cc0-sounds`), licença CC0 1.0 conferida no `LICENSE-NOTES.md` do repositório.
+
+| Arquivo | Pacote de origem | Uso |
+| --- | --- | --- |
+| `cannon_02.ogg`, `bang_03.ogg`, `bang_06.ogg` | 25 CC0 bang / firework SFX | corpo da explosão |
+| `sfx100v2_thunder_01.ogg` | 100 CC0 SFX #2 | cauda grave da explosão (o pico fica em 1,0 s do arquivo) |
+| `bfh1_glass_breaking_04/06.ogg`, `bfh1_glass_falling_02/04.ogg` | 75 CC0 breaking / falling / hit SFX (rubberduck) | vidro do relógio e cacos |
+| `bfh1_rock_breaking_02.ogg`, `bfh1_rock_falling_03.ogg` | idem | Praga rachando |
+| `ceramica-1.ogg`, `ceramica-3.ogg` | BB Retail Therapy Sample Pack | pote pousando |

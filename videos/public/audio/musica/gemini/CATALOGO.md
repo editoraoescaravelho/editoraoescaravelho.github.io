@@ -30,3 +30,4 @@ Regra de uso: **cada vídeo com uma trilha diferente**; anotar em `src/reels.jso
 | 22 | `gemini-22-jazz-noturno-cidade.mp3` | Trio de jazz lento (contrabaixo, piano, escovinhas), cidade à noite, ~76 bpm | palavras, Big Brother, séc. XX |
 | 23 | `gemini-23-lofi-estudo.mp3` | Lo-fi com piano elétrico e batida leve abafada, estudo à noite, ~80 bpm | filosofia para público jovem, vestibular |
 | 24 | `gemini-24-conto-de-fadas-sombrio.mp3` | Pizzicato e celesta, conto de fadas sombrio do séc. XIX, ~85 bpm | Andersen, Natal, Katzensilber |
+| 25 | `gemini-25-valsa-espionagem-praga.mp3` | Valsa sombria e marota de espionagem, Praga anos 20 (contrabaixo, címbalo, clarinete grave, metais), 62 s, gerada em 27/12/2026. Tique-taque até 24,4 s, silêncio, golpe em 27,0 s, valsa, acorde final em 59,8 s. Arquivo como o Gemini entregou, sem nivelar | **reservada para o anúncio de Krakatit** (`scripts/montar_trilha_krakatit.py` corta no tempo da voz) |

@@ -40,3 +40,7 @@ O filme inteiro é montado com as formas da capa: o círculo escuro é o relógi
 - Voz 15% mais presente que nos Reels de alcance. Final em -14 LUFS, pico de até -1 dBTP.
 - Checar: detecção de cena no MP4, folha de quadros a cada 0,5 s e todos os quadros das cinco passagens.
 - Entregar em `instagram/fila/<próximo número>-anuncio-krakatit/` com `reels.mp4` e `legenda.txt` (com "ilustrações geradas por código e voz por IA").
+
+## Som pronto (27/12/2026)
+- Música: `musica/gemini/gemini-25-valsa-espionagem-praga.mp3`. Depois da voz gravada: `python3 scripts/montar_trilha_krakatit.py public/audio/musica/gemini/gemini-25-valsa-espionagem-praga.mp3 <saida>.wav --explode <segundo da palavra "explode"> --fim <duração>`. O golpe da orquestra cai na palavra, o acorde final cai 1,6 s antes do fim (a capa termina de se montar nesse acorde), e a emenda é escolhida em linha de compasso.
+- Efeitos gravados: `sfx/anuncio/` (explosão = cannon_02 + bang_03 + trovão + vidro; pote pousando = ceramica-1; Praga = rock_breaking_02 + rock_falling_03).
