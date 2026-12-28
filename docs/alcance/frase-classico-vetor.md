@@ -1,6 +1,6 @@
 # Reels 90 no nível do anúncio de Krakatit (28/12/2026)
 
-**Situação: imagem aprovada pelo Mestre em 28/12; ele estranhou a música (lo-fi, gemini-23), trocada por "Maple Leaf Rag" (Joplin, 1899), que espera o ok dele.** Composição `Vetor-frase-classico`, vídeo em `instagram/fila/90-reels-frase-classico/reels.mp4`. A versão com 8 gravuras foi descartada.
+**Situação: imagem aprovada pelo Mestre em 28/12; ele estranhou a música (lo-fi, gemini-23), trocada por "Maple Leaf Rag" (Joplin, 1899), também aprovada em 28/12. Pronto para postar em 30/12.** Composição `Vetor-frase-classico`, vídeo em `instagram/fila/90-reels-frase-classico/reels.mp4`. A versão com 8 gravuras foi descartada.
 
 Mesma fala, mesma voz já gravada (16,1 s) e música nova ("Maple Leaf Rag"). Muda só a imagem: em vez de 8 gravuras com corte, um filme em vetor sem corte, com voz a partir de 0,3 s.
 
