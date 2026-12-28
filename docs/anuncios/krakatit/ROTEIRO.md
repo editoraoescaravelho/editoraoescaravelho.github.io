@@ -55,3 +55,4 @@ O filme inteiro é montado com as formas da capa: o círculo escuro é o relógi
 - Voz numa tomada, arquivo intacto, tocado em três trechos: respiros de 0,35 s antes de "explode" e de 0,45 s depois de "como se faz", os dois dentro de silêncio que a gravação já tinha.
 - "explode" cai em 4,67 s. Com a duração real, `montar_trilha_krakatit.py` escolheu a emenda em 11,04 s (compassos 33,39 → 42,86), e não em 9,50 s, como dá com os 28 s previstos. Se a prévia aprovada pelo Mestre foi feita com 28 s, **a emenda é outra e precisa ser ouvida de novo**.
 - Checado: nenhum quadro acima de 0,25 na detecção de cena, -14 LUFS, pico abaixo de -1 dBTP.
+- Rascunho 2 (28/12): a capa termina de se montar no acorde final. O livro fica com o frasco aberto e a rolha, última peça, chega em 3D pelo lado e encaixa em 27,97 s, 1,4 s antes do fim (com o acorde a 1,6 s do fim, ele cairia sobre a palavra "bio").

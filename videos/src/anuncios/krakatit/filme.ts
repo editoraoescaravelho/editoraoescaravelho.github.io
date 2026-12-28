@@ -97,7 +97,6 @@ const VIDRO: Caco[] = [
   { pol: [[853, 1172], [955, 1172], [1210, 1529], [853, 1500]], de: [640, -120], giro: -0.8, em: 0.23 },
   { pol: [[745, 947], [965, 947], [965, 1172], [745, 1172]], de: [800, 30], giro: 1.1, em: 0.33 },
   { pol: [[700, 886], [1010, 886], [1010, 947], [700, 947]], de: [-800, 20], giro: -1.2, em: 0.41 },
-  { pol: [[740, 540], [970, 540], [970, 886], [740, 886]], de: [820, 60], giro: 0.6, em: 0.52 },
 ];
 
 /** A noite que se fecha até sobrar o disco de luz: começa já no canto da tela e encolhe por igual (nunca num quadro só). */
@@ -134,7 +133,7 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
     cb: ladrilho(C.CB, 1500, 1, 0.45), cbLeve: ladrilho(C.CB, 520, 2, 0.4), os: ladrilho(C.OS, 2600, 3, 0.5), osForte: ladrilho(C.OR, 3400, 4, 0.6), azul: ladrilho(C.CB, 3000, 8, 0.6),
   };
   const praga = desenhaPraga();
-  const livro = criaLivro3D(pecas.capa);
+  const livro = criaLivro3D(pecas.capa, pecas.frasco);
 
   // disco escuro com pontilhado na borda; e o mostrador completo
   const R0 = 460, [discoCv, dc] = tela(920, 920);
@@ -543,11 +542,13 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
     c.save(); camera(c, 540, 748, perto);
     faixa(c, t, so);
     if (livroFora) {
-      const g = pr(t, T.solta, T.assentou + 0.1, SAI), esp = pr(t, T.solta - 0.02, T.solta + 0.45, SAI), giro = 0.6 * ASSENTA(clamp((t - T.solta) / 1.0)) - 0.27 * pr(t, T.assentou - 0.1, T.acorde - 0.45, MACIO) + 0.06 * pr(t, T.acorde - 0.5, T.acorde - 0.3, MACIO) - 0.2 * ASSENTA(clamp((t - T.acorde + 0.3) / 0.45)) * (t > T.acorde - 0.3 ? 1 : 0);
+      const g = pr(t, T.solta, T.assentou + 0.1, SAI), esp = pr(t, T.solta - 0.02, T.solta + 0.45, SAI), giro = 0.6 * ASSENTA(clamp((t - T.solta) / 1.0)) - 0.27 * pr(t, T.assentou - 0.1, T.acorde - 0.45, MACIO) + 0.06 * pr(t, T.acorde - 0.62, T.acorde - 0.3, MACIO) - 0.2 * ASSENTA(clamp((t - T.acorde + 0.02) / 0.5)) * (t > T.acorde - 0.02 ? 1 : 0);
+      // a última peça da capa: a rolha vem de fora, em arco, e encaixa no acorde; o livro recebe o golpe e assenta
+      const ur = clamp((t - T.acorde + 0.72) / 0.72), vai = 1 - ur ** 1.7, cai = 1 - pr(ur, 0.8, 1, ENTRA), rolha = ur >= 1 ? undefined : ur <= 0 ? null : { x: 900 * vai, y: 26 * cai - 90 * Math.sin(Math.PI * vai), z: 30 * cai + 420 * vai, giro: -0.9 * vai, tomba: -2.8 * vai }, soco = t > T.acorde ? 9 * Math.exp(-(t - T.acorde) * 11) * Math.sin((t - T.acorde) * 34) : 0;
       const sm = lerp(1, 0.545, pr(t, T.solta, T.solta + 0.72, VAIVEM)), yy = lerp(CY0 + LH / 2, 748, pr(t, T.solta, T.solta + 0.72, VAIVEM)), xx = 540 + 14 * g;
       // sombra no chão, chapada como tudo mais
       chao(c, xx, yy + (LH / 2) * sm, LW * sm * 0.5 * Math.cos(giro), g);
-      c.drawImage(livro.pinta(xx, yy, sm, giro, 0.035 * g, esp), 0, 0);
+      c.drawImage(livro.pinta(xx, yy + soco, sm, giro, 0.035 * g, esp, rolha), 0, 0);
       c.restore();
       return;
     }
@@ -565,7 +566,7 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
       traca(c, v.pol.map(([x, y]) => [cx(x), cy(y)] as P)); if (k < 1) c.clip(); else { c.beginPath(); c.rect(cx(Math.min(...v.pol.map((p) => p[0]))), cy(Math.min(...v.pol.map((p) => p[1]))), 0, 0); traca(c, v.pol.map(([x, y]) => [cx(x), cy(y)] as P)); c.clip(); }
       c.drawImage(pecas.frasco, cx(pf[0]), cy(pf[1]), pf[2] * KC, pf[3] * KC); c.restore();
     }
-    if (t > T.frasco + 0.95) peca(c, "frasco");
+    if (t > T.frasco + 0.82) { const f = 334; c.drawImage(pecas.frasco, 0, f, pf[2], pf[3] - f, cx(pf[0]), cy(pf[1] + f), pf[2] * KC, (pf[3] - f) * KC); } // ainda sem a rolha: ela só chega no acorde final
     if (eP > 0) peca(c, "pedestal", 560 * (1 - eP));
     letras(c, "titulo", LETRAS_T, T.titulo, 0.05)(t);
     letras(c, "autor", LETRAS_A, noFilme(palavras[57].inicio) - 0.1, 0.03)(t);

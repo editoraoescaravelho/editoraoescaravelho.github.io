@@ -96,7 +96,7 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 88 | `88-post-natal-machado` | imagem | 1 imagem | Especial de Natal, imagem única para 25/12 à noite (post 88). |
 | 89 | `89-reels-frase-pais` | reels | MP4, 16 s | 26/12, para 29/12. Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Livro é melhor que tijolo.' → Monteiro Lobato (América, 1932). Aprovado em 27/12. Voz gravada (15,2 s; vídeo de 16,4 s). 7 imagens prontas; no nome entram as sobrancelhas e o paletó, sem retrato. PRONTO PARA POSTAR em 29/12. Trilha: gemini-01 (piano solo). |
 | 90 | `90-reels-frase-classico` | reels | 1 imagem | 26/12, para 30/12 (Ano Novo). Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Livro bom é o que você não lê.' → Mark Twain (discurso The Disappearance of Literature, 20/11/1900). Aprovado em 27/12. Voz gravada (16,1 s; vídeo de 17,3 s). AGUARDANDO 8 imagens (prompts.txt na pasta). Trilha: gemini-23 (lo-fi). |
-| 91 | `91-anuncio-krakatit` | reels | MP4, 29 s | 28/12, para terça 05/01/2027 às 22h30. Anúncio de Krakatit (venda), roteiro em docs/anuncios/krakatit/ROTEIRO.md. RASCUNHO PARA REVISÃO DO COORDENADOR: NÃO POSTAR AINDA. Composição Anuncio-krakatit, 29,4 s. Trilha: gemini-25 (valsa, aprovada pelo Mestre). |
+| 91 | `91-anuncio-krakatit` | reels | MP4, 29 s | 28/12, para terça 05/01/2027 às 22h30. Anúncio de Krakatit (venda), roteiro em docs/anuncios/krakatit/ROTEIRO.md. RASCUNHO 2 PARA REVISÃO DO COORDENADOR: NÃO POSTAR AINDA. Composição Anuncio-krakatit, 29,4 s. Trilha: gemini-25 (valsa, aprovada pelo Mestre). |
 
 ## Legendas
 

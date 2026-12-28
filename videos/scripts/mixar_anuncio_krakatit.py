@@ -55,10 +55,10 @@ poe_no_pico("sopro/whoosh-08.wav", 21.42, -15)  # o feixe varre a tela
 poe_no_pico("papel/bookPlace1.ogg", 21.86, -12)  # pedestal
 for i, e in enumerate((0, 0.07, 0.17, 0.23, 0.33, 0.41)):  # o frasco se fecha
     poe_no_pico(gelo[(i + 1) % 3], 21.95 + e + 0.24, -20)
-poe_no_pico("anuncio/ceramica-3.ogg", 22.72, -14)  # a rolha
 poe_no_pico("papel/bookOpen.ogg", 23.2, -14)  # a capa vira livro
 poe_no_pico("papel/bookPlace2.ogg", 23.84, -11)
-poe_no_pico("papel/bookPlace1.ogg", 27.97, -13)  # assenta no acorde final
+poe_no_pico("sopro/whoosh-01.wav", 27.62, -22)  # a rolha vem
+poe_no_pico("anuncio/ceramica-3.ogg", 27.97, -9)  # e encaixa no acorde final: a capa está montada
 
 # voz: trechos nos seus lugares
 bruta, _ = librosa.load(os.path.join(A, "voz", "anuncio-krakatit.mp3"), sr=SR)
