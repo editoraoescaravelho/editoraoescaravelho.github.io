@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition, Still } from "remotion";
 import { AnuncioKrakatit, QUADROS_KRAKATIT } from "./anuncios/AnuncioKrakatit";
+import { VetorClassico, QUADROS_CLASSICO } from "./vetor/VetorClassico";
 import { ListasComposicoes } from "./listas/Lista";
 import { comChecagem, type Ocultar } from "./carrossel/checagem";
 import { StoriesStills } from "./stories/Stories";
@@ -27,6 +28,7 @@ export const RemotionRoot: React.FC = () => {
     <>
       {/* Reels / Stories (9:16) */}
       <Composition id="Anuncio-krakatit" component={AnuncioKrakatit} durationInFrames={QUADROS_KRAKATIT} fps={30} width={1080} height={1920} defaultProps={{ subamostras: 8 }} />
+      <Composition id="Vetor-frase-classico" component={VetorClassico} durationInFrames={QUADROS_CLASSICO} fps={30} width={1080} height={1920} defaultProps={{ subamostras: 8 }} />
       <Composition
         id="Vinheta"
         component={Vinheta}
