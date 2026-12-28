@@ -1,8 +1,8 @@
-"""Receita dos efeitos do anuncio de Krakatit, sobre o corte da musica (corte.wav, saida de montar_trilha_krakatit.py na pasta atual). Uso: mix_efeitos_krakatit.py 1.3 1.7 -> previa.wav. T = segundo da palavra explode."""
+"""Receita dos efeitos do anuncio de Krakatit, sobre o corte da musica (corte.wav, saida de montar_trilha_krakatit.py na pasta atual). Uso: mix_efeitos_krakatit.py 1.3 1.7 -> previa.wav, musica.wav e efeitos.wav (as duas partes separadas, para scripts/mixar_anuncio_krakatit.py somar a voz). T = segundo real da palavra explode (voz + respiro)."""
 import numpy as np,soundfile as sf,librosa,sys
 from scipy.signal import butter,sosfilt
 import os
-SR=48000;A=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','audio','sfx','');T=4.70
+SR=48000;A=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','audio','sfx','');T=4.67
 mu,_=sf.read('corte.wav');mu=mu.T.copy()*.8
 fx=np.zeros_like(mu)
 def carrega(f,at=0,ate=None):
@@ -26,9 +26,10 @@ if len(sys.argv)>1:
     lp=butter(2,160,'low',fs=SR,output='sos')
     c=carrega('sfx/x'.replace('sfx/x','anuncio/cannon_02.ogg'));poe(c,T-.04,-1.5);poe(carrega('anuncio/bang_06.ogg'),T-.03,-4)
     tr=carrega('anuncio/sfx100v2_thunder_01.ogg',.85,4.6);poe(tr,T,-2.5);g=sosfilt(lp,tr);poe(g,T+.02,-6)
-    poe(carrega('anuncio/bfh1_glass_breaking_06.ogg'),T+.02,-5);poe(carrega('anuncio/bfh1_glass_falling_02.ogg'),T+.6,-10);poe(carrega('anuncio/bfh1_glass_falling_04.ogg'),T+1.1,-13);poe(carrega('anuncio/ceramica-1.ogg'),T+3.1,-9)
+    poe(carrega('anuncio/bfh1_glass_breaking_06.ogg'),T+.02,-5);poe(carrega('anuncio/bfh1_glass_falling_02.ogg'),T+.6,-10);poe(carrega('anuncio/bfh1_glass_falling_04.ogg'),T+1.1,-13)  # o pote pousa no tempo da imagem: ver mixar_anuncio_krakatit.py
     # a orquestra cede espaco por um instante
     n=mu.shape[1];tt=np.arange(n)/SR;d=np.interp(tt,[T-.06,T-.02,T+.25,T+.8],[0,-5,-3,0]);mu*=10**(d/20)
+    sf.write('musica.wav',mu.T,SR,subtype='FLOAT');sf.write('efeitos.wav',fx.T,SR,subtype='FLOAT')
     x=mu+fx;lim=.89;e=np.abs(x).max(0);w=int(.004*SR);e=np.maximum.reduceat(e,np.arange(0,n,w)).repeat(w)[:n];gan=np.minimum(1,lim/np.maximum(e,1e-6));k=np.hanning(2*w+1);k/=k.sum();gan=np.minimum(gan,np.convolve(gan,k,'same'));x*=gan;x=np.clip(x,-lim,lim)
     sf.write('previa.wav',x.T,SR)
     h=int(.1*SR);db=lambda z,t:20*np.log10(np.sqrt((z[:,int(t*SR):int(t*SR)+h]**2).mean())+1e-5)

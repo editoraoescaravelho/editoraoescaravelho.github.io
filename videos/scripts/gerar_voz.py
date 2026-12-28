@@ -23,7 +23,8 @@ ident = args[0]
 # procura o roteiro nas pontes (SeGostouLeia), nos Reels curtos (src/reels.json), nos documentários (src/documentarios.json) e nos Reels de alcance (src/alcance.json)
 candidatos = (json.loads((raiz / "src" / "pontes.json").read_text())["pontes"] + json.loads((raiz / "src" / "reels.json").read_text())["reels"]
               + json.loads((raiz / "src" / "documentarios.json").read_text())["documentarios"]
-              + json.loads((raiz / "src" / "alcance.json").read_text())["reels"])
+              + json.loads((raiz / "src" / "alcance.json").read_text())["reels"]
+              + json.loads((raiz / "src" / "anuncios.json").read_text())["anuncios"])
 ponte = next(p for p in candidatos if p["id"] == ident)
 voz = args[args.index("--voz") + 1] if "--voz" in args else ponte["voz"]["id"]
 modelo = ponte["voz"].get("modelo", "eleven_v3")
