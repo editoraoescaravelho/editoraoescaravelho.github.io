@@ -1,6 +1,6 @@
 # Anúncio de Krakatit (vídeo de venda, linguagem do showreel da Vidrine)
 
-Pedido do Mestre em 27/12/2026. Situação: **roteiro e quadros aguardando aprovação dele. Não produzir antes.**
+Pedido do Mestre em 27/12/2026. Situação: **roteiro e quadros aprovados por ele em 27/12/2026. Em produção.**
 Postar só depois de 31/12 (teste do "livro"). Melhor dia: **terça 05/01/2027, 22h30**, a hora em que o pó explode no livro.
 
 ## Ideia
@@ -29,3 +29,14 @@ O filme inteiro é montado com as formas da capa: o círculo escuro é o relógi
 - 150 gramas no pote de porcelana e "Rapaz, isso arrebenta Praga inteira": cap. I.
 - Com febre, conta a Tomeš, antigo colega: cap. I. Levaram o pó e a fórmula, mas não o método: Carson, "Trouxe cento e cinquenta gramas e a fórmula. Infelizmente não trouxe também o método."
 - Palavra robô: `docs/fontes.md`, Documentário 3.
+
+## Direção para a animação
+- Padrão da Vidrine: nenhuma fusão nem corte seco; cada forma vira a próxima. Antecipação antes do golpe, entrada com ease-out forte, saída com ease-in, assentamento de até 4%, movimento em arco, peso. Nada flutuando à toa. Desfoque de movimento de verdade (8 a 16 subamostras por quadro).
+- O pontilhado da capa fica preso à forma, não ferve a cada quadro.
+- O pote nunca fica boiando no círculo: ele se monta a partir dos cacos e pousa num pedestal ou no topo da cidade.
+- **Corrigir nos quadros:** Prokop (5) maior e mais bem desenhado: casaco comprido, ombros caídos, cabelo revolto, mãos nos bolsos. Praga (3) menos regular: alturas, larguras e telhados diferentes, ponte e torres reconhecíveis, e a rachadura abrindo a cidade em blocos que se inclinam com peso.
+- O livro do fim é 3D de verdade (caixa com capa, lombada e miolo), não imagem inclinada.
+- Texto só em área lisa, entre y 250 e 1500 e longe dos 140 px da direita. Nada passa por cima do texto. No quadro 5, texto entre o disco e os chapéus.
+- Voz 15% mais presente que nos Reels de alcance. Final em -14 LUFS, pico de até -1 dBTP.
+- Checar: detecção de cena no MP4, folha de quadros a cada 0,5 s e todos os quadros das cinco passagens.
+- Entregar em `instagram/fila/<próximo número>-anuncio-krakatit/` com `reels.mp4` e `legenda.txt` (com "ilustrações geradas por código e voz por IA").
