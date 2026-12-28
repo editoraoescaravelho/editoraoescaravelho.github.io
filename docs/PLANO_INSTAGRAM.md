@@ -325,3 +325,7 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 - Ganchos de assunto geral (amor, gente feia, calça, galinha): 14 a 132 e 5.
 - Reel 85 (Descartes) postado às 9h20, grupo "sem livro" do teste.
 - 54 seguidores.
+
+## Teste do "livro" na primeira frase: medições
+
+Pessoas alcançadas em 24 h. Sem "livro": Pessoa (26/12) 5 visualizações; Descartes (27/12) 277 pessoas, 334 visualizações, 13 interações, 1 seguidor. Nietzsche (28/12) postado, medir em 29/12. Com "livro": Lobato (29/12) e Twain (30/12).
