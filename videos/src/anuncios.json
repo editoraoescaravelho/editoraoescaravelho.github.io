@@ -1,0 +1,57 @@
+{
+  "_leia": "Anúncios (vídeo de venda). Roteiro e direção em docs/anuncios/<livro>/ROTEIRO.md. A voz sai de scripts/gerar_voz.py <id>, numa tomada só; as cenas ficam em src/anuncios/.",
+  "anuncios": [
+    {
+      "id": "anuncio-krakatit",
+      "livro": 10,
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "docs/anuncios/krakatit/ROTEIRO.md › Fontes",
+      "roteiro": [
+        {
+          "id": "relogio",
+          "fala": "Toda terça e toda sexta, às dez e meia da noite, este pó",
+          "entonacao": "Toda terça e toda sexta, às dez e meia da noite, este pó...",
+          "tag": "serious"
+        },
+        {
+          "id": "explosao",
+          "fala": "explode sozinho. Ninguém encosta nele.",
+          "entonacao": "EXPLODE sozinho. Ninguém encosta nele."
+        },
+        {
+          "id": "pote",
+          "fala": "O inventor guardou cento e cinquenta gramas num pote de porcelana."
+        },
+        {
+          "id": "praga",
+          "fala": "“Isso arrebenta Praga inteira.”"
+        },
+        {
+          "id": "colega",
+          "fala": "Aí, com febre, ele contou para o colega errado."
+        },
+        {
+          "id": "levaram",
+          "fala": "Levaram o pote. Levaram a fórmula."
+        },
+        {
+          "id": "soele",
+          "fala": "Mas só ele sabe como se faz."
+        },
+        {
+          "id": "capa",
+          "fala": "Krakatit, de Karel Čapek, o escritor que deu ao mundo a palavra robô."
+        },
+        {
+          "id": "chamada",
+          "fala": "Amostra grátis no link da bio.",
+          "tag": "warmly"
+        }
+      ]
+    }
+  ]
+}

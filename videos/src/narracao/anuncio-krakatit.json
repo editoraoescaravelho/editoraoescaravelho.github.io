@@ -1,0 +1,463 @@
+{
+ "arquivo": "audio/voz/anuncio-krakatit.mp3",
+ "duracao": 27.167,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "ad1616e9c4ec",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "relogio",
+   "inicio": 0.067,
+   "fim": 4.32,
+   "palavras": [
+    0,
+    13
+   ]
+  },
+  {
+   "id": "explosao",
+   "inicio": 4.48,
+   "fim": 7.44,
+   "palavras": [
+    13,
+    18
+   ]
+  },
+  {
+   "id": "pote",
+   "inicio": 7.48,
+   "fim": 10.96,
+   "palavras": [
+    18,
+    29
+   ]
+  },
+  {
+   "id": "praga",
+   "inicio": 11.013,
+   "fim": 13.04,
+   "palavras": [
+    29,
+    33
+   ]
+  },
+  {
+   "id": "colega",
+   "inicio": 13.16,
+   "fim": 16.08,
+   "palavras": [
+    33,
+    42
+   ]
+  },
+  {
+   "id": "levaram",
+   "inicio": 16.16,
+   "fim": 18.48,
+   "palavras": [
+    42,
+    48
+   ]
+  },
+  {
+   "id": "soele",
+   "inicio": 18.6,
+   "fim": 20.72,
+   "palavras": [
+    48,
+    55
+   ]
+  },
+  {
+   "id": "capa",
+   "inicio": 20.76,
+   "fim": 25.2,
+   "palavras": [
+    55,
+    68
+   ]
+  },
+  {
+   "id": "chamada",
+   "inicio": 25.28,
+   "fim": 27.2,
+   "palavras": [
+    68,
+    74
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Toda",
+   "inicio": 0.067,
+   "fim": 0.32
+  },
+  {
+   "t": "terça",
+   "inicio": 0.4,
+   "fim": 0.8
+  },
+  {
+   "t": "e",
+   "inicio": 0.88,
+   "fim": 0.96
+  },
+  {
+   "t": "toda",
+   "inicio": 1.013,
+   "fim": 1.12
+  },
+  {
+   "t": "sexta,",
+   "inicio": 1.28,
+   "fim": 1.84
+  },
+  {
+   "t": "às",
+   "inicio": 1.92,
+   "fim": 2.08
+  },
+  {
+   "t": "dez",
+   "inicio": 2.16,
+   "fim": 2.24
+  },
+  {
+   "t": "e",
+   "inicio": 2.32,
+   "fim": 2.4
+  },
+  {
+   "t": "meia",
+   "inicio": 2.44,
+   "fim": 2.56
+  },
+  {
+   "t": "da",
+   "inicio": 2.64,
+   "fim": 2.72
+  },
+  {
+   "t": "noite,",
+   "inicio": 2.76,
+   "fim": 3.28
+  },
+  {
+   "t": "este",
+   "inicio": 3.44,
+   "fim": 3.6
+  },
+  {
+   "t": "pó",
+   "inicio": 3.68,
+   "fim": 4.32
+  },
+  {
+   "t": "explode",
+   "inicio": 4.48,
+   "fim": 4.88
+  },
+  {
+   "t": "sozinho.",
+   "inicio": 4.96,
+   "fim": 5.84
+  },
+  {
+   "t": "Ninguém",
+   "inicio": 5.92,
+   "fim": 6.32
+  },
+  {
+   "t": "encosta",
+   "inicio": 6.44,
+   "fim": 6.8
+  },
+  {
+   "t": "nele.",
+   "inicio": 6.88,
+   "fim": 7.44
+  },
+  {
+   "t": "O",
+   "inicio": 7.48,
+   "fim": 7.52
+  },
+  {
+   "t": "inventor",
+   "inicio": 7.56,
+   "fim": 8.0
+  },
+  {
+   "t": "guardou",
+   "inicio": 8.12,
+   "fim": 8.4
+  },
+  {
+   "t": "cento",
+   "inicio": 8.48,
+   "fim": 8.68
+  },
+  {
+   "t": "e",
+   "inicio": 8.72,
+   "fim": 8.8
+  },
+  {
+   "t": "cinquenta",
+   "inicio": 8.84,
+   "fim": 9.12
+  },
+  {
+   "t": "gramas",
+   "inicio": 9.2,
+   "fim": 9.52
+  },
+  {
+   "t": "num",
+   "inicio": 9.6,
+   "fim": 9.76
+  },
+  {
+   "t": "pote",
+   "inicio": 9.84,
+   "fim": 10.0
+  },
+  {
+   "t": "de",
+   "inicio": 10.04,
+   "fim": 10.08
+  },
+  {
+   "t": "porcelana.",
+   "inicio": 10.16,
+   "fim": 10.96
+  },
+  {
+   "t": "“Isso",
+   "inicio": 11.013,
+   "fim": 11.2
+  },
+  {
+   "t": "arrebenta",
+   "inicio": 11.24,
+   "fim": 11.68
+  },
+  {
+   "t": "Praga",
+   "inicio": 11.84,
+   "fim": 12.08
+  },
+  {
+   "t": "inteira.”",
+   "inicio": 12.28,
+   "fim": 13.04
+  },
+  {
+   "t": "Aí,",
+   "inicio": 13.16,
+   "fim": 13.6
+  },
+  {
+   "t": "com",
+   "inicio": 13.64,
+   "fim": 13.68
+  },
+  {
+   "t": "febre,",
+   "inicio": 13.84,
+   "fim": 14.4
+  },
+  {
+   "t": "ele",
+   "inicio": 14.48,
+   "fim": 14.56
+  },
+  {
+   "t": "contou",
+   "inicio": 14.68,
+   "fim": 14.88
+  },
+  {
+   "t": "para",
+   "inicio": 14.92,
+   "fim": 14.96
+  },
+  {
+   "t": "o",
+   "inicio": 15.04,
+   "fim": 15.08
+  },
+  {
+   "t": "colega",
+   "inicio": 15.12,
+   "fim": 15.36
+  },
+  {
+   "t": "errado.",
+   "inicio": 15.48,
+   "fim": 16.08
+  },
+  {
+   "t": "Levaram",
+   "inicio": 16.16,
+   "fim": 16.48
+  },
+  {
+   "t": "o",
+   "inicio": 16.52,
+   "fim": 16.56
+  },
+  {
+   "t": "pote.",
+   "inicio": 16.64,
+   "fim": 17.2
+  },
+  {
+   "t": "Levaram",
+   "inicio": 17.28,
+   "fim": 17.6
+  },
+  {
+   "t": "a",
+   "inicio": 17.653,
+   "fim": 17.707
+  },
+  {
+   "t": "fórmula.",
+   "inicio": 17.76,
+   "fim": 18.48
+  },
+  {
+   "t": "Mas",
+   "inicio": 18.6,
+   "fim": 18.72
+  },
+  {
+   "t": "só",
+   "inicio": 18.8,
+   "fim": 18.96
+  },
+  {
+   "t": "ele",
+   "inicio": 19.04,
+   "fim": 19.28
+  },
+  {
+   "t": "sabe",
+   "inicio": 19.36,
+   "fim": 19.6
+  },
+  {
+   "t": "como",
+   "inicio": 19.68,
+   "fim": 19.76
+  },
+  {
+   "t": "se",
+   "inicio": 19.84,
+   "fim": 20.0
+  },
+  {
+   "t": "faz.",
+   "inicio": 20.04,
+   "fim": 20.72
+  },
+  {
+   "t": "Krakatit,",
+   "inicio": 20.76,
+   "fim": 21.52
+  },
+  {
+   "t": "de",
+   "inicio": 21.6,
+   "fim": 21.68
+  },
+  {
+   "t": "Karel",
+   "inicio": 21.76,
+   "fim": 22.0
+  },
+  {
+   "t": "Čapek,",
+   "inicio": 22.08,
+   "fim": 22.72
+  },
+  {
+   "t": "o",
+   "inicio": 22.76,
+   "fim": 22.8
+  },
+  {
+   "t": "escritor",
+   "inicio": 22.88,
+   "fim": 23.28
+  },
+  {
+   "t": "que",
+   "inicio": 23.32,
+   "fim": 23.36
+  },
+  {
+   "t": "deu",
+   "inicio": 23.44,
+   "fim": 23.6
+  },
+  {
+   "t": "ao",
+   "inicio": 23.64,
+   "fim": 23.68
+  },
+  {
+   "t": "mundo",
+   "inicio": 23.76,
+   "fim": 24.0
+  },
+  {
+   "t": "a",
+   "inicio": 24.04,
+   "fim": 24.08
+  },
+  {
+   "t": "palavra",
+   "inicio": 24.16,
+   "fim": 24.48
+  },
+  {
+   "t": "robô.",
+   "inicio": 24.56,
+   "fim": 25.2
+  },
+  {
+   "t": "Amostra",
+   "inicio": 25.28,
+   "fim": 25.68
+  },
+  {
+   "t": "grátis",
+   "inicio": 25.76,
+   "fim": 26.08
+  },
+  {
+   "t": "no",
+   "inicio": 26.16,
+   "fim": 26.24
+  },
+  {
+   "t": "link",
+   "inicio": 26.36,
+   "fim": 26.48
+  },
+  {
+   "t": "da",
+   "inicio": 26.56,
+   "fim": 26.64
+  },
+  {
+   "t": "bio.",
+   "inicio": 26.8,
+   "fim": 27.2
+  }
+ ]
+}

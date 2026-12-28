@@ -49,3 +49,9 @@ O filme inteiro é montado com as formas da capa: o círculo escuro é o relógi
 - **Música e emenda aprovadas** ("a música sobe bem, gostei", "não dá pra notar emenda"). Não mexer nelas.
 - Na 1ª prévia ele não ouviu relógio nem explosão. Corrigido em `scripts/mix_efeitos_krakatit.py`: relógio gravado em todo meio compasso, apertando até parar 0,6 s antes do golpe (o silêncio é o suspense), e explosão 10 dB acima da música no instante do golpe, com cauda grave; a orquestra cede 5 dB por um quarto de segundo.
 - Na imagem, o ponteiro anda junto com cada tique e para no silêncio.
+
+## Rascunho 1 (28/12/2026), para revisão
+- Vídeo: `instagram/fila/91-anuncio-krakatit/reels.mp4` (29,4 s); folha a cada 0,5 s: `rascunho-folha.jpg`. **Não postar antes da revisão.**
+- Voz numa tomada, arquivo intacto, tocado em três trechos: respiros de 0,35 s antes de "explode" e de 0,45 s depois de "como se faz", os dois dentro de silêncio que a gravação já tinha.
+- "explode" cai em 4,67 s. Com a duração real, `montar_trilha_krakatit.py` escolheu a emenda em 11,04 s (compassos 33,39 → 42,86), e não em 9,50 s, como dá com os 28 s previstos. Se a prévia aprovada pelo Mestre foi feita com 28 s, **a emenda é outra e precisa ser ouvida de novo**.
+- Checado: nenhum quadro acima de 0,25 na detecção de cena, -14 LUFS, pico abaixo de -1 dBTP.
