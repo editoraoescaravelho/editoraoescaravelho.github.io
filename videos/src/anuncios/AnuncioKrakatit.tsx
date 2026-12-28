@@ -3,7 +3,7 @@ import { Audio } from "@remotion/media";
 import { AbsoluteFill, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import narracao from "../narracao/anuncio-krakatit.json";
 import { carregarFontes } from "../doc/fontes";
-import { DURACAO, criaFilme } from "./krakatit/filme";
+import { DURACAO, criaFilme, naCena } from "./krakatit/filme";
 import { carregaPecas } from "./krakatit/carrega";
 
 carregarFontes();
@@ -14,7 +14,7 @@ let filmePronto: Promise<Filme> | null = null;
 
 /** Quantas subamostras de movimento por quadro: mais onde a tela inteira voa (golpe, íris, mergulho, varredura). */
 const amostras = (f: number, base: number) => {
-  const t = f / 30, rapido = [[4.6, 5.1], [7.5, 8.5], [12.95, 14.1], [17.25, 18], [20.7, 22.8]].some(([a, b]) => t >= a && t <= b);
+  const t = naCena(f / 30), rapido = [[4.6, 5.1], [7.5, 8.5], [12.95, 14.1], [17.25, 18], [20.7, 22.8]].some(([a, b]) => t >= a && t <= b);
   return rapido ? base * 2 : base;
 };
 

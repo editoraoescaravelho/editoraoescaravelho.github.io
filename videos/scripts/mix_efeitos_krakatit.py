@@ -2,7 +2,7 @@
 import numpy as np,soundfile as sf,librosa,sys
 from scipy.signal import butter,sosfilt
 import os
-SR=48000;A=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','audio','sfx','');T=4.67
+SR=48000;A=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','public','audio','sfx','');T=4.97
 mu,_=sf.read('corte.wav');mu=mu.T.copy()*.8
 fx=np.zeros_like(mu)
 def carrega(f,at=0,ate=None):
@@ -19,7 +19,7 @@ if len(sys.argv)>1:
     tique,taque=bat(a,1),bat(b,.7)
     B=.7885;t=.17-.17+.0
     # um tique por compasso da valsa e o taque no meio; apertam antes do golpe
-    ts=[.105+k*B/2 for k in range(0,11)]
+    ts=[.405+k*B/2 for k in range(-1,11)]
     for k,t in enumerate(ts):
         if t<T-.42: poe(tique if k%2==0 else taque,t,-7.5+min(4,k*.4))
     # explosao: abre 40 ms antes da orquestra, com cauda grave

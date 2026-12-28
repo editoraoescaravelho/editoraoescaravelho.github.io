@@ -10,13 +10,18 @@ export type Pecas = Record<"capa" | "pedestal" | "frasco" | "cidade-e" | "cidade
 
 const W = 1080, H = 1920;
 /** Respirações abertas no silêncio digital que a gravação já tem (tempo na voz, segundos somados). */
-export const RESPIROS = [{ em: 4.2, soma: 0.35 }, { em: 20.58, soma: 0.45 }];
-export const noFilme = (a: number) => a + RESPIROS.reduce((s, r) => s + (a > r.em ? r.soma : 0), 0);
-export const DURACAO = 29.4;
+// Folga antes da primeira palavra: o Instagram come o começo do áudio. PAUSA: um compasso da valsa entre "explode" e "sozinho", só para a explosão (o corte cai entre a vogal e o "s").
+export const FOLGA = 0.3, PAUSA = 0.7885;
+export const RESPIROS = [{ em: -1, soma: FOLGA }, { em: 4.2, soma: 0.35 }, { em: 4.893, soma: PAUSA }, { em: 20.58, soma: 0.45 }];
+/** Segundo do vídeo → tempo da cena (o dos números de T). A cena começa em -FOLGA e a pausa vira câmera lenta espalhada pela explosão. */
+const LENTA = [4.95, 7.4] as const;
+export const naCena = (s: number) => { const t = s - FOLGA, [a, b] = LENTA; return t <= a ? t : t >= b + PAUSA ? t - PAUSA : a + ((t - a) * (b - a)) / (b - a + PAUSA); };
+export const noFilme = (a: number) => naCena(a + RESPIROS.reduce((s, r) => s + (a > r.em ? r.soma : 0), 0));
+export const DURACAO = 30.5; // segundos de vídeo
 
 /** Tempos das ações (o som usa os mesmos). */
 export const T = {
-  tiques: Array.from({ length: 11 }, (_, k) => 0.105 + (k * 0.7885) / 2), toca: 4.6, explode: 4.67, // tiques e golpe: scripts/mix_efeitos_krakatit.py
+  tiques: Array.from({ length: 12 }, (_, k) => 0.105 + ((k - 1) * 0.7885) / 2), toca: 4.6, explode: 4.67, // tiques e golpe: scripts/mix_efeitos_krakatit.py
   chupa: 7.5, iris: 7.72, cacos: [8.62, 8.78, 8.98, 9.12, 9.26, 9.42, 9.56], tampa: 10.74,
   cidade: 10.66, racha: 11.66, entra: 13.0, dentro: 13.55, rostos: 14.5,
   leva: 16.42, noite: 17.2, chapeus: [17.84, 18.08, 18.3], homem: 18.62,
@@ -201,7 +206,7 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
 
   const minutos = (t: number) => {
     // um salto por tique gravado: recua um nada, bate, passa e assenta; o último o deixa na vertical, e ali ele para
-    let m = 19;
+    let m = 18;
     for (const q of T.tiques) m += ASSENTA(clamp((t - q) / 0.13)) * (t > q ? 1 : 0) - 0.12 * pr(t, q - 0.09, q, MACIO) * (t < q ? 1 : 0);
     return m;
   };
@@ -328,7 +333,7 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
   // atos -------------------------------------------------
   const ato1 = (c: Ctx, t: number) => {
     // relógio, explosão, pote, lua, cidade
-    const g = grupo(t), lento = 1 + 0.045 * pr(t, 0, T.explode, MACIO) - 0.045 * pr(t, T.explode, T.explode + 0.3) + 0.06 * pr(t, T.explode + 0.3, T.iris, MACIO) - 0.06 * pr(t, T.iris, T.iris + 0.7, VAIVEM) + 0.025 * pr(t, T.racha, T.entra, MACIO);
+    const g = grupo(t), lento = 1 + 0.045 * pr(t, -FOLGA, T.explode, MACIO) - 0.045 * pr(t, T.explode, T.explode + 0.3) + 0.06 * pr(t, T.explode + 0.3, T.iris, MACIO) - 0.06 * pr(t, T.iris, T.iris + 0.7, VAIVEM) + 0.025 * pr(t, T.racha, T.entra, MACIO);
     c.save();
     const treme = t > T.explode ? 15 * Math.exp(-(t - T.explode) * 7) * Math.cos((t - T.explode) * 62) : 0, treme2 = t > T.racha ? 13 * Math.exp(-(t - T.racha) * 6) * Math.cos((t - T.racha) * 55) : 0;
     c.translate(treme * 0.6 + treme2, treme);
@@ -526,7 +531,7 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
   };
 
   const ato4 = (c: Ctx, t: number) => {
-    const a = giroFeixe(t), gira = a - EIXO0, d = discoEm(t), perto = 1 + 0.045 * pr(t, T.assentou - 0.2, DURACAO, MACIO);
+    const a = giroFeixe(t), gira = a - EIXO0, d = discoEm(t), perto = 1 + 0.045 * pr(t, T.assentou - 0.2, naCena(DURACAO), MACIO);
     const assenta = pr(t, T.varreu - 0.1, T.varreu + 0.3, SAI), so = pr(t, T.solta, T.assentou, VAIVEM);
     const ry = lerp(lerp(d.ry, CIRC.ry, assenta), 430, so), cyy = lerp(d.y, CIRC.y, assenta) - 222 * so;
     if (gira < Math.PI) {
@@ -650,11 +655,11 @@ export const criaFilme = (pecas: Pecas, palavras: Palavra[]) => {
   const soma = new Float32Array(W * H * 4);
   /** Um quadro com desfoque de movimento real: n instantes dentro de meia duração de quadro (obturador de 180 graus). */
   const quadro = (c: Ctx, f: number, n = 8, fps = 30) => {
-    if (n <= 1) { instante(sub, f / fps); c.drawImage(subCv, 0, 0); return; }
+    if (n <= 1) { instante(sub, naCena(f / fps)); c.drawImage(subCv, 0, 0); return; }
     soma.fill(0);
     let ultima: ImageData | null = null;
     for (let i = 0; i < n; i++) {
-      instante(sub, Math.max(0, (f + ((i + 0.5) / n - 0.5) * 0.5) / fps));
+      instante(sub, naCena(Math.max(0, (f + ((i + 0.5) / n - 0.5) * 0.5) / fps)));
       ultima = sub.getImageData(0, 0, W, H);
       const d = ultima.data;
       for (let j = 0; j < d.length; j++) soma[j] += d[j];

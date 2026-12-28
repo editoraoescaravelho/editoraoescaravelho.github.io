@@ -909,6 +909,7 @@
       "id": "frase-peixe",
       "formato": "a frase fora de contexto (paráfrase com trocadilho)",
       "trilha": "audio/musica/gemini/gemini-20-trompa-montanha.mp3",
+      "trilhaPula": 1.4,
       "voz": {
         "id": "09A6pRiVqoyvb0aGCjup",
         "nome": "Jacob L.",
@@ -1171,7 +1172,7 @@
       "id": "frase-pais",
       "formato": "a frase fora de contexto (paráfrase com trocadilho)",
       "trilha": "audio/musica/gemini/gemini-01-piano-petersburgo-inverno.mp3",
-      "trilhaPula": 1.0,
+      "trilhaPula": 1.07,
       "voz": {
         "id": "09A6pRiVqoyvb0aGCjup",
         "nome": "Jacob L.",

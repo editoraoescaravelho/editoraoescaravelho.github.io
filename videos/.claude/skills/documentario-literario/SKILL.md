@@ -37,7 +37,7 @@ Nenhum ornamento (gravura, carimbo, ramo, retrato, logo) em cima de texto, nem d
 Regras de 01/12/2026, depois que os Reels caíram de 124 e 92 visualizações para 14, 13, 8, 4 e 0: abríamos devagar (fundo escuro, fade, uma palavra só como "Londres," ou "Em 1872") e o público de teste, que não nos conhece, passava no primeiro segundo. Diagnóstico completo em `docs/PLANO_INSTAGRAM.md`.
 - **O quadro 1 já é o melhor quadro**: nada de tela escura, fade de entrada, logo ou título do selo antes do conteúdo. Texto grande e legível no quadro 0 (ele vira a capa no feed), com a cena já montada e a câmera já em movimento.
 - **Conflito ou promessa em até 1,5 s**, numa frase concreta e estranha ("Ele chegou ao trabalho e encontrou outro homem igual a ele, sentado na mesa dele."). Contexto (data, cidade, autor) só depois.
-- **Voz ou som desde o segundo 0**, sem introdução musical: a primeira palavra da narração começa no quadro 0.
+- **Som desde o segundo 0, voz a partir de 0,3 s** (Mestre, 28/12/2026: o Instagram sempre come a primeira sílaba): a imagem já em movimento e a música começam no quadro 0; a primeira palavra entra 0,3 s depois, sem introdução musical.
 - **Movimento ou mudança visual a cada 2 a 3 s nos primeiros 6 s** (troca de gravura, virada de página, corte, câmera).
 - **Laço aberto**: abra uma pergunta cedo e feche perto do fim (ex.: "o que acontece com as crianças na neve?").
 - **Duração a serviço do vídeo.** O que não se negocia é o gancho; a duração é a que o vídeo precisa para dar vontade de ler ("não é sobre duração, é sobre gancho", Mestre, 01/12). Reels de livro costumam caber em 15 a 30 s e podem passar disso quando o tempo a mais constrói desejo; teto geral de 3 minutos.
@@ -158,7 +158,7 @@ Transições (`documentario/transicao.tsx`: tinta, fenda, clarão, página) só 
 - [ ] **Imagens (15/12):** há imagem de época do autor e do mundo da obra famosa e do nosso livro, em movimento, uma nova a cada 1,5 a 3 s nas batidas longas? Cada uma com linha em `public/historia/FONTES.md`?
 - [ ] **Gancho de 15/12:** a 1ª fala mexe com ego, vaidade, intimidade ou curiosidade, é verdadeira para o conteúdo e **não** é "Se você gostou de…" (nem "chorou com", "amou")? O assunto parte do que o público já conhece ou sente, e o livro do selo só entra no fim?
 - [ ] Primeira linha da `legenda.txt` também é gancho? O gancho não repete o de outro post da fila? (seção 2c)
-- [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Voz desde o segundo 0?
+- [ ] Quadro 0 é o melhor quadro (claro, texto grande, sem fade nem logo)? Conflito ou promessa em ≤ 1,5 s? Som desde o segundo 0 e voz a partir de 0,3 s?
 - [ ] Mudança visual a cada 2 a 3 s nos primeiros 6 s?
 - [ ] Documentário: a frase mais forte (revelação ou paradoxo) no segundo 0? Gancho novo perto de 1/3 e de 2/3?
 - [ ] Laço aberto e fechado? Fim emenda no começo?
