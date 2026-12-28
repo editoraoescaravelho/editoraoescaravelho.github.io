@@ -77,3 +77,4 @@ Mesmo banco da Vidrine: https://github.com/Robj1925/free-sfx-library (pasta `lav
 | `bfh1_glass_breaking_04/06.ogg`, `bfh1_glass_falling_02/04.ogg` | 75 CC0 breaking / falling / hit SFX (rubberduck) | vidro do relógio e cacos |
 | `bfh1_rock_breaking_02.ogg`, `bfh1_rock_falling_03.ogg` | idem | Praga rachando |
 | `ceramica-1.ogg`, `ceramica-3.ogg` | BB Retail Therapy Sample Pack | pote pousando |
+| `tique-corpo.ogg` | Freesound 384187, malle99 (CC0), via `barty-motion-graphics` do mesmo banco | corpo do tique do relógio, somado ao `doc/relogio.ogg` |

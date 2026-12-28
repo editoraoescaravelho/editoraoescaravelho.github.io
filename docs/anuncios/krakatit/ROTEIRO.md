@@ -44,3 +44,8 @@ O filme inteiro é montado com as formas da capa: o círculo escuro é o relógi
 ## Som pronto (27/12/2026)
 - Música: `musica/gemini/gemini-25-valsa-espionagem-praga.mp3`. Depois da voz gravada: `python3 scripts/montar_trilha_krakatit.py public/audio/musica/gemini/gemini-25-valsa-espionagem-praga.mp3 <saida>.wav --explode <segundo da palavra "explode"> --fim <duração>`. O golpe da orquestra cai na palavra, o acorde final cai 1,6 s antes do fim (a capa termina de se montar nesse acorde), e a emenda é escolhida em linha de compasso.
 - Efeitos gravados: `sfx/anuncio/` (explosão = cannon_02 + bang_03 + trovão + vidro; pote pousando = ceramica-1; Praga = rock_breaking_02 + rock_falling_03).
+
+### Retorno do Mestre sobre o som (27/12, 21h38)
+- **Música e emenda aprovadas** ("a música sobe bem, gostei", "não dá pra notar emenda"). Não mexer nelas.
+- Na 1ª prévia ele não ouviu relógio nem explosão. Corrigido em `scripts/mix_efeitos_krakatit.py`: relógio gravado em todo meio compasso, apertando até parar 0,6 s antes do golpe (o silêncio é o suspense), e explosão 10 dB acima da música no instante do golpe, com cauda grave; a orquestra cede 5 dB por um quarto de segundo.
+- Na imagem, o ponteiro anda junto com cada tique e para no silêncio.
