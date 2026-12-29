@@ -60,6 +60,8 @@ python3 scripts/cortes_voz.py ouvir-ligacao-mae-t1
 
 O segundo mede o silêncio de verdade no MP3 e grava em cada batida o `corte` (onde passar a tesoura para montar o diálogo). O arquivo sem `-tN` é a cópia da tomada que eu escolheria (campo `escolhida`). No máximo 3 gravações ao mesmo tempo: é o limite da conta.
 
+**Voz de personagem se grava em blocos de uns 15 segundos (29/12/2026).** Em texto longo a voz começa no tom certo e escorrega para narração de audiolivro. Cada bloco é um item próprio no `ouvir.json`, com a mesma voz, os mesmos ajustes e a mesma tag na primeira batida. Depois, comparar cada bloco com o trecho aprovado (timidez, locutor, velocidade, volume, agudo), regravar só o que destoar e igualar o volume na montagem.
+
 ## Assinatura do Jacob com sotaque de Portugal (29/12/2026)
 
 O Mestre ouviu Portugal em `cena-reu-assina`. Medindo o "s" de fim de sílaba (centro de frequência: quanto mais baixo, mais chiado), "Assis" saiu em 5,5 kHz; as narrações aprovadas (Twain e Krakatit) ficam em geral entre 5,6 e 7,4 kHz e vozes portuguesas da biblioteca, quase todas entre 4,1 e 5,8 kHz. Acontece em texto curto gravado sozinho.
@@ -112,3 +114,14 @@ O Mestre reprovou o som do Danilo. Teste com as batidas `porta` e `cego` no `ele
 | `depo-visita-danilo` | -55,0 | -28,9 | -35,2 | 7,8 | reprova na pausa e no agudo |
 
 Na 1ª, a voz começou igual ao trecho aprovado e foi virando narração, com o agudo caindo até -42 na batida `passos`. Na 2ª, a mesma tag tímida se repete em `entrar`, `amigos`, `passos` e `nome`: a queda diminuiu, mas o agudo ainda chega a -39 em `amigos`. Com o `voz_natural.py` na força média, o agudo da 2ª fica em -33,7 e o do trecho aprovado em -32,4.
+
+**depo-visita em blocos curtos (29/12/2026).** O bloco 1 é o `visita-voz-g`, aprovado pelo Mestre. Velocidade em sílabas por segundo, com as pausas; tímido e locutor são notas de um modelo que ouve áudio, só para comparar (médias, variam de uma rodada para outra).
+
+| Bloco | pausa | resto | agudo | grave | Volume | Velocidade | Tímido / locutor |
+|---|---|---|---|---|---|---|---|
+| `visita-voz-g` (porta, cego) | -68,9 | -26,8 | -31,4 | 7,8 | -20,0 LUFS | 6,1 | 60 / 13 |
+| `visita-bloco-2` (entrar), 2ª tomada | -73,7 | -29,0 | -32,7 | 8,9 | -21,8 LUFS | 5,2 | 72 / 13 |
+| `visita-bloco-3` (amigos) | -78,9 | -28,5 | -34,8 | 6,1 | -20,4 LUFS | 6,1 | 75 / 13 |
+| `visita-bloco-4` (passos, quem, nome), 1ª tomada | -83,0 | -27,0 | -35,3 | 8,6 | -19,0 LUFS | 5,2 | 53 / 32 |
+
+Os três blocos novos reprovam só no agudo. O 4 é o que mais destoa: soa teatral, e a regravação saiu mais locutor (45) e reprovou também na pausa (-61,0), então ficou a primeira.

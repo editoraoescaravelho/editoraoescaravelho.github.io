@@ -1165,6 +1165,76 @@
      "fala": "Fazia meses que eu morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que ele era cego. Isso ajudava, porque quem me via costumava gritar."
     }
    ]
+  },
+  {
+   "id": "visita-bloco-2",
+   "_nota": "depo-visita em blocos curtos; o bloco 1 é o visita-voz-g",
+   "voz": {
+    "id": "S6JRAR6bdDn0imFzAhjA",
+    "nome": "Eduardo J.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "entrar",
+     "fala": "Ele perguntou quem era, mas já foi mandando entrar, e ainda pediu desculpa, que sozinho não ia achar nada de comer pra me oferecer. Eu sentei perto do fogo e travei. Tinha pensado tanto naquela conversa, e agora não saía nada.",
+     "tag": "shy, conversational, telling what happened to him"
+    }
+   ]
+  },
+  {
+   "id": "visita-bloco-3",
+   "_nota": "depo-visita em blocos curtos; o bloco 1 é o visita-voz-g",
+   "voz": {
+    "id": "S6JRAR6bdDn0imFzAhjA",
+    "nome": "Eduardo J.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "amigos",
+     "fala": "Aí ele foi puxando assunto, e eu contei que tava indo procurar uns amigos, gente muito boa, só que eles nunca tinham visto a minha cara e podiam se assustar. Ele quis saber onde esse pessoal morava. Aqui perto, eu falei. E ele disse que então conversava com eles pra mim, se fosse o caso. Era a primeira vez na vida que alguém falava comigo daquele jeito.",
+     "tag": "shy, conversational, telling what happened to him"
+    }
+   ]
+  },
+  {
+   "id": "visita-bloco-4",
+   "_nota": "depo-visita em blocos curtos; o bloco 1 é o visita-voz-g",
+   "voz": {
+    "id": "S6JRAR6bdDn0imFzAhjA",
+    "nome": "Eduardo J.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "passos",
+     "fala": "Quando eu ouvi os passos da família voltando, agarrei a mão dele e falei tudo de uma vez, que os amigos eram eles, que pelo amor de Deus não me mandasse embora.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "quem",
+     "fala": "E ele perguntou, meu Deus, mas quem é você?",
+     "tag": "plain, reporting what he asked"
+    },
+    {
+     "id": "nome",
+     "fala": "Eu não sabia responder. Nome, ninguém nunca me deu. Ainda tava pensando no que dizer quando abriram a porta.",
+     "tag": "shy, conversational, telling what happened to him"
+    }
+   ]
   }
  ]
 }
