@@ -541,7 +541,8 @@
    {
     "voz": "depo-almoco",
     "de": "come",
-    "pausa": 0
+    "pausa": 0,
+    "ganho": 2
    },
    {
     "voz": "depo-almoco",
@@ -561,17 +562,20 @@
    {
     "voz": "depo-almoco",
     "de": "vinho",
-    "pausa": 0.9
+    "pausa": 0.9,
+    "ganho": 2.5
    },
    {
     "voz": "depo-almoco",
     "de": "viagem",
-    "pausa": 0.8
+    "pausa": 0.8,
+    "ganho": 0.5
    },
    {
     "voz": "depo-almoco",
     "de": "fim",
-    "pausa": 0.8
+    "pausa": 0.8,
+    "ganho": 4.5
    },
    {
     "voz": "depo-assinas",
@@ -587,7 +591,8 @@
    {
     "voz": "depo-visita",
     "de": "porta",
-    "pausa": 0
+    "pausa": 0,
+    "ganho": 2
    },
    {
     "voz": "depo-visita",
@@ -597,27 +602,32 @@
    {
     "voz": "depo-visita",
     "de": "entrar",
-    "pausa": 0.55
+    "pausa": 0.55,
+    "ganho": 0.5
    },
    {
     "voz": "depo-visita",
     "de": "amigos",
-    "pausa": 0.5
+    "pausa": 0.5,
+    "ganho": 1
    },
    {
     "voz": "depo-visita",
     "de": "passos",
-    "pausa": 0.65
+    "pausa": 0.65,
+    "ganho": -1.5
    },
    {
     "voz": "depo-visita",
     "de": "quem",
-    "pausa": 0.4
+    "pausa": 0.4,
+    "ganho": 2
    },
    {
     "voz": "depo-visita",
     "de": "nome",
-    "pausa": 0.8
+    "pausa": 0.8,
+    "ganho": 1.5
    },
    {
     "voz": "depo-assinas",
