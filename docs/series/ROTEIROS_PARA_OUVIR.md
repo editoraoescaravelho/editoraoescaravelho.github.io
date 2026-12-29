@@ -36,7 +36,7 @@ Fonte: *A Cartomante* (Camilo chega rindo dos próprios receios, depois de meses
 MÃE (alo): Alô?
 CHEFE (servico): Bom dia, senhora. Aqui é do serviço do seu filho. Eu queria saber se ele vem hoje.
 MÃE (vai): Ah, bom dia! Vai sim, ele vai. É que ele tá com um probleminha pra levantar da cama.
-CHEFE (trem): O trem dele era às cinco, minha senhora.
+CHEFE (trem): Mas o trem dele era o das cinco, minha senhora.
 MÃE (moldura): Eu sei... Mas o senhor não pense que ele tava na rua, viu? Esse menino não sai nem de noite, fica em casa estudando horário de trem. Outro dia ele fez uma moldura pra um quadro, ficou a coisa mais linda, levou umas três noites...
 CHEFE (falar): Tá, mas eu preciso falar com ele.
 MÃE (direito): É que ele não tá falando direito hoje.

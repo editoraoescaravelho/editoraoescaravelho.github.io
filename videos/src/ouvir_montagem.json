@@ -396,7 +396,7 @@
     "ganho": 1
    },
    {
-    "voz": "cena-ligacao-chefe",
+    "voz": "cena-ligacao-chefe-trem",
     "de": "trem",
     "pausa": 0.35,
     "telefone": true
