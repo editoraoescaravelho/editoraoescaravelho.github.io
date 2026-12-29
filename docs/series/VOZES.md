@@ -83,3 +83,5 @@ Peneira com `videos/scripts/medir_voz.py`: das 113 vozes brasileiras masculinas 
 | `depo-almoco` | Betinho, roteiro inteiro | -70,4 | -29,9 | -31,1 | passa | 48 / 71 |
 | `depo-almoco-fernando` | Fernando | -36,7 | -22,9 | -39,4 | reprova nas três | 78 a 86 / 22 |
 | sts (não subiu) | Fernando convertido para Betinho (`eleven_multilingual_sts_v2`, `remove_background_noise`) | -39,4 | -26,1 | -30,2 | reprova na pausa | 75 / 47 |
+
+**Danilo reprovado pelo Mestre em 29/12/2026, 16h07** ("muito baixa qualidade, parece que gravei eu mesmo"): pausa -55, agudo -35. O limite do `medir_voz.py` foi apertado para reprovar vozes assim. Trocar voz de personagem agora é em dois passos: trecho curto com 4 vozes limpas para o Mestre escolher de ouvido, e só depois o roteiro inteiro.
