@@ -592,45 +592,106 @@
   "fim": 0.9,
   "linha": [
    {
-    "voz": "depo-visita",
+    "voz": "visita-voz-g",
     "de": "porta",
-    "pausa": 0,
-    "ganho": 2
+    "pausa": 0
    },
    {
-    "voz": "depo-visita",
+    "voz": "visita-voz-g",
     "de": "cego",
     "pausa": 0.6
    },
    {
-    "voz": "depo-visita",
+    "voz": "visita-bloco-2",
     "de": "entrar",
-    "pausa": 0.55,
-    "ganho": 0.5
+    "pausa": 0.55
    },
    {
-    "voz": "depo-visita",
+    "voz": "visita-bloco-3",
     "de": "amigos",
-    "pausa": 0.5,
-    "ganho": 1
+    "pausa": 0.5
    },
    {
-    "voz": "depo-visita",
+    "voz": "visita-bloco-4",
     "de": "passos",
-    "pausa": 0.65,
-    "ganho": -1.5
+    "pausa": 0.65
    },
    {
-    "voz": "depo-visita",
+    "voz": "visita-bloco-4",
     "de": "quem",
-    "pausa": 0.4,
-    "ganho": 2
+    "pausa": 0.4
    },
    {
-    "voz": "depo-visita",
+    "voz": "visita-bloco-4",
     "de": "nome",
-    "pausa": 0.8,
-    "ganho": 1.5
+    "pausa": 0.8
+   },
+   {
+    "voz": "depo-assinas",
+    "de": "visita",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "depo-visita-fundo": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "fundo": {
+   "efeito": "ouvir/sala-426767.ogg",
+   "abaixo": -33
+  },
+  "linha": [
+   {
+    "voz": "visita-voz-g",
+    "de": "porta",
+    "pausa": 0
+   },
+   {
+    "voz": "visita-voz-g",
+    "de": "cego",
+    "pausa": 0.6
+   },
+   {
+    "voz": "visita-bloco-2",
+    "de": "entrar",
+    "pausa": 0.55
+   },
+   {
+    "voz": "visita-bloco-3",
+    "de": "amigos",
+    "pausa": 0.5
+   },
+   {
+    "efeito": "ouvir/sfx100v2_footstep_wood_03.ogg",
+    "ganho": -25,
+    "pausa": 0.35,
+    "ritmo": [
+     0,
+     0.52,
+     1.02,
+     1.5
+    ],
+    "junto": true
+   },
+   {
+    "voz": "visita-bloco-4",
+    "de": "passos",
+    "pausa": 0.75
+   },
+   {
+    "voz": "visita-bloco-4",
+    "de": "quem",
+    "pausa": 0.4
+   },
+   {
+    "voz": "visita-bloco-4",
+    "de": "nome",
+    "pausa": 0.8
+   },
+   {
+    "efeito": "ouvir/door_open_01.ogg",
+    "ganho": -19,
+    "pausa": 0.12
    },
    {
     "voz": "depo-assinas",

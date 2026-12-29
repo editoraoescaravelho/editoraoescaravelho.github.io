@@ -94,3 +94,7 @@ Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no
 ## Efeitos dos áudios para ouvir — `sfx/ouvir/` (29/12/2026)
 
 Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no `LICENSE-NOTES.md`: `scratch_004/005.wav`, `drop_002.wav`, `switch_006.wav` (Kenney, Interface Sounds) e `wood_cracking_02/04.ogg` (100 CC0 wood / metal SFX).
+
+## Som de sala para diálogo (`sfx/ouvir/`, 29/12/2026)
+
+Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no `LICENSE-NOTES.md` e no `LICENSES.md` da pasta: `sala-426767.ogg` (cMilan, https://freesound.org/people/cMilan/sounds/426767/) e `sala-329533.ogg` (leonelmail, https://freesound.org/people/leonelmail/sounds/329533/), silêncio gravado em apartamento; `door_open_01.ogg` (100 CC0 wood / metal SFX) e `sfx100v2_footstep_wood_01` a `04.ogg` (100 CC0 SFX #2).

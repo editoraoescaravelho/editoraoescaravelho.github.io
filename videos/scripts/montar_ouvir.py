@@ -39,6 +39,11 @@ for l in r["linha"]:
     p = int(t * SR); faixa[p:p + len(y)] += y; mapa.append((round(t, 2), nome)); 
     if not l.get("junto"): t += len(y) / SR
 faixa = faixa[:int((t + r.get("fim", .8)) * SR)]
+if "fundo" in r: # som de sala contínuo, como na mixagem de dublagem: tapa o silêncio digital entre as falas, sem eco nenhum
+    s = passa(passa(ler(A / "sfx" / r["fundo"]["efeito"]), 80, "high"), 9000, "low")[int(1.2 * SR):-int(1.6 * SR)]; n, c = len(faixa), int(1.5 * SR); w = np.sin(np.linspace(0, np.pi / 2, c)); s[:c] *= w; s[-c:] *= w[::-1]
+    z = np.zeros(n + len(s))
+    for p in range(0, n, len(s) - c): z[p:p + len(s)] += s[:len(z) - p]
+    z = z[c // 2:c // 2 + n]; z *= rms(faixa) * db(r["fundo"].get("abaixo", -36)) / np.sqrt((z ** 2).mean()); k = int(.25 * SR); z[:k] *= np.linspace(0, 1, k); z[-2 * k:] *= np.linspace(1, 0, 2 * k); faixa = faixa + z
 tmp = "/tmp/ouvir.wav"; sf.write(tmp, faixa / max(1, np.abs(faixa).max()), SR, subtype="PCM_24")
 m = subprocess.run(["ffmpeg", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.2:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
 g = -12.9 - float(json.loads(m[m.rindex("{"):])["input_i"])
