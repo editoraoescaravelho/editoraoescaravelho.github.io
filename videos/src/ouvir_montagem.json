@@ -533,5 +533,97 @@
     "pausa": 1.0
    }
   ]
+ },
+ "depo-almoco": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "depo-almoco",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "depo-almoco",
+    "de": "volta",
+    "pausa": 0.7
+   },
+   {
+    "voz": "depo-almoco",
+    "de": "olhos",
+    "pausa": 0.6
+   },
+   {
+    "voz": "depo-almoco",
+    "de": "pergunta",
+    "pausa": 0.6
+   },
+   {
+    "voz": "depo-almoco",
+    "de": "vinho",
+    "pausa": 0.9
+   },
+   {
+    "voz": "depo-almoco",
+    "de": "viagem",
+    "pausa": 0.8
+   },
+   {
+    "voz": "depo-almoco",
+    "de": "fim",
+    "pausa": 0.8
+   },
+   {
+    "voz": "depo-assinas",
+    "de": "almoco",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "depo-visita": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "depo-visita",
+    "de": "porta",
+    "pausa": 0
+   },
+   {
+    "voz": "depo-visita",
+    "de": "cego",
+    "pausa": 0.6
+   },
+   {
+    "voz": "depo-visita",
+    "de": "entrar",
+    "pausa": 0.55
+   },
+   {
+    "voz": "depo-visita",
+    "de": "amigos",
+    "pausa": 0.5
+   },
+   {
+    "voz": "depo-visita",
+    "de": "passos",
+    "pausa": 0.65
+   },
+   {
+    "voz": "depo-visita",
+    "de": "quem",
+    "pausa": 0.4
+   },
+   {
+    "voz": "depo-visita",
+    "de": "nome",
+    "pausa": 0.8
+   },
+   {
+    "voz": "depo-assinas",
+    "de": "visita",
+    "pausa": 1.0
+   }
+  ]
  }
 }
