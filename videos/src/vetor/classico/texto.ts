@@ -7,7 +7,8 @@ export type Bloco = { l: number[][]; y: number; tam: number; ate: number; destaq
 /** Parte escura do topo da tela: tudo (true), nada (false) ou o caminho da parte escura. */
 export type Escuro = boolean | Path2D;
 
-export const criaTexto = (pt: Palavra[], blocos: Bloco[]) => {
+export const TWAIN = { claro: K.CR, destClaro: K.OU, escuro: K.V0, destEscuro: K.VE };
+export const criaTexto = (pt: Palavra[], blocos: Bloco[], cor = TWAIN) => {
   const med = tela(8, 8)[1], fonte = (n: number) => `700 ${n}px "Cormorant Garamond"`;
   const lay = blocos.map((b) => {
     med.font = fonte(b.tam);
@@ -20,21 +21,21 @@ export const criaTexto = (pt: Palavra[], blocos: Bloco[]) => {
   return (c: Ctx, t: number, escuro: Escuro) => {
     const b = lay.find((x) => t >= x.de && t < x.ate + 0.14);
     if (!b) return;
-    const pinta = (cor: string, dest: string) => {
+    const pinta = (base: string, dest: string) => {
       c.font = fonte(b.tam); c.textBaseline = "alphabetic"; c.textAlign = "left";
       for (const o of b.itens) {
         const k = b.inteiro ? 1 : pr(t, pt[o.i].em - 0.08, pt[o.i].em + 0.14, SAI), s = ENTRA(clamp((t - b.ate) / 0.13));
         if (k <= 0 || s >= 1) continue;
         const alto = b.tam * 1.12;
         c.save(); c.beginPath(); c.rect(o.x - 30, o.y - b.tam * 0.84, o.w + 60, alto); c.clip();
-        c.fillStyle = b.destaque.includes(o.i) && (!b.inteiro || t >= pt[o.i].em - 0.06) ? dest : cor; c.fillText(pt[o.i].t, o.x, o.y + alto * (1 - k) - alto * s); c.restore();
+        c.fillStyle = b.destaque.includes(o.i) && (!b.inteiro || t >= pt[o.i].em - 0.06) ? dest : base; c.fillText(pt[o.i].t, o.x, o.y + alto * (1 - k) - alto * s); c.restore();
       }
     };
-    if (escuro === true) pinta(K.CR, K.OU);
-    else if (escuro === false) pinta(K.V0, K.VE);
+    if (escuro === true) pinta(cor.claro, cor.destClaro);
+    else if (escuro === false) pinta(cor.escuro, cor.destEscuro);
     else {
-      c.save(); const fora = new Path2D(); fora.rect(0, 0, 1080, 1920); fora.addPath(escuro); c.clip(fora, "evenodd"); pinta(K.V0, K.VE); c.restore();
-      c.save(); c.clip(escuro); pinta(K.CR, K.OU); c.restore();
+      c.save(); const fora = new Path2D(); fora.rect(0, 0, 1080, 1920); fora.addPath(escuro); c.clip(fora, "evenodd"); pinta(cor.escuro, cor.destEscuro); c.restore();
+      c.save(); c.clip(escuro); pinta(cor.claro, cor.destClaro); c.restore();
     }
   };
 };

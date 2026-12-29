@@ -142,7 +142,20 @@ export const criaSerie = (G: Pontos) => {
 
   // ---------- corpo de frente (origem no chão, entre os pés). sentado: 0 em pé, 1 na cadeira ----------
   type Roupa = { casaco: string; casacoS: string; lapela: string; calca: string; calcaS: string; colete: string; coleteS: string; gravata: string; luva: string; luvaS: string };
-  const corpo = (c: Ctx, sent: number, r: Roupa, cabeca: (c: Ctx) => void, gola?: (c: Ctx) => void) => {
+  /** Um braço com punho e mão enluvada: s é o lado (-1 esquerda do quadro), nas coordenadas do tronco. */
+  const manga = (c: Ctx, r: Roupa, s: number, cot: P, mao: P, mostra: "pousada" | "nada" = "pousada", larg = 1) => {
+    const v = curva([[s * 112, 40], lp([s * 112, 40], cot, 0.5), cot, lp(cot, mao, 0.55), mao].map((q, i) => (i === 1 ? [q[0] + s * 8, q[1]] : q) as P), 8), a = Math.atan2(mao[1] - cot[1], mao[0] - cot[0]) - Math.PI / 2;
+    circ(c, s * 112, 38, 33, s < 0 ? r.casaco : r.casacoS);
+    tinta(c, deP(fita(v, (u) => lerp(66, 44, u) * larg)), s < 0 ? r.casaco : r.casacoS, [deP(fita(v.map(([x, y]) => [x + 16, y + 6] as P), (u) => lerp(36, 26, u))), r.casacoS, G.escuro]);
+    if (s < 0) { const m = v.slice(2, 14).map(([x, y]) => [x - 6, y] as P); traco(c, m, r.lapela, 3.5); }
+    em(c, mao[0], mao[1], 1, a, () => {
+      poli(c, [[-22, -8], [22, -8], [21, 8], [-21, 8]], J.PB);
+      if (mostra === "nada") return;
+      tinta(c, "M-20,8 L20,8 C28,22 28,40 24,56 C22,70 12,76 0,76 C-14,76 -24,68 -25,54 C-27,38 -27,22 -20,8Z", r.luva, ["M4,6 L40,6 L40,80 L0,80 C12,56 10,30 4,6Z", r.luvaS]);
+      for (const x of [-11, 1, 12]) traco(c, [[x, 46], [x + 0.5, 72]], r.luvaS, 3);
+    });
+  };
+  const corpo = (c: Ctx, sent: number, r: Roupa, cabeca: (c: Ctx) => void, { gola, bracos }: { gola?: (c: Ctx) => void; bracos?: (c: Ctx) => void } = {}) => {
     const hip = lerp(-452, -262, sent), om = hip - 322, jy = lerp(-236, -254, sent);
     for (const s of [-1, 1]) { // pernas: joelho fixo, a coxa encurta quando senta
       const cor = s < 0 ? r.calca : r.calcaS, kx = s * lerp(50, 74, sent), px = s * lerp(50, 68, sent);
@@ -169,21 +182,8 @@ export const criaSerie = (G: Pontos) => {
     for (const y of [252, 290]) circ(c, 12, y, 6.5, J.PT);
     if (gola) gola(c);
     else { for (const s of [-1, 1]) { c.save(); c.scale(s, 1); mancha(c, "M0,-6 L-40,-46 L-48,-16 L-22,12Z", s > 0 ? J.PB : J.PE); c.restore(); } mancha(c, "M0,2 C-16,-12 -36,-18 -40,-4 C-42,12 -36,22 -30,22 C-18,20 -8,14 0,8 C8,14 18,20 30,22 C36,22 42,12 40,-4 C36,-18 16,-12 0,2Z", r.gravata); circ(c, 0, 5, 8.5, J.V1); }
-    // braços
-    for (const s of [-1, 1]) {
-      const mao: P = [s * lerp(142, 82, sent), lerp(300, jy - om - 18, sent)], cot: P = [s * lerp(152, 160, sent), lerp(158, 186, sent)], v = curva([[s * 112, 40], [s * 134, 98], cot, lp(cot, mao, 0.55), mao], 8);
-      const br = deP(fita(v, (u) => lerp(66, 44, u)));
-      circ(c, s * 112, 38, 33, s < 0 ? r.casaco : r.casacoS);
-      tinta(c, br, s < 0 ? r.casaco : r.casacoS, [deP(fita(v.map(([x, y]) => [x + 16, y + 6] as P), (u) => lerp(36, 26, u))), r.casacoS, G.escuro]);
-      if (s < 0) traco(c, [[-104, 60], [-116, 110], [-128, 156]], r.lapela, 3.5);
-      const a = Math.atan2(mao[1] - cot[1], mao[0] - cot[0]) - Math.PI / 2;
-      em(c, mao[0], mao[1], 1, a, () => { // punho e mão enluvada, pousada
-        poli(c, [[-22, -8], [22, -8], [21, 8], [-21, 8]], J.PB);
-        tinta(c, "M-20,8 L20,8 C28,22 28,40 24,56 C22,70 12,76 0,76 C-14,76 -24,68 -25,54 C-27,38 -27,22 -20,8Z", r.luva, ["M4,6 L40,6 L40,80 L0,80 C12,56 10,30 4,6Z", r.luvaS]);
-        for (const x of [-11, 1, 12]) traco(c, [[x, 46], [x + 0.5, 72]], r.luvaS, 3);
-      });
-    }
-    c.translate(0, -34); cabeca(c); c.restore();
+    if (!bracos) for (const s of [-1, 1]) manga(c, r, s, [s * lerp(152, 160, sent), lerp(158, 186, sent)], [s * lerp(142, 82, sent), lerp(300, jy - om - 18, sent)]);
+    c.save(); c.translate(0, -34); cabeca(c); c.restore(); if (bracos) bracos(c); c.restore();
   };
-  return { cadeira, cone, balanca, martelo, base, cortina, juri, corpo, LADO, ALT, BRACO };
+  return { cadeira, cone, balanca, martelo, base, cortina, juri, corpo, manga, LADO, ALT, BRACO };
 };
