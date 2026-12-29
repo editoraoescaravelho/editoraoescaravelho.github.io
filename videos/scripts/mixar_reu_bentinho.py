@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from voz_natural import ler, passa, tratar, SR
 R = pathlib.Path(__file__).resolve().parent.parent; A = R / "public/audio"
 DUR = 58.0; N = int(DUR * SR); B = 2 / 3; db = lambda v: 10 ** (v / 20)
-forca = sys.argv[sys.argv.index("--forca") + 1] if "--forca" in sys.argv else "leve"
+forca = sys.argv[sys.argv.index("--forca") + 1] if "--forca" in sys.argv else "media"
 # sem eco em nada: nem na voz, nem nos efeitos, nem na música (Mestre, 29/12/2026)
 voz = tratar(ler(A / "voz/reu-bentinho-montada.wav"), forca)
 voz = np.pad(voz, (0, max(0, N - len(voz))))[:N]

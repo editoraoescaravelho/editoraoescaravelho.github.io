@@ -62,7 +62,7 @@ Vetor, no nível do Krakatit e do Twain, sem corte seco. Paleta própria da sér
 ## Som (pronto em 29/12/2026, aguardando o ouvido do Mestre)
 - `python3 scripts/mixar_reu_bentinho.py <saida.wav>` (de dentro de `videos/`) gera o som completo de 58 s, em -14 LUFS e pico de -1,4 dB. Usar o WAV pronto no vídeo, sem mixar de novo.
 - **Sem eco em nada** (Mestre, 29/12, 12h41: "não ficou bom"; o roteiro é de narrador, não de personagem em cena). Voz, efeitos e música secos.
-- **Voz descolada do microfone** (`scripts/voz_natural.py`): só timbre. Menos grave, mais médio, menos agudo e de-esser. Duas forças, `leve` (a da prévia) e `media`; o Mestre escolhe de ouvido.
+- **Voz descolada do microfone** (`scripts/voz_natural.py`): só timbre. Menos grave, mais médio, menos agudo e de-esser. Força `media`, escolhida pelo Mestre em 29/12 (12h50).
 - **Mapa para a imagem** (segundos do vídeo). A imagem segue o som:
 
 | Tempo | Som | Imagem |
