@@ -1019,6 +1019,102 @@
      "fala": "Eu perguntei se ele queria mais vinho."
     }
    ]
+  },
+  {
+   "id": "visita-voz-b",
+   "_nota": "teste de voz para a criatura (batidas porta e cego do depo-visita)",
+   "voz": {
+    "id": "NQmLEqxcRTkWYIYZSYod",
+    "nome": "Matheus",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "porta",
+     "fala": "Eu esperei a família inteira sair de casa pra ir bater na porta do velho.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "cego",
+     "fala": "Fazia meses que eu morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que ele era cego. Isso ajudava, porque quem me via costumava gritar."
+    }
+   ]
+  },
+  {
+   "id": "visita-voz-c",
+   "_nota": "teste de voz para a criatura (batidas porta e cego do depo-visita)",
+   "voz": {
+    "id": "a0X8AvR2a0T9rs4VOpK7",
+    "nome": "Moisés",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "porta",
+     "fala": "Eu esperei a família inteira sair de casa pra ir bater na porta do velho.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "cego",
+     "fala": "Fazia meses que eu morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que ele era cego. Isso ajudava, porque quem me via costumava gritar."
+    }
+   ]
+  },
+  {
+   "id": "visita-voz-f",
+   "_nota": "teste de voz para a criatura (batidas porta e cego do depo-visita)",
+   "voz": {
+    "id": "mjTlh9WZkFQGbv3JBVSP",
+    "nome": "Wanderson",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "porta",
+     "fala": "Eu esperei a família inteira sair de casa pra ir bater na porta do velho.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "cego",
+     "fala": "Fazia meses que eu morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que ele era cego. Isso ajudava, porque quem me via costumava gritar."
+    }
+   ]
+  },
+  {
+   "id": "visita-voz-g",
+   "_nota": "teste de voz para a criatura (batidas porta e cego do depo-visita)",
+   "voz": {
+    "id": "S6JRAR6bdDn0imFzAhjA",
+    "nome": "Eduardo J.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "porta",
+     "fala": "Eu esperei a família inteira sair de casa pra ir bater na porta do velho.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "cego",
+     "fala": "Fazia meses que eu morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que ele era cego. Isso ajudava, porque quem me via costumava gritar."
+    }
+   ]
   }
  ]
 }

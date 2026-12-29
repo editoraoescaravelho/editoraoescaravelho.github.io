@@ -1,0 +1,258 @@
+{
+ "arquivo": "audio/voz/visita-voz-f.mp3",
+ "duracao": 13.479,
+ "voz": "mjTlh9WZkFQGbv3JBVSP",
+ "modelo": "eleven_v4",
+ "marca": "463b28377c9b",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "porta",
+   "inicio": 0.088,
+   "fim": 4.208,
+   "palavras": [
+    0,
+    15
+   ],
+   "corte": [
+    0.0,
+    4.006
+   ]
+  },
+  {
+   "id": "cego",
+   "inicio": 4.248,
+   "fim": 13.528,
+   "palavras": [
+    15,
+    44
+   ],
+   "corte": [
+    4.006,
+    13.479
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Eu",
+   "inicio": 0.088,
+   "fim": 0.168
+  },
+  {
+   "t": "esperei",
+   "inicio": 0.248,
+   "fim": 0.528
+  },
+  {
+   "t": "a",
+   "inicio": 0.568,
+   "fim": 0.648
+  },
+  {
+   "t": "família",
+   "inicio": 0.688,
+   "fim": 1.048
+  },
+  {
+   "t": "inteira",
+   "inicio": 1.248,
+   "fim": 1.608
+  },
+  {
+   "t": "sair",
+   "inicio": 1.688,
+   "fim": 1.848
+  },
+  {
+   "t": "de",
+   "inicio": 1.928,
+   "fim": 2.088
+  },
+  {
+   "t": "casa",
+   "inicio": 2.195,
+   "fim": 2.408
+  },
+  {
+   "t": "pra",
+   "inicio": 2.488,
+   "fim": 2.568
+  },
+  {
+   "t": "ir",
+   "inicio": 2.608,
+   "fim": 2.648
+  },
+  {
+   "t": "bater",
+   "inicio": 2.728,
+   "fim": 2.888
+  },
+  {
+   "t": "na",
+   "inicio": 2.968,
+   "fim": 3.048
+  },
+  {
+   "t": "porta",
+   "inicio": 3.128,
+   "fim": 3.288
+  },
+  {
+   "t": "do",
+   "inicio": 3.368,
+   "fim": 3.448
+  },
+  {
+   "t": "velho.",
+   "inicio": 3.568,
+   "fim": 4.208
+  },
+  {
+   "t": "Fazia",
+   "inicio": 4.248,
+   "fim": 4.648
+  },
+  {
+   "t": "meses",
+   "inicio": 4.768,
+   "fim": 5.048
+  },
+  {
+   "t": "que",
+   "inicio": 5.075,
+   "fim": 5.101
+  },
+  {
+   "t": "eu",
+   "inicio": 5.128,
+   "fim": 5.168
+  },
+  {
+   "t": "morava",
+   "inicio": 5.208,
+   "fim": 5.448
+  },
+  {
+   "t": "escondido",
+   "inicio": 5.528,
+   "fim": 5.928
+  },
+  {
+   "t": "ali",
+   "inicio": 6.008,
+   "fim": 6.168
+  },
+  {
+   "t": "do",
+   "inicio": 6.208,
+   "fim": 6.248
+  },
+  {
+   "t": "lado,",
+   "inicio": 6.328,
+   "fim": 6.688
+  },
+  {
+   "t": "ouvindo",
+   "inicio": 6.728,
+   "fim": 6.968
+  },
+  {
+   "t": "a",
+   "inicio": 7.048,
+   "fim": 7.088
+  },
+  {
+   "t": "conversa",
+   "inicio": 7.128,
+   "fim": 7.528
+  },
+  {
+   "t": "deles",
+   "inicio": 7.568,
+   "fim": 7.768
+  },
+  {
+   "t": "pela",
+   "inicio": 7.808,
+   "fim": 8.008
+  },
+  {
+   "t": "parede,",
+   "inicio": 8.168,
+   "fim": 8.781
+  },
+  {
+   "t": "e",
+   "inicio": 8.835,
+   "fim": 8.888
+  },
+  {
+   "t": "sabia",
+   "inicio": 8.928,
+   "fim": 9.288
+  },
+  {
+   "t": "que",
+   "inicio": 9.368,
+   "fim": 9.395
+  },
+  {
+   "t": "ele",
+   "inicio": 9.421,
+   "fim": 9.448
+  },
+  {
+   "t": "era",
+   "inicio": 9.528,
+   "fim": 9.768
+  },
+  {
+   "t": "cego.",
+   "inicio": 9.888,
+   "fim": 10.448
+  },
+  {
+   "t": "Isso",
+   "inicio": 10.488,
+   "fim": 10.608
+  },
+  {
+   "t": "ajudava,",
+   "inicio": 10.648,
+   "fim": 11.288
+  },
+  {
+   "t": "porque",
+   "inicio": 11.368,
+   "fim": 11.688
+  },
+  {
+   "t": "quem",
+   "inicio": 11.768,
+   "fim": 11.848
+  },
+  {
+   "t": "me",
+   "inicio": 11.928,
+   "fim": 12.088
+  },
+  {
+   "t": "via",
+   "inicio": 12.208,
+   "fim": 12.328
+  },
+  {
+   "t": "costumava",
+   "inicio": 12.408,
+   "fim": 12.808
+  },
+  {
+   "t": "gritar.",
+   "inicio": 12.888,
+   "fim": 13.528
+  }
+ ]
+}
