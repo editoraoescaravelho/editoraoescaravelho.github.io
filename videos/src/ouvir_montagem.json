@@ -297,5 +297,241 @@
     "pausa": 1.3
    }
   ]
+ },
+ "cena-reu": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "cena-reu",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "cena-reu",
+    "de": "olhos",
+    "pausa": 0.6
+   },
+   {
+    "voz": "cena-reu",
+    "de": "viagem",
+    "pausa": 0.7
+   },
+   {
+    "voz": "cena-reu",
+    "de": "abraco",
+    "pausa": 0.75
+   },
+   {
+    "voz": "cena-reu-assina",
+    "de": "assina",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "cena-vizinha": {
+  "inicio": 0.3,
+  "fim": 0.8,
+  "linha": [
+   {
+    "voz": "cena-vizinha",
+    "de": "carro",
+    "pausa": 0,
+    "ganho": 0.5
+   },
+   {
+    "efeito": "ouvir/drop_002.wav",
+    "ganho": -17,
+    "pausa": 0.35
+   },
+   {
+    "voz": "cena-vizinha",
+    "de": "porta",
+    "pausa": 0.3,
+    "ganho": 2
+   },
+   {
+    "voz": "cena-vizinha",
+    "de": "janela",
+    "pausa": 1.0,
+    "ganho": 3
+   },
+   {
+    "voz": "cena-vizinha",
+    "de": "forma",
+    "pausa": 1.1,
+    "ganho": -2
+   },
+   {
+    "voz": "ouvir-vizinha-narrador",
+    "de": "assina",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "cena-ligacao": {
+  "inicio": 0.15,
+  "fim": 0.7,
+  "linha": [
+   {
+    "efeito": "ouvir/switch_006.wav",
+    "ganho": -20,
+    "pausa": 0
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "alo",
+    "pausa": 0.12
+   },
+   {
+    "voz": "cena-ligacao-chefe",
+    "de": "servico",
+    "pausa": 0.35,
+    "telefone": true
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "vai",
+    "pausa": 0.15,
+    "ganho": 1
+   },
+   {
+    "voz": "cena-ligacao-chefe",
+    "de": "trem",
+    "pausa": 0.35,
+    "telefone": true
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "moldura",
+    "pausa": 0.3,
+    "ganho": 2
+   },
+   {
+    "voz": "cena-ligacao-chefe",
+    "de": "falar",
+    "pausa": 0.05,
+    "telefone": true
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "direito",
+    "pausa": 0.45,
+    "ganho": 6
+   },
+   {
+    "voz": "cena-ligacao-chefe",
+    "de": "minuto",
+    "pausa": 0.3,
+    "telefone": true
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "gregor",
+    "pausa": 0.55
+   },
+   {
+    "efeito": "ouvir/scratch_004.wav",
+    "ganho": -13,
+    "pausa": 0.35,
+    "junto": true,
+    "ritmo": [
+     0,
+     0.11,
+     0.2,
+     0.52,
+     0.6,
+     0.93,
+     1.0,
+     1.08,
+     1.17
+    ],
+    "dura": 1.6
+   },
+   {
+    "efeito": "ouvir/wood_cracking_04.ogg",
+    "ganho": -12,
+    "pausa": 0,
+    "ritmo": [
+     0.05,
+     0.34,
+     0.57,
+     0.98,
+     1.21
+    ],
+    "dura": 1.55
+   },
+   {
+    "voz": "cena-ligacao-chefe",
+    "de": "bicho",
+    "pausa": 0.9,
+    "telefone": true
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "ele",
+    "pausa": 0.5,
+    "ganho": 1.5
+   },
+   {
+    "voz": "cena-ligacao-mae",
+    "de": "descontar",
+    "pausa": 1.5,
+    "ganho": 1
+   },
+   {
+    "voz": "cena-ligacao-chefe",
+    "de": "tarde",
+    "pausa": 1.7,
+    "telefone": true
+   },
+   {
+    "voz": "cena-ligacao-assina",
+    "de": "assina",
+    "pausa": 0.95
+   }
+  ]
+ },
+ "cena-sem-nome": {
+  "inicio": 0.3,
+  "fim": 1.0,
+  "linha": [
+   {
+    "voz": "cena-sem-nome",
+    "de": "porta",
+    "pausa": 0
+   },
+   {
+    "voz": "cena-sem-nome",
+    "de": "entrar",
+    "pausa": 0.55,
+    "ganho": 1
+   },
+   {
+    "voz": "cena-sem-nome",
+    "de": "amigos",
+    "pausa": 0.5
+   },
+   {
+    "voz": "cena-sem-nome-quem",
+    "de": "passos",
+    "pausa": 0.6
+   },
+   {
+    "voz": "cena-sem-nome-quem",
+    "de": "quem",
+    "pausa": 0.45
+   },
+   {
+    "voz": "cena-sem-nome-quem",
+    "de": "nome",
+    "pausa": 0.6
+   },
+   {
+    "voz": "cena-sem-nome",
+    "de": "assina",
+    "pausa": 1.0
+   }
+  ]
  }
 }
