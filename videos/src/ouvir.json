@@ -902,6 +902,55 @@
   {
    "id": "depo-visita",
    "voz": {
+    "id": "S6JRAR6bdDn0imFzAhjA",
+    "nome": "Eduardo J.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "porta",
+     "fala": "Eu esperei a família inteira sair de casa pra ir bater na porta do velho.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "cego",
+     "fala": "Fazia meses que eu morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que ele era cego. Isso ajudava, porque quem me via costumava gritar."
+    },
+    {
+     "id": "entrar",
+     "fala": "Ele perguntou quem era, mas já foi mandando entrar, e ainda pediu desculpa, que sozinho não ia achar nada de comer pra me oferecer. Eu sentei perto do fogo e travei. Tinha pensado tanto naquela conversa, e agora não saía nada.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "amigos",
+     "fala": "Aí ele foi puxando assunto, e eu contei que tava indo procurar uns amigos, gente muito boa, só que eles nunca tinham visto a minha cara e podiam se assustar. Ele quis saber onde esse pessoal morava. Aqui perto, eu falei. E ele disse que então conversava com eles pra mim, se fosse o caso. Era a primeira vez na vida que alguém falava comigo daquele jeito.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "passos",
+     "fala": "Quando eu ouvi os passos da família voltando, agarrei a mão dele e falei tudo de uma vez, que os amigos eram eles, que pelo amor de Deus não me mandasse embora.",
+     "tag": "shy, conversational, telling what happened to him"
+    },
+    {
+     "id": "quem",
+     "fala": "E ele perguntou, meu Deus, mas quem é você?",
+     "tag": "plain, reporting what he asked"
+    },
+    {
+     "id": "nome",
+     "fala": "Eu não sabia responder. Nome, ninguém nunca me deu. Ainda tava pensando no que dizer quando abriram a porta.",
+     "tag": "shy, conversational, telling what happened to him"
+    }
+   ],
+   "_nota": "Eduardo J., escolhido pelo Mestre. 2ª tomada: a tag tímida se repete para a voz não escorregar para narração. Reprova só no agudo do medir_voz.py (-36,2)"
+  },
+  {
+   "id": "depo-visita-danilo",
+   "voz": {
     "id": "hdlvyCxTcLCYJtOS7Kyd",
     "nome": "Danilo",
     "modelo": "eleven_v4",
@@ -942,7 +991,8 @@
      "fala": "Eu não sabia responder. Nome, ninguém nunca me deu. Ainda tava pensando no que dizer quando abriram a porta.",
      "tag": "simple, matter-of-fact"
     }
-   ]
+   ],
+   "_nota": "guardado: som reprovado pelo Mestre em 29/12/2026 (baixa qualidade; reprova no medir_voz.py)"
   },
   {
    "id": "depo-assinas",
