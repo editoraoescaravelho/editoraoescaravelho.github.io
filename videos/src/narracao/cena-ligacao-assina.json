@@ -1,0 +1,65 @@
+{
+ "arquivo": "audio/voz/cena-ligacao-assina.mp3",
+ "duracao": 4.049,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "aca7a5f75c7b",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "assina",
+   "inicio": 0.08,
+   "fim": 4.08,
+   "palavras": [
+    0,
+    8
+   ],
+   "corte": [
+    0.0,
+    4.049
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "A",
+   "inicio": 0.08,
+   "fim": 0.16
+  },
+  {
+   "t": "Metamorfose,",
+   "inicio": 0.24,
+   "fim": 1.28
+  },
+  {
+   "t": "de",
+   "inicio": 1.44,
+   "fim": 1.52
+  },
+  {
+   "t": "Franz",
+   "inicio": 1.6,
+   "fim": 1.84
+  },
+  {
+   "t": "Kafka.",
+   "inicio": 1.88,
+   "fim": 2.6
+  },
+  {
+   "t": "Mais",
+   "inicio": 2.88,
+   "fim": 3.12
+  },
+  {
+   "t": "ou",
+   "inicio": 3.2,
+   "fim": 3.28
+  },
+  {
+   "t": "menos.",
+   "inicio": 3.36,
+   "fim": 4.08
+  }
+ ]
+}

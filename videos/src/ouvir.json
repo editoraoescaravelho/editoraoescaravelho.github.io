@@ -1,5 +1,5 @@
 {
- "_nota": "Roteiros para o Mestre aprovar de ouvido (docs/series/ROTEIROS_PARA_OUVIR.md). Um item por personagem; gravar com gerar_voz.py <id> --tomada 1|2. O arquivo sem -tN é a cópia da tomada escolhida (campo escolhida).",
+ "_nota": "Roteiros para o Mestre aprovar de ouvido (docs/series/ROTEIROS_PARA_OUVIR.md). Um item por personagem. cena-*: 2ª versão, uma tomada (gerar_voz.py <id>). ouvir-*: 1ª versão, reprovada em 29/12/2026 pelo texto, duas tomadas (--tomada 1|2; sem -tN é a cópia da escolhida).",
  "vozes": [
   {
    "id": "ouvir-ligacao-mae",
@@ -503,6 +503,265 @@
     }
    },
    "escolhida": 2
+  },
+  {
+   "id": "cena-reu",
+   "voz": {
+    "id": "SBBEOFzI10tOZSCO0CO1",
+    "nome": "Fernando",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu. Eu fui reparar nisso no dia em que ele voltou da Europa, homem feito, fazia anos que a gente não se via. Ele veio correndo falar comigo, me chamou de papai e tudo, e na mesa só ria, lembrando de quando eu levava ele pro colégio e ele fazia força pra não ir... Eu lembrava. Claro que eu lembrava. Só que eu tava olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    },
+    {
+     "id": "viagem",
+     "fala": "Ele ficou seis meses comigo, bom rapaz. Aí inventou uma viagem pro Egito, pra ver ruína, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá.",
+     "tag": "conversational, matter-of-fact"
+    },
+    {
+     "id": "abraco",
+     "fala": "Depois me deu uma vergonha daquilo... Fui dar um abraço nele e parei no meio do caminho. E ele me olhando, todo agradecido. Achou que era emoção de pai.",
+     "tag": "casual, a bit puzzled"
+    }
+   ]
+  },
+  {
+   "id": "cena-reu-assina",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "assina",
+     "fala": "Dom Casmurro, de Machado de Assis. E aí, era filho dele ou não?",
+     "tag": "casual, low-key"
+    }
+   ]
+  },
+  {
+   "id": "cena-vizinha",
+   "voz": {
+    "id": "PznTnBc8X6pvixs9UkQm",
+    "nome": "Dani",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "carro",
+     "fala": "Amiga, o Camilo acabou de descer do carro na porta da Rita, e o marido dela tá em casa! Eu só vi porque tô aqui na janela de olho nela, que ela pegou minha forma de bolo emprestada já tem mais de mês e nada. Lembra do Camilo? Aquele amigão do Vilela, que só aparecia quando o Vilela tava no escritório... Fazia meses que ele não pisava aqui. E chegou rindo sozinho, menina.",
+     "tag": "amused, gossiping, sending a voice message"
+    },
+    {
+     "id": "porta",
+     "fala": "Peraí, abriram a porta. É o Vilela. Nossa, que cara... Não deu nem oi, só fez assim com a mão, pra ele entrar. Ele já tava esquisito cedo, viu? Eu dei bom dia e ele passou direto por mim.",
+     "tag": "curious, watching"
+    },
+    {
+     "id": "janela",
+     "fala": "Fecharam. Eu achei que ia ter grito, mas não tô ouvindo nada. E a Rita eu não vi hoje, agora que eu tô pensando. Nem a janela ela abriu.",
+     "tag": "distracted, a little thoughtful"
+    },
+    {
+     "id": "forma",
+     "fala": "Ah, quer saber? Vou aproveitar que tá todo mundo em casa e vou lá buscar minha forma.",
+     "tag": "cheerful, brisk"
+    }
+   ]
+  },
+  {
+   "id": "cena-vizinha-assina",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "assina",
+     "fala": "A Cartomante, de Machado de Assis.",
+     "tag": "casual, low-key"
+    }
+   ]
+  },
+  {
+   "id": "cena-ligacao-mae",
+   "voz": {
+    "id": "eabgQyq9no9rW5ZiGiaZ",
+    "nome": "Sirlene Correa",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "alo",
+     "fala": "Alô?",
+     "tag": "friendly, on the phone"
+    },
+    {
+     "id": "vai",
+     "fala": "Ah, bom dia! Vai sim, ele vai. É que ele tá com um probleminha pra levantar da cama.",
+     "tag": "friendly, nervous, chatty"
+    },
+    {
+     "id": "moldura",
+     "fala": "Eu sei... Mas o senhor não pense que ele tava na rua, viu? Esse menino não sai nem de noite, fica em casa estudando horário de trem. Outro dia ele fez uma moldura pra um quadro, ficou a coisa mais linda, levou umas três noites...",
+     "tag": "proud, rambling"
+    },
+    {
+     "id": "direito",
+     "fala": "É que ele não tá falando direito hoje.",
+     "tag": "awkward, polite"
+    },
+    {
+     "id": "gregor",
+     "fala": "Tá bom. Gregor, meu filho... é do serviço. Fala aqui com o moço."
+    },
+    {
+     "id": "ele",
+     "fala": "Não, não... É ele mesmo.",
+     "tag": "simply"
+    },
+    {
+     "id": "descontar",
+     "fala": "Moço? O senhor não vai descontar o dia dele não, né? Que aqui em casa só quem trabalha é ele.",
+     "tag": "polite, worried"
+    }
+   ]
+  },
+  {
+   "id": "cena-ligacao-chefe",
+   "voz": {
+    "id": "EmxmCxRTs2fDFCZkLsFb",
+    "nome": "Marcelo Santoro",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.4
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "servico",
+     "fala": "Bom dia, senhora. Aqui é do serviço do seu filho. Eu queria saber se ele vem hoje.",
+     "tag": "tired, polite, on the phone"
+    },
+    {
+     "id": "trem",
+     "fala": "O trem dele era às cinco, minha senhora."
+    },
+    {
+     "id": "falar",
+     "fala": "Tá, mas eu preciso falar com ele."
+    },
+    {
+     "id": "minuto",
+     "fala": "É só um minutinho."
+    },
+    {
+     "id": "bicho",
+     "fala": "Senhora, tem algum bicho aí perto do telefone?",
+     "tag": "puzzled, polite"
+    },
+    {
+     "id": "tarde",
+     "fala": "E de tarde, ele consegue vir?",
+     "tag": "practical, serious"
+    }
+   ]
+  },
+  {
+   "id": "cena-ligacao-assina",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "assina",
+     "fala": "A Metamorfose, de Franz Kafka. Mais ou menos.",
+     "tag": "casual, low-key"
+    }
+   ]
+  },
+  {
+   "id": "cena-sem-nome",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.25
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "porta",
+     "fala": "Ele esperou a família inteira sair de casa pra ir bater na porta do velho. Fazia meses que morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que o velho era cego. Isso ajudava, porque quem via ele costumava gritar.",
+     "tag": "casual, telling a friend a story"
+    },
+    {
+     "id": "entrar",
+     "fala": "O velho perguntou quem era, mas já foi mandando entrar, e ainda pediu desculpa, que a família tinha saído e ele, sozinho, não ia achar nada de comer pra oferecer. O visitante sentou perto do fogo e travou. Tinha pensado tanto naquela conversa, e agora não saía nada."
+    },
+    {
+     "id": "amigos",
+     "fala": "O velho é que foi puxando assunto, e o visitante acabou contando que estava indo procurar uns amigos, gente muito boa, só que eles nunca tinham visto a cara dele e podiam se assustar. O velho quis saber onde esse pessoal morava. Aqui perto, ele falou. Pois então o velho mesmo conversava com eles, se fosse o caso."
+    },
+    {
+     "id": "passos",
+     "fala": "Aí ele ouviu os passos da família voltando. Agarrou a mão do velho e falou tudo de uma vez, que os amigos eram eles, que pelo amor de Deus não mandasse ele embora.",
+     "tag": "conversational, a little quicker"
+    },
+    {
+     "id": "quem",
+     "fala": "E o velho... meu Deus, mas quem é o senhor?",
+     "tag": "plain, conversational"
+    },
+    {
+     "id": "nome",
+     "fala": "Nome ele não tinha, nunca ninguém deu um, e ainda estava pensando no que dizer quando abriram a porta."
+    },
+    {
+     "id": "assina",
+     "fala": "Frankenstein, de Mary Shelley.",
+     "tag": "casual, low-key"
+    }
+   ]
   }
  ]
 }
