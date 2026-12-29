@@ -85,3 +85,17 @@ Peneira com `videos/scripts/medir_voz.py`: das 113 vozes brasileiras masculinas 
 | sts (não subiu) | Fernando convertido para Betinho (`eleven_multilingual_sts_v2`, `remove_background_noise`) | -39,4 | -26,1 | -30,2 | reprova na pausa | 75 / 47 |
 
 **Danilo reprovado pelo Mestre em 29/12/2026, 16h07** ("muito baixa qualidade, parece que gravei eu mesmo"): pausa -55, agudo -35. O limite do `medir_voz.py` foi apertado para reprovar vozes assim. Trocar voz de personagem agora é em dois passos: trecho curto com 4 vozes limpas para o Mestre escolher de ouvido, e só depois o roteiro inteiro.
+
+## Voz nova para o depo-visita (29/12/2026)
+
+O Mestre reprovou o som do Danilo. Teste com as batidas `porta` e `cego` no `eleven_v4`, já no limite apertado do `medir_voz.py` (pausa abaixo de -65, resto abaixo de -25,5, agudo acima de -32 dB). Peneira: 575 prévias brasileiras masculinas, jovens e de meia-idade; 50 passam com folga (pausa abaixo de -70, agudo acima de -28). **Quem escolhe é o ouvido do Mestre**; o roteiro inteiro ainda não foi gravado. Conversa e teatral são notas de um modelo que ouve áudio, só para comparar (média das rodadas; as notas variam bastante de uma para outra).
+
+| Arquivo | Voz | `voice_id` | pausa | resto | agudo | Resultado | Conversa / teatral |
+|---|---|---|---|---|---|---|---|
+| `visita-voz-b` | Matheus, "Energetic and Dynamic" (high_quality) | `NQmLEqxcRTkWYIYZSYod` | -75,3 | -29,8 | -21,7 | passa | 60 / 47 |
+| `visita-voz-c` | Moisés (professional) | `a0X8AvR2a0T9rs4VOpK7` | -66,2 | -27,3 | -27,6 | passa | 31 / 76 |
+| `visita-voz-f` | Wanderson (professional) | `mjTlh9WZkFQGbv3JBVSP` | -75,7 | -25,8 | -19,2 | passa, resto no limite | 41 / 60 |
+| `visita-voz-g` | Eduardo J., gaúcho (professional) | `S6JRAR6bdDn0imFzAhjA` | -68,9 | -26,8 | -31,4 | passa, agudo no limite | 41 / 65 |
+| a (não subiu) | Marcelo Santoro | `EmxmCxRTs2fDFCZkLsFb` | -55,4 | -28,5 | -23,2 | reprova só na pausa | 28 / 76 |
+| d (não subiu) | Jorge | `gotf0JomgaBfixtlCkBo` | -44,2 | -22,6 | -18,9 | reprova na pausa e no resto | 61 / 41 |
+| e (não subiu) | Diego Matheus | `bWX9XybhBannkUyIQ9Lh` | -62,0 | -28,4 | -15,6 | reprova só na pausa | 31 / 75 |
