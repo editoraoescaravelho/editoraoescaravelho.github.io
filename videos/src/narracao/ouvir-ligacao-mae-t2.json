@@ -1,0 +1,411 @@
+{
+ "arquivo": "audio/voz/ouvir-ligacao-mae-t2.mp3",
+ "duracao": 20.611,
+ "voz": "eabgQyq9no9rW5ZiGiaZ",
+ "modelo": "eleven_v4",
+ "marca": "fc481da9b696",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "alo",
+   "inicio": 0.081,
+   "fim": 0.441,
+   "palavras": [
+    0,
+    1
+   ],
+   "corte": [
+    0.0,
+    0.688
+   ]
+  },
+  {
+   "id": "vai",
+   "inicio": 0.961,
+   "fim": 4.961,
+   "palavras": [
+    1,
+    10
+   ],
+   "corte": [
+    0.688,
+    4.936
+   ]
+  },
+  {
+   "id": "virar",
+   "inicio": 5.201,
+   "fim": 8.601,
+   "palavras": [
+    10,
+    23
+   ],
+   "corte": [
+    4.936,
+    8.625
+   ]
+  },
+  {
+   "id": "entender",
+   "inicio": 8.961,
+   "fim": 11.401,
+   "palavras": [
+    23,
+    33
+   ],
+   "corte": [
+    8.625,
+    11.419
+   ]
+  },
+  {
+   "id": "filho",
+   "inicio": 11.908,
+   "fim": 13.607,
+   "palavras": [
+    33,
+    38
+   ],
+   "corte": [
+    11.419,
+    13.447
+   ]
+  },
+  {
+   "id": "bomdia",
+   "inicio": 13.681,
+   "fim": 14.887,
+   "palavras": [
+    38,
+    41
+   ],
+   "corte": [
+    13.447,
+    14.744
+   ]
+  },
+  {
+   "id": "responsavel",
+   "inicio": 14.961,
+   "fim": 16.728,
+   "palavras": [
+    41,
+    45
+   ],
+   "corte": [
+    14.744,
+    16.59
+   ]
+  },
+  {
+   "id": "descontar",
+   "inicio": 16.801,
+   "fim": 20.641,
+   "palavras": [
+    45,
+    59
+   ],
+   "corte": [
+    16.59,
+    20.611
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Alô?",
+   "inicio": 0.081,
+   "fim": 0.441
+  },
+  {
+   "t": "Ele",
+   "inicio": 0.961,
+   "fim": 1.121
+  },
+  {
+   "t": "vai!",
+   "inicio": 1.201,
+   "fim": 1.761
+  },
+  {
+   "t": "Ele",
+   "inicio": 1.921,
+   "fim": 2.081
+  },
+  {
+   "t": "só",
+   "inicio": 2.161,
+   "fim": 2.281
+  },
+  {
+   "t": "tá...",
+   "inicio": 2.321,
+   "fim": 3.001
+  },
+  {
+   "t": "com",
+   "inicio": 3.121,
+   "fim": 3.201
+  },
+  {
+   "t": "dificuldade",
+   "inicio": 3.281,
+   "fim": 3.921
+  },
+  {
+   "t": "pra",
+   "inicio": 4.001,
+   "fim": 4.081
+  },
+  {
+   "t": "levantar.",
+   "inicio": 4.161,
+   "fim": 4.961
+  },
+  {
+   "t": "É",
+   "inicio": 5.201,
+   "fim": 5.241
+  },
+  {
+   "t": "que",
+   "inicio": 5.281,
+   "fim": 5.308
+  },
+  {
+   "t": "ele",
+   "inicio": 5.334,
+   "fim": 5.361
+  },
+  {
+   "t": "acordou",
+   "inicio": 5.441,
+   "fim": 5.761
+  },
+  {
+   "t": "de",
+   "inicio": 5.841,
+   "fim": 5.881
+  },
+  {
+   "t": "barriga",
+   "inicio": 5.921,
+   "fim": 6.241
+  },
+  {
+   "t": "pra",
+   "inicio": 6.361,
+   "fim": 6.481
+  },
+  {
+   "t": "cima",
+   "inicio": 6.561,
+   "fim": 6.801
+  },
+  {
+   "t": "e",
+   "inicio": 6.881,
+   "fim": 6.961
+  },
+  {
+   "t": "não",
+   "inicio": 7.041,
+   "fim": 7.201
+  },
+  {
+   "t": "tá",
+   "inicio": 7.281,
+   "fim": 7.361
+  },
+  {
+   "t": "conseguindo",
+   "inicio": 7.441,
+   "fim": 7.921
+  },
+  {
+   "t": "virar.",
+   "inicio": 8.041,
+   "fim": 8.601
+  },
+  {
+   "t": "Hoje",
+   "inicio": 8.961,
+   "fim": 9.121
+  },
+  {
+   "t": "o",
+   "inicio": 9.161,
+   "fim": 9.201
+  },
+  {
+   "t": "senhor",
+   "inicio": 9.281,
+   "fim": 9.521
+  },
+  {
+   "t": "não",
+   "inicio": 9.561,
+   "fim": 9.761
+  },
+  {
+   "t": "vai",
+   "inicio": 9.841,
+   "fim": 9.921
+  },
+  {
+   "t": "entender",
+   "inicio": 10.041,
+   "fim": 10.401
+  },
+  {
+   "t": "o",
+   "inicio": 10.441,
+   "fim": 10.481
+  },
+  {
+   "t": "que",
+   "inicio": 10.508,
+   "fim": 10.534
+  },
+  {
+   "t": "ele",
+   "inicio": 10.561,
+   "fim": 10.721
+  },
+  {
+   "t": "fala.",
+   "inicio": 10.801,
+   "fim": 11.401
+  },
+  {
+   "t": "Filho.",
+   "inicio": 11.908,
+   "fim": 12.428
+  },
+  {
+   "t": "É",
+   "inicio": 12.454,
+   "fim": 12.481
+  },
+  {
+   "t": "o",
+   "inicio": 12.521,
+   "fim": 12.561
+  },
+  {
+   "t": "seu",
+   "inicio": 12.601,
+   "fim": 12.801
+  },
+  {
+   "t": "chefe.",
+   "inicio": 12.881,
+   "fim": 13.607
+  },
+  {
+   "t": "Ele",
+   "inicio": 13.681,
+   "fim": 13.841
+  },
+  {
+   "t": "deu",
+   "inicio": 13.881,
+   "fim": 14.001
+  },
+  {
+   "t": "bom-dia.",
+   "inicio": 14.041,
+   "fim": 14.887
+  },
+  {
+   "t": "Mas",
+   "inicio": 14.961,
+   "fim": 15.041
+  },
+  {
+   "t": "é",
+   "inicio": 15.201,
+   "fim": 15.241
+  },
+  {
+   "t": "muito",
+   "inicio": 15.281,
+   "fim": 15.521
+  },
+  {
+   "t": "responsável!",
+   "inicio": 15.801,
+   "fim": 16.728
+  },
+  {
+   "t": "O",
+   "inicio": 16.801,
+   "fim": 16.841
+  },
+  {
+   "t": "senhor",
+   "inicio": 16.881,
+   "fim": 17.041
+  },
+  {
+   "t": "não",
+   "inicio": 17.121,
+   "fim": 17.201
+  },
+  {
+   "t": "vai",
+   "inicio": 17.228,
+   "fim": 17.281
+  },
+  {
+   "t": "descontar,",
+   "inicio": 17.361,
+   "fim": 17.881
+  },
+  {
+   "t": "né?",
+   "inicio": 17.921,
+   "fim": 18.521
+  },
+  {
+   "t": "É",
+   "inicio": 18.561,
+   "fim": 18.641
+  },
+  {
+   "t": "que",
+   "inicio": 18.681,
+   "fim": 18.721
+  },
+  {
+   "t": "aqui",
+   "inicio": 18.801,
+   "fim": 18.881
+  },
+  {
+   "t": "em",
+   "inicio": 18.961,
+   "fim": 19.041
+  },
+  {
+   "t": "casa",
+   "inicio": 19.081,
+   "fim": 19.361
+  },
+  {
+   "t": "só",
+   "inicio": 19.441,
+   "fim": 19.601
+  },
+  {
+   "t": "ele",
+   "inicio": 19.681,
+   "fim": 19.841
+  },
+  {
+   "t": "trabalha.",
+   "inicio": 19.921,
+   "fim": 20.641
+  }
+ ]
+}

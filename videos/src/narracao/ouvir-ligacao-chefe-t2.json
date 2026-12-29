@@ -1,0 +1,283 @@
+{
+ "arquivo": "audio/voz/ouvir-ligacao-chefe-t2.mp3",
+ "duracao": 12.669,
+ "voz": "EmxmCxRTs2fDFCZkLsFb",
+ "modelo": "eleven_v4",
+ "marca": "3620def51521",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "bomdia",
+   "inicio": 0.083,
+   "fim": 3.283,
+   "palavras": [
+    0,
+    9
+   ],
+   "corte": [
+    0.0,
+    3.215
+   ]
+  },
+  {
+   "id": "cinco",
+   "inicio": 3.603,
+   "fim": 6.563,
+   "palavras": [
+    9,
+    18
+   ],
+   "corte": [
+    3.215,
+    6.56
+   ]
+  },
+  {
+   "id": "linha",
+   "inicio": 6.803,
+   "fim": 7.769,
+   "palavras": [
+    18,
+    22
+   ],
+   "corte": [
+    6.56,
+    7.635
+   ]
+  },
+  {
+   "id": "senhora",
+   "inicio": 7.843,
+   "fim": 8.73,
+   "palavras": [
+    22,
+    24
+   ],
+   "corte": [
+    7.635,
+    8.61
+   ]
+  },
+  {
+   "id": "isso",
+   "inicio": 8.803,
+   "fim": 9.85,
+   "palavras": [
+    24,
+    28
+   ],
+   "corte": [
+    8.61,
+    9.663
+   ]
+  },
+  {
+   "id": "bicho",
+   "inicio": 9.923,
+   "fim": 11.049,
+   "palavras": [
+    28,
+    32
+   ],
+   "corte": [
+    9.663,
+    10.918
+   ]
+  },
+  {
+   "id": "assim",
+   "inicio": 11.125,
+   "fim": 12.725,
+   "palavras": [
+    32,
+    36
+   ],
+   "corte": [
+    10.918,
+    12.669
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Bom",
+   "inicio": 0.083,
+   "fim": 0.243
+  },
+  {
+   "t": "dia.",
+   "inicio": 0.403,
+   "fim": 0.763
+  },
+  {
+   "t": "É",
+   "inicio": 0.963,
+   "fim": 1.003
+  },
+  {
+   "t": "da",
+   "inicio": 1.043,
+   "fim": 1.203
+  },
+  {
+   "t": "firma.",
+   "inicio": 1.243,
+   "fim": 1.763
+  },
+  {
+   "t": "Seu",
+   "inicio": 1.923,
+   "fim": 2.083
+  },
+  {
+   "t": "filho",
+   "inicio": 2.163,
+   "fim": 2.323
+  },
+  {
+   "t": "não",
+   "inicio": 2.35,
+   "fim": 2.403
+  },
+  {
+   "t": "apareceu.",
+   "inicio": 2.483,
+   "fim": 3.283
+  },
+  {
+   "t": "Cinco",
+   "inicio": 3.603,
+   "fim": 4.003
+  },
+  {
+   "t": "anos",
+   "inicio": 4.163,
+   "fim": 4.323
+  },
+  {
+   "t": "sem",
+   "inicio": 4.403,
+   "fim": 4.483
+  },
+  {
+   "t": "uma",
+   "inicio": 4.563,
+   "fim": 4.883
+  },
+  {
+   "t": "falta,",
+   "inicio": 4.963,
+   "fim": 5.363
+  },
+  {
+   "t": "e",
+   "inicio": 5.443,
+   "fim": 5.483
+  },
+  {
+   "t": "me",
+   "inicio": 5.523,
+   "fim": 5.603
+  },
+  {
+   "t": "falta",
+   "inicio": 5.683,
+   "fim": 5.923
+  },
+  {
+   "t": "hoje?",
+   "inicio": 6.003,
+   "fim": 6.563
+  },
+  {
+   "t": "Põe",
+   "inicio": 6.803,
+   "fim": 6.923
+  },
+  {
+   "t": "ele",
+   "inicio": 6.963,
+   "fim": 7.043
+  },
+  {
+   "t": "na",
+   "inicio": 7.123,
+   "fim": 7.203
+  },
+  {
+   "t": "linha.",
+   "inicio": 7.283,
+   "fim": 7.769
+  },
+  {
+   "t": "Minha",
+   "inicio": 7.843,
+   "fim": 8.003
+  },
+  {
+   "t": "senhora.",
+   "inicio": 8.083,
+   "fim": 8.73
+  },
+  {
+   "t": "O",
+   "inicio": 8.803,
+   "fim": 8.883
+  },
+  {
+   "t": "que",
+   "inicio": 8.963,
+   "fim": 9.043
+  },
+  {
+   "t": "foi",
+   "inicio": 9.123,
+   "fim": 9.243
+  },
+  {
+   "t": "isso?",
+   "inicio": 9.283,
+   "fim": 9.85
+  },
+  {
+   "t": "Isso",
+   "inicio": 9.923,
+   "fim": 10.083
+  },
+  {
+   "t": "é",
+   "inicio": 10.163,
+   "fim": 10.216
+  },
+  {
+   "t": "um",
+   "inicio": 10.27,
+   "fim": 10.323
+  },
+  {
+   "t": "bicho.",
+   "inicio": 10.403,
+   "fim": 11.049
+  },
+  {
+   "t": "Ele",
+   "inicio": 11.125,
+   "fim": 11.525
+  },
+  {
+   "t": "consegue",
+   "inicio": 11.645,
+   "fim": 12.005
+  },
+  {
+   "t": "vir",
+   "inicio": 12.085,
+   "fim": 12.165
+  },
+  {
+   "t": "assim?",
+   "inicio": 12.285,
+   "fim": 12.725
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "_nota": "Roteiros para o Mestre aprovar de ouvido (docs/series/ROTEIROS_PARA_OUVIR.md). Um item por personagem; gravar com gerar_voz.py <id> --tomada 1|2. O arquivo sem -tN é a cópia da tomada escolhida (campo escolhida).",
+ "vozes": [
+  {
+   "id": "ouvir-ligacao-mae",
+   "voz": {
+    "id": "eabgQyq9no9rW5ZiGiaZ",
+    "nome": "Sirlene Correa",
+    "modelo": "eleven_v4"
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "alo",
+     "fala": "Alô?"
+    },
+    {
+     "id": "vai",
+     "fala": "Ele vai! Ele só tá... com dificuldade pra levantar."
+    },
+    {
+     "id": "virar",
+     "fala": "É que ele acordou de barriga pra cima e não tá conseguindo virar."
+    },
+    {
+     "id": "entender",
+     "fala": "Hoje o senhor não vai entender o que ele fala."
+    },
+    {
+     "id": "filho",
+     "fala": "Filho. É o seu chefe."
+    },
+    {
+     "id": "bomdia",
+     "fala": "Ele deu bom-dia."
+    },
+    {
+     "id": "responsavel",
+     "fala": "Mas é muito responsável!"
+    },
+    {
+     "id": "descontar",
+     "fala": "O senhor não vai descontar, né? É que aqui em casa só ele trabalha."
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "aflita e contida, educada demais",
+     "tags": {
+      "alo": "polite, on the phone",
+      "vai": "worried, polite",
+      "filho": "gently, calling her son",
+      "bomdia": "polite, relieved",
+      "descontar": "worried, embarrassed"
+     },
+     "ajustes": {
+      "stability": 0.5
+     }
+    },
+    "2": {
+     "entrega": "mais nervosa, atropelando a desculpa",
+     "tags": {
+      "alo": "on the phone, conversational",
+      "vai": "nervous, making excuses",
+      "entender": "embarrassed",
+      "filho": "calling to her son in the next room",
+      "bomdia": "matter-of-fact, polite",
+      "responsavel": "hurried, defending him",
+      "descontar": "anxious, polite"
+     },
+     "ajustes": {
+      "stability": 0.2
+     }
+    }
+   },
+   "escolhida": 2
+  },
+  {
+   "id": "ouvir-ligacao-chefe",
+   "voz": {
+    "id": "EmxmCxRTs2fDFCZkLsFb",
+    "nome": "Marcelo Santoro",
+    "modelo": "eleven_v4"
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "bomdia",
+     "fala": "Bom dia. É da firma. Seu filho não apareceu."
+    },
+    {
+     "id": "cinco",
+     "fala": "Cinco anos sem uma falta, e me falta hoje?"
+    },
+    {
+     "id": "linha",
+     "fala": "Põe ele na linha."
+    },
+    {
+     "id": "senhora",
+     "fala": "Minha senhora."
+    },
+    {
+     "id": "isso",
+     "fala": "O que foi isso?"
+    },
+    {
+     "id": "bicho",
+     "fala": "Isso é um bicho."
+    },
+    {
+     "id": "assim",
+     "fala": "Ele consegue vir assim?"
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "cansado e seco, de quem já ligou para dez casas",
+     "tags": {
+      "bomdia": "tired, bureaucratic",
+      "senhora": "tired, impatient",
+      "isso": "puzzled",
+      "bicho": "flat",
+      "assim": "matter-of-fact, practical"
+     },
+     "ajustes": {
+      "stability": 0.5
+     }
+    },
+    "2": {
+     "entrega": "mais conversa, suspirando por dentro",
+     "tags": {
+      "bomdia": "conversational, bored, on the phone",
+      "cinco": "weary",
+      "senhora": "running out of patience",
+      "isso": "confused, low-key",
+      "bicho": "stating the obvious",
+      "assim": "hesitant, practical, serious"
+     },
+     "ajustes": {
+      "stability": 0.2
+     }
+    }
+   },
+   "escolhida": 1
+  },
+  {
+   "id": "ouvir-ligacao-narrador",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4"
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "assina",
+     "fala": "A Metamorfose, de Franz Kafka. Mais ou menos."
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "seco",
+     "tags": {
+      "assina": "dry, matter-of-fact"
+     },
+     "ajustes": {
+      "stability": 0.5
+     }
+    },
+    "2": {
+     "entrega": "seco, com o mais ou menos admitido depois de um fôlego",
+     "tags": {
+      "assina": "casual, low-key, deadpan"
+     },
+     "entonacao": {
+      "assina": "A Metamorfose, de Franz Kafka... Mais ou menos."
+     },
+     "ajustes": {
+      "stability": 0.2
+     }
+    }
+   },
+   "escolhida": 2
+  },
+  {
+   "id": "ouvir-sem-nome-narrador",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4"
+   },
+   "separador": " ",
+   "roteiro": [
+    {
+     "id": "filho",
+     "fala": "Um estudante passou quase dois anos fazendo um filho. Sozinho, trancado num quarto."
+    },
+    {
+     "id": "feio",
+     "fala": "Escolheu pedaço por pedaço, pra ele sair bonito. Só que, na noite em que o filho abriu os olhos, o pai achou feio... e saiu correndo."
+    },
+    {
+     "id": "mao",
+     "fala": "O filho foi atrás. Achou o pai na cama e estendeu a mão. O pai fugiu de casa."
+    },
+    {
+     "id": "parede",
+     "fala": "Então ele foi viver escondido, encostado na casa de uma família. Aprendeu a falar ouvindo pela parede. De noite buscava lenha e deixava na porta deles."
+    },
+    {
+     "id": "velho",
+     "fala": "Um dia criou coragem e entrou. Só o velho estava em casa. O velho era cego, e tratou ele bem."
+    },
+    {
+     "id": "pau",
+     "fala": "Mas aí o resto da família chegou, e bateram nele com um pau."
+    },
+    {
+     "id": "matou",
+     "fala": "Depois disso, ele matou."
+    },
+    {
+     "id": "igual",
+     "fala": "E mesmo assim voltou pro pai, e pediu uma coisa só: alguém igual a ele. O pai prometeu. Quando já estava fazendo, ele viu o filho na janela... e rasgou tudo."
+    },
+    {
+     "id": "nome",
+     "fala": "Em todo esse tempo, o pai nunca deu um nome pra ele."
+    },
+    {
+     "id": "todos",
+     "fala": "Por isso, até hoje, todo mundo chama ele pelo nome do pai."
+    },
+    {
+     "id": "fim",
+     "fala": "Frankenstein."
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "conversa baixa, contando um caso, quase sem relevo",
+     "tags": {
+      "filho": "casual, low-key",
+      "matou": "flat",
+      "fim": "plain, matter-of-fact"
+     },
+     "ajustes": {
+      "stability": 0.3
+     }
+    },
+    "2": {
+     "entrega": "mais solto, de mesa de bar, com pequenas hesitações",
+     "tags": {
+      "filho": "conversational, relaxed",
+      "feio": "casual",
+      "mao": "quiet, unhurried",
+      "velho": "casual, a little warmer",
+      "pau": "matter-of-fact",
+      "matou": "low-key",
+      "igual": "conversational",
+      "nome": "thoughtful",
+      "fim": "casual, plain"
+     },
+     "entonacao": {
+      "filho": "Um estudante... passou quase dois anos fazendo um filho. Sozinho, trancado num quarto.",
+      "velho": "Um dia, criou coragem e entrou. Só o velho estava em casa. O velho era cego... e tratou ele bem.",
+      "matou": "Depois disso... ele matou.",
+      "todos": "Por isso, até hoje... todo mundo chama ele pelo nome do pai."
+     },
+     "ajustes": {
+      "stability": 0.25
+     }
+    }
+   },
+   "escolhida": 2
+  },
+  {
+   "id": "ouvir-reu-bentinho",
+   "voz": {
+    "id": "zoe2cQFqDDW4DteHDEWI",
+    "nome": "Manoel Lopes",
+    "modelo": "eleven_v4"
+   },
+   "separador": " ",
+   "roteiro": [
+    {
+     "id": "jantei",
+     "fala": "Doutor, no dia em que eu soube da morte do menino, eu jantei bem. Fui até ao teatro. Pode anotar, que isso conta a meu favor."
+    },
+    {
+     "id": "mar",
+     "fala": "Ciumento? Fui, sim. De vizinho, de par de valsa... Do mar, uma vez. Ela ficou olhando pro mar enquanto eu falava."
+    },
+    {
+     "id": "enterro",
+     "fala": "Mas aí morreu o meu melhor amigo. E no enterro ela olhou pro caixão... de um jeito. Eu vi."
+    },
+    {
+     "id": "cara",
+     "fala": "Então o menino foi crescendo, e foi ficando com a cara dele."
+    },
+    {
+     "id": "acusada",
+     "fala": "Ela me pediu: diz do que é que eu sou acusada, que eu me defendo. Eu respondi que tem coisa que não se diz."
+    },
+    {
+     "id": "suica",
+     "fala": "Deixei os dois na Suíça. Ela escrevia, com saudade, pedindo que eu fosse. E eu fui, doutor! Fui duas vezes. Só não passei na casa dela."
+    },
+    {
+     "id": "morreu",
+     "fala": "Morreu por lá."
+    },
+    {
+     "id": "papai",
+     "fala": "Anos depois me aparece o rapaz, correndo, me chamando de papai. Eu paguei uma viagem pra ele. Pra bem longe."
+    },
+    {
+     "id": "prova",
+     "fala": "Prova? Não. Prova eu não tenho."
+    },
+    {
+     "id": "fome",
+     "fala": "Mas o senhor há de concordar comigo... quem tem culpa perde a fome."
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "calmo e cortês, seguro",
+     "tags": {
+      "jantei": "calm, polite, self-assured",
+      "morreu": "flat",
+      "papai": "calm",
+      "fome": "calm, reasonable"
+     },
+     "ajustes": {
+      "stability": 0.5
+     }
+    },
+    "2": {
+     "entrega": "mais conversa, quase íntimo do delegado, com um orgulho discreto",
+     "tags": {
+      "jantei": "conversational, composed",
+      "mar": "mildly amused, unhurried",
+      "enterro": "serious, composed",
+      "suica": "pleased with himself",
+      "morreu": "indifferent",
+      "papai": "matter-of-fact",
+      "fome": "confiding, reasonable"
+     },
+     "ajustes": {
+      "stability": 0.25
+     }
+    }
+   }
+  },
+  {
+   "id": "ouvir-reu-narrador",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4"
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "assina",
+     "fala": "Bentinho, de Dom Casmurro. Culpado ou inocente?"
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "seco",
+     "tags": {
+      "assina": "dry, matter-of-fact"
+     },
+     "ajustes": {
+      "stability": 0.5
+     }
+    },
+    "2": {
+     "entrega": "seco, a pergunta como quem pergunta mesmo",
+     "tags": {
+      "assina": "casual, low-key"
+     },
+     "ajustes": {
+      "stability": 0.2
+     }
+    }
+   }
+  },
+  {
+   "id": "ouvir-vizinha-vizinha",
+   "voz": {
+    "id": "PznTnBc8X6pvixs9UkQm",
+    "nome": "Dani",
+    "modelo": "eleven_v4"
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "msg1",
+     "fala": "Amiga, isso morre aqui, tá? Sabe a Rita, do Vilela? Tá com o Camilo. O Camilo, menina! O melhor amigo do marido! Foi o Vilela que cuidou do enterro da mãe dele!"
+    },
+    {
+     "id": "msg2",
+     "fala": "Calma, que piora. Começou a chegar carta anônima pro Camilo, dizendo que todo mundo já sabe. Ele ficou com medo e parou de ir lá. Só que a Rita achou que ele tinha enjoado dela... e foi perguntar pra uma cartomante! A mulher falou que ele ama, pra ela ficar tranquila. E ela ficou!"
+    },
+    {
+     "id": "msg3",
+     "fala": "Amiga, é agora. O marido mandou um bilhete pro Camilo: vem já, já, aqui em casa. Ele veio morrendo de medo, mas no caminho parou onde? Na cartomante! A mesma! E ela falou que o marido não sabe de nada. Ele pagou cinco vezes o preço, de tão feliz."
+    },
+    {
+     "id": "porta",
+     "fala": "Chegou. Tá rindo, menina! O Vilela abriu a porta..."
+    },
+    {
+     "id": "rita",
+     "fala": "Ué. Cadê a Rita?"
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "fofoca rápida, se divertindo, sem teatro",
+     "tags": {
+      "msg1": "amused, fast, gossiping with a friend",
+      "msg2": "fast, enjoying the story",
+      "msg3": "excited, fast",
+      "porta": "watching, amused",
+      "rita": "puzzled, no longer amused"
+     },
+     "ajustes": {
+      "stability": 0.4
+     }
+    },
+    "2": {
+     "entrega": "mais solta e acelerada, quase rindo",
+     "tags": {
+      "msg1": "conversational, rushed, gossiping",
+      "msg2": "rushed, delighted",
+      "msg3": "rushed, thrilled",
+      "porta": "fast, amused",
+      "rita": "slowly, serious, confused"
+     },
+     "ajustes": {
+      "stability": 0.2
+     }
+    }
+   }
+  },
+  {
+   "id": "ouvir-vizinha-narrador",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4"
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "assina",
+     "fala": "A Cartomante, de Machado de Assis."
+    }
+   ],
+   "tomadas": {
+    "1": {
+     "entrega": "seco",
+     "tags": {
+      "assina": "dry, matter-of-fact"
+     },
+     "ajustes": {
+      "stability": 0.5
+     }
+    },
+    "2": {
+     "entrega": "seco, mais conversa",
+     "tags": {
+      "assina": "casual, low-key"
+     },
+     "ajustes": {
+      "stability": 0.2
+     }
+    }
+   }
+  }
+ ]
+}
