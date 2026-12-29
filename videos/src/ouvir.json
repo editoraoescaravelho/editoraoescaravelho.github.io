@@ -699,6 +699,25 @@
    ]
   },
   {
+   "id": "cena-ligacao-chefe-trem",
+   "_nota": "substitui a batida trem de cena-ligacao-chefe ('às cinco' saía engolido)",
+   "voz": {
+    "id": "EmxmCxRTs2fDFCZkLsFb",
+    "nome": "Marcelo Santoro",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.4
+    }
+   },
+   "roteiro": [
+    {
+     "id": "trem",
+     "fala": "Mas o trem dele era o das cinco, minha senhora.",
+     "tag": "tired, polite, unhurried, on the phone"
+    }
+   ]
+  },
+  {
    "id": "cena-ligacao-assina",
    "voz": {
     "id": "09A6pRiVqoyvb0aGCjup",
