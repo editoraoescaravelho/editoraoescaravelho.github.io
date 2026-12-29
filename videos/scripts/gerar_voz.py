@@ -24,7 +24,8 @@ ident = args[0]
 candidatos = (json.loads((raiz / "src" / "pontes.json").read_text())["pontes"] + json.loads((raiz / "src" / "reels.json").read_text())["reels"]
               + json.loads((raiz / "src" / "documentarios.json").read_text())["documentarios"]
               + json.loads((raiz / "src" / "alcance.json").read_text())["reels"]
-              + json.loads((raiz / "src" / "anuncios.json").read_text())["anuncios"])
+              + json.loads((raiz / "src" / "anuncios.json").read_text())["anuncios"]
+              + json.loads((raiz / "src" / "julgamentos.json").read_text())["episodios"])
 ponte = next(p for p in candidatos if p["id"] == ident)
 voz = args[args.index("--voz") + 1] if "--voz" in args else ponte["voz"]["id"]
 modelo = ponte["voz"].get("modelo", "eleven_v3")
@@ -49,6 +50,15 @@ if "--abertura" in args:
 for b in roteiro:
     if "entonacao" in b and len(b["entonacao"].split()) != len(b["fala"].split()):
         sys.exit(f"entonacao da batida {b['id']} precisa ter as mesmas palavras da fala")
+# --tomada <n>: grava uma das tomadas (julgamentos.json › tomadas: tag de entrega e ajustes da voz) em <id>-t<n>, para escolher
+tomada = ponte.get("tomadas", {}).get(args[args.index("--tomada") + 1]) if "--tomada" in args else None
+if tomada:
+    ident = f"{ident}-t{args[args.index('--tomada') + 1]}"
+    if tomada.get("tag"):
+        roteiro = [{**roteiro[0], "tag": tomada["tag"]}] + roteiro[1:]
+    # a tomada pode trazer pontuação e tags próprias por batida (as palavras são sempre as mesmas)
+    roteiro = [{**b, **({"entonacao": tomada["entonacao"][b["id"]]} if b["id"] in tomada.get("entonacao", {}) else {}),
+                **({"tag": tomada["tags"][b["id"]]} if b["id"] in tomada.get("tags", {}) else {})} for b in roteiro]
 # tags de entrega do eleven_v4/v3 (pontes.json › roteiro › tag): valem até a próxima, então só onde a entrega muda
 if any("whisper" in str(b.get("tag", "")).lower() for b in roteiro):
     sys.exit("tag 'whispers' vetada pelo Mestre (15/12/2026): sem cochicho na narração")
@@ -63,13 +73,17 @@ if indice.exists() and mp3.exists() and "--refazer" not in args and json.loads(i
     sys.exit(0)
 
 corpo = {"text": texto, "model_id": modelo, "language_code": "pt"}
+if tomada and tomada.get("ajustes"):
+    corpo["voice_settings"] = tomada["ajustes"]
 if proxima:
     corpo["next_text"] = proxima  # entonação de quem continua a frase seguinte, não de quem encerra
 r = subprocess.run(
-    ["curl", "-sf", "-X", "POST", f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps?output_format=mp3_44100_128",
+    ["curl", "-s", "--fail-with-body", "-X", "POST", f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps?output_format=mp3_44100_128",
      "-H", f"xi-api-key: {os.environ.get('ELEVENLABS_API_KEY', 'proxy')}", "-H", "Content-Type: application/json", "-d", json.dumps(corpo)],
-    capture_output=True, check=True,
+    capture_output=True,
 )
+if r.returncode:
+    sys.exit("ElevenLabs recusou: " + r.stdout.decode()[:400])
 resp = json.loads(r.stdout)
 # o áudio fica exatamente como o ElevenLabs entregou: sem acelerar, sem nivelar, sem recomprimir
 # (acelerar por software e recomprimir deixavam resíduo metálico; o ritmo vem da pontuação do roteiro)
@@ -96,7 +110,14 @@ for c, a, b in zip(chars, ini, fim):
 if atual:
     palavras.append({"t": atual, "inicio": round(t0, 3), "fim": round(tf, 3)})
 # as tags [..] não são faladas: saem da lista de palavras
-palavras = [w for w in palavras if not (w["t"].startswith("[") or w["t"].endswith("]"))]
+limpas, dentro = [], False
+for w in palavras:
+    dentro = dentro or w["t"].startswith("[")
+    if not dentro:
+        limpas.append(w)
+    if w["t"].endswith("]"):
+        dentro = False
+palavras = limpas
 # batidas: conta as palavras de cada fala (o texto falado pode vir normalizado, mas a contagem de palavras se mantém)
 batidas, k = [], 0
 for b in roteiro:

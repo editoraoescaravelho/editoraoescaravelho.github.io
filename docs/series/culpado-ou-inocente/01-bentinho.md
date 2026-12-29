@@ -32,6 +32,9 @@ Se ninguém votar, o episódio 2 abre dizendo isso ("Ninguém votou: o réu foi 
 - Entrega de conversa, com pausa antes de "Agora, a prova" e depois de "é ele". Sem tag de cochicho. Gravar 3 tomadas e escolher a mais falada, menos anunciada.
 - **Gravar a voz primeiro e subir no main**: o coordenador põe o ambiente (sala real, gravada) por cima e devolve o arquivo pronto. A voz crua fica intacta em `public/audio/voz/`.
 - Folga de 0,3 s antes da primeira palavra.
+- **Gravada em 29/12: escolhida a tomada 4** (seis gravadas; ficaram a 3, a 4 e a 6, a reserva). Como foi escolhida: cada tomada foi ouvida às cegas por um modelo de áudio, várias vezes, com notas de "conversa" e "locução"; a 4 teve 86 e 45, a 6 teve 84 e 57, a 3 teve 76 e 59, as descartadas ficaram perto de 35 e 90. Falta o ouvido do Mestre.
+- Arquivos: voz crua em `videos/public/audio/voz/reu-bentinho.mp3`; **para o ambiente de sala, usar `videos/public/audio/voz/reu-bentinho-montada.wav`** (58 s, 48 kHz, já com a folga e as pausas; nenhum tratamento). Devolver com a mesma duração, em `reu-bentinho-sala.wav`. Tempos no vídeo, por batida e por palavra: `videos/src/narracao/reu-bentinho-video.json`. Refazer: `scripts/montar_voz_julgamento.py`.
+- Tempos no vídeo (s): crime 0,38 · réu 4,53 · promessa 9,81 · acusação 12,87 · defesa 24,68 · prova 32,35 · semelhança 41,01 · virada 44,45 · "um advogado" 49,5 · voto 51,15 · fim da fala 55,80 · fim do vídeo 58,0.
 
 ## Imagem
 Vetor, no nível do Krakatit e do Twain, sem corte seco. Paleta própria da série, para reconhecer de longe: vinho escuro, pergaminho, latão, preto quente. Nada do azul e laranja do Krakatit.
