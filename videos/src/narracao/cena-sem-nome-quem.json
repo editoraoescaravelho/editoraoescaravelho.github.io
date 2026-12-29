@@ -1,0 +1,361 @@
+{
+ "arquivo": "audio/voz/cena-sem-nome-quem.mp3",
+ "duracao": 20.976,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_multilingual_v2",
+ "marca": "32fb3f4bf2bf",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "passos",
+   "inicio": 0.035,
+   "fim": 10.426,
+   "palavras": [
+    0,
+    33
+   ],
+   "corte": [
+    0.0,
+    10.531
+   ]
+  },
+  {
+   "id": "quem",
+   "inicio": 10.751,
+   "fim": 14.269,
+   "palavras": [
+    33,
+    43
+   ],
+   "corte": [
+    10.531,
+    14.395
+   ]
+  },
+  {
+   "id": "nome",
+   "inicio": 14.71,
+   "fim": 20.736,
+   "palavras": [
+    43,
+    62
+   ],
+   "corte": [
+    14.395,
+    20.976
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Aí",
+   "inicio": 0.035,
+   "fim": 0.325
+  },
+  {
+   "t": "ele",
+   "inicio": 0.372,
+   "fim": 0.522
+  },
+  {
+   "t": "ouviu",
+   "inicio": 0.557,
+   "fim": 0.813
+  },
+  {
+   "t": "os",
+   "inicio": 0.836,
+   "fim": 0.929
+  },
+  {
+   "t": "passos",
+   "inicio": 1.022,
+   "fim": 1.335
+  },
+  {
+   "t": "da",
+   "inicio": 1.37,
+   "fim": 1.44
+  },
+  {
+   "t": "família",
+   "inicio": 1.498,
+   "fim": 1.846
+  },
+  {
+   "t": "voltando.",
+   "inicio": 1.881,
+   "fim": 2.566
+  },
+  {
+   "t": "Agarrou",
+   "inicio": 2.949,
+   "fim": 3.425
+  },
+  {
+   "t": "a",
+   "inicio": 3.495,
+   "fim": 3.529
+  },
+  {
+   "t": "mão",
+   "inicio": 3.587,
+   "fim": 3.738
+  },
+  {
+   "t": "do",
+   "inicio": 3.785,
+   "fim": 3.855
+  },
+  {
+   "t": "velho",
+   "inicio": 3.924,
+   "fim": 4.296
+  },
+  {
+   "t": "e",
+   "inicio": 4.365,
+   "fim": 4.493
+  },
+  {
+   "t": "falou",
+   "inicio": 4.563,
+   "fim": 4.876
+  },
+  {
+   "t": "tudo",
+   "inicio": 4.969,
+   "fim": 5.236
+  },
+  {
+   "t": "de",
+   "inicio": 5.283,
+   "fim": 5.329
+  },
+  {
+   "t": "uma",
+   "inicio": 5.364,
+   "fim": 5.492
+  },
+  {
+   "t": "vez,",
+   "inicio": 5.55,
+   "fim": 6.037
+  },
+  {
+   "t": "que",
+   "inicio": 6.281,
+   "fim": 6.374
+  },
+  {
+   "t": "os",
+   "inicio": 6.409,
+   "fim": 6.467
+  },
+  {
+   "t": "amigos",
+   "inicio": 6.548,
+   "fim": 6.92
+  },
+  {
+   "t": "eram",
+   "inicio": 6.978,
+   "fim": 7.163
+  },
+  {
+   "t": "eles,",
+   "inicio": 7.279,
+   "fim": 7.721
+  },
+  {
+   "t": "que",
+   "inicio": 7.93,
+   "fim": 8.034
+  },
+  {
+   "t": "pelo",
+   "inicio": 8.092,
+   "fim": 8.313
+  },
+  {
+   "t": "amor",
+   "inicio": 8.359,
+   "fim": 8.615
+  },
+  {
+   "t": "de",
+   "inicio": 8.673,
+   "fim": 8.742
+  },
+  {
+   "t": "Deus",
+   "inicio": 8.824,
+   "fim": 9.067
+  },
+  {
+   "t": "não",
+   "inicio": 9.125,
+   "fim": 9.207
+  },
+  {
+   "t": "mandasse",
+   "inicio": 9.242,
+   "fim": 9.706
+  },
+  {
+   "t": "ele",
+   "inicio": 9.729,
+   "fim": 9.845
+  },
+  {
+   "t": "embora.",
+   "inicio": 9.868,
+   "fim": 10.426
+  },
+  {
+   "t": "E",
+   "inicio": 10.751,
+   "fim": 10.867
+  },
+  {
+   "t": "o",
+   "inicio": 10.937,
+   "fim": 10.96
+  },
+  {
+   "t": "velho...",
+   "inicio": 11.029,
+   "fim": 11.575
+  },
+  {
+   "t": "meu",
+   "inicio": 11.9,
+   "fim": 12.086
+  },
+  {
+   "t": "Deus,",
+   "inicio": 12.167,
+   "fim": 12.759
+  },
+  {
+   "t": "mas",
+   "inicio": 13.038,
+   "fim": 13.212
+  },
+  {
+   "t": "quem",
+   "inicio": 13.282,
+   "fim": 13.456
+  },
+  {
+   "t": "é",
+   "inicio": 13.514,
+   "fim": 13.549
+  },
+  {
+   "t": "o",
+   "inicio": 13.618,
+   "fim": 13.642
+  },
+  {
+   "t": "senhor?",
+   "inicio": 13.688,
+   "fim": 14.269
+  },
+  {
+   "t": "Nome",
+   "inicio": 14.71,
+   "fim": 15.035
+  },
+  {
+   "t": "ele",
+   "inicio": 15.081,
+   "fim": 15.232
+  },
+  {
+   "t": "não",
+   "inicio": 15.279,
+   "fim": 15.406
+  },
+  {
+   "t": "tinha,",
+   "inicio": 15.441,
+   "fim": 15.964
+  },
+  {
+   "t": "nunca",
+   "inicio": 16.138,
+   "fim": 16.417
+  },
+  {
+   "t": "ninguém",
+   "inicio": 16.463,
+   "fim": 16.754
+  },
+  {
+   "t": "deu",
+   "inicio": 16.8,
+   "fim": 16.939
+  },
+  {
+   "t": "um,",
+   "inicio": 17.032,
+   "fim": 17.346
+  },
+  {
+   "t": "e",
+   "inicio": 17.555,
+   "fim": 17.671
+  },
+  {
+   "t": "ainda",
+   "inicio": 17.717,
+   "fim": 17.984
+  },
+  {
+   "t": "estava",
+   "inicio": 18.019,
+   "fim": 18.309
+  },
+  {
+   "t": "pensando",
+   "inicio": 18.356,
+   "fim": 18.855
+  },
+  {
+   "t": "no",
+   "inicio": 18.901,
+   "fim": 18.971
+  },
+  {
+   "t": "que",
+   "inicio": 19.018,
+   "fim": 19.099
+  },
+  {
+   "t": "dizer",
+   "inicio": 19.157,
+   "fim": 19.47
+  },
+  {
+   "t": "quando",
+   "inicio": 19.54,
+   "fim": 19.749
+  },
+  {
+   "t": "abriram",
+   "inicio": 19.795,
+   "fim": 20.132
+  },
+  {
+   "t": "a",
+   "inicio": 20.202,
+   "fim": 20.225
+  },
+  {
+   "t": "porta.",
+   "inicio": 20.271,
+   "fim": 20.736
+  }
+ ]
+}

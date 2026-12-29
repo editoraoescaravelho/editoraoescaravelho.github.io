@@ -75,6 +75,8 @@ if indice.exists() and mp3.exists() and "--refazer" not in args and json.loads(i
     sys.exit(0)
 
 corpo = {"text": texto, "model_id": modelo, "language_code": "pt"}
+if modelo == "eleven_multilingual_v2":
+    del corpo["language_code"]  # o v2 deduz o idioma pelo texto e não usa este campo
 ajustes = (tomada or {}).get("ajustes") or ponte["voz"].get("ajustes")
 if ajustes:
     corpo["voice_settings"] = ajustes
