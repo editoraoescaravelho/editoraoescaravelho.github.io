@@ -1,0 +1,60 @@
+{
+ "arquivo": "audio/voz/ouvir-reu-narrador-t1.mp3",
+ "duracao": 4.049,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "7e5e1941231b",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "assina",
+   "inicio": 0.276,
+   "fim": 4.08,
+   "palavras": [
+    0,
+    7
+   ],
+   "corte": [
+    0.0,
+    4.049
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Bentinho,",
+   "inicio": 0.276,
+   "fim": 0.8
+  },
+  {
+   "t": "de",
+   "inicio": 0.96,
+   "fim": 1.04
+  },
+  {
+   "t": "Dom",
+   "inicio": 1.12,
+   "fim": 1.2
+  },
+  {
+   "t": "Casmurro.",
+   "inicio": 1.28,
+   "fim": 2.04
+  },
+  {
+   "t": "Culpado",
+   "inicio": 2.32,
+   "fim": 2.88
+  },
+  {
+   "t": "ou",
+   "inicio": 3.12,
+   "fim": 3.2
+  },
+  {
+   "t": "inocente?",
+   "inicio": 3.28,
+   "fim": 4.08
+  }
+ ]
+}

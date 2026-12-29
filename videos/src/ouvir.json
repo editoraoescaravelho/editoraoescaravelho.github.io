@@ -278,8 +278,8 @@
   {
    "id": "ouvir-reu-bentinho",
    "voz": {
-    "id": "zoe2cQFqDDW4DteHDEWI",
-    "nome": "Manoel Lopes",
+    "id": "SBBEOFzI10tOZSCO0CO1",
+    "nome": "Fernando",
     "modelo": "eleven_v4"
    },
    "separador": " ",
@@ -329,31 +329,42 @@
     "1": {
      "entrega": "calmo e cortês, seguro",
      "tags": {
-      "jantei": "calm, polite, self-assured",
-      "morreu": "flat",
-      "papai": "calm",
-      "fome": "calm, reasonable"
+      "jantei": "pleasant, self-assured, chatting",
+      "enterro": "calm, certain",
+      "suica": "pleasant, self-assured",
+      "morreu": "flat, moving on",
+      "papai": "calm, matter-of-fact",
+      "fome": "reasonable, sure of himself"
+     },
+     "entonacao": {
+      "suica": "Deixei os dois na Suíça. Ela escrevia, com saudade, pedindo que eu fosse. E eu fui, doutor. Fui duas vezes. Só não passei na casa dela."
      },
      "ajustes": {
-      "stability": 0.5
+      "stability": 0.4
      }
     },
     "2": {
      "entrega": "mais conversa, quase íntimo do delegado, com um orgulho discreto",
      "tags": {
-      "jantei": "conversational, composed",
-      "mar": "mildly amused, unhurried",
-      "enterro": "serious, composed",
+      "jantei": "casual, proud of himself",
+      "mar": "mildly amused",
+      "enterro": "composed, certain",
+      "acusada": "casual",
       "suica": "pleased with himself",
       "morreu": "indifferent",
-      "papai": "matter-of-fact",
-      "fome": "confiding, reasonable"
+      "papai": "casual, matter-of-fact",
+      "fome": "friendly, sure of himself"
+     },
+     "entonacao": {
+      "suica": "Deixei os dois na Suíça. Ela escrevia, com saudade, pedindo que eu fosse. E eu fui, doutor. Fui duas vezes. Só não passei na casa dela.",
+      "fome": "Mas o senhor há de concordar comigo, quem tem culpa perde a fome."
      },
      "ajustes": {
       "stability": 0.25
      }
     }
-   }
+   },
+   "escolhida": 2
   },
   {
    "id": "ouvir-reu-narrador",
@@ -388,7 +399,8 @@
       "stability": 0.2
      }
     }
-   }
+   },
+   "escolhida": 2
   },
   {
    "id": "ouvir-vizinha-vizinha",
@@ -428,10 +440,13 @@
       "msg2": "fast, enjoying the story",
       "msg3": "excited, fast",
       "porta": "watching, amused",
-      "rita": "puzzled, no longer amused"
+      "rita": "confused, worried, slower"
+     },
+     "entonacao": {
+      "rita": "Ué... Cadê a Rita?"
      },
      "ajustes": {
-      "stability": 0.4
+      "stability": 0.3
      }
     },
     "2": {
@@ -441,13 +456,17 @@
       "msg2": "rushed, delighted",
       "msg3": "rushed, thrilled",
       "porta": "fast, amused",
-      "rita": "slowly, serious, confused"
+      "rita": "suddenly serious, alarmed"
+     },
+     "entonacao": {
+      "rita": "Ué... Cadê a Rita?"
      },
      "ajustes": {
       "stability": 0.2
      }
     }
-   }
+   },
+   "escolhida": 1
   },
   {
    "id": "ouvir-vizinha-narrador",
@@ -482,7 +501,8 @@
       "stability": 0.2
      }
     }
-   }
+   },
+   "escolhida": 2
   }
  ]
 }

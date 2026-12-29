@@ -11,7 +11,7 @@ Como escolhi: 392 vozes brasileiras listadas na biblioteca (a primeira página d
 | Narrador | Jacob L. | `09A6pRiVqoyvb0aGCjup` | voz do perfil (já é da conta) |
 | Mulher, uns 30 (vizinha) | Dani | `PznTnBc8X6pvixs9UkQm` | carioca, combina com o conto do Machado; conta fofoca sem teatro |
 | Mulher, uns 50 (mãe) | Sirlene Correa | `eabgQyq9no9rW5ZiGiaZ` | aflição contida, soa mãe e não atriz |
-| Homem, uns 50 (réu) | Manoel Lopes | `zoe2cQFqDDW4DteHDEWI` | calmo e seguro, com desgaste na voz; timbre longe do Jacob |
+| Homem, uns 50 (réu) | Fernando | `SBBEOFzI10tOZSCO0CO1` | grave, calmo, conversa de verdade; na comparação do mesmo trecho com 6 vozes foi o mais calmo e o menos ensaiado |
 | Homem, 40 e poucos (chefe) | Marcelo Santoro | `EmxmCxRTs2fDFCZkLsFb` | paulistano, cansado e seco sem virar vilão |
 
 ## Reservas, na ordem
@@ -25,7 +25,7 @@ Como escolhi: 392 vozes brasileiras listadas na biblioteca (a primeira página d
 | | Andréa (professora, 50 anos) | `f9bIZ86icwYeMIwU7aND` |
 | | Dilma | `4O3FEdGsg3x6O7lCN0Z3` |
 | Homem, uns 50 | Apereira | `m5KCp37G1V1DP2s490QZ` |
-| | Fernando (mais grave) | `SBBEOFzI10tOZSCO0CO1` |
+| | Manoel Lopes (gravei as duas tomadas com ele antes; soava arrependido, e o réu não se arrepende) | `zoe2cQFqDDW4DteHDEWI` |
 | | Rone (51 anos) | `kTHtUhzWgPoZQizp92iH` |
 | Homem, 40 e poucos | Danilo | `hdlvyCxTcLCYJtOS7Kyd` |
 | | Matheus | `knQuGEfm0z25BQugFFkN` |
