@@ -53,7 +53,7 @@ Não copiar: rato, traço, tipografia, frases nem enquetes deles. O que se aprov
 | Aponta o gatilho enquanto ele age | Só nos vídeos de venda |
 | Ancoragem de preço, urgência, dois caminhos | Não usar no selo |
 
-## 6. Proposta de formato: "Culpado ou inocente?" (AGUARDA APROVAÇÃO DO MESTRE; não produzir)
+## 6. Formato "Culpado ou inocente?" (teste aprovado pelo Mestre em 29/12/2026; roteiros em `docs/series/culpado-ou-inocente/`)
 Um personagem de clássico no banco dos réus. 60 a 75 s, vertical, em vetor no nível do Twain e do Krakatit.
 
 | Tempo | Parte | Função |
@@ -71,7 +71,7 @@ Piloto: **Bentinho** (*Dom Casmurro*). Todo mundo julga Capitu; o réu é ele.
 - Gancho: "O filho morreu. Ele jantou bem e foi ao teatro." Fato do cap. CXLVI ("Apesar de tudo, jantei bem e fui ao teatro.").
 - Acusação: deixou mulher e filho na Suíça.
 - Defesa: o menino era a cara do melhor amigo.
-- Prova escondida: ele levou a xícara de café envenenado até o menino e recuou (cap. CXXXVI e CXXXVII). Reler os capítulos no original antes do roteiro.
+- Prova escondida: o retrato do cap. LXXXIII, uma semelhança por puro acaso que Bentinho viu. (A xícara de café saiu: no livro o veneno era para ele mesmo.)
 
 Próximos réus: Raskólnikov, Victor Frankenstein, a família de Gregor Samsa, Simão Bacamarte.
 
