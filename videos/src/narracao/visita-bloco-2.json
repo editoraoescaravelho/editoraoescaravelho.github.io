@@ -1,0 +1,230 @@
+{
+ "arquivo": "audio/voz/visita-bloco-2.mp3",
+ "duracao": 14.524,
+ "voz": "S6JRAR6bdDn0imFzAhjA",
+ "modelo": "eleven_v4",
+ "marca": "67f94d384b1a",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "entrar",
+   "inicio": 0.088,
+   "fim": 14.568,
+   "palavras": [
+    0,
+    41
+   ],
+   "corte": [
+    0.0,
+    14.524
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Ele",
+   "inicio": 0.088,
+   "fim": 0.248
+  },
+  {
+   "t": "perguntou",
+   "inicio": 0.328,
+   "fim": 0.648
+  },
+  {
+   "t": "quem",
+   "inicio": 0.728,
+   "fim": 0.888
+  },
+  {
+   "t": "era,",
+   "inicio": 1.048,
+   "fim": 1.448
+  },
+  {
+   "t": "mas",
+   "inicio": 1.608,
+   "fim": 1.768
+  },
+  {
+   "t": "já",
+   "inicio": 1.848,
+   "fim": 1.968
+  },
+  {
+   "t": "foi",
+   "inicio": 2.008,
+   "fim": 2.128
+  },
+  {
+   "t": "mandando",
+   "inicio": 2.168,
+   "fim": 2.408
+  },
+  {
+   "t": "entrar,",
+   "inicio": 2.488,
+   "fim": 3.235
+  },
+  {
+   "t": "e",
+   "inicio": 3.261,
+   "fim": 3.288
+  },
+  {
+   "t": "ainda",
+   "inicio": 3.368,
+   "fim": 3.608
+  },
+  {
+   "t": "pediu",
+   "inicio": 3.648,
+   "fim": 3.768
+  },
+  {
+   "t": "desculpa,",
+   "inicio": 3.848,
+   "fim": 4.448
+  },
+  {
+   "t": "que",
+   "inicio": 4.488,
+   "fim": 4.648
+  },
+  {
+   "t": "sozinho",
+   "inicio": 4.768,
+   "fim": 5.128
+  },
+  {
+   "t": "não",
+   "inicio": 5.155,
+   "fim": 5.208
+  },
+  {
+   "t": "ia",
+   "inicio": 5.288,
+   "fim": 5.368
+  },
+  {
+   "t": "achar",
+   "inicio": 5.448,
+   "fim": 5.688
+  },
+  {
+   "t": "nada",
+   "inicio": 5.768,
+   "fim": 5.928
+  },
+  {
+   "t": "de",
+   "inicio": 6.008,
+   "fim": 6.088
+  },
+  {
+   "t": "comer",
+   "inicio": 6.168,
+   "fim": 6.408
+  },
+  {
+   "t": "pra",
+   "inicio": 6.448,
+   "fim": 6.488
+  },
+  {
+   "t": "me",
+   "inicio": 6.528,
+   "fim": 6.568
+  },
+  {
+   "t": "oferecer.",
+   "inicio": 6.648,
+   "fim": 7.875
+  },
+  {
+   "t": "Eu",
+   "inicio": 7.901,
+   "fim": 7.928
+  },
+  {
+   "t": "sentei",
+   "inicio": 8.008,
+   "fim": 8.328
+  },
+  {
+   "t": "perto",
+   "inicio": 8.408,
+   "fim": 8.568
+  },
+  {
+   "t": "do",
+   "inicio": 8.648,
+   "fim": 8.728
+  },
+  {
+   "t": "fogo",
+   "inicio": 8.808,
+   "fim": 9.368
+  },
+  {
+   "t": "e",
+   "inicio": 9.448,
+   "fim": 9.528
+  },
+  {
+   "t": "travei.",
+   "inicio": 9.568,
+   "fim": 10.608
+  },
+  {
+   "t": "Tinha",
+   "inicio": 10.648,
+   "fim": 10.808
+  },
+  {
+   "t": "pensado",
+   "inicio": 10.848,
+   "fim": 11.448
+  },
+  {
+   "t": "tanto",
+   "inicio": 11.528,
+   "fim": 11.688
+  },
+  {
+   "t": "naquela",
+   "inicio": 11.768,
+   "fim": 12.088
+  },
+  {
+   "t": "conversa,",
+   "inicio": 12.168,
+   "fim": 12.915
+  },
+  {
+   "t": "e",
+   "inicio": 12.941,
+   "fim": 12.968
+  },
+  {
+   "t": "agora",
+   "inicio": 13.048,
+   "fim": 13.208
+  },
+  {
+   "t": "não",
+   "inicio": 13.288,
+   "fim": 13.448
+  },
+  {
+   "t": "saía",
+   "inicio": 13.528,
+   "fim": 13.848
+  },
+  {
+   "t": "nada.",
+   "inicio": 13.888,
+   "fim": 14.568
+  }
+ ]
+}
