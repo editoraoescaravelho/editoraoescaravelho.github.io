@@ -66,7 +66,7 @@ O Mestre ouviu Portugal em `cena-reu-assina`. Medindo o "s" de fim de sílaba (c
 
 **Como gravar assinatura:** várias na mesma tomada, com uma frase longa já aprovada antes (batida `ancora`, cortada na montagem) e a tag `Brazilian Portuguese accent, casual`. Modelo de item: `depo-assinas` em `videos/src/ouvir.json`. O modelo que ouve áudio não serve de juiz para isso: deu "100% brasileiro" à assinatura reprovada.
 
-**Criatura do Frankenstein (`depo-visita`):** Danilo, `hdlvyCxTcLCYJtOS7Kyd`.
+**Criatura do Frankenstein (`depo-visita`):** Eduardo J., `S6JRAR6bdDn0imFzAhjA`. O do Danilo ficou em `depo-visita-danilo`.
 
 ## Réu novo (29/12/2026)
 
@@ -101,3 +101,14 @@ O Mestre reprovou o som do Danilo. Teste com as batidas `porta` e `cego` no `ele
 | e (não subiu) | Diego Matheus | `bWX9XybhBannkUyIQ9Lh` | -62,0 | -28,4 | -15,6 | reprova só na pausa | 31 / 75 |
 
 **Criatura do Frankenstein: Eduardo J. (`visita-voz-g`), escolhido pelo Mestre em 29/12/2026, 16h21.** Reserva aprovada: Matheus (`visita-voz-b`). Reprovados por ele: Moisés (baixa qualidade) e Wanderson (eco).
+
+**Roteiro inteiro com o Eduardo J. (29/12/2026): reprova no agudo nas duas tentativas.** Está no main a segunda.
+
+| Tomada | pausa | resto | agudo | grave | Resultado |
+|---|---|---|---|---|---|
+| trecho aprovado (`visita-voz-g`) | -68,9 | -26,8 | -31,4 | 7,8 | passa |
+| 1ª (não subiu) | -61,0 | -30,4 | -37,4 | 6,7 | reprova na pausa e no agudo |
+| **2ª (`depo-visita`)** | -83,9 | -30,0 | -36,2 | 8,1 | reprova só no agudo |
+| `depo-visita-danilo` | -55,0 | -28,9 | -35,2 | 7,8 | reprova na pausa e no agudo |
+
+Na 1ª, a voz começou igual ao trecho aprovado e foi virando narração, com o agudo caindo até -42 na batida `passos`. Na 2ª, a mesma tag tímida se repete em `entrar`, `amigos`, `passos` e `nome`: a queda diminuiu, mas o agudo ainda chega a -39 em `amigos`. Com o `voz_natural.py` na força média, o agudo da 2ª fica em -33,7 e o do trecho aprovado em -32,4.
