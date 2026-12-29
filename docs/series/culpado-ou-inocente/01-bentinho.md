@@ -30,7 +30,7 @@ Se ninguém votar, o episódio 2 abre dizendo isso ("Ninguém votou: o réu foi 
 ## Voz
 - Mesma voz do perfil (Jacob L.), pela API. **Não pode soar como locução de estúdio** (Mestre, 29/12): é alguém contando um caso na sala do júri, não um locutor.
 - Entrega de conversa, com pausa antes de "Agora, a prova" e depois de "é ele". Sem tag de cochicho. Gravar 3 tomadas e escolher a mais falada, menos anunciada.
-- **Gravar a voz primeiro e subir no main**: o coordenador põe o ambiente (sala real, gravada) por cima e devolve o arquivo pronto. A voz crua fica intacta em `public/audio/voz/`.
+- **Gravar a voz primeiro e subir no main**: o coordenador trata o timbre (`scripts/voz_natural.py`), sem eco. A voz crua fica intacta em `public/audio/voz/`.
 - Folga de 0,3 s antes da primeira palavra.
 - **Gravada em 29/12: escolhida a tomada 4** (seis gravadas; ficaram a 3, a 4 e a 6, a reserva). Como foi escolhida: cada tomada foi ouvida às cegas por um modelo de áudio, várias vezes, com notas de "conversa" e "locução"; a 4 teve 86 e 45, a 6 teve 84 e 57, a 3 teve 76 e 59, as descartadas ficaram perto de 35 e 90. Falta o ouvido do Mestre.
 - Arquivos: voz crua em `videos/public/audio/voz/reu-bentinho.mp3`; **para o ambiente de sala, usar `videos/public/audio/voz/reu-bentinho-montada.wav`** (58 s, 48 kHz, já com a folga e as pausas; nenhum tratamento). Devolver com a mesma duração, em `reu-bentinho-sala.wav`. Tempos no vídeo, por batida e por palavra: `videos/src/narracao/reu-bentinho-video.json`. Refazer: `scripts/montar_voz_julgamento.py`.
@@ -61,7 +61,8 @@ Vetor, no nível do Krakatit e do Twain, sem corte seco. Paleta própria da sér
 
 ## Som (pronto em 29/12/2026, aguardando o ouvido do Mestre)
 - `python3 scripts/mixar_reu_bentinho.py <saida.wav>` (de dentro de `videos/`) gera o som completo de 58 s, em -14 LUFS e pico de -1,4 dB. Usar o WAV pronto no vídeo, sem mixar de novo.
-- **Voz na sala** (`scripts/voz_na_sala.py`): a gravação fica intacta. O crime soa no teatro; acusação, defesa e voto, na sala do júri; **a prova e a frase do livro, ao pé do ouvido**. Essa mudança de distância é assinatura da série.
+- **Sem eco em nada** (Mestre, 29/12, 12h41: "não ficou bom"; o roteiro é de narrador, não de personagem em cena). Voz, efeitos e música secos.
+- **Voz descolada do microfone** (`scripts/voz_natural.py`): só timbre. Menos grave, mais médio, menos agudo e de-esser. Duas forças, `leve` (a da prévia) e `media`; o Mestre escolhe de ouvido.
 - **Mapa para a imagem** (segundos do vídeo). A imagem segue o som:
 
 | Tempo | Som | Imagem |

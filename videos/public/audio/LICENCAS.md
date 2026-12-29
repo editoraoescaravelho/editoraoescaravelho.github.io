@@ -90,4 +90,3 @@ Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no
 | `wood_hammer_01/02.ogg`, `wood_hit_02/03.ogg` | 100 CC0 wood / metal SFX | martelo do juiz (duas camadas, mais grave) |
 | `sfx100v2_loop_water_01.ogg` | 100 CC0 SFX #2 | mar |
 | `dishes_01/03.ogg`, `paper_01/03.ogg` | 100 CC0 SFX | talher à mesa, cartas |
-| `sala-tom.ogg` | Freesound 329533 (CC0), via `barty-motion-graphics` | tom de sala por baixo da voz |
