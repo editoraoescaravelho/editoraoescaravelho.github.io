@@ -1,0 +1,141 @@
+{
+  "serie": "Culpado ou inocente?",
+  "episodios": [
+    {
+      "id": "reu-bentinho",
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "tomadas": {
+        "3": {
+          "tag": "casually, telling a friend a story",
+          "ajustes": {
+            "stability": 0.35
+          }
+        },
+        "4": {
+          "entonacao": {
+            "crime": "O filho morreu... ele jantou bem, e foi ao teatro.",
+            "reu": "O réu é Bentinho, de Dom Casmurro. Todo mundo já julgou a Capitu, hoje é a vez dele.",
+            "promessa": "E tem uma prova, escondida no meio do livro.",
+            "acusacao": "Acusação, ele deixou a mulher e o menino na Suíça, e voltou sozinho. Ela escrevia, pedia uma visita... ele atravessava o mar, não ia vê-la, e em casa dava notícias... como se tivesse ido.",
+            "defesa": "Defesa, o menino era a cara do melhor amigo dele. O rosto, a voz... até o jeito de comer. Você não ia desconfiar?...",
+            "prova": "Agora... a prova. Capítulo oitenta e três, o pai de uma amiga mostra o retrato da falecida esposa... e ela é a cara da Capitu.",
+            "virada": "Bentinho estava lá, ouviu tudo. E quem conta a história inteira... é ele. Um advogado.",
+            "voto": "Culpado, ou inocente? Vota nos comentários... a sentença abre o próximo julgamento."
+          },
+          "tags": {
+            "crime": "casual, low-key",
+            "acusacao": "conversational",
+            "defesa": "shrugging",
+            "prova": "thoughtful",
+            "virada": "dry, amused",
+            "voto": "casual"
+          },
+          "ajustes": {
+            "stability": 0.2
+          }
+        },
+        "6": {
+          "entonacao": {
+            "crime": "O filho morreu... ele jantou bem, e foi ao teatro.",
+            "reu": "O réu é Bentinho, de Dom Casmurro. Todo mundo já julgou a Capitu, hoje é a vez dele.",
+            "promessa": "E tem uma prova, escondida no meio do livro.",
+            "acusacao": "Acusação, ele deixou a mulher e o menino na Suíça, e voltou sozinho. Ela escrevia, pedia uma visita... ele atravessava o mar, não ia vê-la, e em casa dava notícias... como se tivesse ido.",
+            "defesa": "Defesa, o menino era a cara do melhor amigo dele. O rosto, a voz... até o jeito de comer. Você não ia desconfiar?...",
+            "prova": "Agora... a prova. Capítulo oitenta e três, o pai de uma amiga mostra o retrato da falecida esposa... e ela é a cara da Capitu.",
+            "virada": "Bentinho estava lá, ouviu tudo. E quem conta a história inteira... é ele. Um advogado.",
+            "voto": "Culpado, ou inocente? Vota nos comentários... a sentença abre o próximo julgamento."
+          },
+          "tags": {
+            "crime": "relaxed, talking to friends at a table"
+          },
+          "ajustes": {
+            "stability": 0.1
+          }
+        }
+      },
+      "roteiro": [
+        {
+          "id": "crime",
+          "fala": "O filho morreu. Ele jantou bem e foi ao teatro."
+        },
+        {
+          "id": "reu",
+          "fala": "O réu é Bentinho, de Dom Casmurro. Todo mundo já julgou a Capitu... hoje é a vez dele."
+        },
+        {
+          "id": "promessa",
+          "fala": "E tem uma prova escondida no meio do livro."
+        },
+        {
+          "id": "acusacao",
+          "fala": "Acusação. Ele deixou a mulher e o menino na Suíça e voltou sozinho. Ela escrevia, pedia uma visita. Ele atravessava o mar, não ia vê-la, e em casa dava notícias, como se tivesse ido."
+        },
+        {
+          "id": "defesa",
+          "fala": "Defesa. O menino era a cara do melhor amigo dele. O rosto, a voz, até o jeito de comer. Você não ia desconfiar?",
+          "entonacao": "Defesa. O menino era a cara do melhor amigo dele. O rosto, a voz, até o jeito de comer. Você não ia desconfiar?..."
+        },
+        {
+          "id": "prova",
+          "fala": "Agora, a prova. Capítulo oitenta e três. O pai de uma amiga mostra o retrato da falecida esposa. E ela é a cara da Capitu.",
+          "entonacao": "Agora, a prova... Capítulo oitenta e três. O pai de uma amiga mostra o retrato da falecida esposa. E ela é a cara da Capitu."
+        },
+        {
+          "id": "semelhanca",
+          "fala": "\"Na vida há dessas semelhanças assim esquisitas.\""
+        },
+        {
+          "id": "virada",
+          "fala": "Bentinho estava lá. Ouviu tudo. E quem conta a história inteira é ele... um advogado.",
+          "entonacao": "Bentinho estava lá. Ouviu tudo. E quem conta a história inteira é ele... um advogado."
+        },
+        {
+          "id": "voto",
+          "fala": "Culpado ou inocente? Vota nos comentários. A sentença abre o próximo julgamento."
+        }
+      ],
+      "escolhida": "4",
+      "folga": 0.3,
+      "duracao": 58.0,
+      "pausas": [
+        {
+          "antes": "reu",
+          "s": 0.35
+        },
+        {
+          "antes": "acusacao",
+          "s": 0.3
+        },
+        {
+          "antes": "defesa",
+          "s": 0.4
+        },
+        {
+          "antes": "prova",
+          "s": 0.7
+        },
+        {
+          "antes": "semelhanca",
+          "s": 0.35
+        },
+        {
+          "antes": "virada",
+          "s": 0.3
+        },
+        {
+          "antes": "virada",
+          "palavra": 13,
+          "s": 0.55
+        },
+        {
+          "antes": "voto",
+          "s": 0.55
+        }
+      ]
+    }
+  ]
+}

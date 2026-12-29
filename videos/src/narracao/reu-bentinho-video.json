@@ -1,0 +1,898 @@
+{
+ "arquivo": "audio/voz/reu-bentinho-montada.wav",
+ "duracao": 58.0,
+ "tomada": "4",
+ "folga": 0.3,
+ "pausas": [
+  {
+   "antes_de": "O",
+   "na_gravacao": 3.504,
+   "segundos": 0.35
+  },
+  {
+   "antes_de": "Acusação.",
+   "na_gravacao": 11.632,
+   "segundos": 0.3
+  },
+  {
+   "antes_de": "Defesa.",
+   "na_gravacao": 22.896,
+   "segundos": 0.4
+  },
+  {
+   "antes_de": "Agora,",
+   "na_gravacao": 29.792,
+   "segundos": 0.7
+  },
+  {
+   "antes_de": "\"Na",
+   "na_gravacao": 38.24,
+   "segundos": 0.35
+  },
+  {
+   "antes_de": "Bentinho",
+   "na_gravacao": 41.605,
+   "segundos": 0.3
+  },
+  {
+   "antes_de": "um",
+   "na_gravacao": 46.131,
+   "segundos": 0.55
+  },
+  {
+   "antes_de": "Culpado",
+   "na_gravacao": 47.234,
+   "segundos": 0.55
+  }
+ ],
+ "batidas": [
+  {
+   "id": "crime",
+   "inicio": 0.38,
+   "fim": 4.14,
+   "palavras": [
+    0,
+    10
+   ]
+  },
+  {
+   "id": "reu",
+   "inicio": 4.53,
+   "fim": 9.77,
+   "palavras": [
+    10,
+    28
+   ]
+  },
+  {
+   "id": "promessa",
+   "inicio": 9.81,
+   "fim": 12.49,
+   "palavras": [
+    28,
+    37
+   ]
+  },
+  {
+   "id": "acusacao",
+   "inicio": 12.87,
+   "fim": 24.07,
+   "palavras": [
+    37,
+    71
+   ]
+  },
+  {
+   "id": "defesa",
+   "inicio": 24.676,
+   "fim": 31.51,
+   "palavras": [
+    71,
+    94
+   ]
+  },
+  {
+   "id": "prova",
+   "inicio": 32.347,
+   "fim": 40.61,
+   "palavras": [
+    94,
+    119
+   ]
+  },
+  {
+   "id": "semelhanca",
+   "inicio": 41.013,
+   "fim": 43.76,
+   "palavras": [
+    119,
+    126
+   ]
+  },
+  {
+   "id": "virada",
+   "inicio": 44.451,
+   "fim": 50.29,
+   "palavras": [
+    126,
+    141
+   ]
+  },
+  {
+   "id": "voto",
+   "inicio": 51.147,
+   "fim": 55.8,
+   "palavras": [
+    141,
+    153
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "O",
+   "inicio": 0.38,
+   "fim": 0.46
+  },
+  {
+   "t": "filho",
+   "inicio": 0.54,
+   "fim": 0.78
+  },
+  {
+   "t": "morreu.",
+   "inicio": 0.86,
+   "fim": 1.74
+  },
+  {
+   "t": "Ele",
+   "inicio": 1.82,
+   "fim": 1.9
+  },
+  {
+   "t": "jantou",
+   "inicio": 1.98,
+   "fim": 2.3
+  },
+  {
+   "t": "bem",
+   "inicio": 2.34,
+   "fim": 2.86
+  },
+  {
+   "t": "e",
+   "inicio": 2.9,
+   "fim": 2.94
+  },
+  {
+   "t": "foi",
+   "inicio": 3.02,
+   "fim": 3.153
+  },
+  {
+   "t": "ao",
+   "inicio": 3.207,
+   "fim": 3.26
+  },
+  {
+   "t": "teatro.",
+   "inicio": 3.3,
+   "fim": 4.14
+  },
+  {
+   "t": "O",
+   "inicio": 4.53,
+   "fim": 4.57
+  },
+  {
+   "t": "réu",
+   "inicio": 4.65,
+   "fim": 4.89
+  },
+  {
+   "t": "é",
+   "inicio": 4.93,
+   "fim": 4.97
+  },
+  {
+   "t": "Bentinho,",
+   "inicio": 5.05,
+   "fim": 5.77
+  },
+  {
+   "t": "de",
+   "inicio": 5.81,
+   "fim": 5.85
+  },
+  {
+   "t": "Dom",
+   "inicio": 5.93,
+   "fim": 6.01
+  },
+  {
+   "t": "Casmurro.",
+   "inicio": 6.09,
+   "fim": 6.89
+  },
+  {
+   "t": "Todo",
+   "inicio": 7.01,
+   "fim": 7.13
+  },
+  {
+   "t": "mundo",
+   "inicio": 7.21,
+   "fim": 7.37
+  },
+  {
+   "t": "já",
+   "inicio": 7.45,
+   "fim": 7.53
+  },
+  {
+   "t": "julgou",
+   "inicio": 7.61,
+   "fim": 7.85
+  },
+  {
+   "t": "a",
+   "inicio": 7.877,
+   "fim": 7.903
+  },
+  {
+   "t": "Capitu...",
+   "inicio": 7.93,
+   "fim": 8.57
+  },
+  {
+   "t": "hoje",
+   "inicio": 8.65,
+   "fim": 8.81
+  },
+  {
+   "t": "é",
+   "inicio": 8.85,
+   "fim": 8.89
+  },
+  {
+   "t": "a",
+   "inicio": 8.917,
+   "fim": 8.943
+  },
+  {
+   "t": "vez",
+   "inicio": 8.97,
+   "fim": 9.13
+  },
+  {
+   "t": "dele.",
+   "inicio": 9.21,
+   "fim": 9.77
+  },
+  {
+   "t": "E",
+   "inicio": 9.81,
+   "fim": 9.85
+  },
+  {
+   "t": "tem",
+   "inicio": 9.93,
+   "fim": 10.01
+  },
+  {
+   "t": "uma",
+   "inicio": 10.13,
+   "fim": 10.25
+  },
+  {
+   "t": "prova",
+   "inicio": 10.33,
+   "fim": 10.81
+  },
+  {
+   "t": "escondida",
+   "inicio": 10.89,
+   "fim": 11.37
+  },
+  {
+   "t": "no",
+   "inicio": 11.45,
+   "fim": 11.53
+  },
+  {
+   "t": "meio",
+   "inicio": 11.57,
+   "fim": 11.69
+  },
+  {
+   "t": "do",
+   "inicio": 11.77,
+   "fim": 11.85
+  },
+  {
+   "t": "livro.",
+   "inicio": 11.97,
+   "fim": 12.49
+  },
+  {
+   "t": "Acusação.",
+   "inicio": 12.87,
+   "fim": 13.75
+  },
+  {
+   "t": "Ele",
+   "inicio": 13.83,
+   "fim": 13.91
+  },
+  {
+   "t": "deixou",
+   "inicio": 13.99,
+   "fim": 14.23
+  },
+  {
+   "t": "a",
+   "inicio": 14.257,
+   "fim": 14.283
+  },
+  {
+   "t": "mulher",
+   "inicio": 14.31,
+   "fim": 14.63
+  },
+  {
+   "t": "e",
+   "inicio": 14.67,
+   "fim": 14.71
+  },
+  {
+   "t": "o",
+   "inicio": 14.737,
+   "fim": 14.763
+  },
+  {
+   "t": "menino",
+   "inicio": 14.79,
+   "fim": 15.03
+  },
+  {
+   "t": "na",
+   "inicio": 15.11,
+   "fim": 15.19
+  },
+  {
+   "t": "Suíça",
+   "inicio": 15.27,
+   "fim": 15.83
+  },
+  {
+   "t": "e",
+   "inicio": 15.87,
+   "fim": 15.91
+  },
+  {
+   "t": "voltou",
+   "inicio": 15.99,
+   "fim": 16.23
+  },
+  {
+   "t": "sozinho.",
+   "inicio": 16.35,
+   "fim": 17.03
+  },
+  {
+   "t": "Ela",
+   "inicio": 17.057,
+   "fim": 17.11
+  },
+  {
+   "t": "escrevia,",
+   "inicio": 17.19,
+   "fim": 17.99
+  },
+  {
+   "t": "pedia",
+   "inicio": 18.07,
+   "fim": 18.15
+  },
+  {
+   "t": "uma",
+   "inicio": 18.23,
+   "fim": 18.31
+  },
+  {
+   "t": "visita.",
+   "inicio": 18.39,
+   "fim": 19.19
+  },
+  {
+   "t": "Ele",
+   "inicio": 19.27,
+   "fim": 19.35
+  },
+  {
+   "t": "atravessava",
+   "inicio": 19.43,
+   "fim": 19.91
+  },
+  {
+   "t": "o",
+   "inicio": 19.95,
+   "fim": 19.99
+  },
+  {
+   "t": "mar,",
+   "inicio": 20.07,
+   "fim": 20.47
+  },
+  {
+   "t": "não",
+   "inicio": 20.523,
+   "fim": 20.63
+  },
+  {
+   "t": "ia",
+   "inicio": 20.75,
+   "fim": 20.87
+  },
+  {
+   "t": "vê-la,",
+   "inicio": 20.95,
+   "fim": 21.35
+  },
+  {
+   "t": "e",
+   "inicio": 21.39,
+   "fim": 21.43
+  },
+  {
+   "t": "em",
+   "inicio": 21.51,
+   "fim": 21.59
+  },
+  {
+   "t": "casa",
+   "inicio": 21.67,
+   "fim": 21.83
+  },
+  {
+   "t": "dava",
+   "inicio": 21.87,
+   "fim": 21.99
+  },
+  {
+   "t": "notícias,",
+   "inicio": 22.07,
+   "fim": 22.79
+  },
+  {
+   "t": "como",
+   "inicio": 22.83,
+   "fim": 22.87
+  },
+  {
+   "t": "se",
+   "inicio": 22.95,
+   "fim": 23.03
+  },
+  {
+   "t": "tivesse",
+   "inicio": 23.07,
+   "fim": 23.43
+  },
+  {
+   "t": "ido.",
+   "inicio": 23.51,
+   "fim": 24.07
+  },
+  {
+   "t": "Defesa.",
+   "inicio": 24.676,
+   "fim": 25.19
+  },
+  {
+   "t": "O",
+   "inicio": 25.27,
+   "fim": 25.31
+  },
+  {
+   "t": "menino",
+   "inicio": 25.35,
+   "fim": 25.67
+  },
+  {
+   "t": "era",
+   "inicio": 25.71,
+   "fim": 25.75
+  },
+  {
+   "t": "a",
+   "inicio": 25.79,
+   "fim": 25.83
+  },
+  {
+   "t": "cara",
+   "inicio": 25.99,
+   "fim": 26.23
+  },
+  {
+   "t": "do",
+   "inicio": 26.27,
+   "fim": 26.31
+  },
+  {
+   "t": "melhor",
+   "inicio": 26.39,
+   "fim": 26.63
+  },
+  {
+   "t": "amigo",
+   "inicio": 26.71,
+   "fim": 26.87
+  },
+  {
+   "t": "dele.",
+   "inicio": 26.95,
+   "fim": 27.43
+  },
+  {
+   "t": "O",
+   "inicio": 27.47,
+   "fim": 27.51
+  },
+  {
+   "t": "rosto,",
+   "inicio": 27.67,
+   "fim": 28.097
+  },
+  {
+   "t": "a",
+   "inicio": 28.123,
+   "fim": 28.15
+  },
+  {
+   "t": "voz,",
+   "inicio": 28.23,
+   "fim": 28.87
+  },
+  {
+   "t": "até",
+   "inicio": 28.95,
+   "fim": 29.057
+  },
+  {
+   "t": "o",
+   "inicio": 29.083,
+   "fim": 29.11
+  },
+  {
+   "t": "jeito",
+   "inicio": 29.19,
+   "fim": 29.43
+  },
+  {
+   "t": "de",
+   "inicio": 29.47,
+   "fim": 29.51
+  },
+  {
+   "t": "comer.",
+   "inicio": 29.59,
+   "fim": 30.15
+  },
+  {
+   "t": "Você",
+   "inicio": 30.23,
+   "fim": 30.31
+  },
+  {
+   "t": "não",
+   "inicio": 30.337,
+   "fim": 30.39
+  },
+  {
+   "t": "ia",
+   "inicio": 30.47,
+   "fim": 30.55
+  },
+  {
+   "t": "desconfiar?",
+   "inicio": 30.59,
+   "fim": 31.51
+  },
+  {
+   "t": "Agora,",
+   "inicio": 32.347,
+   "fim": 33.25
+  },
+  {
+   "t": "a",
+   "inicio": 33.303,
+   "fim": 33.357
+  },
+  {
+   "t": "prova.",
+   "inicio": 33.41,
+   "fim": 33.89
+  },
+  {
+   "t": "Capítulo",
+   "inicio": 34.21,
+   "fim": 34.53
+  },
+  {
+   "t": "oitenta",
+   "inicio": 34.61,
+   "fim": 34.93
+  },
+  {
+   "t": "e",
+   "inicio": 35.01,
+   "fim": 35.09
+  },
+  {
+   "t": "três.",
+   "inicio": 35.17,
+   "fim": 35.65
+  },
+  {
+   "t": "O",
+   "inicio": 35.69,
+   "fim": 35.73
+  },
+  {
+   "t": "pai",
+   "inicio": 35.81,
+   "fim": 35.97
+  },
+  {
+   "t": "de",
+   "inicio": 36.01,
+   "fim": 36.05
+  },
+  {
+   "t": "uma",
+   "inicio": 36.09,
+   "fim": 36.13
+  },
+  {
+   "t": "amiga",
+   "inicio": 36.21,
+   "fim": 36.53
+  },
+  {
+   "t": "mostra",
+   "inicio": 36.61,
+   "fim": 36.85
+  },
+  {
+   "t": "o",
+   "inicio": 36.93,
+   "fim": 36.983
+  },
+  {
+   "t": "retrato",
+   "inicio": 37.037,
+   "fim": 37.41
+  },
+  {
+   "t": "da",
+   "inicio": 37.45,
+   "fim": 37.49
+  },
+  {
+   "t": "falecida",
+   "inicio": 37.57,
+   "fim": 37.97
+  },
+  {
+   "t": "esposa.",
+   "inicio": 38.05,
+   "fim": 38.77
+  },
+  {
+   "t": "E",
+   "inicio": 38.81,
+   "fim": 38.85
+  },
+  {
+   "t": "ela",
+   "inicio": 38.93,
+   "fim": 39.09
+  },
+  {
+   "t": "é",
+   "inicio": 39.17,
+   "fim": 39.197
+  },
+  {
+   "t": "a",
+   "inicio": 39.223,
+   "fim": 39.25
+  },
+  {
+   "t": "cara",
+   "inicio": 39.41,
+   "fim": 39.65
+  },
+  {
+   "t": "da",
+   "inicio": 39.73,
+   "fim": 39.77
+  },
+  {
+   "t": "Capitu.",
+   "inicio": 39.81,
+   "fim": 40.61
+  },
+  {
+   "t": "\"Na",
+   "inicio": 41.013,
+   "fim": 41.12
+  },
+  {
+   "t": "vida",
+   "inicio": 41.2,
+   "fim": 41.52
+  },
+  {
+   "t": "há",
+   "inicio": 41.6,
+   "fim": 41.76
+  },
+  {
+   "t": "dessas",
+   "inicio": 41.84,
+   "fim": 42.0
+  },
+  {
+   "t": "semelhanças",
+   "inicio": 42.08,
+   "fim": 42.56
+  },
+  {
+   "t": "assim",
+   "inicio": 42.64,
+   "fim": 42.96
+  },
+  {
+   "t": "esquisitas.\"",
+   "inicio": 43.04,
+   "fim": 43.76
+  },
+  {
+   "t": "Bentinho",
+   "inicio": 44.451,
+   "fim": 44.86
+  },
+  {
+   "t": "estava",
+   "inicio": 44.94,
+   "fim": 45.18
+  },
+  {
+   "t": "lá.",
+   "inicio": 45.26,
+   "fim": 45.58
+  },
+  {
+   "t": "Ouviu",
+   "inicio": 45.66,
+   "fim": 45.9
+  },
+  {
+   "t": "tudo.",
+   "inicio": 46.06,
+   "fim": 46.62
+  },
+  {
+   "t": "E",
+   "inicio": 46.66,
+   "fim": 46.7
+  },
+  {
+   "t": "quem",
+   "inicio": 46.78,
+   "fim": 46.94
+  },
+  {
+   "t": "conta",
+   "inicio": 47.02,
+   "fim": 47.22
+  },
+  {
+   "t": "a",
+   "inicio": 47.26,
+   "fim": 47.313
+  },
+  {
+   "t": "história",
+   "inicio": 47.367,
+   "fim": 47.58
+  },
+  {
+   "t": "inteira",
+   "inicio": 47.7,
+   "fim": 48.3
+  },
+  {
+   "t": "é",
+   "inicio": 48.34,
+   "fim": 48.38
+  },
+  {
+   "t": "ele...",
+   "inicio": 48.46,
+   "fim": 48.94
+  },
+  {
+   "t": "um",
+   "inicio": 49.53,
+   "fim": 49.57
+  },
+  {
+   "t": "advogado.",
+   "inicio": 49.69,
+   "fim": 50.29
+  },
+  {
+   "t": "Culpado",
+   "inicio": 51.147,
+   "fim": 51.72
+  },
+  {
+   "t": "ou",
+   "inicio": 51.8,
+   "fim": 51.88
+  },
+  {
+   "t": "inocente?",
+   "inicio": 51.92,
+   "fim": 52.68
+  },
+  {
+   "t": "Vota",
+   "inicio": 52.72,
+   "fim": 52.92
+  },
+  {
+   "t": "nos",
+   "inicio": 52.96,
+   "fim": 53.0
+  },
+  {
+   "t": "comentários.",
+   "inicio": 53.08,
+   "fim": 53.8
+  },
+  {
+   "t": "A",
+   "inicio": 53.827,
+   "fim": 53.853
+  },
+  {
+   "t": "sentença",
+   "inicio": 53.88,
+   "fim": 54.36
+  },
+  {
+   "t": "abre",
+   "inicio": 54.44,
+   "fim": 54.56
+  },
+  {
+   "t": "o",
+   "inicio": 54.6,
+   "fim": 54.68
+  },
+  {
+   "t": "próximo",
+   "inicio": 54.72,
+   "fim": 55.0
+  },
+  {
+   "t": "julgamento.",
+   "inicio": 55.04,
+   "fim": 55.8
+  }
+ ]
+}
