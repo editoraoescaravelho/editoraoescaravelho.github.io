@@ -811,6 +811,51 @@
   {
    "id": "depo-almoco",
    "voz": {
+    "id": "YTrpcDXt3fIRTDzyUzZM",
+    "nome": "Betinho",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "volta",
+     "fala": "Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher."
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    },
+    {
+     "id": "pergunta",
+     "fala": "E eu o almoço inteiro esperando ele perguntar por que é que eu deixei ele e a mãe na Suíça e nunca mais fui buscar. Aí ele para de comer, olha pra mim e diz que a mãe falava de mim todo dia. Que homem melhor do que eu, pra ela, não existia."
+    },
+    {
+     "id": "vinho",
+     "fala": "Eu perguntei se ele queria mais vinho."
+    },
+    {
+     "id": "viagem",
+     "fala": "Depois ele quis fazer uma viagem pro Egito, pra ver umas ruínas, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá.",
+     "tag": "conversational, matter-of-fact"
+    },
+    {
+     "id": "fim",
+     "fala": "E ele na minha frente, me agradecendo.",
+     "tag": "plain, matter-of-fact"
+    }
+   ]
+  },
+  {
+   "id": "depo-almoco-fernando",
+   "voz": {
     "id": "SBBEOFzI10tOZSCO0CO1",
     "nome": "Fernando",
     "modelo": "eleven_v4",
@@ -851,7 +896,8 @@
      "fala": "E ele na minha frente, me agradecendo.",
      "tag": "plain, matter-of-fact"
     }
-   ]
+   ],
+   "_nota": "guardado: a interpretação que o Mestre gostou, mas a voz vem com som de sala (reprova no medir_voz.py)"
   },
   {
    "id": "depo-visita",
@@ -923,6 +969,54 @@
     {
      "id": "visita",
      "fala": "Essa história é de 1818. Frankenstein, de Mary Shelley. Você deixava ele ficar?"
+    }
+   ]
+  },
+  {
+   "id": "reu-teste-a",
+   "_nota": "teste de voz nova para o réu (duas batidas do depo-almoco)",
+   "voz": {
+    "id": "aNO16hzVi4q4QlUswT5o",
+    "nome": "Cleber Santos",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "volta",
+     "fala": "Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "vinho",
+     "fala": "Eu perguntei se ele queria mais vinho."
+    }
+   ]
+  },
+  {
+   "id": "reu-teste-b",
+   "_nota": "teste de voz nova para o réu (duas batidas do depo-almoco)",
+   "voz": {
+    "id": "YTrpcDXt3fIRTDzyUzZM",
+    "nome": "Betinho",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "volta",
+     "fala": "Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "vinho",
+     "fala": "Eu perguntei se ele queria mais vinho."
     }
    ]
   }

@@ -1,100 +1,100 @@
 {
  "arquivo": "audio/voz/depo-almoco.mp3",
- "duracao": 53.786,
- "voz": "SBBEOFzI10tOZSCO0CO1",
+ "duracao": 52.611,
+ "voz": "YTrpcDXt3fIRTDzyUzZM",
  "modelo": "eleven_v4",
- "marca": "9b1c10c8bdb8",
+ "marca": "06e57f8509dd",
  "ritmo": 1.0,
  "batidas": [
   {
    "id": "come",
    "inicio": 0.085,
-   "fim": 3.418,
+   "fim": 3.338,
    "palavras": [
     0,
     11
    ],
    "corte": [
     0.0,
-    3.205
+    3.063
    ]
   },
   {
    "id": "volta",
-   "inicio": 3.472,
-   "fim": 20.085,
+   "inicio": 3.392,
+   "fim": 19.165,
    "palavras": [
     11,
     69
    ],
    "corte": [
-    3.205,
-    19.865
+    3.063,
+    18.952
    ]
   },
   {
    "id": "olhos",
-   "inicio": 20.125,
-   "fim": 25.925,
+   "inicio": 19.205,
+   "fim": 24.752,
    "palavras": [
     69,
     91
    ],
    "corte": [
-    19.865,
-    25.712
+    18.952,
+    24.507
    ]
   },
   {
    "id": "pergunta",
-   "inicio": 25.965,
-   "fim": 40.405,
+   "inicio": 24.778,
+   "fim": 39.472,
    "palavras": [
     91,
     144
    ],
    "corte": [
-    25.712,
-    40.201
+    24.507,
+    39.226
    ]
   },
   {
    "id": "vinho",
-   "inicio": 40.485,
-   "fim": 42.405,
+   "inicio": 39.498,
+   "fim": 41.381,
    "palavras": [
     144,
     151
    ],
    "corte": [
-    40.201,
-    42.164
+    39.226,
+    41.129
    ]
   },
   {
    "id": "viagem",
-   "inicio": 42.554,
-   "fim": 51.292,
+   "inicio": 41.589,
+   "fim": 50.205,
    "palavras": [
     151,
     182
    ],
    "corte": [
-    42.164,
-    51.094
+    41.129,
+    49.999
    ]
   },
   {
    "id": "fim",
-   "inicio": 51.365,
-   "fim": 53.845,
+   "inicio": 50.318,
+   "fim": 52.645,
    "palavras": [
     182,
     189
    ],
    "corte": [
-    51.094,
-    53.786
+    49.999,
+    52.611
    ]
   }
  ],
@@ -107,942 +107,942 @@
   {
    "t": "filho",
    "inicio": 0.325,
-   "fim": 0.565
+   "fim": 0.485
   },
   {
    "t": "come",
-   "inicio": 0.685,
-   "fim": 0.805
+   "inicio": 0.565,
+   "fim": 0.725
   },
   {
    "t": "igualzinho",
-   "inicio": 0.965,
-   "fim": 1.685
+   "inicio": 0.845,
+   "fim": 1.525
   },
   {
    "t": "a",
-   "inicio": 1.705,
-   "fim": 1.725
+   "inicio": 1.605,
+   "fim": 1.632
   },
   {
    "t": "um",
-   "inicio": 1.745,
-   "fim": 1.765
+   "inicio": 1.658,
+   "fim": 1.685
   },
   {
    "t": "amigo",
-   "inicio": 1.845,
-   "fim": 2.085
+   "inicio": 1.765,
+   "fim": 2.005
   },
   {
    "t": "meu",
-   "inicio": 2.165,
-   "fim": 2.285
+   "inicio": 2.085,
+   "fim": 2.205
   },
   {
    "t": "que",
-   "inicio": 2.325,
-   "fim": 2.405
+   "inicio": 2.245,
+   "fim": 2.325
   },
   {
    "t": "já",
-   "inicio": 2.445,
-   "fim": 2.525
+   "inicio": 2.365,
+   "fim": 2.445
   },
   {
    "t": "morreu.",
-   "inicio": 2.565,
-   "fim": 3.418
+   "inicio": 2.485,
+   "fim": 3.338
   },
   {
    "t": "Eu",
+   "inicio": 3.392,
+   "fim": 3.445
+  },
+  {
+   "t": "fui",
    "inicio": 3.472,
    "fim": 3.525
   },
   {
-   "t": "fui",
-   "inicio": 3.552,
-   "fim": 3.605
-  },
-  {
    "t": "reparar",
-   "inicio": 3.685,
-   "fim": 4.005
+   "inicio": 3.605,
+   "fim": 3.925
   },
   {
    "t": "nisso",
-   "inicio": 4.125,
-   "fim": 4.325
+   "inicio": 4.005,
+   "fim": 4.165
   },
   {
    "t": "no",
-   "inicio": 4.405,
-   "fim": 4.485
+   "inicio": 4.245,
+   "fim": 4.325
   },
   {
    "t": "dia",
-   "inicio": 4.525,
-   "fim": 4.565
+   "inicio": 4.365,
+   "fim": 4.405
   },
   {
    "t": "em",
+   "inicio": 4.485,
+   "fim": 4.565
+  },
+  {
+   "t": "que",
    "inicio": 4.605,
    "fim": 4.645
   },
   {
-   "t": "que",
+   "t": "ele",
    "inicio": 4.685,
    "fim": 4.725
   },
   {
-   "t": "ele",
-   "inicio": 4.805,
-   "fim": 4.885
-  },
-  {
    "t": "voltou",
-   "inicio": 5.005,
-   "fim": 5.205
+   "inicio": 4.845,
+   "fim": 5.045
   },
   {
    "t": "da",
-   "inicio": 5.245,
-   "fim": 5.285
+   "inicio": 5.085,
+   "fim": 5.125
   },
   {
    "t": "Europa,",
-   "inicio": 5.325,
-   "fim": 5.805
+   "inicio": 5.205,
+   "fim": 5.645
   },
   {
    "t": "já",
-   "inicio": 5.925,
-   "fim": 6.045
+   "inicio": 5.685,
+   "fim": 5.818
   },
   {
    "t": "homem",
-   "inicio": 6.085,
-   "fim": 6.405
+   "inicio": 5.872,
+   "fim": 6.085
   },
   {
    "t": "feito.",
-   "inicio": 6.485,
-   "fim": 7.245
+   "inicio": 6.165,
+   "fim": 6.912
   },
   {
    "t": "Veio",
-   "inicio": 7.285,
-   "fim": 7.525
+   "inicio": 6.938,
+   "fim": 7.125
   },
   {
    "t": "correndo",
-   "inicio": 7.645,
-   "fim": 8.085
+   "inicio": 7.205,
+   "fim": 7.565
   },
   {
    "t": "falar",
-   "inicio": 8.165,
-   "fim": 8.325
+   "inicio": 7.605,
+   "fim": 7.845
   },
   {
    "t": "comigo,",
-   "inicio": 8.445,
-   "fim": 8.778
+   "inicio": 7.965,
+   "fim": 8.205
   },
   {
    "t": "me",
-   "inicio": 8.832,
-   "fim": 8.885
+   "inicio": 8.245,
+   "fim": 8.325
   },
   {
    "t": "chamando",
-   "inicio": 8.925,
-   "fim": 9.205
+   "inicio": 8.365,
+   "fim": 8.645
   },
   {
    "t": "de",
-   "inicio": 9.245,
-   "fim": 9.285
+   "inicio": 8.725,
+   "fim": 8.805
   },
   {
    "t": "papai,",
-   "inicio": 9.365,
-   "fim": 10.192
+   "inicio": 8.912,
+   "fim": 9.552
   },
   {
    "t": "e",
-   "inicio": 10.218,
-   "fim": 10.245
+   "inicio": 9.578,
+   "fim": 9.605
   },
   {
    "t": "na",
-   "inicio": 10.325,
-   "fim": 10.405
+   "inicio": 9.685,
+   "fim": 9.765
   },
   {
    "t": "mesa",
-   "inicio": 10.525,
-   "fim": 10.725
+   "inicio": 9.885,
+   "fim": 10.165
   },
   {
    "t": "só",
-   "inicio": 10.805,
-   "fim": 10.965
+   "inicio": 10.245,
+   "fim": 10.365
   },
   {
    "t": "ria,",
-   "inicio": 11.045,
-   "fim": 11.445
+   "inicio": 10.405,
+   "fim": 10.805
   },
   {
    "t": "lembrando",
-   "inicio": 11.525,
-   "fim": 11.845
+   "inicio": 10.885,
+   "fim": 11.285
   },
   {
    "t": "de",
-   "inicio": 11.925,
-   "fim": 12.005
+   "inicio": 11.325,
+   "fim": 11.365
   },
   {
    "t": "quando",
-   "inicio": 12.032,
-   "fim": 12.085
+   "inicio": 11.445,
+   "fim": 11.525
   },
   {
    "t": "eu",
-   "inicio": 12.125,
-   "fim": 12.165
+   "inicio": 11.565,
+   "fim": 11.605
   },
   {
    "t": "levava",
-   "inicio": 12.285,
-   "fim": 12.485
+   "inicio": 11.725,
+   "fim": 11.925
   },
   {
    "t": "ele",
-   "inicio": 12.565,
-   "fim": 12.645
+   "inicio": 12.005,
+   "fim": 12.165
   },
   {
    "t": "pro",
-   "inicio": 12.725,
-   "fim": 12.805
+   "inicio": 12.205,
+   "fim": 12.245
   },
   {
    "t": "colégio.",
-   "inicio": 12.925,
-   "fim": 13.725
+   "inicio": 12.325,
+   "fim": 13.245
   },
   {
    "t": "E",
-   "inicio": 13.765,
-   "fim": 13.845
+   "inicio": 13.285,
+   "fim": 13.325
   },
   {
    "t": "eu",
-   "inicio": 13.925,
-   "fim": 14.005
+   "inicio": 13.365,
+   "fim": 13.445
   },
   {
    "t": "ali,",
-   "inicio": 14.165,
-   "fim": 14.565
+   "inicio": 13.525,
+   "fim": 13.965
   },
   {
    "t": "olhando",
-   "inicio": 14.645,
-   "fim": 14.885
+   "inicio": 14.005,
+   "fim": 14.245
   },
   {
    "t": "ele",
+   "inicio": 14.325,
+   "fim": 14.405
+  },
+  {
+   "t": "comer",
+   "inicio": 14.485,
+   "fim": 14.725
+  },
+  {
+   "t": "com",
+   "inicio": 14.765,
+   "fim": 14.805
+  },
+  {
+   "t": "a",
+   "inicio": 14.845,
+   "fim": 14.885
+  },
+  {
+   "t": "cara",
    "inicio": 14.965,
    "fim": 15.045
   },
   {
-   "t": "comer",
-   "inicio": 15.125,
-   "fim": 15.285
-  },
-  {
-   "t": "com",
-   "inicio": 15.325,
-   "fim": 15.365
-  },
-  {
-   "t": "a",
-   "inicio": 15.445,
-   "fim": 15.525
-  },
-  {
-   "t": "cara",
-   "inicio": 15.578,
-   "fim": 15.685
-  },
-  {
    "t": "enfiada",
-   "inicio": 15.765,
-   "fim": 16.325
+   "inicio": 15.165,
+   "fim": 15.605
   },
   {
    "t": "no",
-   "inicio": 16.405,
-   "fim": 16.485
+   "inicio": 15.685,
+   "fim": 15.765
   },
   {
    "t": "prato,",
-   "inicio": 16.565,
-   "fim": 16.885
+   "inicio": 15.845,
+   "fim": 16.218
   },
   {
    "t": "que",
-   "inicio": 16.965,
-   "fim": 17.045
+   "inicio": 16.272,
+   "fim": 16.325
   },
   {
    "t": "nem",
-   "inicio": 17.125,
-   "fim": 17.205
+   "inicio": 16.365,
+   "fim": 16.485
   },
   {
    "t": "esse",
-   "inicio": 17.325,
-   "fim": 17.445
+   "inicio": 16.565,
+   "fim": 16.645
   },
   {
    "t": "meu",
-   "inicio": 17.485,
-   "fim": 17.605
+   "inicio": 16.725,
+   "fim": 16.845
   },
   {
    "t": "amigo.",
-   "inicio": 17.725,
-   "fim": 18.405
+   "inicio": 16.885,
+   "fim": 17.645
   },
   {
    "t": "Meu",
-   "inicio": 18.485,
-   "fim": 18.645
+   "inicio": 17.685,
+   "fim": 17.885
   },
   {
    "t": "e",
-   "inicio": 18.805,
-   "fim": 18.885
+   "inicio": 17.925,
+   "fim": 17.965
   },
   {
    "t": "da",
-   "inicio": 18.925,
-   "fim": 18.965
+   "inicio": 18.005,
+   "fim": 18.085
   },
   {
    "t": "minha",
-   "inicio": 19.045,
-   "fim": 19.125
+   "inicio": 18.125,
+   "fim": 18.245
   },
   {
    "t": "mulher.",
-   "inicio": 19.205,
-   "fim": 20.085
+   "inicio": 18.325,
+   "fim": 19.165
   },
   {
    "t": "Teve",
-   "inicio": 20.125,
-   "fim": 20.245
+   "inicio": 19.205,
+   "fim": 19.365
   },
   {
    "t": "uma",
+   "inicio": 19.445,
+   "fim": 19.525
+  },
+  {
+   "t": "hora",
+   "inicio": 19.605,
+   "fim": 19.685
+  },
+  {
+   "t": "que",
+   "inicio": 19.765,
+   "fim": 19.818
+  },
+  {
+   "t": "eu",
+   "inicio": 19.872,
+   "fim": 19.925
+  },
+  {
+   "t": "fechei",
+   "inicio": 20.005,
+   "fim": 20.245
+  },
+  {
+   "t": "os",
    "inicio": 20.325,
    "fim": 20.405
   },
   {
-   "t": "hora",
+   "t": "olhos",
    "inicio": 20.485,
-   "fim": 20.645
-  },
-  {
-   "t": "que",
-   "inicio": 20.685,
    "fim": 20.725
   },
   {
-   "t": "eu",
+   "t": "pra",
    "inicio": 20.765,
    "fim": 20.805
   },
   {
-   "t": "fechei",
-   "inicio": 20.885,
-   "fim": 21.205
-  },
-  {
-   "t": "os",
-   "inicio": 21.285,
-   "fim": 21.365
-  },
-  {
-   "t": "olhos",
-   "inicio": 21.445,
-   "fim": 21.685
-  },
-  {
-   "t": "pra",
-   "inicio": 21.765,
-   "fim": 21.845
-  },
-  {
    "t": "ver",
-   "inicio": 21.885,
-   "fim": 21.925
+   "inicio": 20.885,
+   "fim": 20.925
   },
   {
    "t": "se",
-   "inicio": 22.005,
-   "fim": 22.085
+   "inicio": 20.965,
+   "fim": 21.045
   },
   {
    "t": "passava,",
-   "inicio": 22.245,
-   "fim": 22.805
+   "inicio": 21.125,
+   "fim": 21.792
   },
   {
    "t": "e",
-   "inicio": 22.845,
-   "fim": 22.885
+   "inicio": 21.818,
+   "fim": 21.845
   },
   {
    "t": "foi",
-   "inicio": 22.965,
-   "fim": 23.125
+   "inicio": 21.925,
+   "fim": 22.085
   },
   {
    "t": "pior,",
-   "inicio": 23.258,
-   "fim": 23.765
+   "inicio": 22.125,
+   "fim": 22.685
   },
   {
    "t": "porque",
-   "inicio": 23.845,
-   "fim": 24.005
+   "inicio": 22.725,
+   "fim": 22.885
   },
   {
    "t": "a",
-   "inicio": 24.085,
-   "fim": 24.165
+   "inicio": 22.965,
+   "fim": 23.045
   },
   {
    "t": "voz",
-   "inicio": 24.245,
-   "fim": 24.485
+   "inicio": 23.125,
+   "fim": 23.365
   },
   {
    "t": "também",
-   "inicio": 24.565,
-   "fim": 24.965
+   "inicio": 23.445,
+   "fim": 23.685
   },
   {
    "t": "era",
-   "inicio": 25.045,
-   "fim": 25.125
+   "inicio": 23.765,
+   "fim": 23.845
   },
   {
    "t": "a",
-   "inicio": 25.205,
-   "fim": 25.258
+   "inicio": 23.925,
+   "fim": 23.965
   },
   {
    "t": "dele.",
-   "inicio": 25.312,
-   "fim": 25.925
+   "inicio": 24.005,
+   "fim": 24.752
   },
   {
    "t": "E",
-   "inicio": 25.965,
-   "fim": 26.005
+   "inicio": 24.778,
+   "fim": 24.805
   },
   {
    "t": "eu",
-   "inicio": 26.085,
-   "fim": 26.165
+   "inicio": 24.885,
+   "fim": 25.045
   },
   {
    "t": "o",
-   "inicio": 26.245,
-   "fim": 26.285
+   "inicio": 25.085,
+   "fim": 25.125
   },
   {
    "t": "almoço",
-   "inicio": 26.325,
-   "fim": 26.725
+   "inicio": 25.205,
+   "fim": 25.605
   },
   {
    "t": "inteiro",
-   "inicio": 26.925,
-   "fim": 27.205
+   "inicio": 25.805,
+   "fim": 26.085
   },
   {
    "t": "esperando",
-   "inicio": 27.285,
-   "fim": 27.605
+   "inicio": 26.245,
+   "fim": 26.485
   },
   {
    "t": "ele",
-   "inicio": 27.685,
-   "fim": 27.765
+   "inicio": 26.565,
+   "fim": 26.645
   },
   {
    "t": "perguntar",
-   "inicio": 27.845,
-   "fim": 28.245
+   "inicio": 26.725,
+   "fim": 27.205
   },
   {
    "t": "por",
-   "inicio": 28.325,
-   "fim": 28.405
+   "inicio": 27.285,
+   "fim": 27.365
   },
   {
    "t": "que",
-   "inicio": 28.485,
-   "fim": 28.565
+   "inicio": 27.445,
+   "fim": 27.525
   },
   {
    "t": "é",
-   "inicio": 28.605,
-   "fim": 28.645
+   "inicio": 27.565,
+   "fim": 27.605
   },
   {
    "t": "que",
-   "inicio": 28.685,
-   "fim": 28.725
+   "inicio": 27.645,
+   "fim": 27.685
   },
   {
    "t": "eu",
-   "inicio": 28.765,
-   "fim": 28.805
+   "inicio": 27.725,
+   "fim": 27.765
   },
   {
    "t": "deixei",
-   "inicio": 28.885,
-   "fim": 29.205
+   "inicio": 27.805,
+   "fim": 28.165
   },
   {
    "t": "ele",
-   "inicio": 29.285,
+   "inicio": 28.245,
+   "fim": 28.325
+  },
+  {
+   "t": "e",
+   "inicio": 28.365,
+   "fim": 28.405
+  },
+  {
+   "t": "a",
+   "inicio": 28.445,
+   "fim": 28.485
+  },
+  {
+   "t": "mãe",
+   "inicio": 28.525,
+   "fim": 28.645
+  },
+  {
+   "t": "na",
+   "inicio": 28.725,
+   "fim": 28.805
+  },
+  {
+   "t": "Suíça",
+   "inicio": 28.925,
    "fim": 29.445
   },
   {
    "t": "e",
-   "inicio": 29.485,
-   "fim": 29.525
-  },
-  {
-   "t": "a",
-   "inicio": 29.552,
-   "fim": 29.578
-  },
-  {
-   "t": "mãe",
-   "inicio": 29.605,
-   "fim": 29.765
-  },
-  {
-   "t": "na",
-   "inicio": 29.845,
-   "fim": 29.925
-  },
-  {
-   "t": "Suíça",
-   "inicio": 30.005,
-   "fim": 30.405
-  },
-  {
-   "t": "e",
-   "inicio": 30.485,
-   "fim": 30.565
+   "inicio": 29.525,
+   "fim": 29.605
   },
   {
    "t": "nunca",
-   "inicio": 30.618,
-   "fim": 30.885
+   "inicio": 29.645,
+   "fim": 29.925
   },
   {
    "t": "mais",
-   "inicio": 30.925,
-   "fim": 31.045
+   "inicio": 29.965,
+   "fim": 30.085
   },
   {
    "t": "fui",
-   "inicio": 31.125,
-   "fim": 31.205
+   "inicio": 30.165,
+   "fim": 30.245
   },
   {
    "t": "buscar.",
-   "inicio": 31.445,
-   "fim": 32.245
+   "inicio": 30.725,
+   "fim": 31.285
   },
   {
    "t": "Aí",
-   "inicio": 32.285,
-   "fim": 32.405
+   "inicio": 31.325,
+   "fim": 31.445
   },
   {
    "t": "ele",
-   "inicio": 32.525,
-   "fim": 32.645
+   "inicio": 31.565,
+   "fim": 31.685
   },
   {
    "t": "para",
-   "inicio": 32.725,
-   "fim": 32.805
+   "inicio": 31.805,
+   "fim": 31.925
   },
   {
    "t": "de",
-   "inicio": 32.885,
-   "fim": 32.965
+   "inicio": 31.965,
+   "fim": 32.005
   },
   {
    "t": "comer,",
-   "inicio": 33.045,
-   "fim": 33.605
+   "inicio": 32.125,
+   "fim": 32.765
   },
   {
    "t": "olha",
-   "inicio": 33.685,
-   "fim": 33.845
+   "inicio": 32.805,
+   "fim": 32.965
   },
   {
    "t": "pra",
-   "inicio": 33.925,
-   "fim": 34.005
+   "inicio": 33.045,
+   "fim": 33.125
   },
   {
    "t": "mim",
-   "inicio": 34.085,
-   "fim": 34.245
+   "inicio": 33.205,
+   "fim": 33.685
   },
   {
    "t": "e",
-   "inicio": 34.645,
-   "fim": 34.725
+   "inicio": 33.725,
+   "fim": 33.765
   },
   {
    "t": "diz",
-   "inicio": 34.778,
-   "fim": 34.885
+   "inicio": 33.805,
+   "fim": 33.925
   },
   {
    "t": "que",
-   "inicio": 34.925,
-   "fim": 34.965
+   "inicio": 33.965,
+   "fim": 34.005
   },
   {
    "t": "a",
-   "inicio": 35.005,
-   "fim": 35.045
+   "inicio": 34.045,
+   "fim": 34.085
   },
   {
    "t": "mãe",
-   "inicio": 35.125,
-   "fim": 35.285
+   "inicio": 34.165,
+   "fim": 34.325
   },
   {
    "t": "falava",
-   "inicio": 35.365,
-   "fim": 35.605
+   "inicio": 34.405,
+   "fim": 34.645
   },
   {
    "t": "de",
-   "inicio": 35.645,
-   "fim": 35.685
+   "inicio": 34.685,
+   "fim": 34.725
   },
   {
    "t": "mim",
-   "inicio": 35.765,
-   "fim": 36.005
+   "inicio": 34.805,
+   "fim": 35.125
   },
   {
    "t": "todo",
-   "inicio": 36.165,
-   "fim": 36.325
+   "inicio": 35.285,
+   "fim": 35.445
   },
   {
    "t": "dia.",
-   "inicio": 36.405,
-   "fim": 37.045
+   "inicio": 35.525,
+   "fim": 36.218
   },
   {
    "t": "Que",
-   "inicio": 37.085,
-   "fim": 37.125
+   "inicio": 36.272,
+   "fim": 36.325
   },
   {
    "t": "homem",
-   "inicio": 37.205,
-   "fim": 37.445
+   "inicio": 36.405,
+   "fim": 36.565
   },
   {
    "t": "melhor",
-   "inicio": 37.565,
-   "fim": 37.925
+   "inicio": 36.645,
+   "fim": 36.965
   },
   {
    "t": "do",
-   "inicio": 38.005,
-   "fim": 38.085
+   "inicio": 37.045,
+   "fim": 37.125
   },
   {
    "t": "que",
-   "inicio": 38.165,
-   "fim": 38.245
+   "inicio": 37.205,
+   "fim": 37.285
   },
   {
    "t": "eu,",
-   "inicio": 38.325,
-   "fim": 38.485
+   "inicio": 37.365,
+   "fim": 37.578
   },
   {
    "t": "pra",
-   "inicio": 38.565,
-   "fim": 38.645
+   "inicio": 37.632,
+   "fim": 37.685
   },
   {
    "t": "ela,",
-   "inicio": 38.725,
-   "fim": 39.125
+   "inicio": 37.765,
+   "fim": 38.192
   },
   {
    "t": "não",
-   "inicio": 39.152,
-   "fim": 39.205
+   "inicio": 38.218,
+   "fim": 38.325
   },
   {
    "t": "existia.",
-   "inicio": 39.405,
-   "fim": 40.405
+   "inicio": 38.525,
+   "fim": 39.472
   },
   {
    "t": "Eu",
-   "inicio": 40.485,
-   "fim": 40.565
+   "inicio": 39.498,
+   "fim": 39.525
   },
   {
    "t": "perguntei",
-   "inicio": 40.605,
-   "fim": 40.885
+   "inicio": 39.605,
+   "fim": 39.965
   },
   {
    "t": "se",
-   "inicio": 40.925,
-   "fim": 40.965
+   "inicio": 40.005,
+   "fim": 40.058
   },
   {
    "t": "ele",
-   "inicio": 41.045,
-   "fim": 41.125
+   "inicio": 40.112,
+   "fim": 40.165
   },
   {
    "t": "queria",
-   "inicio": 41.165,
-   "fim": 41.285
+   "inicio": 40.245,
+   "fim": 40.405
   },
   {
    "t": "mais",
-   "inicio": 41.325,
-   "fim": 41.525
+   "inicio": 40.445,
+   "fim": 40.645
   },
   {
    "t": "vinho.",
-   "inicio": 41.605,
-   "fim": 42.405
+   "inicio": 40.725,
+   "fim": 41.381
   },
   {
    "t": "Depois",
-   "inicio": 42.554,
-   "fim": 42.645
+   "inicio": 41.589,
+   "fim": 41.685
   },
   {
    "t": "ele",
-   "inicio": 42.725,
-   "fim": 42.805
+   "inicio": 41.765,
+   "fim": 41.845
   },
   {
    "t": "quis",
+   "inicio": 41.925,
+   "fim": 42.005
+  },
+  {
+   "t": "fazer",
+   "inicio": 42.085,
+   "fim": 42.245
+  },
+  {
+   "t": "uma",
+   "inicio": 42.325,
+   "fim": 42.405
+  },
+  {
+   "t": "viagem",
+   "inicio": 42.485,
+   "fim": 42.805
+  },
+  {
+   "t": "pro",
    "inicio": 42.885,
    "fim": 42.965
   },
   {
-   "t": "fazer",
-   "inicio": 43.045,
-   "fim": 43.205
-  },
-  {
-   "t": "uma",
-   "inicio": 43.285,
-   "fim": 43.365
-  },
-  {
-   "t": "viagem",
-   "inicio": 43.445,
-   "fim": 43.685
-  },
-  {
-   "t": "pro",
-   "inicio": 43.765,
-   "fim": 43.845
-  },
-  {
    "t": "Egito,",
-   "inicio": 43.925,
-   "fim": 44.458
+   "inicio": 43.045,
+   "fim": 43.578
   },
   {
    "t": "pra",
-   "inicio": 44.512,
-   "fim": 44.565
+   "inicio": 43.632,
+   "fim": 43.685
   },
   {
    "t": "ver",
-   "inicio": 44.605,
-   "fim": 44.645
+   "inicio": 43.725,
+   "fim": 43.765
   },
   {
    "t": "umas",
-   "inicio": 44.765,
-   "fim": 44.885
+   "inicio": 43.885,
+   "fim": 44.005
   },
   {
    "t": "ruínas,",
-   "inicio": 44.965,
-   "fim": 45.485
+   "inicio": 44.085,
+   "fim": 44.665
   },
   {
    "t": "e",
-   "inicio": 45.525,
-   "fim": 45.565
+   "inicio": 44.685,
+   "fim": 44.705
   },
   {
    "t": "eu",
-   "inicio": 45.605,
-   "fim": 45.765
+   "inicio": 44.725,
+   "fim": 44.805
   },
   {
    "t": "paguei.",
-   "inicio": 45.845,
-   "fim": 46.525
+   "inicio": 44.885,
+   "fim": 45.645
   },
   {
    "t": "E",
-   "inicio": 46.565,
-   "fim": 46.645
+   "inicio": 45.685,
+   "fim": 45.738
   },
   {
    "t": "enquanto",
-   "inicio": 46.725,
-   "fim": 46.965
+   "inicio": 45.792,
+   "fim": 46.005
   },
   {
    "t": "eu",
-   "inicio": 47.005,
-   "fim": 47.045
+   "inicio": 46.045,
+   "fim": 46.085
   },
   {
    "t": "separava",
-   "inicio": 47.125,
-   "fim": 47.445
+   "inicio": 46.165,
+   "fim": 46.485
   },
   {
    "t": "o",
-   "inicio": 47.485,
-   "fim": 47.525
+   "inicio": 46.525,
+   "fim": 46.565
   },
   {
    "t": "dinheiro",
-   "inicio": 47.605,
-   "fim": 47.845
+   "inicio": 46.645,
+   "fim": 46.885
   },
   {
    "t": "eu",
-   "inicio": 47.885,
-   "fim": 47.925
+   "inicio": 46.925,
+   "fim": 46.965
   },
   {
    "t": "pensei",
-   "inicio": 48.005,
-   "fim": 48.325
+   "inicio": 47.005,
+   "fim": 47.285
   },
   {
    "t": "assim...",
-   "inicio": 48.405,
-   "fim": 49.232
+   "inicio": 47.365,
+   "fim": 47.965
   },
   {
    "t": "tomara",
-   "inicio": 49.338,
-   "fim": 49.525
+   "inicio": 48.005,
+   "fim": 48.405
   },
   {
    "t": "que",
-   "inicio": 49.605,
-   "fim": 49.765
+   "inicio": 48.485,
+   "fim": 48.645
   },
   {
    "t": "pegue",
-   "inicio": 49.845,
-   "fim": 50.005
+   "inicio": 48.725,
+   "fim": 48.845
   },
   {
    "t": "uma",
-   "inicio": 50.085,
-   "fim": 50.165
+   "inicio": 48.885,
+   "fim": 49.125
   },
   {
    "t": "lepra",
-   "inicio": 50.245,
-   "fim": 50.565
+   "inicio": 49.205,
+   "fim": 49.445
   },
   {
    "t": "por",
-   "inicio": 50.645,
-   "fim": 50.725
+   "inicio": 49.525,
+   "fim": 49.605
   },
   {
    "t": "lá.",
-   "inicio": 50.805,
-   "fim": 51.292
+   "inicio": 49.685,
+   "fim": 50.205
   },
   {
    "t": "E",
-   "inicio": 51.365,
-   "fim": 51.405
+   "inicio": 50.318,
+   "fim": 50.325
   },
   {
    "t": "ele",
-   "inicio": 51.445,
-   "fim": 51.605
+   "inicio": 50.405,
+   "fim": 50.485
   },
   {
    "t": "na",
-   "inicio": 51.685,
-   "fim": 51.765
+   "inicio": 50.565,
+   "fim": 50.725
   },
   {
    "t": "minha",
-   "inicio": 51.805,
-   "fim": 52.085
+   "inicio": 50.805,
+   "fim": 51.045
   },
   {
    "t": "frente,",
-   "inicio": 52.125,
-   "fim": 52.672
+   "inicio": 51.085,
+   "fim": 51.632
   },
   {
    "t": "me",
-   "inicio": 52.698,
-   "fim": 52.725
+   "inicio": 51.658,
+   "fim": 51.685
   },
   {
    "t": "agradecendo.",
-   "inicio": 52.805,
-   "fim": 53.845
+   "inicio": 51.765,
+   "fim": 52.645
   }
  ]
 }

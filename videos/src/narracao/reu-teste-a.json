@@ -1,0 +1,363 @@
+{
+ "arquivo": "audio/voz/reu-teste-a.mp3",
+ "duracao": 18.599,
+ "voz": "aNO16hzVi4q4QlUswT5o",
+ "modelo": "eleven_v4",
+ "marca": "3b6611c55e76",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "volta",
+   "inicio": 0.085,
+   "fim": 16.885,
+   "palavras": [
+    0,
+    58
+   ],
+   "corte": [
+    0.0,
+    16.687
+   ]
+  },
+  {
+   "id": "vinho",
+   "inicio": 16.965,
+   "fim": 18.645,
+   "palavras": [
+    58,
+    65
+   ],
+   "corte": [
+    16.687,
+    18.599
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Eu",
+   "inicio": 0.085,
+   "fim": 0.165
+  },
+  {
+   "t": "fui",
+   "inicio": 0.192,
+   "fim": 0.245
+  },
+  {
+   "t": "reparar",
+   "inicio": 0.325,
+   "fim": 0.645
+  },
+  {
+   "t": "nisso",
+   "inicio": 0.725,
+   "fim": 0.965
+  },
+  {
+   "t": "no",
+   "inicio": 1.045,
+   "fim": 1.205
+  },
+  {
+   "t": "dia",
+   "inicio": 1.285,
+   "fim": 1.365
+  },
+  {
+   "t": "em",
+   "inicio": 1.405,
+   "fim": 1.445
+  },
+  {
+   "t": "que",
+   "inicio": 1.485,
+   "fim": 1.525
+  },
+  {
+   "t": "ele",
+   "inicio": 1.605,
+   "fim": 1.685
+  },
+  {
+   "t": "voltou",
+   "inicio": 1.805,
+   "fim": 2.005
+  },
+  {
+   "t": "da",
+   "inicio": 2.045,
+   "fim": 2.085
+  },
+  {
+   "t": "Europa,",
+   "inicio": 2.165,
+   "fim": 2.725
+  },
+  {
+   "t": "já",
+   "inicio": 2.885,
+   "fim": 3.005
+  },
+  {
+   "t": "homem",
+   "inicio": 3.045,
+   "fim": 3.365
+  },
+  {
+   "t": "feito.",
+   "inicio": 3.565,
+   "fim": 4.165
+  },
+  {
+   "t": "Veio",
+   "inicio": 4.205,
+   "fim": 4.405
+  },
+  {
+   "t": "correndo",
+   "inicio": 4.525,
+   "fim": 4.925
+  },
+  {
+   "t": "falar",
+   "inicio": 4.965,
+   "fim": 5.205
+  },
+  {
+   "t": "comigo,",
+   "inicio": 5.325,
+   "fim": 5.645
+  },
+  {
+   "t": "me",
+   "inicio": 5.685,
+   "fim": 5.765
+  },
+  {
+   "t": "chamando",
+   "inicio": 5.845,
+   "fim": 6.085
+  },
+  {
+   "t": "de",
+   "inicio": 6.165,
+   "fim": 6.245
+  },
+  {
+   "t": "papai,",
+   "inicio": 6.325,
+   "fim": 7.045
+  },
+  {
+   "t": "e",
+   "inicio": 7.085,
+   "fim": 7.125
+  },
+  {
+   "t": "na",
+   "inicio": 7.205,
+   "fim": 7.365
+  },
+  {
+   "t": "mesa",
+   "inicio": 7.445,
+   "fim": 7.685
+  },
+  {
+   "t": "só",
+   "inicio": 7.725,
+   "fim": 7.925
+  },
+  {
+   "t": "ria,",
+   "inicio": 8.045,
+   "fim": 8.405
+  },
+  {
+   "t": "lembrando",
+   "inicio": 8.485,
+   "fim": 8.805
+  },
+  {
+   "t": "de",
+   "inicio": 8.885,
+   "fim": 8.965
+  },
+  {
+   "t": "quando",
+   "inicio": 9.018,
+   "fim": 9.125
+  },
+  {
+   "t": "eu",
+   "inicio": 9.165,
+   "fim": 9.205
+  },
+  {
+   "t": "levava",
+   "inicio": 9.285,
+   "fim": 9.525
+  },
+  {
+   "t": "ele",
+   "inicio": 9.605,
+   "fim": 9.685
+  },
+  {
+   "t": "pro",
+   "inicio": 9.765,
+   "fim": 9.845
+  },
+  {
+   "t": "colégio.",
+   "inicio": 9.965,
+   "fim": 10.685
+  },
+  {
+   "t": "E",
+   "inicio": 10.725,
+   "fim": 10.805
+  },
+  {
+   "t": "eu",
+   "inicio": 10.885,
+   "fim": 10.965
+  },
+  {
+   "t": "ali,",
+   "inicio": 11.125,
+   "fim": 11.445
+  },
+  {
+   "t": "olhando",
+   "inicio": 11.525,
+   "fim": 11.765
+  },
+  {
+   "t": "ele",
+   "inicio": 11.885,
+   "fim": 12.005
+  },
+  {
+   "t": "comer",
+   "inicio": 12.125,
+   "fim": 12.325
+  },
+  {
+   "t": "com",
+   "inicio": 12.365,
+   "fim": 12.405
+  },
+  {
+   "t": "a",
+   "inicio": 12.485,
+   "fim": 12.565
+  },
+  {
+   "t": "cara",
+   "inicio": 12.618,
+   "fim": 12.725
+  },
+  {
+   "t": "enfiada",
+   "inicio": 12.805,
+   "fim": 13.205
+  },
+  {
+   "t": "no",
+   "inicio": 13.285,
+   "fim": 13.445
+  },
+  {
+   "t": "prato,",
+   "inicio": 13.525,
+   "fim": 14.005
+  },
+  {
+   "t": "que",
+   "inicio": 14.085,
+   "fim": 14.165
+  },
+  {
+   "t": "nem",
+   "inicio": 14.192,
+   "fim": 14.245
+  },
+  {
+   "t": "esse",
+   "inicio": 14.325,
+   "fim": 14.485
+  },
+  {
+   "t": "meu",
+   "inicio": 14.525,
+   "fim": 14.605
+  },
+  {
+   "t": "amigo.",
+   "inicio": 14.645,
+   "fim": 15.365
+  },
+  {
+   "t": "Meu",
+   "inicio": 15.445,
+   "fim": 15.765
+  },
+  {
+   "t": "e",
+   "inicio": 15.805,
+   "fim": 15.845
+  },
+  {
+   "t": "da",
+   "inicio": 15.925,
+   "fim": 16.005
+  },
+  {
+   "t": "minha",
+   "inicio": 16.045,
+   "fim": 16.125
+  },
+  {
+   "t": "mulher.",
+   "inicio": 16.165,
+   "fim": 16.885
+  },
+  {
+   "t": "Eu",
+   "inicio": 16.965,
+   "fim": 17.045
+  },
+  {
+   "t": "perguntei",
+   "inicio": 17.085,
+   "fim": 17.405
+  },
+  {
+   "t": "se",
+   "inicio": 17.445,
+   "fim": 17.525
+  },
+  {
+   "t": "ele",
+   "inicio": 17.605,
+   "fim": 17.685
+  },
+  {
+   "t": "queria",
+   "inicio": 17.725,
+   "fim": 17.925
+  },
+  {
+   "t": "mais",
+   "inicio": 17.965,
+   "fim": 18.085
+  },
+  {
+   "t": "vinho.",
+   "inicio": 18.165,
+   "fim": 18.645
+  }
+ ]
+}
