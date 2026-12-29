@@ -1,0 +1,55 @@
+{
+ "arquivo": "audio/voz/ouvir-vizinha-narrador-t1.mp3",
+ "duracao": 2.508,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "d1acf3cc580d",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "assina",
+   "inicio": 0.16,
+   "fim": 2.56,
+   "palavras": [
+    0,
+    6
+   ],
+   "corte": [
+    0.0,
+    2.508
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "A",
+   "inicio": 0.16,
+   "fim": 0.24
+  },
+  {
+   "t": "Cartomante,",
+   "inicio": 0.32,
+   "fim": 1.08
+  },
+  {
+   "t": "de",
+   "inicio": 1.28,
+   "fim": 1.32
+  },
+  {
+   "t": "Machado",
+   "inicio": 1.36,
+   "fim": 1.76
+  },
+  {
+   "t": "de",
+   "inicio": 1.8,
+   "fim": 1.84
+  },
+  {
+   "t": "Assis.",
+   "inicio": 1.96,
+   "fim": 2.56
+  }
+ ]
+}
