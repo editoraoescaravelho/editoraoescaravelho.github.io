@@ -99,3 +99,5 @@ O Mestre reprovou o som do Danilo. Teste com as batidas `porta` e `cego` no `ele
 | a (não subiu) | Marcelo Santoro | `EmxmCxRTs2fDFCZkLsFb` | -55,4 | -28,5 | -23,2 | reprova só na pausa | 28 / 76 |
 | d (não subiu) | Jorge | `gotf0JomgaBfixtlCkBo` | -44,2 | -22,6 | -18,9 | reprova na pausa e no resto | 61 / 41 |
 | e (não subiu) | Diego Matheus | `bWX9XybhBannkUyIQ9Lh` | -62,0 | -28,4 | -15,6 | reprova só na pausa | 31 / 75 |
+
+**Criatura do Frankenstein: Eduardo J. (`visita-voz-g`), escolhido pelo Mestre em 29/12/2026, 16h21.** Reserva aprovada: Matheus (`visita-voz-b`). Reprovados por ele: Moisés (baixa qualidade) e Wanderson (eco).
