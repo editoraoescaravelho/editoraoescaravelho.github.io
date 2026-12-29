@@ -1,0 +1,340 @@
+{
+ "arquivo": "audio/voz/cena-ligacao-chefe.mp3",
+ "duracao": 16.196,
+ "voz": "EmxmCxRTs2fDFCZkLsFb",
+ "modelo": "eleven_v4",
+ "marca": "f5d088d88e16",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "servico",
+   "inicio": 0.08,
+   "fim": 5.64,
+   "palavras": [
+    0,
+    17
+   ],
+   "corte": [
+    0.0,
+    5.455
+   ]
+  },
+  {
+   "id": "trem",
+   "inicio": 5.68,
+   "fim": 7.88,
+   "palavras": [
+    17,
+    25
+   ],
+   "corte": [
+    5.455,
+    7.663
+   ]
+  },
+  {
+   "id": "falar",
+   "inicio": 7.92,
+   "fim": 10.133,
+   "palavras": [
+    25,
+    32
+   ],
+   "corte": [
+    7.663,
+    9.977
+   ]
+  },
+  {
+   "id": "minuto",
+   "inicio": 10.187,
+   "fim": 11.12,
+   "palavras": [
+    32,
+    36
+   ],
+   "corte": [
+    9.977,
+    11.112
+   ]
+  },
+  {
+   "id": "bicho",
+   "inicio": 11.504,
+   "fim": 14.327,
+   "palavras": [
+    36,
+    44
+   ],
+   "corte": [
+    11.112,
+    14.125
+   ]
+  },
+  {
+   "id": "tarde",
+   "inicio": 14.393,
+   "fim": 16.16,
+   "palavras": [
+    44,
+    50
+   ],
+   "corte": [
+    14.125,
+    16.196
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Bom",
+   "inicio": 0.08,
+   "fim": 0.24
+  },
+  {
+   "t": "dia,",
+   "inicio": 0.36,
+   "fim": 0.52
+  },
+  {
+   "t": "senhora.",
+   "inicio": 0.56,
+   "fim": 1.2
+  },
+  {
+   "t": "Aqui",
+   "inicio": 1.36,
+   "fim": 1.68
+  },
+  {
+   "t": "é",
+   "inicio": 1.76,
+   "fim": 1.84
+  },
+  {
+   "t": "do",
+   "inicio": 1.92,
+   "fim": 2.0
+  },
+  {
+   "t": "serviço",
+   "inicio": 2.08,
+   "fim": 2.48
+  },
+  {
+   "t": "do",
+   "inicio": 2.52,
+   "fim": 2.56
+  },
+  {
+   "t": "seu",
+   "inicio": 2.64,
+   "fim": 2.88
+  },
+  {
+   "t": "filho.",
+   "inicio": 2.96,
+   "fim": 3.52
+  },
+  {
+   "t": "Eu",
+   "inicio": 3.76,
+   "fim": 3.84
+  },
+  {
+   "t": "queria",
+   "inicio": 3.88,
+   "fim": 4.08
+  },
+  {
+   "t": "saber",
+   "inicio": 4.12,
+   "fim": 4.4
+  },
+  {
+   "t": "se",
+   "inicio": 4.48,
+   "fim": 4.52
+  },
+  {
+   "t": "ele",
+   "inicio": 4.56,
+   "fim": 4.64
+  },
+  {
+   "t": "vem",
+   "inicio": 4.72,
+   "fim": 4.88
+  },
+  {
+   "t": "hoje.",
+   "inicio": 4.96,
+   "fim": 5.64
+  },
+  {
+   "t": "O",
+   "inicio": 5.68,
+   "fim": 5.76
+  },
+  {
+   "t": "trem",
+   "inicio": 5.8,
+   "fim": 6.0
+  },
+  {
+   "t": "dele",
+   "inicio": 6.08,
+   "fim": 6.24
+  },
+  {
+   "t": "era",
+   "inicio": 6.28,
+   "fim": 6.32
+  },
+  {
+   "t": "às",
+   "inicio": 6.4,
+   "fim": 6.56
+  },
+  {
+   "t": "cinco,",
+   "inicio": 6.68,
+   "fim": 6.907
+  },
+  {
+   "t": "minha",
+   "inicio": 6.933,
+   "fim": 7.04
+  },
+  {
+   "t": "senhora.",
+   "inicio": 7.12,
+   "fim": 7.88
+  },
+  {
+   "t": "Tá,",
+   "inicio": 7.92,
+   "fim": 8.28
+  },
+  {
+   "t": "mas",
+   "inicio": 8.32,
+   "fim": 8.64
+  },
+  {
+   "t": "eu",
+   "inicio": 8.72,
+   "fim": 8.8
+  },
+  {
+   "t": "preciso",
+   "inicio": 8.92,
+   "fim": 9.28
+  },
+  {
+   "t": "falar",
+   "inicio": 9.32,
+   "fim": 9.52
+  },
+  {
+   "t": "com",
+   "inicio": 9.56,
+   "fim": 9.6
+  },
+  {
+   "t": "ele.",
+   "inicio": 9.68,
+   "fim": 10.133
+  },
+  {
+   "t": "É",
+   "inicio": 10.187,
+   "fim": 10.24
+  },
+  {
+   "t": "só",
+   "inicio": 10.28,
+   "fim": 10.347
+  },
+  {
+   "t": "um",
+   "inicio": 10.373,
+   "fim": 10.4
+  },
+  {
+   "t": "minutinho.",
+   "inicio": 10.48,
+   "fim": 11.12
+  },
+  {
+   "t": "Senhora,",
+   "inicio": 11.504,
+   "fim": 11.973
+  },
+  {
+   "t": "tem",
+   "inicio": 12.027,
+   "fim": 12.08
+  },
+  {
+   "t": "algum",
+   "inicio": 12.16,
+   "fim": 12.48
+  },
+  {
+   "t": "bicho",
+   "inicio": 12.52,
+   "fim": 12.8
+  },
+  {
+   "t": "aí",
+   "inicio": 12.84,
+   "fim": 12.96
+  },
+  {
+   "t": "perto",
+   "inicio": 13.04,
+   "fim": 13.28
+  },
+  {
+   "t": "do",
+   "inicio": 13.32,
+   "fim": 13.36
+  },
+  {
+   "t": "telefone?",
+   "inicio": 13.84,
+   "fim": 14.327
+  },
+  {
+   "t": "E",
+   "inicio": 14.393,
+   "fim": 14.4
+  },
+  {
+   "t": "de",
+   "inicio": 14.48,
+   "fim": 14.64
+  },
+  {
+   "t": "tarde,",
+   "inicio": 14.76,
+   "fim": 15.173
+  },
+  {
+   "t": "ele",
+   "inicio": 15.227,
+   "fim": 15.28
+  },
+  {
+   "t": "consegue",
+   "inicio": 15.36,
+   "fim": 15.68
+  },
+  {
+   "t": "vir?",
+   "inicio": 15.76,
+   "fim": 16.16
+  }
+ ]
+}

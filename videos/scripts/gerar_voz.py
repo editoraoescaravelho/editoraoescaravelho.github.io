@@ -75,8 +75,9 @@ if indice.exists() and mp3.exists() and "--refazer" not in args and json.loads(i
     sys.exit(0)
 
 corpo = {"text": texto, "model_id": modelo, "language_code": "pt"}
-if tomada and tomada.get("ajustes"):
-    corpo["voice_settings"] = tomada["ajustes"]
+ajustes = (tomada or {}).get("ajustes") or ponte["voz"].get("ajustes")
+if ajustes:
+    corpo["voice_settings"] = ajustes
 if proxima:
     corpo["next_text"] = proxima  # entonação de quem continua a frase seguinte, não de quem encerra
 r = subprocess.run(

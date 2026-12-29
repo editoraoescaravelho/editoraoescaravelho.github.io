@@ -1,0 +1,90 @@
+{
+ "arquivo": "audio/voz/cena-reu-assina.mp3",
+ "duracao": 4.676,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "b44a315d8060",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "assina",
+   "inicio": 0.08,
+   "fim": 4.64,
+   "palavras": [
+    0,
+    13
+   ],
+   "corte": [
+    0.0,
+    4.676
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Dom",
+   "inicio": 0.08,
+   "fim": 0.24
+  },
+  {
+   "t": "Casmurro,",
+   "inicio": 0.347,
+   "fim": 0.96
+  },
+  {
+   "t": "de",
+   "inicio": 1.12,
+   "fim": 1.16
+  },
+  {
+   "t": "Machado",
+   "inicio": 1.2,
+   "fim": 1.6
+  },
+  {
+   "t": "de",
+   "inicio": 1.64,
+   "fim": 1.68
+  },
+  {
+   "t": "Assis.",
+   "inicio": 1.8,
+   "fim": 2.64
+  },
+  {
+   "t": "E",
+   "inicio": 2.72,
+   "fim": 2.76
+  },
+  {
+   "t": "aí,",
+   "inicio": 2.8,
+   "fim": 3.28
+  },
+  {
+   "t": "era",
+   "inicio": 3.36,
+   "fim": 3.52
+  },
+  {
+   "t": "filho",
+   "inicio": 3.6,
+   "fim": 3.76
+  },
+  {
+   "t": "dele",
+   "inicio": 3.84,
+   "fim": 4.0
+  },
+  {
+   "t": "ou",
+   "inicio": 4.08,
+   "fim": 4.16
+  },
+  {
+   "t": "não?",
+   "inicio": 4.2,
+   "fim": 4.64
+  }
+ ]
+}

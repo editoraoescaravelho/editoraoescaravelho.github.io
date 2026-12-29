@@ -1,0 +1,55 @@
+{
+ "arquivo": "audio/voz/cena-vizinha-assina.mp3",
+ "duracao": 2.586,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "25fbf81ef640",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "assina",
+   "inicio": 0.222,
+   "fim": 2.64,
+   "palavras": [
+    0,
+    6
+   ],
+   "corte": [
+    0.0,
+    2.586
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "A",
+   "inicio": 0.222,
+   "fim": 0.24
+  },
+  {
+   "t": "Cartomante,",
+   "inicio": 0.36,
+   "fim": 1.28
+  },
+  {
+   "t": "de",
+   "inicio": 1.36,
+   "fim": 1.4
+  },
+  {
+   "t": "Machado",
+   "inicio": 1.44,
+   "fim": 1.84
+  },
+  {
+   "t": "de",
+   "inicio": 1.88,
+   "fim": 1.92
+  },
+  {
+   "t": "Assis.",
+   "inicio": 2.0,
+   "fim": 2.64
+  }
+ ]
+}

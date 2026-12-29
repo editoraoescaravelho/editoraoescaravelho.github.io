@@ -1,0 +1,854 @@
+{
+ "arquivo": "audio/voz/cena-vizinha.mp3",
+ "duracao": 45.009,
+ "voz": "PznTnBc8X6pvixs9UkQm",
+ "modelo": "eleven_v4",
+ "marca": "dcf49c9759b2",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "carro",
+   "inicio": 0.229,
+   "fim": 21.76,
+   "palavras": [
+    0,
+    73
+   ],
+   "corte": [
+    0.0,
+    21.591
+   ]
+  },
+  {
+   "id": "porta",
+   "inicio": 21.84,
+   "fim": 33.44,
+   "palavras": [
+    73,
+    112
+   ],
+   "corte": [
+    21.591,
+    33.239
+   ]
+  },
+  {
+   "id": "janela",
+   "inicio": 33.517,
+   "fim": 40.802,
+   "palavras": [
+    112,
+    141
+   ],
+   "corte": [
+    33.239,
+    40.772
+   ]
+  },
+  {
+   "id": "forma",
+   "inicio": 41.042,
+   "fim": 45.042,
+   "palavras": [
+    141,
+    158
+   ],
+   "corte": [
+    40.772,
+    45.009
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Amiga,",
+   "inicio": 0.229,
+   "fim": 0.6
+  },
+  {
+   "t": "o",
+   "inicio": 0.72,
+   "fim": 0.8
+  },
+  {
+   "t": "Camilo",
+   "inicio": 0.88,
+   "fim": 1.2
+  },
+  {
+   "t": "acabou",
+   "inicio": 1.28,
+   "fim": 1.76
+  },
+  {
+   "t": "de",
+   "inicio": 1.84,
+   "fim": 1.88
+  },
+  {
+   "t": "descer",
+   "inicio": 1.92,
+   "fim": 2.16
+  },
+  {
+   "t": "do",
+   "inicio": 2.24,
+   "fim": 2.32
+  },
+  {
+   "t": "carro",
+   "inicio": 2.4,
+   "fim": 2.56
+  },
+  {
+   "t": "na",
+   "inicio": 2.64,
+   "fim": 2.88
+  },
+  {
+   "t": "porta",
+   "inicio": 3.04,
+   "fim": 3.24
+  },
+  {
+   "t": "da",
+   "inicio": 3.28,
+   "fim": 3.44
+  },
+  {
+   "t": "Rita,",
+   "inicio": 3.52,
+   "fim": 4.0
+  },
+  {
+   "t": "e",
+   "inicio": 4.16,
+   "fim": 4.2
+  },
+  {
+   "t": "o",
+   "inicio": 4.24,
+   "fim": 4.28
+  },
+  {
+   "t": "marido",
+   "inicio": 4.32,
+   "fim": 4.64
+  },
+  {
+   "t": "dela",
+   "inicio": 4.72,
+   "fim": 4.88
+  },
+  {
+   "t": "tá",
+   "inicio": 4.92,
+   "fim": 4.96
+  },
+  {
+   "t": "em",
+   "inicio": 5.08,
+   "fim": 5.2
+  },
+  {
+   "t": "casa!",
+   "inicio": 5.28,
+   "fim": 6.04
+  },
+  {
+   "t": "Eu",
+   "inicio": 6.08,
+   "fim": 6.16
+  },
+  {
+   "t": "só",
+   "inicio": 6.2,
+   "fim": 6.4
+  },
+  {
+   "t": "vi",
+   "inicio": 6.52,
+   "fim": 6.64
+  },
+  {
+   "t": "porque",
+   "inicio": 6.72,
+   "fim": 6.84
+  },
+  {
+   "t": "tô",
+   "inicio": 6.88,
+   "fim": 7.0
+  },
+  {
+   "t": "aqui",
+   "inicio": 7.04,
+   "fim": 7.12
+  },
+  {
+   "t": "na",
+   "inicio": 7.2,
+   "fim": 7.28
+  },
+  {
+   "t": "janela",
+   "inicio": 7.32,
+   "fim": 7.68
+  },
+  {
+   "t": "de",
+   "inicio": 7.72,
+   "fim": 7.76
+  },
+  {
+   "t": "olho",
+   "inicio": 7.92,
+   "fim": 8.08
+  },
+  {
+   "t": "nela,",
+   "inicio": 8.16,
+   "fim": 8.453
+  },
+  {
+   "t": "que",
+   "inicio": 8.48,
+   "fim": 8.56
+  },
+  {
+   "t": "ela",
+   "inicio": 8.64,
+   "fim": 8.72
+  },
+  {
+   "t": "pegou",
+   "inicio": 8.8,
+   "fim": 8.92
+  },
+  {
+   "t": "minha",
+   "inicio": 8.96,
+   "fim": 9.12
+  },
+  {
+   "t": "forma",
+   "inicio": 9.24,
+   "fim": 9.36
+  },
+  {
+   "t": "de",
+   "inicio": 9.44,
+   "fim": 9.52
+  },
+  {
+   "t": "bolo",
+   "inicio": 9.56,
+   "fim": 9.68
+  },
+  {
+   "t": "emprestada",
+   "inicio": 9.84,
+   "fim": 10.24
+  },
+  {
+   "t": "já",
+   "inicio": 10.32,
+   "fim": 10.44
+  },
+  {
+   "t": "tem",
+   "inicio": 10.48,
+   "fim": 10.72
+  },
+  {
+   "t": "mais",
+   "inicio": 10.76,
+   "fim": 10.96
+  },
+  {
+   "t": "de",
+   "inicio": 11.04,
+   "fim": 11.2
+  },
+  {
+   "t": "mês",
+   "inicio": 11.24,
+   "fim": 11.52
+  },
+  {
+   "t": "e",
+   "inicio": 11.6,
+   "fim": 11.68
+  },
+  {
+   "t": "nada.",
+   "inicio": 11.76,
+   "fim": 12.52
+  },
+  {
+   "t": "Lembra",
+   "inicio": 12.56,
+   "fim": 12.72
+  },
+  {
+   "t": "do",
+   "inicio": 12.76,
+   "fim": 12.8
+  },
+  {
+   "t": "Camilo?",
+   "inicio": 12.88,
+   "fim": 13.627
+  },
+  {
+   "t": "Aquele",
+   "inicio": 13.653,
+   "fim": 13.8
+  },
+  {
+   "t": "amigão",
+   "inicio": 13.84,
+   "fim": 14.16
+  },
+  {
+   "t": "do",
+   "inicio": 14.2,
+   "fim": 14.24
+  },
+  {
+   "t": "Vilela,",
+   "inicio": 14.28,
+   "fim": 14.76
+  },
+  {
+   "t": "que",
+   "inicio": 14.8,
+   "fim": 14.84
+  },
+  {
+   "t": "só",
+   "inicio": 14.88,
+   "fim": 15.0
+  },
+  {
+   "t": "aparecia",
+   "inicio": 15.04,
+   "fim": 15.52
+  },
+  {
+   "t": "quando",
+   "inicio": 15.56,
+   "fim": 15.68
+  },
+  {
+   "t": "o",
+   "inicio": 15.76,
+   "fim": 15.82
+  },
+  {
+   "t": "Vilela",
+   "inicio": 15.88,
+   "fim": 16.08
+  },
+  {
+   "t": "tava",
+   "inicio": 16.12,
+   "fim": 16.24
+  },
+  {
+   "t": "no",
+   "inicio": 16.32,
+   "fim": 16.36
+  },
+  {
+   "t": "escritório...",
+   "inicio": 16.4,
+   "fim": 17.32
+  },
+  {
+   "t": "Fazia",
+   "inicio": 17.36,
+   "fim": 17.76
+  },
+  {
+   "t": "meses",
+   "inicio": 17.92,
+   "fim": 18.24
+  },
+  {
+   "t": "que",
+   "inicio": 18.267,
+   "fim": 18.293
+  },
+  {
+   "t": "ele",
+   "inicio": 18.32,
+   "fim": 18.4
+  },
+  {
+   "t": "não",
+   "inicio": 18.44,
+   "fim": 18.56
+  },
+  {
+   "t": "pisava",
+   "inicio": 18.64,
+   "fim": 18.88
+  },
+  {
+   "t": "aqui.",
+   "inicio": 18.96,
+   "fim": 19.467
+  },
+  {
+   "t": "E",
+   "inicio": 19.493,
+   "fim": 19.52
+  },
+  {
+   "t": "chegou",
+   "inicio": 19.6,
+   "fim": 19.92
+  },
+  {
+   "t": "rindo",
+   "inicio": 19.96,
+   "fim": 20.32
+  },
+  {
+   "t": "sozinho,",
+   "inicio": 20.48,
+   "fim": 20.96
+  },
+  {
+   "t": "menina.",
+   "inicio": 21.08,
+   "fim": 21.76
+  },
+  {
+   "t": "Peraí,",
+   "inicio": 21.84,
+   "fim": 22.4
+  },
+  {
+   "t": "abriram",
+   "inicio": 22.48,
+   "fim": 22.72
+  },
+  {
+   "t": "a",
+   "inicio": 22.8,
+   "fim": 22.88
+  },
+  {
+   "t": "porta.",
+   "inicio": 23.04,
+   "fim": 23.6
+  },
+  {
+   "t": "É",
+   "inicio": 23.64,
+   "fim": 23.68
+  },
+  {
+   "t": "o",
+   "inicio": 23.72,
+   "fim": 23.76
+  },
+  {
+   "t": "Vilela.",
+   "inicio": 23.8,
+   "fim": 24.72
+  },
+  {
+   "t": "Nossa,",
+   "inicio": 24.76,
+   "fim": 25.2
+  },
+  {
+   "t": "que",
+   "inicio": 25.32,
+   "fim": 25.44
+  },
+  {
+   "t": "cara...",
+   "inicio": 25.52,
+   "fim": 26.24
+  },
+  {
+   "t": "Não",
+   "inicio": 26.28,
+   "fim": 26.32
+  },
+  {
+   "t": "deu",
+   "inicio": 26.4,
+   "fim": 26.56
+  },
+  {
+   "t": "nem",
+   "inicio": 26.613,
+   "fim": 26.72
+  },
+  {
+   "t": "oi,",
+   "inicio": 26.8,
+   "fim": 27.04
+  },
+  {
+   "t": "só",
+   "inicio": 27.093,
+   "fim": 27.2
+  },
+  {
+   "t": "fez",
+   "inicio": 27.24,
+   "fim": 27.36
+  },
+  {
+   "t": "assim",
+   "inicio": 27.44,
+   "fim": 27.6
+  },
+  {
+   "t": "com",
+   "inicio": 27.64,
+   "fim": 27.68
+  },
+  {
+   "t": "a",
+   "inicio": 27.76,
+   "fim": 27.8
+  },
+  {
+   "t": "mão,",
+   "inicio": 27.84,
+   "fim": 28.053
+  },
+  {
+   "t": "pra",
+   "inicio": 28.107,
+   "fim": 28.16
+  },
+  {
+   "t": "ele",
+   "inicio": 28.2,
+   "fim": 28.24
+  },
+  {
+   "t": "entrar.",
+   "inicio": 28.32,
+   "fim": 29.04
+  },
+  {
+   "t": "Ele",
+   "inicio": 29.12,
+   "fim": 29.2
+  },
+  {
+   "t": "já",
+   "inicio": 29.227,
+   "fim": 29.28
+  },
+  {
+   "t": "tava",
+   "inicio": 29.36,
+   "fim": 29.52
+  },
+  {
+   "t": "esquisito",
+   "inicio": 29.56,
+   "fim": 30.0
+  },
+  {
+   "t": "cedo,",
+   "inicio": 30.08,
+   "fim": 30.44
+  },
+  {
+   "t": "viu?",
+   "inicio": 30.48,
+   "fim": 30.96
+  },
+  {
+   "t": "Eu",
+   "inicio": 31.0,
+   "fim": 31.04
+  },
+  {
+   "t": "dei",
+   "inicio": 31.12,
+   "fim": 31.2
+  },
+  {
+   "t": "bom",
+   "inicio": 31.28,
+   "fim": 31.36
+  },
+  {
+   "t": "dia",
+   "inicio": 31.52,
+   "fim": 31.68
+  },
+  {
+   "t": "e",
+   "inicio": 31.76,
+   "fim": 31.84
+  },
+  {
+   "t": "ele",
+   "inicio": 31.92,
+   "fim": 32.0
+  },
+  {
+   "t": "passou",
+   "inicio": 32.08,
+   "fim": 32.24
+  },
+  {
+   "t": "direto",
+   "inicio": 32.32,
+   "fim": 32.64
+  },
+  {
+   "t": "por",
+   "inicio": 32.72,
+   "fim": 32.8
+  },
+  {
+   "t": "mim.",
+   "inicio": 32.88,
+   "fim": 33.44
+  },
+  {
+   "t": "Fecharam.",
+   "inicio": 33.517,
+   "fim": 34.322
+  },
+  {
+   "t": "Eu",
+   "inicio": 34.362,
+   "fim": 34.402
+  },
+  {
+   "t": "achei",
+   "inicio": 34.482,
+   "fim": 34.642
+  },
+  {
+   "t": "que",
+   "inicio": 34.682,
+   "fim": 34.722
+  },
+  {
+   "t": "ia",
+   "inicio": 34.802,
+   "fim": 34.882
+  },
+  {
+   "t": "ter",
+   "inicio": 34.962,
+   "fim": 35.042
+  },
+  {
+   "t": "grito,",
+   "inicio": 35.122,
+   "fim": 35.522
+  },
+  {
+   "t": "mas",
+   "inicio": 35.602,
+   "fim": 35.682
+  },
+  {
+   "t": "não",
+   "inicio": 35.709,
+   "fim": 35.762
+  },
+  {
+   "t": "tô",
+   "inicio": 35.802,
+   "fim": 35.922
+  },
+  {
+   "t": "ouvindo",
+   "inicio": 35.962,
+   "fim": 36.242
+  },
+  {
+   "t": "nada.",
+   "inicio": 36.282,
+   "fim": 37.042
+  },
+  {
+   "t": "E",
+   "inicio": 37.082,
+   "fim": 37.122
+  },
+  {
+   "t": "a",
+   "inicio": 37.202,
+   "fim": 37.242
+  },
+  {
+   "t": "Rita",
+   "inicio": 37.282,
+   "fim": 37.442
+  },
+  {
+   "t": "eu",
+   "inicio": 37.482,
+   "fim": 37.522
+  },
+  {
+   "t": "não",
+   "inicio": 37.575,
+   "fim": 37.682
+  },
+  {
+   "t": "vi",
+   "inicio": 37.762,
+   "fim": 37.922
+  },
+  {
+   "t": "hoje,",
+   "inicio": 38.002,
+   "fim": 38.202
+  },
+  {
+   "t": "agora",
+   "inicio": 38.242,
+   "fim": 38.402
+  },
+  {
+   "t": "que",
+   "inicio": 38.442,
+   "fim": 38.482
+  },
+  {
+   "t": "eu",
+   "inicio": 38.509,
+   "fim": 38.535
+  },
+  {
+   "t": "tô",
+   "inicio": 38.562,
+   "fim": 38.682
+  },
+  {
+   "t": "pensando.",
+   "inicio": 38.722,
+   "fim": 39.522
+  },
+  {
+   "t": "Nem",
+   "inicio": 39.562,
+   "fim": 39.682
+  },
+  {
+   "t": "a",
+   "inicio": 39.722,
+   "fim": 39.762
+  },
+  {
+   "t": "janela",
+   "inicio": 39.802,
+   "fim": 40.162
+  },
+  {
+   "t": "ela",
+   "inicio": 40.242,
+   "fim": 40.322
+  },
+  {
+   "t": "abriu.",
+   "inicio": 40.362,
+   "fim": 40.802
+  },
+  {
+   "t": "Ah,",
+   "inicio": 41.042,
+   "fim": 41.202
+  },
+  {
+   "t": "quer",
+   "inicio": 41.282,
+   "fim": 41.362
+  },
+  {
+   "t": "saber?",
+   "inicio": 41.442,
+   "fim": 42.082
+  },
+  {
+   "t": "Vou",
+   "inicio": 42.109,
+   "fim": 42.162
+  },
+  {
+   "t": "aproveitar",
+   "inicio": 42.242,
+   "fim": 42.562
+  },
+  {
+   "t": "que",
+   "inicio": 42.642,
+   "fim": 42.682
+  },
+  {
+   "t": "tá",
+   "inicio": 42.722,
+   "fim": 42.882
+  },
+  {
+   "t": "todo",
+   "inicio": 42.962,
+   "fim": 43.042
+  },
+  {
+   "t": "mundo",
+   "inicio": 43.122,
+   "fim": 43.282
+  },
+  {
+   "t": "em",
+   "inicio": 43.322,
+   "fim": 43.362
+  },
+  {
+   "t": "casa",
+   "inicio": 43.442,
+   "fim": 43.682
+  },
+  {
+   "t": "e",
+   "inicio": 43.722,
+   "fim": 43.762
+  },
+  {
+   "t": "vou",
+   "inicio": 43.789,
+   "fim": 43.842
+  },
+  {
+   "t": "lá",
+   "inicio": 43.922,
+   "fim": 44.002
+  },
+  {
+   "t": "buscar",
+   "inicio": 44.122,
+   "fim": 44.242
+  },
+  {
+   "t": "minha",
+   "inicio": 44.282,
+   "fim": 44.402
+  },
+  {
+   "t": "forma.",
+   "inicio": 44.482,
+   "fim": 45.042
+  }
+ ]
+}
