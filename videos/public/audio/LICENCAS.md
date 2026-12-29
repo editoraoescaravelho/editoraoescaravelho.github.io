@@ -90,3 +90,7 @@ Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no
 | `wood_hammer_01/02.ogg`, `wood_hit_02/03.ogg` | 100 CC0 wood / metal SFX | martelo do juiz (duas camadas, mais grave) |
 | `sfx100v2_loop_water_01.ogg` | 100 CC0 SFX #2 | mar |
 | `dishes_01/03.ogg`, `paper_01/03.ogg` | 100 CC0 SFX | talher à mesa, cartas |
+
+## Efeitos dos áudios para ouvir — `sfx/ouvir/` (29/12/2026)
+
+Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no `LICENSE-NOTES.md`: `scratch_004/005.wav`, `drop_002.wav`, `switch_006.wav` (Kenney, Interface Sounds) e `wood_cracking_02/04.ogg` (100 CC0 wood / metal SFX).

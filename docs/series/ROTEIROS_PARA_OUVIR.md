@@ -3,13 +3,15 @@
 Só voz por enquanto: **não animar nada** até ele aprovar. Regras de som: voz com `voz_natural.py` (força `media`), sem eco. Nada de cochicho. Vozes adultas e naturais, de conversa; ninguém interpreta "personagem".
 Quem assina no fim é sempre o narrador da casa (Jacob L.), seco, depois de uma pausa de 0,8 s.
 
+**Situação em 29/12, 13h20:** gravados e montados (`python3 scripts/montar_ouvir.py <reu|vizinha|ligacao|sem-nome> <saida.wav>`, montagem em `videos/src/ouvir_montagem.json`), enviados ao Mestre. Aguardam o ouvido dele. Na gravação final: réu com a fala nova "Se eu era ciumento?" (a palavra solta "Ciumento?" não se entendia) e "Kafka" bem dito na assinatura da ligação.
+
 ---
 ## 1 · `ouvir-reu` · O réu fala
 **Ideia:** ele usa como prova de inocência aquilo que o condena.
 **Voz:** homem, uns 50 anos, educado, calmo, seguro de que tem razão. Fala com um delegado que não aparece. Nunca com raiva; o que assusta é a calma.
 
 BENTINHO: Doutor, no dia em que eu soube da morte do menino, eu jantei bem. Fui até ao teatro. Pode anotar, que isso conta a meu favor.
-BENTINHO: Ciumento? Fui, sim. De vizinho, de par de valsa... Do mar, uma vez. Ela ficou olhando pro mar enquanto eu falava.
+BENTINHO: Se eu era ciumento? Era, sim. De vizinho, de par de valsa... Do mar, uma vez. Ela ficou olhando pro mar enquanto eu falava.
 BENTINHO: Mas aí morreu o meu melhor amigo. E no enterro ela olhou pro caixão... de um jeito. Eu vi.
 BENTINHO: Então o menino foi crescendo, e foi ficando com a cara dele.
 BENTINHO: Ela me pediu: diz do que é que eu sou acusada, que eu me defendo. Eu respondi que tem coisa que não se diz.

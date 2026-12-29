@@ -1,0 +1,301 @@
+{
+ "_leia": "Montagem dos áudios para o Mestre ouvir (scripts/montar_ouvir.py). As falas estão em src/ouvir.json.",
+ "ligacao": {
+  "inicio": 0.15,
+  "linha": [
+   {
+    "efeito": "ouvir/switch_006.wav",
+    "ganho": -20,
+    "pausa": 0
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "alo",
+    "pausa": 0.12
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "bomdia",
+    "pausa": 0.35,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "vai",
+    "pausa": 0.18
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "cinco",
+    "pausa": 0.22,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "virar",
+    "pausa": 0.3
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "linha",
+    "pausa": 0.45,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "entender",
+    "pausa": 0.4
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "senhora",
+    "pausa": 0.38,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "filho",
+    "pausa": 0.75,
+    "ganho": -2.5
+   },
+   {
+    "efeito": "ouvir/scratch_004.wav",
+    "ganho": -13,
+    "pausa": 0.35,
+    "junto": true,
+    "ritmo": [
+     0,
+     0.11,
+     0.2,
+     0.52,
+     0.6,
+     0.93,
+     1.0,
+     1.08,
+     1.17
+    ],
+    "dura": 1.6
+   },
+   {
+    "efeito": "ouvir/wood_cracking_04.ogg",
+    "ganho": -12,
+    "pausa": 0,
+    "ritmo": [
+     0.05,
+     0.34,
+     0.57,
+     0.98,
+     1.21
+    ],
+    "dura": 1.55
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "isso",
+    "pausa": 0.55,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "bomdia",
+    "pausa": 0.45
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "bicho",
+    "pausa": 0.5,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "responsavel",
+    "pausa": 0.12
+   },
+   {
+    "voz": "ouvir-ligacao-mae",
+    "de": "descontar",
+    "pausa": 1.25
+   },
+   {
+    "voz": "ouvir-ligacao-chefe",
+    "de": "assim",
+    "pausa": 1.9,
+    "telefone": true
+   },
+   {
+    "voz": "ouvir-ligacao-narrador-t1",
+    "de": "assina",
+    "pausa": 0.95
+   }
+  ],
+  "fim": 0.7
+ },
+ "sem-nome": {
+  "inicio": 0.3,
+  "fim": 1.0,
+  "linha": [
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "filho",
+    "pausa": 0
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "feio",
+    "pausa": 0.45
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "mao",
+    "pausa": 0.5
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "parede",
+    "pausa": 0.5
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "velho",
+    "pausa": 0.5
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "pau",
+    "pausa": 0.4
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "matou",
+    "pausa": 0.65
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "igual",
+    "pausa": 0.8
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "nome",
+    "pausa": 0.6
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "todos",
+    "pausa": 0.4
+   },
+   {
+    "voz": "ouvir-sem-nome-narrador",
+    "de": "fim",
+    "pausa": 0.7
+   }
+  ]
+ },
+ "reu": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "jantei",
+    "pausa": 0
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "mar",
+    "pausa": 0.5
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "enterro",
+    "pausa": 0.5
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "cara",
+    "pausa": 0.45
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "acusada",
+    "pausa": 0.5
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "suica",
+    "pausa": 0.55
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "morreu",
+    "pausa": 0.75
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "papai",
+    "pausa": 0.8
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "prova",
+    "pausa": 0.7
+   },
+   {
+    "voz": "ouvir-reu-bentinho",
+    "de": "fome",
+    "pausa": 0.75
+   },
+   {
+    "voz": "ouvir-reu-narrador",
+    "de": "assina",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "vizinha": {
+  "inicio": 0.3,
+  "fim": 0.8,
+  "linha": [
+   {
+    "voz": "ouvir-vizinha-vizinha",
+    "de": "msg1",
+    "pausa": 0
+   },
+   {
+    "efeito": "ouvir/drop_002.wav",
+    "ganho": -17,
+    "pausa": 0.35
+   },
+   {
+    "voz": "ouvir-vizinha-vizinha",
+    "de": "msg2",
+    "pausa": 0.3
+   },
+   {
+    "efeito": "ouvir/drop_002.wav",
+    "ganho": -17,
+    "pausa": 0.35
+   },
+   {
+    "voz": "ouvir-vizinha-vizinha",
+    "de": "msg3",
+    "pausa": 0.3
+   },
+   {
+    "voz": "ouvir-vizinha-vizinha",
+    "de": "porta",
+    "pausa": 0.7
+   },
+   {
+    "voz": "ouvir-vizinha-vizinha",
+    "de": "rita",
+    "pausa": 1.2
+   },
+   {
+    "voz": "ouvir-vizinha-narrador",
+    "de": "assina",
+    "pausa": 1.3
+   }
+  ]
+ }
+}
