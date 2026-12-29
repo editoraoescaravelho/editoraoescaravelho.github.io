@@ -542,40 +542,43 @@
     "voz": "depo-almoco",
     "de": "come",
     "pausa": 0,
-    "ganho": 2
+    "ganho": 0.2
    },
    {
     "voz": "depo-almoco",
     "de": "volta",
-    "pausa": 0.7
+    "pausa": 0.7,
+    "ganho": -0.6
    },
    {
     "voz": "depo-almoco",
     "de": "olhos",
-    "pausa": 0.6
+    "pausa": 0.6,
+    "ganho": 0.0
    },
    {
     "voz": "depo-almoco",
     "de": "pergunta",
-    "pausa": 0.6
+    "pausa": 0.6,
+    "ganho": -0.1
    },
    {
     "voz": "depo-almoco",
     "de": "vinho",
     "pausa": 0.9,
-    "ganho": 2.5
+    "ganho": 0.6
    },
    {
     "voz": "depo-almoco",
     "de": "viagem",
     "pausa": 0.8,
-    "ganho": 0.5
+    "ganho": -0.1
    },
    {
     "voz": "depo-almoco",
     "de": "fim",
     "pausa": 0.8,
-    "ganho": 4.5
+    "ganho": 1.5
    },
    {
     "voz": "depo-assinas",
