@@ -59,8 +59,31 @@ Vetor, no nível do Krakatit e do Twain, sem corte seco. Paleta própria da sér
 - Texto: só a legenda palavra a palavra, "cap. 83" e CULPADO / INOCENTE. Nada por cima de texto; zona segura de sempre.
 - Capa do Reel: o réu sob a luz e o crime em letra grande ("Jantou bem e foi ao teatro"). O mesmo molde de capa nos cinco.
 
-## Som
-Trilha nova do Gemini e efeitos gravados: o coordenador prepara e sobe com o mapa de tempos. Não usar faixa do banco.
+## Som (pronto em 29/12/2026, aguardando o ouvido do Mestre)
+- `python3 scripts/mixar_reu_bentinho.py <saida.wav>` (de dentro de `videos/`) gera o som completo de 58 s, em -14 LUFS e pico de -1,4 dB. Usar o WAV pronto no vídeo, sem mixar de novo.
+- **Voz na sala** (`scripts/voz_na_sala.py`): a gravação fica intacta. O crime soa no teatro; acusação, defesa e voto, na sala do júri; **a prova e a frase do livro, ao pé do ouvido**. Essa mudança de distância é assinatura da série.
+- **Mapa para a imagem** (segundos do vídeo). A imagem segue o som:
+
+| Tempo | Som | Imagem |
+| --- | --- | --- |
+| 0,0 | violão sozinho | camarote, já em movimento |
+| 3,70 a 4,10 | cortina | a cortina fecha |
+| 4,12 | **martelo** | abre no tribunal; o fagote entra em 4,7 |
+| 6,55 | cadeira range | ele se senta |
+| 9,45 | pano | o pano cobre a prova |
+| 12,36 | **martelo** | grupo inteiro em 12,69 |
+| 14,8 a 24,0 | mar; cartas em 16,74, 17,80 e 19,02 | navio e cartas |
+| 24,02 | **martelo** e trecho terno | mesa de jantar |
+| 27,22 e 29,84 | talher | o menino come |
+| 31,35 | a música para; silêncio até 32,2 | tudo para |
+| 33,86 | livro abre | capítulo 83 |
+| 35,60 | violão sozinho volta | o retrato |
+| 40,3 a 44,3 | só a voz | os dois rostos |
+| 44,36 | grupo entra forte | os quatro Bentinhos |
+| 46,4 a 48,7 | pena escrevendo; para junto com a música | a página |
+| 48,7 a 49,5 | silêncio | parado, antes de "um advogado" |
+| 50,60 | **martelo** | a balança |
+| 55,88 | último acorde, sem resolver | o martelo sobe e para no ar |
 
 ## Legenda
 O filho morreu. Ele jantou bem e foi ao teatro.

@@ -66,7 +66,7 @@ uma linha nesta tabela com origem, autor e licença, e o arquivo de licença do 
 
 | Arquivo | Origem | Licença | Uso |
 | --- | --- | --- | --- |
-| `musica/gemini/gemini-01..25-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre em 15/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
+| `musica/gemini/gemini-01..26-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre em 15/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
 
 ## Efeitos gravados do anúncio de Krakatit — `sfx/anuncio/` (27/12/2026)
 
@@ -80,3 +80,14 @@ Mesmo banco da Vidrine: https://github.com/Robj1925/free-sfx-library (pasta `lav
 | `bfh1_rock_breaking_02.ogg`, `bfh1_rock_falling_03.ogg` | idem | Praga rachando |
 | `ceramica-1.ogg`, `ceramica-3.ogg` | BB Retail Therapy Sample Pack | pote pousando |
 | `tique-corpo.ogg` | Freesound 384187, malle99 (CC0), via `barty-motion-graphics` do mesmo banco | corpo do tique do relógio, somado ao `doc/relogio.ogg` |
+
+## Efeitos gravados da série "Culpado ou inocente?" — `sfx/juri/` (29/12/2026)
+
+Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no `LICENSE-NOTES.md`.
+
+| Arquivo | Pacote de origem | Uso |
+| --- | --- | --- |
+| `wood_hammer_01/02.ogg`, `wood_hit_02/03.ogg` | 100 CC0 wood / metal SFX | martelo do juiz (duas camadas, mais grave) |
+| `sfx100v2_loop_water_01.ogg` | 100 CC0 SFX #2 | mar |
+| `dishes_01/03.ogg`, `paper_01/03.ogg` | 100 CC0 SFX | talher à mesa, cartas |
+| `sala-tom.ogg` | Freesound 329533 (CC0), via `barty-motion-graphics` | tom de sala por baixo da voz |
