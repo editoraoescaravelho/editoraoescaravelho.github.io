@@ -25,7 +25,8 @@ candidatos = (json.loads((raiz / "src" / "pontes.json").read_text())["pontes"] +
               + json.loads((raiz / "src" / "documentarios.json").read_text())["documentarios"]
               + json.loads((raiz / "src" / "alcance.json").read_text())["reels"]
               + json.loads((raiz / "src" / "anuncios.json").read_text())["anuncios"]
-              + json.loads((raiz / "src" / "julgamentos.json").read_text())["episodios"])
+              + json.loads((raiz / "src" / "julgamentos.json").read_text())["episodios"]
+              + json.loads((raiz / "src" / "ouvir.json").read_text())["vozes"])
 ponte = next(p for p in candidatos if p["id"] == ident)
 voz = args[args.index("--voz") + 1] if "--voz" in args else ponte["voz"]["id"]
 modelo = ponte["voz"].get("modelo", "eleven_v3")
@@ -62,7 +63,8 @@ if tomada:
 # tags de entrega do eleven_v4/v3 (pontes.json › roteiro › tag): valem até a próxima, então só onde a entrega muda
 if any("whisper" in str(b.get("tag", "")).lower() for b in roteiro):
     sys.exit("tag 'whispers' vetada pelo Mestre (15/12/2026): sem cochicho na narração")
-texto = " ".join((f"[{b['tag']}] " if b.get("tag") else "") + b.get("entonacao", b["fala"]) for b in roteiro)
+# "separador" (ouvir.json): personagem de diálogo grava só as suas falas, cada uma num parágrafo, para sobrar silêncio entre elas
+texto = ponte.get("separador", " ").join((f"[{b['tag']}] " if b.get("tag") else "") + b.get("entonacao", b["fala"]) for b in roteiro)
 marca = hashlib.sha1((voz + modelo + texto).encode()).hexdigest()[:12]
 mp3 = raiz / "public" / "audio" / "voz" / f"{ident}.mp3"
 indice = raiz / "src" / "narracao" / f"{ident}.json"

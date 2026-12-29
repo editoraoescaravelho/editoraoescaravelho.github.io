@@ -1,0 +1,65 @@
+{
+ "arquivo": "audio/voz/ouvir-ligacao-narrador-t1.mp3",
+ "duracao": 3.866,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "94f06e99ed0f",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "assina",
+   "inicio": 0.08,
+   "fim": 3.92,
+   "palavras": [
+    0,
+    8
+   ],
+   "corte": [
+    0.0,
+    3.866
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "A",
+   "inicio": 0.08,
+   "fim": 0.16
+  },
+  {
+   "t": "Metamorfose,",
+   "inicio": 0.24,
+   "fim": 1.2
+  },
+  {
+   "t": "de",
+   "inicio": 1.36,
+   "fim": 1.44
+  },
+  {
+   "t": "Franz",
+   "inicio": 1.52,
+   "fim": 1.76
+  },
+  {
+   "t": "Kafka.",
+   "inicio": 1.8,
+   "fim": 2.52
+  },
+  {
+   "t": "Mais",
+   "inicio": 2.8,
+   "fim": 2.96
+  },
+  {
+   "t": "ou",
+   "inicio": 3.04,
+   "fim": 3.12
+  },
+  {
+   "t": "menos.",
+   "inicio": 3.2,
+   "fim": 3.92
+  }
+ ]
+}
