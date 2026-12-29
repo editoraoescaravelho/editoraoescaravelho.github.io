@@ -11,7 +11,8 @@ Como escolhi: 392 vozes brasileiras listadas na biblioteca (a primeira página d
 | Narrador | Jacob L. | `09A6pRiVqoyvb0aGCjup` | voz do perfil (já é da conta) |
 | Mulher, uns 30 (vizinha) | Dani | `PznTnBc8X6pvixs9UkQm` | carioca, combina com o conto do Machado; conta fofoca sem teatro |
 | Mulher, uns 50 (mãe) | Sirlene Correa | `eabgQyq9no9rW5ZiGiaZ` | aflição contida, soa mãe e não atriz |
-| Homem, uns 50 (réu) | ~~Fernando~~ **reprovado pelo Mestre em 29/12: som de sala e de microfone de celular, já no áudio cru** | `SBBEOFzI10tOZSCO0CO1` | grave, calmo, conversa de verdade; na comparação do mesmo trecho com 6 vozes ficou entre os mais calmos e foi o que mais soou conversa |
+| Homem, uns 50 (réu) | Betinho, **provisório** | `YTrpcDXt3fIRTDzyUzZM` | passa no `medir_voz.py` e tem idade de pai de homem feito; ainda soa mais locutor que o Fernando (ver "Réu novo") |
+| ~~Réu~~ | ~~Fernando~~ **reprovado pelo Mestre em 29/12: som de sala e de microfone de celular, já no áudio cru** | `SBBEOFzI10tOZSCO0CO1` | a interpretação agradou; guardada em `depo-almoco-fernando` |
 | Homem, 40 e poucos (chefe) | Marcelo Santoro | `EmxmCxRTs2fDFCZkLsFb` | paulistano, cansado e seco sem virar vilão |
 
 ## Reservas, na ordem
@@ -24,9 +25,10 @@ Como escolhi: 392 vozes brasileiras listadas na biblioteca (a primeira página d
 | Mulher, uns 50 | Raquel (55 anos, interior de SP) | `CS2gH5fPqUCmkVNpHsy4` |
 | | Andréa (professora, 50 anos) | `f9bIZ86icwYeMIwU7aND` |
 | | Dilma | `4O3FEdGsg3x6O7lCN0Z3` |
-| Homem, uns 50 | Apereira | `m5KCp37G1V1DP2s490QZ` |
+| Homem, uns 50 | Cleber Santos (passa, mas soa ter uns 35) | `aNO16hzVi4q4QlUswT5o` |
+| | Apereira (**reprova na prévia** no `medir_voz.py`) | `m5KCp37G1V1DP2s490QZ` |
 | | Manoel Lopes (gravei as duas tomadas com ele antes; soava arrependido, e o réu não se arrepende) | `zoe2cQFqDDW4DteHDEWI` |
-| | Rone (51 anos) | `kTHtUhzWgPoZQizp92iH` |
+| | Rone (51 anos) (**reprova na prévia** no `medir_voz.py`) | `kTHtUhzWgPoZQizp92iH` |
 | Homem, 40 e poucos | Danilo | `hdlvyCxTcLCYJtOS7Kyd` |
 | | Matheus | `knQuGEfm0z25BQugFFkN` |
 
@@ -65,3 +67,19 @@ O Mestre ouviu Portugal em `cena-reu-assina`. Medindo o "s" de fim de sílaba (c
 **Como gravar assinatura:** várias na mesma tomada, com uma frase longa já aprovada antes (batida `ancora`, cortada na montagem) e a tag `Brazilian Portuguese accent, casual`. Modelo de item: `depo-assinas` em `videos/src/ouvir.json`. O modelo que ouve áudio não serve de juiz para isso: deu "100% brasileiro" à assinatura reprovada.
 
 **Criatura do Frankenstein (`depo-visita`):** Danilo, `hdlvyCxTcLCYJtOS7Kyd`.
+
+## Réu novo (29/12/2026)
+
+Peneira com `videos/scripts/medir_voz.py`: das 113 vozes brasileiras masculinas de meia-idade ou mais velhas da biblioteca, 31 passam na prévia. Uma prévia boa não garante a gravação: no `eleven_v4`, 4 das 6 testadas reprovaram. Limites: pausa abaixo de -50, resto abaixo de -25,5, agudo acima de -36 dB. As notas de conversa e locutor são de um modelo que ouve áudio, só para comparar.
+
+| Arquivo | Voz | pausa | resto | agudo | Resultado | Conversa / locutor |
+|---|---|---|---|---|---|---|
+| `reu-teste-a` | Cleber Santos | -82,8 | -29,6 | -32,1 | passa | 44 a 65 / 35 a 50, soa ter uns 35 anos |
+| `reu-teste-b` | Betinho | -56,6 | -29,4 | -32,0 | passa | 48 a 61 / 59 a 72, soa ter 42 a 49 |
+| c (não subiu) | Raphael `bJpMAKgIWTtws8a82azc` | -82,9 | -31,8 | -36,3 | reprova no agudo | 46 / 41 |
+| d (não subiu) | Mateus Teca `qm9H25YoTm3nWwkTl2Tk` | -45,9 | -24,7 | -33,2 | reprova na pausa e no resto | 73 / 34 |
+| e (não subiu) | André Assis `F2CrQM2UonBN6qFJbaKN` | -43,5 | -25,2 | -26,5 | reprova na pausa e no resto | 62 / 43 |
+| f (não subiu) | Felipe `O1fV5oaTW3cWjIyK8Kxa` | -84,7 | -34,1 | -36,6 | reprova no agudo | 58 / 60 |
+| `depo-almoco` | Betinho, roteiro inteiro | -70,4 | -29,9 | -31,1 | passa | 48 / 71 |
+| `depo-almoco-fernando` | Fernando | -36,7 | -22,9 | -39,4 | reprova nas três | 78 a 86 / 22 |
+| sts (não subiu) | Fernando convertido para Betinho (`eleven_multilingual_sts_v2`, `remove_background_noise`) | -39,4 | -26,1 | -30,2 | reprova na pausa | 75 / 47 |
