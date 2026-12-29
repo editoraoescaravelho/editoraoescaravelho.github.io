@@ -1,0 +1,1035 @@
+{
+ "arquivo": "audio/voz/ouvir-sem-nome-narrador-t1.mp3",
+ "duracao": 58.671,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "a2eca22dc660",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "filho",
+   "inicio": 0.073,
+   "fim": 5.68,
+   "palavras": [
+    0,
+    13
+   ],
+   "corte": [
+    0.0,
+    5.478
+   ]
+  },
+  {
+   "id": "feio",
+   "inicio": 5.76,
+   "fim": 14.16,
+   "palavras": [
+    13,
+    39
+   ],
+   "corte": [
+    5.478,
+    13.948
+   ]
+  },
+  {
+   "id": "mao",
+   "inicio": 14.2,
+   "fim": 19.4,
+   "palavras": [
+    39,
+    57
+   ],
+   "corte": [
+    13.948,
+    19.204
+   ]
+  },
+  {
+   "id": "parede",
+   "inicio": 19.44,
+   "fim": 28.32,
+   "palavras": [
+    57,
+    83
+   ],
+   "corte": [
+    19.204,
+    28.091
+   ]
+  },
+  {
+   "id": "velho",
+   "inicio": 28.4,
+   "fim": 34.533,
+   "palavras": [
+    83,
+    103
+   ],
+   "corte": [
+    28.091,
+    34.324
+   ]
+  },
+  {
+   "id": "pau",
+   "inicio": 34.587,
+   "fim": 38.333,
+   "palavras": [
+    103,
+    116
+   ],
+   "corte": [
+    34.324,
+    38.121
+   ]
+  },
+  {
+   "id": "matou",
+   "inicio": 38.4,
+   "fim": 40.28,
+   "palavras": [
+    116,
+    120
+   ],
+   "corte": [
+    38.121,
+    40.104
+   ]
+  },
+  {
+   "id": "igual",
+   "inicio": 40.32,
+   "fim": 50.933,
+   "palavras": [
+    120,
+    151
+   ],
+   "corte": [
+    40.104,
+    50.677
+   ]
+  },
+  {
+   "id": "nome",
+   "inicio": 50.987,
+   "fim": 53.973,
+   "palavras": [
+    151,
+    163
+   ],
+   "corte": [
+    50.677,
+    53.773
+   ]
+  },
+  {
+   "id": "todos",
+   "inicio": 54.027,
+   "fim": 57.64,
+   "palavras": [
+    163,
+    175
+   ],
+   "corte": [
+    53.773,
+    57.472
+   ]
+  },
+  {
+   "id": "fim",
+   "inicio": 57.898,
+   "fim": 58.72,
+   "palavras": [
+    175,
+    176
+   ],
+   "corte": [
+    57.472,
+    58.671
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Um",
+   "inicio": 0.073,
+   "fim": 0.08
+  },
+  {
+   "t": "estudante",
+   "inicio": 0.16,
+   "fim": 0.64
+  },
+  {
+   "t": "passou",
+   "inicio": 0.76,
+   "fim": 1.04
+  },
+  {
+   "t": "quase",
+   "inicio": 1.08,
+   "fim": 1.44
+  },
+  {
+   "t": "dois",
+   "inicio": 1.52,
+   "fim": 1.76
+  },
+  {
+   "t": "anos",
+   "inicio": 1.84,
+   "fim": 2.08
+  },
+  {
+   "t": "fazendo",
+   "inicio": 2.12,
+   "fim": 2.4
+  },
+  {
+   "t": "um",
+   "inicio": 2.48,
+   "fim": 2.56
+  },
+  {
+   "t": "filho.",
+   "inicio": 2.64,
+   "fim": 3.36
+  },
+  {
+   "t": "Sozinho,",
+   "inicio": 3.48,
+   "fim": 4.16
+  },
+  {
+   "t": "trancado",
+   "inicio": 4.2,
+   "fim": 4.64
+  },
+  {
+   "t": "num",
+   "inicio": 4.72,
+   "fim": 4.8
+  },
+  {
+   "t": "quarto.",
+   "inicio": 4.84,
+   "fim": 5.68
+  },
+  {
+   "t": "Escolheu",
+   "inicio": 5.76,
+   "fim": 6.08
+  },
+  {
+   "t": "pedaço",
+   "inicio": 6.2,
+   "fim": 6.64
+  },
+  {
+   "t": "por",
+   "inicio": 6.72,
+   "fim": 6.8
+  },
+  {
+   "t": "pedaço,",
+   "inicio": 6.96,
+   "fim": 7.52
+  },
+  {
+   "t": "pra",
+   "inicio": 7.56,
+   "fim": 7.6
+  },
+  {
+   "t": "ele",
+   "inicio": 7.68,
+   "fim": 7.76
+  },
+  {
+   "t": "sair",
+   "inicio": 7.84,
+   "fim": 8.0
+  },
+  {
+   "t": "bonito.",
+   "inicio": 8.12,
+   "fim": 9.04
+  },
+  {
+   "t": "Só",
+   "inicio": 9.08,
+   "fim": 9.16
+  },
+  {
+   "t": "que,",
+   "inicio": 9.2,
+   "fim": 9.64
+  },
+  {
+   "t": "na",
+   "inicio": 9.68,
+   "fim": 9.76
+  },
+  {
+   "t": "noite",
+   "inicio": 9.84,
+   "fim": 10.0
+  },
+  {
+   "t": "em",
+   "inicio": 10.04,
+   "fim": 10.08
+  },
+  {
+   "t": "que",
+   "inicio": 10.12,
+   "fim": 10.16
+  },
+  {
+   "t": "o",
+   "inicio": 10.24,
+   "fim": 10.32
+  },
+  {
+   "t": "filho",
+   "inicio": 10.36,
+   "fim": 10.48
+  },
+  {
+   "t": "abriu",
+   "inicio": 10.56,
+   "fim": 10.72
+  },
+  {
+   "t": "os",
+   "inicio": 10.8,
+   "fim": 10.88
+  },
+  {
+   "t": "olhos,",
+   "inicio": 10.96,
+   "fim": 11.52
+  },
+  {
+   "t": "o",
+   "inicio": 11.56,
+   "fim": 11.6
+  },
+  {
+   "t": "pai",
+   "inicio": 11.68,
+   "fim": 11.76
+  },
+  {
+   "t": "achou",
+   "inicio": 11.84,
+   "fim": 12.16
+  },
+  {
+   "t": "feio...",
+   "inicio": 12.24,
+   "fim": 12.853
+  },
+  {
+   "t": "e",
+   "inicio": 12.907,
+   "fim": 12.96
+  },
+  {
+   "t": "saiu",
+   "inicio": 13.013,
+   "fim": 13.2
+  },
+  {
+   "t": "correndo.",
+   "inicio": 13.28,
+   "fim": 14.16
+  },
+  {
+   "t": "O",
+   "inicio": 14.2,
+   "fim": 14.24
+  },
+  {
+   "t": "filho",
+   "inicio": 14.32,
+   "fim": 14.48
+  },
+  {
+   "t": "foi",
+   "inicio": 14.52,
+   "fim": 14.6
+  },
+  {
+   "t": "atrás.",
+   "inicio": 14.64,
+   "fim": 15.44
+  },
+  {
+   "t": "Achou",
+   "inicio": 15.52,
+   "fim": 15.76
+  },
+  {
+   "t": "o",
+   "inicio": 15.8,
+   "fim": 15.84
+  },
+  {
+   "t": "pai",
+   "inicio": 15.92,
+   "fim": 16.0
+  },
+  {
+   "t": "na",
+   "inicio": 16.08,
+   "fim": 16.16
+  },
+  {
+   "t": "cama",
+   "inicio": 16.24,
+   "fim": 16.48
+  },
+  {
+   "t": "e",
+   "inicio": 16.52,
+   "fim": 16.56
+  },
+  {
+   "t": "estendeu",
+   "inicio": 16.64,
+   "fim": 17.0
+  },
+  {
+   "t": "a",
+   "inicio": 17.04,
+   "fim": 17.12
+  },
+  {
+   "t": "mão.",
+   "inicio": 17.16,
+   "fim": 17.76
+  },
+  {
+   "t": "O",
+   "inicio": 17.84,
+   "fim": 17.92
+  },
+  {
+   "t": "pai",
+   "inicio": 18.0,
+   "fim": 18.08
+  },
+  {
+   "t": "fugiu",
+   "inicio": 18.16,
+   "fim": 18.48
+  },
+  {
+   "t": "de",
+   "inicio": 18.56,
+   "fim": 18.64
+  },
+  {
+   "t": "casa.",
+   "inicio": 18.88,
+   "fim": 19.4
+  },
+  {
+   "t": "Então",
+   "inicio": 19.44,
+   "fim": 19.68
+  },
+  {
+   "t": "ele",
+   "inicio": 19.76,
+   "fim": 19.84
+  },
+  {
+   "t": "foi",
+   "inicio": 19.88,
+   "fim": 19.96
+  },
+  {
+   "t": "viver",
+   "inicio": 20.0,
+   "fim": 20.16
+  },
+  {
+   "t": "escondido,",
+   "inicio": 20.24,
+   "fim": 20.96
+  },
+  {
+   "t": "encostado",
+   "inicio": 21.08,
+   "fim": 21.6
+  },
+  {
+   "t": "na",
+   "inicio": 21.68,
+   "fim": 21.76
+  },
+  {
+   "t": "casa",
+   "inicio": 21.813,
+   "fim": 21.92
+  },
+  {
+   "t": "de",
+   "inicio": 22.0,
+   "fim": 22.04
+  },
+  {
+   "t": "uma",
+   "inicio": 22.08,
+   "fim": 22.16
+  },
+  {
+   "t": "família.",
+   "inicio": 22.24,
+   "fim": 23.093
+  },
+  {
+   "t": "Aprendeu",
+   "inicio": 23.147,
+   "fim": 23.44
+  },
+  {
+   "t": "a",
+   "inicio": 23.48,
+   "fim": 23.52
+  },
+  {
+   "t": "falar",
+   "inicio": 23.6,
+   "fim": 23.92
+  },
+  {
+   "t": "ouvindo",
+   "inicio": 24.0,
+   "fim": 24.24
+  },
+  {
+   "t": "pela",
+   "inicio": 24.32,
+   "fim": 24.48
+  },
+  {
+   "t": "parede.",
+   "inicio": 24.6,
+   "fim": 25.333
+  },
+  {
+   "t": "De",
+   "inicio": 25.387,
+   "fim": 25.44
+  },
+  {
+   "t": "noite",
+   "inicio": 25.48,
+   "fim": 25.76
+  },
+  {
+   "t": "buscava",
+   "inicio": 25.84,
+   "fim": 26.16
+  },
+  {
+   "t": "lenha",
+   "inicio": 26.28,
+   "fim": 26.56
+  },
+  {
+   "t": "e",
+   "inicio": 26.6,
+   "fim": 26.64
+  },
+  {
+   "t": "deixava",
+   "inicio": 26.68,
+   "fim": 26.96
+  },
+  {
+   "t": "na",
+   "inicio": 27.04,
+   "fim": 27.12
+  },
+  {
+   "t": "porta",
+   "inicio": 27.24,
+   "fim": 27.44
+  },
+  {
+   "t": "deles.",
+   "inicio": 27.52,
+   "fim": 28.32
+  },
+  {
+   "t": "Um",
+   "inicio": 28.4,
+   "fim": 28.48
+  },
+  {
+   "t": "dia",
+   "inicio": 28.64,
+   "fim": 28.8
+  },
+  {
+   "t": "criou",
+   "inicio": 28.88,
+   "fim": 29.12
+  },
+  {
+   "t": "coragem",
+   "inicio": 29.2,
+   "fim": 29.68
+  },
+  {
+   "t": "e",
+   "inicio": 29.76,
+   "fim": 29.84
+  },
+  {
+   "t": "entrou.",
+   "inicio": 29.92,
+   "fim": 30.64
+  },
+  {
+   "t": "Só",
+   "inicio": 30.68,
+   "fim": 30.8
+  },
+  {
+   "t": "o",
+   "inicio": 30.88,
+   "fim": 30.96
+  },
+  {
+   "t": "velho",
+   "inicio": 31.04,
+   "fim": 31.2
+  },
+  {
+   "t": "estava",
+   "inicio": 31.28,
+   "fim": 31.44
+  },
+  {
+   "t": "em",
+   "inicio": 31.48,
+   "fim": 31.52
+  },
+  {
+   "t": "casa.",
+   "inicio": 31.6,
+   "fim": 32.267
+  },
+  {
+   "t": "O",
+   "inicio": 32.293,
+   "fim": 32.32
+  },
+  {
+   "t": "velho",
+   "inicio": 32.4,
+   "fim": 32.56
+  },
+  {
+   "t": "era",
+   "inicio": 32.68,
+   "fim": 32.8
+  },
+  {
+   "t": "cego,",
+   "inicio": 32.92,
+   "fim": 33.387
+  },
+  {
+   "t": "e",
+   "inicio": 33.413,
+   "fim": 33.44
+  },
+  {
+   "t": "tratou",
+   "inicio": 33.52,
+   "fim": 33.76
+  },
+  {
+   "t": "ele",
+   "inicio": 33.84,
+   "fim": 33.92
+  },
+  {
+   "t": "bem.",
+   "inicio": 34.107,
+   "fim": 34.533
+  },
+  {
+   "t": "Mas",
+   "inicio": 34.587,
+   "fim": 34.64
+  },
+  {
+   "t": "aí",
+   "inicio": 34.72,
+   "fim": 34.88
+  },
+  {
+   "t": "o",
+   "inicio": 34.96,
+   "fim": 35.04
+  },
+  {
+   "t": "resto",
+   "inicio": 35.16,
+   "fim": 35.36
+  },
+  {
+   "t": "da",
+   "inicio": 35.44,
+   "fim": 35.52
+  },
+  {
+   "t": "família",
+   "inicio": 35.573,
+   "fim": 35.84
+  },
+  {
+   "t": "chegou,",
+   "inicio": 35.92,
+   "fim": 36.533
+  },
+  {
+   "t": "e",
+   "inicio": 36.587,
+   "fim": 36.64
+  },
+  {
+   "t": "bateram",
+   "inicio": 36.68,
+   "fim": 37.12
+  },
+  {
+   "t": "nele",
+   "inicio": 37.2,
+   "fim": 37.36
+  },
+  {
+   "t": "com",
+   "inicio": 37.44,
+   "fim": 37.52
+  },
+  {
+   "t": "um",
+   "inicio": 37.6,
+   "fim": 37.68
+  },
+  {
+   "t": "pau.",
+   "inicio": 37.72,
+   "fim": 38.333
+  },
+  {
+   "t": "Depois",
+   "inicio": 38.4,
+   "fim": 38.72
+  },
+  {
+   "t": "disso,",
+   "inicio": 38.8,
+   "fim": 39.4
+  },
+  {
+   "t": "ele",
+   "inicio": 39.44,
+   "fim": 39.52
+  },
+  {
+   "t": "matou.",
+   "inicio": 39.6,
+   "fim": 40.28
+  },
+  {
+   "t": "E",
+   "inicio": 40.32,
+   "fim": 40.4
+  },
+  {
+   "t": "mesmo",
+   "inicio": 40.52,
+   "fim": 40.68
+  },
+  {
+   "t": "assim",
+   "inicio": 40.72,
+   "fim": 41.04
+  },
+  {
+   "t": "voltou",
+   "inicio": 41.12,
+   "fim": 41.44
+  },
+  {
+   "t": "pro",
+   "inicio": 41.56,
+   "fim": 41.68
+  },
+  {
+   "t": "pai,",
+   "inicio": 41.8,
+   "fim": 42.08
+  },
+  {
+   "t": "e",
+   "inicio": 42.12,
+   "fim": 42.16
+  },
+  {
+   "t": "pediu",
+   "inicio": 42.24,
+   "fim": 42.44
+  },
+  {
+   "t": "uma",
+   "inicio": 42.48,
+   "fim": 42.72
+  },
+  {
+   "t": "coisa",
+   "inicio": 42.76,
+   "fim": 43.04
+  },
+  {
+   "t": "só:",
+   "inicio": 43.12,
+   "fim": 43.64
+  },
+  {
+   "t": "alguém",
+   "inicio": 43.68,
+   "fim": 44.16
+  },
+  {
+   "t": "igual",
+   "inicio": 44.24,
+   "fim": 44.56
+  },
+  {
+   "t": "a",
+   "inicio": 44.64,
+   "fim": 44.72
+  },
+  {
+   "t": "ele.",
+   "inicio": 44.8,
+   "fim": 45.32
+  },
+  {
+   "t": "O",
+   "inicio": 45.36,
+   "fim": 45.44
+  },
+  {
+   "t": "pai",
+   "inicio": 45.52,
+   "fim": 45.6
+  },
+  {
+   "t": "prometeu.",
+   "inicio": 45.68,
+   "fim": 46.507
+  },
+  {
+   "t": "Quando",
+   "inicio": 46.533,
+   "fim": 46.72
+  },
+  {
+   "t": "já",
+   "inicio": 46.76,
+   "fim": 46.84
+  },
+  {
+   "t": "estava",
+   "inicio": 46.88,
+   "fim": 47.2
+  },
+  {
+   "t": "fazendo,",
+   "inicio": 47.24,
+   "fim": 47.96
+  },
+  {
+   "t": "ele",
+   "inicio": 48.0,
+   "fim": 48.16
+  },
+  {
+   "t": "viu",
+   "inicio": 48.2,
+   "fim": 48.293
+  },
+  {
+   "t": "o",
+   "inicio": 48.347,
+   "fim": 48.4
+  },
+  {
+   "t": "filho",
+   "inicio": 48.48,
+   "fim": 48.64
+  },
+  {
+   "t": "na",
+   "inicio": 48.72,
+   "fim": 48.8
+  },
+  {
+   "t": "janela...",
+   "inicio": 48.84,
+   "fim": 49.56
+  },
+  {
+   "t": "e",
+   "inicio": 49.6,
+   "fim": 49.68
+  },
+  {
+   "t": "rasgou",
+   "inicio": 49.8,
+   "fim": 50.16
+  },
+  {
+   "t": "tudo.",
+   "inicio": 50.2,
+   "fim": 50.933
+  },
+  {
+   "t": "Em",
+   "inicio": 50.987,
+   "fim": 51.04
+  },
+  {
+   "t": "todo",
+   "inicio": 51.12,
+   "fim": 51.2
+  },
+  {
+   "t": "esse",
+   "inicio": 51.32,
+   "fim": 51.44
+  },
+  {
+   "t": "tempo,",
+   "inicio": 51.52,
+   "fim": 51.96
+  },
+  {
+   "t": "o",
+   "inicio": 52.0,
+   "fim": 52.08
+  },
+  {
+   "t": "pai",
+   "inicio": 52.24,
+   "fim": 52.4
+  },
+  {
+   "t": "nunca",
+   "inicio": 52.44,
+   "fim": 52.72
+  },
+  {
+   "t": "deu",
+   "inicio": 52.76,
+   "fim": 52.827
+  },
+  {
+   "t": "um",
+   "inicio": 52.853,
+   "fim": 52.88
+  },
+  {
+   "t": "nome",
+   "inicio": 52.96,
+   "fim": 53.2
+  },
+  {
+   "t": "pra",
+   "inicio": 53.28,
+   "fim": 53.36
+  },
+  {
+   "t": "ele.",
+   "inicio": 53.44,
+   "fim": 53.973
+  },
+  {
+   "t": "Por",
+   "inicio": 54.027,
+   "fim": 54.08
+  },
+  {
+   "t": "isso,",
+   "inicio": 54.16,
+   "fim": 54.6
+  },
+  {
+   "t": "até",
+   "inicio": 54.64,
+   "fim": 54.88
+  },
+  {
+   "t": "hoje,",
+   "inicio": 54.96,
+   "fim": 55.4
+  },
+  {
+   "t": "todo",
+   "inicio": 55.44,
+   "fim": 55.6
+  },
+  {
+   "t": "mundo",
+   "inicio": 55.76,
+   "fim": 55.92
+  },
+  {
+   "t": "chama",
+   "inicio": 56.0,
+   "fim": 56.24
+  },
+  {
+   "t": "ele",
+   "inicio": 56.36,
+   "fim": 56.48
+  },
+  {
+   "t": "pelo",
+   "inicio": 56.52,
+   "fim": 56.64
+  },
+  {
+   "t": "nome",
+   "inicio": 56.72,
+   "fim": 56.88
+  },
+  {
+   "t": "do",
+   "inicio": 56.96,
+   "fim": 57.04
+  },
+  {
+   "t": "pai.",
+   "inicio": 57.32,
+   "fim": 57.64
+  },
+  {
+   "t": "Frankenstein.",
+   "inicio": 57.898,
+   "fim": 58.72
+  }
+ ]
+}
