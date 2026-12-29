@@ -1,0 +1,266 @@
+{
+ "arquivo": "audio/voz/depo-assinas.mp3",
+ "duracao": 16.666,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "8cb8b648d1d3",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "ancora",
+   "inicio": 0.155,
+   "fim": 3.76,
+   "palavras": [
+    0,
+    13
+   ],
+   "corte": [
+    0.0,
+    3.599
+   ]
+  },
+  {
+   "id": "almoco",
+   "inicio": 3.84,
+   "fim": 10.72,
+   "palavras": [
+    13,
+    30
+   ],
+   "corte": [
+    3.599,
+    10.556
+   ]
+  },
+  {
+   "id": "visita",
+   "inicio": 10.8,
+   "fim": 16.72,
+   "palavras": [
+    30,
+    43
+   ],
+   "corte": [
+    10.556,
+    16.666
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Clássico",
+   "inicio": 0.155,
+   "fim": 0.48
+  },
+  {
+   "t": "é",
+   "inicio": 0.52,
+   "fim": 0.56
+  },
+  {
+   "t": "aquilo",
+   "inicio": 0.64,
+   "fim": 0.88
+  },
+  {
+   "t": "que",
+   "inicio": 1.0,
+   "fim": 1.12
+  },
+  {
+   "t": "todo",
+   "inicio": 1.2,
+   "fim": 1.36
+  },
+  {
+   "t": "mundo",
+   "inicio": 1.52,
+   "fim": 1.68
+  },
+  {
+   "t": "quer",
+   "inicio": 1.76,
+   "fim": 1.84
+  },
+  {
+   "t": "ter",
+   "inicio": 1.92,
+   "fim": 2.0
+  },
+  {
+   "t": "lido",
+   "inicio": 2.08,
+   "fim": 2.4
+  },
+  {
+   "t": "e",
+   "inicio": 2.48,
+   "fim": 2.56
+  },
+  {
+   "t": "ninguém",
+   "inicio": 2.68,
+   "fim": 2.96
+  },
+  {
+   "t": "quer",
+   "inicio": 3.04,
+   "fim": 3.12
+  },
+  {
+   "t": "ler.",
+   "inicio": 3.24,
+   "fim": 3.76
+  },
+  {
+   "t": "Essa",
+   "inicio": 3.84,
+   "fim": 3.96
+  },
+  {
+   "t": "história",
+   "inicio": 4.0,
+   "fim": 4.4
+  },
+  {
+   "t": "é",
+   "inicio": 4.44,
+   "fim": 4.48
+  },
+  {
+   "t": "de",
+   "inicio": 4.6,
+   "fim": 4.72
+  },
+  {
+   "t": "1899.",
+   "inicio": 4.8,
+   "fim": 6.64
+  },
+  {
+   "t": "Dom",
+   "inicio": 6.72,
+   "fim": 6.8
+  },
+  {
+   "t": "Casmurro,",
+   "inicio": 6.84,
+   "fim": 7.52
+  },
+  {
+   "t": "de",
+   "inicio": 7.56,
+   "fim": 7.6
+  },
+  {
+   "t": "Machado",
+   "inicio": 7.64,
+   "fim": 8.0
+  },
+  {
+   "t": "de",
+   "inicio": 8.08,
+   "fim": 8.12
+  },
+  {
+   "t": "Assis.",
+   "inicio": 8.16,
+   "fim": 8.96
+  },
+  {
+   "t": "E",
+   "inicio": 9.0,
+   "fim": 9.04
+  },
+  {
+   "t": "aí,",
+   "inicio": 9.12,
+   "fim": 9.52
+  },
+  {
+   "t": "o",
+   "inicio": 9.56,
+   "fim": 9.6
+  },
+  {
+   "t": "filho",
+   "inicio": 9.68,
+   "fim": 9.84
+  },
+  {
+   "t": "era",
+   "inicio": 9.92,
+   "fim": 10.0
+  },
+  {
+   "t": "dele?",
+   "inicio": 10.08,
+   "fim": 10.72
+  },
+  {
+   "t": "Essa",
+   "inicio": 10.8,
+   "fim": 10.92
+  },
+  {
+   "t": "história",
+   "inicio": 10.96,
+   "fim": 11.28
+  },
+  {
+   "t": "é",
+   "inicio": 11.32,
+   "fim": 11.36
+  },
+  {
+   "t": "de",
+   "inicio": 11.48,
+   "fim": 11.6
+  },
+  {
+   "t": "1818.",
+   "inicio": 11.68,
+   "fim": 13.28
+  },
+  {
+   "t": "Frankenstein,",
+   "inicio": 13.4,
+   "fim": 14.16
+  },
+  {
+   "t": "de",
+   "inicio": 14.2,
+   "fim": 14.24
+  },
+  {
+   "t": "Mary",
+   "inicio": 14.32,
+   "fim": 14.56
+  },
+  {
+   "t": "Shelley.",
+   "inicio": 14.64,
+   "fim": 15.36
+  },
+  {
+   "t": "Você",
+   "inicio": 15.48,
+   "fim": 15.6
+  },
+  {
+   "t": "deixava",
+   "inicio": 15.64,
+   "fim": 15.92
+  },
+  {
+   "t": "ele",
+   "inicio": 16.0,
+   "fim": 16.08
+  },
+  {
+   "t": "ficar?",
+   "inicio": 16.16,
+   "fim": 16.72
+  }
+ ]
+}

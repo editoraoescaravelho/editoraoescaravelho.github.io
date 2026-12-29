@@ -57,3 +57,11 @@ python3 scripts/cortes_voz.py ouvir-ligacao-mae-t1
 ```
 
 O segundo mede o silêncio de verdade no MP3 e grava em cada batida o `corte` (onde passar a tesoura para montar o diálogo). O arquivo sem `-tN` é a cópia da tomada que eu escolheria (campo `escolhida`). No máximo 3 gravações ao mesmo tempo: é o limite da conta.
+
+## Assinatura do Jacob com sotaque de Portugal (29/12/2026)
+
+O Mestre ouviu Portugal em `cena-reu-assina`. Medindo o "s" de fim de sílaba (centro de frequência: quanto mais baixo, mais chiado), "Assis" saiu em 5,5 kHz; as narrações aprovadas (Twain e Krakatit) ficam em geral entre 5,6 e 7,4 kHz e vozes portuguesas da biblioteca, quase todas entre 4,1 e 5,8 kHz. Acontece em texto curto gravado sozinho.
+
+**Como gravar assinatura:** várias na mesma tomada, com uma frase longa já aprovada antes (batida `ancora`, cortada na montagem) e a tag `Brazilian Portuguese accent, casual`. Modelo de item: `depo-assinas` em `videos/src/ouvir.json`. O modelo que ouve áudio não serve de juiz para isso: deu "100% brasileiro" à assinatura reprovada.
+
+**Criatura do Frankenstein (`depo-visita`):** Danilo, `hdlvyCxTcLCYJtOS7Kyd`.
