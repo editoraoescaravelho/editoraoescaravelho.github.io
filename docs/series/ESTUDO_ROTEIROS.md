@@ -28,3 +28,13 @@ Pedido do Mestre depois de ouvir o Bentinho 1: "não é ruim, mas tem muita cois
 | **Áudio da vizinha** (fofoca) | "fofoca literária" no TikTok brasileiro desde 2021; "O Estrangeiro" passou de 5 milhões de views | em tempo real: a bomba está armada e quem conta não percebe |
 | **A ligação** (diálogo) | ligação de emergência, trote, atendimento | duas vozes, nada explicado; o absurdo é tratado como problema de trabalho |
 | **Sem nome** (caso contado como notícia) | true crime narrado | o nome é a última palavra e explica a história |
+
+## Uma cena só (correção do Mestre, 29/12/2026, 13h25)
+Os quatro roteiros da 1ª versão voltaram: "cara de IA", "se atente às repetições, listas de fiz isso, aquilo, aquele que também era aquilo". Os critérios acima estavam cumpridos e mesmo assim o texto era ruim, porque:
+
+- **Resumiam o livro.** Dez acontecimentos em sessenta segundos só cabem em lista, por mais que se troque "e" por "mas". Vídeo de um minuto conta **uma cena**, em um lugar, durante uns minutos da vida de alguém. O resto do livro fica subentendido.
+- **Toda fala fechava com uma tirada** ("Prova? Não. Prova eu não tenho.", "Isso é um bicho." / "Mas é muito responsável!"). Uma por roteiro, no máximo, e de preferência vinda do mal-entendido de outra pessoa.
+- **Terminavam em aforismo** ("quem tem culpa perde a fome") ou explicando o truque ("todo mundo chama ele pelo nome do pai"). O fim agora é uma ação que fica aberta.
+- **Ninguém falava de nada que não servisse à trama.** Gente de verdade reclama da forma de bolo emprestada e conta que o filho fez uma moldura. O melhor desse detalhe costuma já estar no livro: ler a cena no original antes de escrever.
+
+Antes de gravar qualquer roteiro: skill `escrita-natural` inteira, e a pergunta "alguém diria isso assim, em voz alta, para um conhecido?".

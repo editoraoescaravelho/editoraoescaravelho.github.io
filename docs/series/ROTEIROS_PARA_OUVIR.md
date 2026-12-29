@@ -1,86 +1,68 @@
-# Quatro roteiros para o Mestre aprovar de ouvido (29/12/2026)
+# Quatro roteiros para o Mestre aprovar de ouvido (2ª versão, 29/12/2026, 14h)
 
-Só voz por enquanto: **não animar nada** até ele aprovar. Regras de som: voz com `voz_natural.py` (força `media`), sem eco. Nada de cochicho. Vozes adultas e naturais, de conversa; ninguém interpreta "personagem".
-Quem assina no fim é sempre o narrador da casa (Jacob L.), seco, depois de uma pausa de 0,8 s.
+A 1ª versão foi reprovada: "cara de IA", "listas de fiz isso, aquilo". O defeito era de estrutura: cada roteiro resumia o livro inteiro em um minuto, e resumo vira enumeração. Agora cada vídeo é **uma cena só**, contada por quem está dentro dela, e o resto do livro fica subentendido. (Regras em `ESTUDO_ROTEIROS.md` › "Uma cena só".)
 
-**Situação em 29/12, 13h20:** gravados e montados (`python3 scripts/montar_ouvir.py <reu|vizinha|ligacao|sem-nome> <saida.wav>`, montagem em `videos/src/ouvir_montagem.json`), enviados ao Mestre. Aguardam o ouvido dele. Na gravação final: réu com a fala nova "Se eu era ciumento?" (a palavra solta "Ciumento?" não se entendia) e "Kafka" bem dito na assinatura da ligação.
-
----
-## 1 · `ouvir-reu` · O réu fala
-**Ideia:** ele usa como prova de inocência aquilo que o condena.
-**Voz:** homem, uns 50 anos, educado, calmo, seguro de que tem razão. Fala com um delegado que não aparece. Nunca com raiva; o que assusta é a calma.
-
-BENTINHO: Doutor, no dia em que eu soube da morte do menino, eu jantei bem. Fui até ao teatro. Pode anotar, que isso conta a meu favor.
-BENTINHO: Se eu era ciumento? Era, sim. De vizinho, de par de valsa... Do mar, uma vez. Ela ficou olhando pro mar enquanto eu falava.
-BENTINHO: Mas aí morreu o meu melhor amigo. E no enterro ela olhou pro caixão... de um jeito. Eu vi.
-BENTINHO: Então o menino foi crescendo, e foi ficando com a cara dele.
-BENTINHO: Ela me pediu: diz do que é que eu sou acusada, que eu me defendo. Eu respondi que tem coisa que não se diz.
-BENTINHO: Deixei os dois na Suíça. Ela escrevia, com saudade, pedindo que eu fosse. E eu fui, doutor! Fui duas vezes. Só não passei na casa dela.
-BENTINHO: Morreu por lá.
-BENTINHO: Anos depois me aparece o rapaz, correndo, me chamando de papai. Eu paguei uma viagem pra ele. Pra bem longe.
-BENTINHO: Prova? Não. Prova eu não tenho.
-BENTINHO: Mas o senhor há de concordar comigo... quem tem culpa perde a fome.
-NARRADOR: Bentinho, de Dom Casmurro. Culpado ou inocente?
-
-Fontes (*Dom Casmurro*): jantar e teatro, CXLVI; ciúme de vizinho e par de valsa, CXIII; ciúme do mar, CVI e CVII; enterro, CXXIII; "há coisas que se não dizem", CXXXVIII; Suíça e viagens, CXLI; o rapaz corre para ele e ganha a viagem, CXLV. O delegado é invenção nossa.
+Só voz por enquanto: **não animar nada** até ele aprovar. Voz com `voz_natural.py` (força `media`), sem eco, nada de cochicho. Fala de conversa, com as hesitações do texto; ninguém interpreta "personagem" nem sublinha a última frase. Quem assina é o narrador da casa (Jacob L.), seco.
 
 ---
-## 2 · `ouvir-vizinha` · Áudio da vizinha
-**Ideia:** ela acha que está contando uma fofoca; está assistindo a um crime.
-**Voz:** mulher, uns 30 anos, brasileira de verdade, falando rápido, se divertindo muito. Três mensagens de voz, com um toque curto entre elas. Só na última linha a graça some.
+## 1 · `cena-reu` · O almoço
+**Voz:** o réu (homem, uns 50 anos, educado). Conta um caso que o incomoda, para um conhecido, sem perceber o que está confessando. Começa quase achando curioso.
 
-VIZINHA (1): Amiga, isso morre aqui, tá? Sabe a Rita, do Vilela? Tá com o Camilo. O Camilo, menina! O melhor amigo do marido! Foi o Vilela que cuidou do enterro da mãe dele!
-VIZINHA (2): Calma, que piora. Começou a chegar carta anônima pro Camilo, dizendo que todo mundo já sabe. Ele ficou com medo e parou de ir lá. Só que a Rita achou que ele tinha enjoado dela... e foi perguntar pra uma cartomante! A mulher falou que ele ama, pra ela ficar tranquila. E ela ficou!
-VIZINHA (3): Amiga, é agora. O marido mandou um bilhete pro Camilo: vem já, já, aqui em casa. Ele veio morrendo de medo, mas no caminho parou onde? Na cartomante! A mesma! E ela falou que o marido não sabe de nada. Ele pagou cinco vezes o preço, de tão feliz.
-VIZINHA (3): Chegou. Tá rindo, menina! O Vilela abriu a porta...
-VIZINHA (3): Ué. Cadê a Rita?
-NARRADOR: A Cartomante, de Machado de Assis.
+BENTINHO (come): Meu filho come igualzinho a um amigo meu que já morreu. Eu fui reparar nisso no dia em que ele voltou da Europa, homem feito, fazia anos que a gente não se via. Ele veio correndo falar comigo, me chamou de papai e tudo, e na mesa só ria, lembrando de quando eu levava ele pro colégio e ele fazia força pra não ir... Eu lembrava. Claro que eu lembrava. Só que eu tava olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.
+BENTINHO (olhos): Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele.
+BENTINHO (viagem): Ele ficou seis meses comigo, bom rapaz. Aí inventou uma viagem pro Egito, pra ver ruína, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá.
+BENTINHO (abraco): Depois me deu uma vergonha daquilo... Fui dar um abraço nele e parei no meio do caminho. E ele me olhando, todo agradecido. Achou que era emoção de pai.
+NARRADOR (assina): Dom Casmurro, de Machado de Assis. E aí, era filho dele ou não?
 
-Fontes (*A Cartomante*, 1884): Vilela cuidou do enterro da mãe de Camilo; cartas anônimas; visitas que cessam; Rita consulta com medo de ser esquecida; bilhete "Vem já, já, à nossa casa"; o preço era dois mil-réis e ele deu dez; Vilela abre a porta. A vizinha é invenção nossa. O final do conto não é contado.
+Fonte: *Dom Casmurro*, CXLV (a volta de Ezequiel, o colégio, a cara metida no prato, os olhos fechados, os seis meses, o dinheiro da viagem, a lepra, o abraço que recua, os olhos "ternos e agradecidos"). A leitura "achou que era emoção de pai" é nossa.
 
 ---
-## 3 · `ouvir-ligacao` · A ligação
-**Ideia:** o filho virou um bicho, e o problema dos dois é a falta no trabalho.
-**Vozes:** MÃE, uns 50 anos, aflita, educada demais com o chefe. CHEFE, homem, 40 e poucos, cansado, burocrático. Nenhum dos dois acha graça. Tempo de conversa de telefone, com as pausas marcadas.
+## 2 · `cena-vizinha` · A forma de bolo
+**Voz:** a vizinha, mandando áudio da janela enquanto a coisa acontece. Curiosa, se divertindo. Ela não desconfia de nada até o fim, nem no fim.
 
-[telefone toca; atendem]
-MÃE: Alô?
-CHEFE: Bom dia. É da firma. Seu filho não apareceu.
-MÃE: Ele vai! Ele só tá... com dificuldade pra levantar.
-CHEFE: Cinco anos sem uma falta, e me falta hoje?
-MÃE: É que ele acordou de barriga pra cima e não tá conseguindo virar.
-CHEFE: Põe ele na linha.
-MÃE: Hoje o senhor não vai entender o que ele fala.
-CHEFE: Minha senhora.
-MÃE: ... Filho. É o seu chefe.
-[ruído de patas arranhando, 1,5 s]
-CHEFE: O que foi isso?
-MÃE: Ele deu bom-dia.
-CHEFE: Isso é um bicho.
-MÃE: Mas é muito responsável!
-[silêncio, 1,2 s]
-MÃE: O senhor não vai descontar, né? É que aqui em casa só ele trabalha.
-[silêncio, 2 s]
-CHEFE: ... Ele consegue vir assim?
-NARRADOR: A Metamorfose, de Franz Kafka. Mais ou menos.
+VIZINHA (carro): Amiga, o Camilo acabou de descer do carro na porta da Rita, e o marido dela tá em casa! Eu só vi porque tô aqui na janela de olho nela, que ela pegou minha forma de bolo emprestada já tem mais de mês e nada. Lembra do Camilo? Aquele amigão do Vilela, que só aparecia quando o Vilela tava no escritório... Fazia meses que ele não pisava aqui. E chegou rindo sozinho, menina.
+VIZINHA (porta): Peraí, abriram a porta. É o Vilela. Nossa, que cara... Não deu nem oi, só fez assim com a mão, pra ele entrar. Ele já tava esquisito cedo, viu? Eu dei bom dia e ele passou direto por mim.
+VIZINHA (janela): Fecharam. Eu achei que ia ter grito, mas não tô ouvindo nada. E a Rita eu não vi hoje, agora que eu tô pensando. Nem a janela ela abriu.
+VIZINHA (forma): Ah, quer saber? Vou aproveitar que tá todo mundo em casa e vou lá buscar minha forma.
+NARRADOR (assina): A Cartomante, de Machado de Assis.
 
-Fontes (*Die Verwandlung*, 1915): cinco anos sem adoecer; acorda de costas e não consegue virar; o gerente ouve a voz e diz que é voz de animal; a família vive do salário dele. No livro o gerente vai até a casa; o telefone e a última fala são invenção nossa, e o "mais ou menos" avisa.
+Fonte: *A Cartomante* (Camilo chega rindo dos próprios receios, depois de meses sem visitar; a casa em silêncio; Vilela abre com as feições decompostas, não responde e faz sinal para entrar; chamou em casa e não no escritório). A vizinha, a forma, o bom-dia e as visitas na hora do escritório são invenção nossa.
 
 ---
-## 4 · `ouvir-sem-nome` · Sem nome
-**Ideia:** todo mundo sabe o nome do monstro, e está errado.
-**Voz:** Jacob L., contando um caso para uma pessoa só. Sem suspense de locutor. A última palavra sai simples, sem ênfase.
+## 3 · `cena-ligacao` · A ligação
+**Vozes:** MÃE, uns 50 anos, simpática, falando demais de nervoso. CHEFE, cansado, educado, querendo desligar. Nenhum dos dois acha graça.
 
-NARRADOR: Um estudante passou quase dois anos fazendo um filho. Sozinho, trancado num quarto.
-NARRADOR: Escolheu pedaço por pedaço, pra ele sair bonito. Só que, na noite em que o filho abriu os olhos, o pai achou feio... e saiu correndo.
-NARRADOR: O filho foi atrás. Achou o pai na cama e estendeu a mão. O pai fugiu de casa.
-NARRADOR: Então ele foi viver escondido, encostado na casa de uma família. Aprendeu a falar ouvindo pela parede. De noite buscava lenha e deixava na porta deles.
-NARRADOR: Um dia criou coragem e entrou. Só o velho estava em casa. O velho era cego, e tratou ele bem.
-NARRADOR: Mas aí o resto da família chegou, e bateram nele com um pau.
-NARRADOR: Depois disso, ele matou.
-NARRADOR: E mesmo assim voltou pro pai, e pediu uma coisa só: alguém igual a ele. O pai prometeu. Quando já estava fazendo, ele viu o filho na janela... e rasgou tudo.
-NARRADOR: Em todo esse tempo, o pai nunca deu um nome pra ele.
-NARRADOR: Por isso, até hoje, todo mundo chama ele pelo nome do pai.
-NARRADOR: Frankenstein.
+[atendem]
+MÃE (alo): Alô?
+CHEFE (servico): Bom dia, senhora. Aqui é do serviço do seu filho. Eu queria saber se ele vem hoje.
+MÃE (vai): Ah, bom dia! Vai sim, ele vai. É que ele tá com um probleminha pra levantar da cama.
+CHEFE (trem): O trem dele era às cinco, minha senhora.
+MÃE (moldura): Eu sei... Mas o senhor não pense que ele tava na rua, viu? Esse menino não sai nem de noite, fica em casa estudando horário de trem. Outro dia ele fez uma moldura pra um quadro, ficou a coisa mais linda, levou umas três noites...
+CHEFE (falar): Tá, mas eu preciso falar com ele.
+MÃE (direito): É que ele não tá falando direito hoje.
+CHEFE (minuto): É só um minutinho.
+MÃE (gregor): Tá bom. Gregor, meu filho... é do serviço. Fala aqui com o moço.
+[patas arranhando, 1,5 s]
+CHEFE (bicho): Senhora, tem algum bicho aí perto do telefone?
+MÃE (ele): Não, não... É ele mesmo.
+[silêncio]
+MÃE (descontar): Moço? O senhor não vai descontar o dia dele não, né? Que aqui em casa só quem trabalha é ele.
+[silêncio maior]
+CHEFE (tarde): E de tarde, ele consegue vir?
+NARRADOR (assina): A Metamorfose, de Franz Kafka. Mais ou menos.
 
-Fontes (Mary Shelley, *Frankenstein*, texto do Gutenberg 84): quase dois anos, traços escolhidos como belos, mão estendida na cama, cap. 5; fresta, idioma, lenha, cap. 11 e 12; o cego e a surra, cap. 15; a morte do menino, cap. 16; o pedido, cap. 17; a companheira destruída diante da janela, cap. 20.
+Fonte: *Die Verwandlung*, I (o trem das cinco; a mãe defende o filho para o gerente: não sai à noite, estuda horários de trem, fez uma moldura em duas ou três noites; o gerente diz que aquilo é voz de bicho; a família vive do salário dele). No livro o gerente vai até a casa; o telefone e a última fala são invenção nossa, e o "mais ou menos" avisa.
+
+---
+## 4 · `cena-sem-nome` · A visita
+**Voz:** Jacob L., contando um caso para uma pessoa só. A fala do velho é dita, sem fazer voz de velho.
+
+NARRADOR (porta): Ele esperou a família inteira sair de casa pra ir bater na porta do velho. Fazia meses que morava escondido ali do lado, ouvindo a conversa deles pela parede, e sabia que o velho era cego. Isso ajudava, porque quem via ele costumava gritar.
+NARRADOR (entrar): O velho perguntou quem era, mas já foi mandando entrar, e ainda pediu desculpa, que a família tinha saído e ele, sozinho, não ia achar nada de comer pra oferecer. O visitante sentou perto do fogo e travou. Tinha pensado tanto naquela conversa, e agora não saía nada.
+NARRADOR (amigos): O velho é que foi puxando assunto, e o visitante acabou contando que estava indo procurar uns amigos, gente muito boa, só que eles nunca tinham visto a cara dele e podiam se assustar. O velho quis saber onde esse pessoal morava. Aqui perto, ele falou. Pois então o velho mesmo conversava com eles, se fosse o caso.
+NARRADOR (passos): Aí ele ouviu os passos da família voltando. Agarrou a mão do velho e falou tudo de uma vez, que os amigos eram eles, que pelo amor de Deus não mandasse ele embora.
+NARRADOR (quem): E o velho... meu Deus, mas quem é o senhor?
+NARRADOR (nome): Nome ele não tinha, nunca ninguém deu um, e ainda estava pensando no que dizer quando abriram a porta.
+NARRADOR (assina): Frankenstein, de Mary Shelley.
+
+Fonte: *Frankenstein*, cap. 15 (Gutenberg 84): a família sai para um passeio; "Who is there? Come in"; o cego lamenta não conseguir comida; o silêncio, quebrado pelo velho; os amigos que nunca o viram; "Near this spot"; a oferta de ajuda; os passos, a mão agarrada, "Who are you?", e a porta se abre nesse instante.
