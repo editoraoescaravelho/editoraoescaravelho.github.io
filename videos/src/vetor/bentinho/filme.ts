@@ -9,10 +9,10 @@ import { ROUPA, criaElenco } from "./elenco";
 // Os tempos (s) seguem a voz montada (src/narracao/reu-bentinho-video.json). Mudou aqui, muda no mapa do som.
 export const DURACAO = 58;
 export const T = {
-  recua: 1.3, fecha: 3.7, fechada: 4.22, abre: 4.32, aberta: 5.0, senta: 5.12, sentado: 5.72, juri: 6.4, medalhao: 6.95, vai: 7.42, volta: 8.56,
-  desce: 9.44, pagina: 10.0, mexe: 10.86, vira: 12.0, mar: 12.44, horizonte: 12.98, segue: 15.75, sozinho: 16.95, cartas: 16.95, regresso: 18.95, cais: 19.6, casa: 21.3, emCasa: 21.95, entra: 23.66, mesa: 24.36,
-  cresce: 25.65, amigo: 27.0, rosto: 27.62, voz: 28.18, comer: 29.1, desconfia: 30.05, encolhe: 31.34, moldura: 31.92, cobre: 31.92, coberta: 32.26, puxa: 33.3, cap: 34.5, mao: 35.7, maoSai: 38.1, capitu: 38.7, lado: 39.65,
-  linhas: 41.75, linhasSaem: 43.9, la: 44.3, ouviu: 45.0, corte: 46.35, quatro: 47.1, recuaMais: 47.76, escreve: 48.58, olha: 49.42, risca: 50.32, papel: 50.76, fundo: 51.0, latao: 51.5, votos: 52.62, sobe: 53.95, para: 55.04, cortina: 56.4, fim: 57.75,
+  recua: 1.3, fecha: 3.66, fechada: 4.13, abre: 4.2, aberta: 4.9, senta: 6.06, sentado: 6.62, juri: 6.62, medalhao: 6.95, vai: 7.42, volta: 8.56,
+  desce: 9.44, pagina: 10.0, mexe: 10.86, vira: 12.0, mar: 12.44, horizonte: 12.98, segue: 15.75, sozinho: 16.95, cartas: 16.74, regresso: 18.95, cais: 19.6, casa: 21.3, emCasa: 21.95, entra: 23.52, mesa: 24.1,
+  cresce: 25.65, amigo: 27.0, rosto: 27.62, voz: 28.18, comer: 29.1, desconfia: 30.05, encolhe: 31.06, moldura: 31.6, cobre: 31.6, coberta: 31.94, puxa: 33.3, cap: 33.86, mao: 35.7, maoSai: 38.1, capitu: 38.7, lado: 39.65,
+  linhas: 41.75, linhasSaem: 43.9, la: 44.3, ouviu: 45.0, corte: 45.92, quatro: 46.56, recuaMais: 46.9, escreve: 47.7, pena: 48.7, olha: 49.42, risca: 50.16, papel: 50.6, fundo: 50.95, latao: 51.42, votos: 52.62, sobe: 54.74, para: 55.88, cortina: 56.5, fim: 57.75,
 };
 const W = 1080, H = 1920;
 const BLOCOS: Bloco[] = ([
@@ -21,16 +21,16 @@ const BLOCOS: Bloco[] = ([
   [[[50, 51]], [51]], [[[52], [53, 54]], [54]], [[[55, 56], [57, 58]], [58]], [[[59, 60], [61]], [59]], [[[62, 63, 64], [65, 66]], [66]], [[[67, 68], [69, 70]], [69, 70]],
   [[[71]], [71]], [[[72, 73, 74], [75, 76]], [76]], [[[77, 78], [79, 80]], [79]], [[[81, 82]], [82]], [[[83, 84]], [84]], [[[85, 86, 87], [88, 89]], [89]], [[[90, 91], [92, 93]], [93]],
   [[[94]], []], [[[95, 96]], [96]], [[[97], [98, 99, 100]], [98, 99, 100]], [[[101, 102], [103, 104, 105]], [102]], [[[106], [107, 108]], [108]], [[[109, 110], [111]], [111]], [[[112, 113, 114], [115, 116]], [116]], [[[117, 118]], [118]],
-  [[[119, 120, 121], [122, 123]], [123]], [[[124], [125]], [125]], [[[126], [127, 128]], [126]], [[[129, 130]], [130]], [[[131, 132, 133], [134, 135, 136]], [133]], [[[137, 138]], [138]], [[[139, 140]], [140]],
+  [[[119, 120, 121], [122, 123]], [123]], [[[124], [125]], [125]], [[[126], [127, 128]], [126]], [[[129, 130]], [130]], [[[131, 132, 133]], [133]], [[[134, 135], [136]], [135]], [[[137, 138]], [138]], [[[139, 140]], [140]],
   [[[141], [142, 143]], [141, 143]], [[[144, 145], [146]], [144]], [[[147, 148, 149], [150, 151], [152]], [148]],
 ] as [number[][], number[]][]).map(([l, destaque], i) => ({ l, destaque, y: 252, tam: l.length === 1 ? 128 : l.length === 3 ? 92 : 112, ate: 99, inteiro: i === 0 }));
 
 export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]) => {
   const G = pontilhados(), s = criaSerie(G), e = criaElenco(G);
-  const pt = palavras.map((w) => ({ t: w.t.replace(/^"/, "“").replace(/"$/, "”"), em: w.inicio, fim: w.fim })); pt[137].em += 0.05; // espera a cabeça passar pela faixa da legenda
+  const pt = palavras.map((w) => ({ t: w.t.replace(/^"/, "“").replace(/"$/, "”"), em: w.inicio, fim: w.fim })); pt[134].em = 47.46; pt[135].em = 47.46; // espera a cabeça passar pela faixa da legenda
   const blocos = BLOCOS.map((b) => ({ ...b }));
   const some = (palavra: number, em: number) => { blocos.find((b) => b.l[0][0] === palavra)!.ate = em; };
-  some(6, 3.68); some(23, 9.4); some(33, 12.3); some(67, 23.92); some(90, 31.36); some(124, 44.1); some(129, 46.4); some(131, 47.97); some(139, 50.3);
+  some(6, 3.68); some(23, 9.4); some(33, 12.3); some(67, 23.74); some(90, 31.12); some(124, 44.1); some(129, 46.4); some(131, 47.1); some(139, 50.16);
   const texto = criaTexto(pt, blocos, { claro: J.PB, destClaro: J.LC, escuro: J.V0, destEscuro: "#A32432" });
   const pinta = (c: Ctx, cor: string, y0 = 0, y1 = H) => { c.fillStyle = cor; c.fillRect(-1200, y0, 3600, y1 - y0); };
   const cam = (c: Ctx, cx: number, cy: number, z: number) => { c.translate(540, 960); c.scale(z, z); c.translate(-cx, -cy); };
@@ -125,10 +125,10 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     if (y0 > -400) naSombra(c, 0.62 * Math.max(0, kv), (q) => {
       q.save(); q.translate(540, y0); q.scale(1.15, 1.15 * alt); s.cadeira.sombra(q, kv > 0.5 ? J.PT : J.PS); s.cadeira.fundo(q); s.cadeira.frente(q);
       const st = pr(t, T.senta, T.sentado, VAIVEM), que = pr(t, T.volta + 0.1, T.volta + 0.4, SAI);
-      q.translate(0, 20 * (1 - st)); s.corpo(q, st, ROUPA, (h) => { h.save(); h.rotate(0.05 * kv * -1); e.bentinho(h, { ox: -kv, sobe: que * (1 - pr(t, 9.3, 9.6)), olho: pisca(t, [5.4, 6.8, 9.35]) }); h.restore(); }); q.restore();
+      q.translate(0, 20 * (1 - st)); s.corpo(q, st, ROUPA, (h) => { h.save(); h.rotate(0.05 * kv * -1); e.bentinho(h, { ox: -kv, sobe: que * (1 - pr(t, 9.3, 9.6)), olho: pisca(t, [5.4, 6.84, 9.3]) }); h.restore(); }); q.restore();
     });
     medalhao(c, t);
-    if (t > T.desce - 0.6) { c.save(); c.translate(540, Y(1500)); c.scale(1, sen); if (kd < 0.02) c.globalAlpha = kd / 0.02; livroChao(c, t); em(c, 0, 0, 0.6, 0, () => e.moldura(c, (q) => { q.fillStyle = J.PE; q.fillRect(-300, -400, 600, 800); })); const ab = pr(t, T.vira, T.mar, ENTRA); pano(c, t, ab); c.restore(); }
+    if (kd > 0) { const perto = 1 + 0.016 * Math.max(0, t - T.desce - 0.3); c.save(); c.translate(540, Y(1500 + 1000 * (1 - kd))); c.scale(perto, sen * perto); livroChao(c, t); em(c, 0, 0, 0.6, 0, () => e.moldura(c, (q) => { q.fillStyle = J.PE; q.fillRect(-300, -400, 600, 800); })); const ab = pr(t, T.vira, T.mar, ENTRA); pano(c, t, ab); c.restore(); }
     s.juri(c, 1612 + 700 * (1 - pr(t, T.juri, T.juri + 0.5, ASSENTA)) + 700 * pr(t, T.desce - 0.12, T.desce + 0.4, ENTRA), t, -Math.max(0, kv) * 1.4, J.V4);
     c.restore();
   };
@@ -228,7 +228,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
   const paredeProva = (c: Ctx) => { pinta(c, J.V1); c.save(); c.globalAlpha *= 0.45; c.fillStyle = G.escuro; c.fillRect(0, 0, W, H); c.restore(); };
   const pedestal = (c: Ctx, t: number) => { // a cadeira segura a prova, sob o cone
     const kl = pr(t, T.encolhe + 0.16, T.moldura + 0.12, SAI), dL = 700 * pr(t, T.capitu, T.lado, ENTRA);
-    if (dL < 690) { s.cone(c, 540, -120, 100, 540, 1560 + dL, 400, kl); em(c, 540, 1556 + dL + 700 * (1 - kl), 1.15, 0, () => { s.cadeira.sombra(c); s.cadeira.inteira(c); }); }
+    if (dL < 690) { const kc = kl * (1 - pr(t, T.capitu + 0.1, T.lado - 0.05, VAIVEM)); s.cone(c, 540, -120, 100 * kc, 540, 1560 + dL, 400, kc); em(c, 540, 1556 + dL + 700 * (1 - kl), 1.15, 0, () => { s.cadeira.sombra(c); s.cadeira.inteira(c); }); }
   };
   const prova = (c: Ctx, t: number, so = false) => {
     const kc = pr(t, T.capitu, T.lado, VAIVEM), ab = pr(t, T.la, T.la + 0.55, VAIVEM), fora = pr(t, T.corte, T.corte + 0.5, ENTRA), z = 1 + 0.012 * (t - 32) * (1 - kc) + 0.012 * Math.max(0, t - 40);
@@ -250,7 +250,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     if (kc > 0) em(c, cx, my, -mk, 0, () => e.mulher(c, true, { olho: pisca(t, [40.5, 43.3]) }), mk);
     // linhas que ligam os pontos iguais
     const fio = 1 - pr(t, T.linhasSaem, T.linhasSaem + 0.3, ENTRA);
-    if (t > T.linhas && fio > 0) e.MARCOS.forEach(([x, y], i) => { const k = pr(t, T.linhas + i * 0.26, T.linhas + i * 0.26 + 0.4, VAIVEM); if (k <= 0) return; const a: P = [fx + 2 * fs + x * mk, my + y * mk], b: P = [cx - x * mk, my + y * mk], n = 13; for (let j = 0; j <= n * k; j++) { const p = lp(a, b, j / n); circ(c, p[0], p[1], 4.5 * fio, p[0] < fx + 176 * fs ? J.V3 : J.LC); } circ(c, a[0], a[1], 10 * fio, J.LC); circ(c, a[0], a[1], 5 * fio, J.V2); if (k > 0.96) { circ(c, b[0], b[1], 10 * fio, J.LC); circ(c, b[0], b[1], 5 * fio, J.V2); } });
+    if (t > T.linhas && fio > 0) e.MARCOS.forEach(([x, y], i) => { const k = pr(t, T.linhas + i * 0.26, T.linhas + i * 0.26 + 0.4, VAIVEM); if (k <= 0) return; const a: P = [fx + 2 * fs + x * mk, my + y * mk], b: P = [cx - x * mk, my + y * mk], n = 13; for (let j = 0; j <= n * k; j++) { const p = lp(a, b, j / n); circ(c, p[0], p[1], 4.5 * fio, p[0] < fx + 180 * fs ? J.V3 : J.LC); } circ(c, a[0], a[1], 10 * fio, J.LC); circ(c, a[0], a[1], 5 * fio, J.V2); if (k > 0.96) { circ(c, b[0], b[1], 10 * fio, J.LC); circ(c, b[0], b[1], 5 * fio, J.V2); } });
     // a mão do pai da amiga
     const km = pr(t, T.mao, T.mao + 0.45, ASSENTA) - pr(t, T.maoSai, T.maoSai + 0.4, ENTRA);
     if (km > 0) em(c, 792 + 640 * (1 - km), 1130 - 6 * Math.sin((t - T.mao) * 5) * Math.exp(-(t - T.mao)), 1.08, 0.12, () => e.aponta(c));
@@ -281,7 +281,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     em(c, 924 + xl, 1520, 0.84, 0, () => s.corpo(c, 0, TOGA, (q) => e.bentinho(q, { ox: -0.8, olho: pisca(t, [47.45]) }), { gola: jabo, bracos: (q) => { s.manga(q, TOGA, 1, [160, 160], [146, 300]); s.manga(q, TOGA, -1, [-180, 190], [-52, 150]); } }));
   };
   const quatro = (c: Ctx, t: number) => {
-    const ks = pr(t, T.corte, T.quatro, SAI); pinta(c, J.V1); c.save(); c.globalAlpha = pr(t, T.corte, T.corte + 0.4, MACIO); fundoTribunal(c); c.restore(); s.cone(c, 540, -60, 90, 540, 1636, 340, ks); corte(c, t, ks); bentinhoNoMeio(c, t, 1);
+    const ks = pr(t, T.corte, T.quatro, SAI); paredeProva(c); c.save(); c.globalAlpha = pr(t, T.corte, T.corte + 0.4, MACIO); fundoTribunal(c); c.restore(); s.cone(c, 540, -60, 90 * ks, 540, 1636, 340, ks); corte(c, t, ks); bentinhoNoMeio(c, t, 1);
   };
 
   // ---------- 7. quem escreve ----------
@@ -295,7 +295,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     // estante ao fundo
     const q = sorteio(77); for (let n = 0; n < 4; n++) { const y = 700 + n * 210 - 330; c.fillStyle = J.V0; c.fillRect(-100, y - 176, 1300, 176); for (let x = -90; x < 1190;) { const w = 22 + q() * 26, h = 96 + q() * 64, cor = [J.V2, "#4F1520", J.MA, J.MD, J.V1, J.LS][Math.floor(q() * 6)]; c.fillStyle = cor; c.fillRect(x, y - h, w, h); c.fillStyle = "#6B3A2433"; if (w > 30) { c.fillStyle = J.LS; c.fillRect(x, y - h + 18, w, 5); c.fillRect(x, y - 26, w, 5); } x += w + 3; } c.fillStyle = J.MD; c.fillRect(-100, y, 1300, 16); }
     c.save(); c.globalAlpha = 0.55; c.fillStyle = J.V1; c.fillRect(-100, 200, 1300, 1100); c.restore(); circ(c, 176, 1010, 330, "rgba(190,94,80,0.20)"); circ(c, 176, 1010, 210, "rgba(207,155,62,0.18)");
-    const ab = pr(t, T.olha, T.olha + 0.2, SAI), wx = 14 * Math.sin(t * 15) * (1 - ab), wy = 5 * Math.sin(t * 31) * (1 - ab), mao: P = [700 + wx + 460 * (1 - pr(t, T.recuaMais + 0.3, T.escreve + 0.06, SAI)), 1372 + wy];
+    const ab = pr(t, T.olha, T.olha + 0.2, SAI), pa = pr(t, T.pena - 0.12, T.pena, SAI), wx = 14 * Math.sin(t * 15) * (1 - pa), wy = 5 * Math.sin(t * 31) * (1 - pa), mao: P = [700 + wx + 460 * (1 - pr(t, T.recuaMais + 0.24, T.escreve + 0.02, SAI)), 1372 + wy];
     const loc = (p: P): P => [(p[0] - 540) / 1.42, (p[1] - 1720) / 1.42 + 584];
     em(c, 540, 1720, 1.42, 0, () => s.corpo(c, 1, TOGA, (h) => { h.save(); h.translate(0, 8 * (1 - ab)); e.bentinho(h, { olho: lerp(0.32, 1, ab) * pisca(t, [50.1]), sobe: ab }); h.restore(); }, { gola: jabo, bracos: () => {} }));
     // mesa
@@ -304,7 +304,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     if (r < 0.02) for (let i = 0; i < 0; i++) void i;
     // o desenho da página: o tribunal que acabamos de ver
     if (t < T.risca + 0.5) {
-      art.setTransform(1, 0, 0, 1, 0, 0); art.globalAlpha = 1; art.save(); quatro(art, Math.min(t, 48.2)); art.restore();
+      art.setTransform(1, 0, 0, 1, 0, 0); art.globalAlpha = 1; art.save(); quatro(art, Math.min(t, 47.6)); art.restore();
       const m = c.getTransform(), naTela = (p: P): P => [m.a * p[0] + m.c * p[1] + m.e, m.b * p[0] + m.d * p[1] + m.f], qd = PAG.map(naTela), ch: P[] = [[0, 0], [W, 0], [W, H], [0, H]], kk = pr(t, T.recuaMais, T.recuaMais + 0.72, VAIVEM), v = ch.map((p, i) => lp(p, qd[i], kk)), sy0 = lerp(0, 470, kk), sy1 = lerp(H, 1740, kk), n = 90;
       c.save(); c.setTransform(1, 0, 0, 1, 0, 0); for (let i = 0; i < n; i++) { const a = i / n, b = (i + 1) / n, L = lp(v[0], v[3], a), R = lp(v[1], v[2], a), y2 = lp(v[0], v[3], b)[1]; c.drawImage(artCv, 0, lerp(sy0, sy1, a), W, (sy1 - sy0) / n, L[0], L[1], R[0] - L[0], y2 - L[1] + 0.8); } c.restore();
     }
@@ -329,7 +329,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
   const freia = (t: number) => Math.min(t, T.para);
   const balY = (t: number) => ({ y: lerp(1560, 1400, pr(t, T.sobe - 0.1, T.sobe + 0.5, VAIVEM)), k: lerp(0.94, 0.86, pr(t, T.sobe - 0.1, T.sobe + 0.5, VAIVEM)) });
   const prato = (t: number, d: number, ang: number): P => { const { y, k } = balY(t); return [540 + d * 330 * Math.cos(ang) * k, y + (-760 + d * 330 * Math.sin(ang) + 276) * k]; };
-  const inclina = (t: number) => { const q = freia(t), fr = 1 - pr(q, 54.2, 55.0, MACIO); return (0.05 * Math.exp(-3 * Math.max(0, q - 51.35)) * Math.sin(9 * (q - 51.35)) * (q > 51.35 ? 1 : 0) - 0.05 * Math.exp(-3 * Math.max(0, q - 52.1)) * Math.sin(9 * (q - 52.1)) * (q > 52.1 ? 1 : 0) + (q > T.votos + 0.4 ? 0.045 * Math.sin((q - T.votos - 0.4) * 7.5) * pr(q, T.votos + 0.4, T.votos + 0.8, MACIO) : 0)) * fr; };
+  const inclina = (t: number) => { const q = freia(t), fr = 1 - pr(q, 55.0, 55.8, MACIO); return (0.05 * Math.exp(-3 * Math.max(0, q - 51.35)) * Math.sin(9 * (q - 51.35)) * (q > 51.35 ? 1 : 0) - 0.05 * Math.exp(-3 * Math.max(0, q - 52.1)) * Math.sin(9 * (q - 52.1)) * (q > 52.1 ? 1 : 0) + (q > T.votos + 0.4 ? 0.045 * Math.sin((q - T.votos - 0.4) * 7.5) * pr(q, T.votos + 0.4, T.votos + 0.8, MACIO) : 0)) * fr; };
   const voto = (c: Ctx, t: number) => {
     const q = freia(t), a = inclina(t), { y, k } = balY(t), z = (1 + 0.01 * (Math.min(t, T.cortina) - 51)) * lerp(1, 0.75, pr(t, T.cortina - 0.1, T.fim, VAIVEM));
     const R = 1300 * pr(t, T.fundo, T.latao, VAIVEM);
@@ -344,7 +344,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     pinta(c, J.V1, -900, 2900); circ(c, 540, 1040, 560, "#51131F"); c.save(); c.globalAlpha = 0.45; c.fillStyle = G.escuro; c.fillRect(-300, -500, 1700, 3000); c.restore(); c.fillStyle = "#5C1825"; c.fillRect(-400, y - 14 * k, 1900, 1400); circ(c, 560, y + 6, 240 * k, "#3D0F1A", 26);
     // votos: papeletas que saem do júri e caem nos dois pratos, uma para cada lado
     const cedula = (x: number, h: number, g: number, e0: number) => em(c, x, h, e0, g, () => { poli(c, [[-38, -26], [38, -26], [38, 26], [-38, 26]], J.PB); poli(c, [[-38, 26], [38, 26], [38, -26]], J.PG); traco(c, [[-22, -8], [22, -8]], J.PS, 4); traco(c, [[-22, 6], [10, 6]], J.PS, 4); });
-    const r = sorteio(5), VT = Array.from({ length: 20 }, (_, i) => ({ d: i % 2 ? 1 : -1, t0: T.votos + 0.1 + Math.floor(i / 2) * 0.2 + (i % 2) * 0.03, x: 440 + r() * 200, o: (r() - 0.5) * 150, g: (r() - 0.5) * 1.2, n: Math.floor(i / 4) })); for (let i = 0; i < 5; i++) VT.push({ d: i % 2 ? 1 : -1, t0: 54.5 + i * 0.07, x: 450 + i * 45, o: 0, g: 0.6 - i * 0.3, n: 0 });
+    const r = sorteio(5), VT = Array.from({ length: 20 }, (_, i) => ({ d: i % 2 ? 1 : -1, t0: T.votos + 0.1 + Math.floor(i / 2) * 0.2 + (i % 2) * 0.03, x: 440 + r() * 200, o: (r() - 0.5) * 150, g: (r() - 0.5) * 1.2, n: Math.floor(i / 4) })); for (let i = 0; i < 5; i++) VT.push({ d: i % 2 ? 1 : -1, t0: 55.3 + i * 0.07, x: 450 + i * 45, o: 0, g: 0.6 - i * 0.3, n: 0 });
     const pousa = (v: (typeof VT)[0]): P => { const p = prato(q, v.d, a); return [p[0] + v.o * k, p[1] - (6 + v.n * 7) * k]; };
     VT.forEach((v) => { if (q - v.t0 >= 0.75) { const p = pousa(v); cedula(p[0], p[1], v.g * 0.5, 0.9); } });
     em(c, 540, y, k, 0, () => s.balanca(c, a, 1));
@@ -353,7 +353,7 @@ export const criaFilme = (palavras: { t: string; inicio: number; fim: number }[]
     // o martelo: sobe, desce e para no ar, a um palmo do bloco
     const kb = pr(t, T.sobe, T.sobe + 0.4, SAI); if (kb > 0) {
       em(c, 430, 1716 + 500 * (1 - kb), 1.06, 0, () => { circ(c, 14, 34, 180, "#3D0F1A", 26); s.base(c); });
-      const sb = pr(q, T.sobe + 0.05, T.sobe + 0.55, VAIVEM), ds = ENTRA(clamp((q - T.sobe - 0.72) / (T.para - T.sobe - 0.72))), g = lerp(lerp(-0.4, 0.8, sb), 0.4, ds), pv: P = [990 + 260 * (1 - sb), 1560 + 480 * (1 - sb)];
+      const sb = pr(q, T.sobe + 0.05, T.sobe + 0.55, VAIVEM), ds = ENTRA(clamp((q - T.sobe - 0.72) / (T.para - T.sobe - 0.72))), g = lerp(lerp(-0.4, 0.64, sb), 0.4, ds), pv: P = [960 + 260 * (1 - sb), 1590 + 480 * (1 - sb)];
       c.save(); c.translate(pv[0], pv[1]); c.rotate(g); c.scale(1.12, 1.12); c.translate(-500, 0); if (sb > 0) s.martelo(c); c.restore();
     }
     c.restore(); c.restore();
