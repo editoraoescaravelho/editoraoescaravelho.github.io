@@ -762,6 +762,32 @@
      "tag": "casual, low-key"
     }
    ]
+  },
+  {
+   "id": "cena-sem-nome-quem",
+   "_nota": "alternativa para as batidas passos, quem e nome de cena-sem-nome: o eleven_v4 dizia a fala do velho soprada e imitando; o v2 diz com a voz do narrador",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_multilingual_v2",
+    "ajustes": {
+     "stability": 0.6
+    }
+   },
+   "roteiro": [
+    {
+     "id": "passos",
+     "fala": "Aí ele ouviu os passos da família voltando. Agarrou a mão do velho e falou tudo de uma vez, que os amigos eram eles, que pelo amor de Deus não mandasse ele embora."
+    },
+    {
+     "id": "quem",
+     "fala": "E o velho... meu Deus, mas quem é o senhor?"
+    },
+    {
+     "id": "nome",
+     "fala": "Nome ele não tinha, nunca ninguém deu um, e ainda estava pensando no que dizer quando abriram a porta."
+    }
+   ]
   }
  ]
 }
