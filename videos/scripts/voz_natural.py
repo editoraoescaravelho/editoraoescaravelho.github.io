@@ -24,7 +24,7 @@ def prateleira(x, f, g, alta, s=.7):
     a = np.array([(A + 1) - k * (A - 1) * c + r, 2 * k * ((A - 1) - k * (A + 1) * c), (A + 1) - k * (A - 1) * c - r]); return lfilter(b / a[0], a / a[0], x)
 #          grave, médio, presença, agudo (dB)
 FORCAS = {"leve": (-2.5, 3.2, 2.2, -4.0), "media": (-5.0, 4.6, 3.0, -6.5)}
-def tratar(x, forca="leve"):
+def tratar(x, forca="media"):
     gr, me, pr, ag = FORCAS[forca]
     y = passa(x, 70, "high")
     y = prateleira(y, 170, gr, False)                            # desfaz a proximidade
@@ -38,5 +38,5 @@ def tratar(x, forca="leve"):
     y *= rms(x) / rms(y); return y / max(1, np.abs(y).max() / .97)
 if __name__ == "__main__":
     import soundfile as sf
-    forca = sys.argv[sys.argv.index("--forca") + 1] if "--forca" in sys.argv else "leve"
+    forca = sys.argv[sys.argv.index("--forca") + 1] if "--forca" in sys.argv else "media"
     y = tratar(ler(sys.argv[1]), forca); sf.write(sys.argv[2], y, SR, subtype="PCM_24"); print(forca, f"{len(y)/SR:.2f} s, pico {20*np.log10(np.abs(y).max()):.1f} dB")
