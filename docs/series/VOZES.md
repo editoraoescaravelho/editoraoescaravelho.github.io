@@ -11,7 +11,7 @@ Como escolhi: 392 vozes brasileiras listadas na biblioteca (a primeira página d
 | Narrador | Jacob L. | `09A6pRiVqoyvb0aGCjup` | voz do perfil (já é da conta) |
 | Mulher, uns 30 (vizinha) | Dani | `PznTnBc8X6pvixs9UkQm` | carioca, combina com o conto do Machado; conta fofoca sem teatro |
 | Mulher, uns 50 (mãe) | Sirlene Correa | `eabgQyq9no9rW5ZiGiaZ` | aflição contida, soa mãe e não atriz |
-| Homem, uns 50 (réu) | Fernando | `SBBEOFzI10tOZSCO0CO1` | grave, calmo, conversa de verdade; na comparação do mesmo trecho com 6 vozes foi o mais calmo e o menos ensaiado |
+| Homem, uns 50 (réu) | Fernando | `SBBEOFzI10tOZSCO0CO1` | grave, calmo, conversa de verdade; na comparação do mesmo trecho com 6 vozes ficou entre os mais calmos e foi o que mais soou conversa |
 | Homem, 40 e poucos (chefe) | Marcelo Santoro | `EmxmCxRTs2fDFCZkLsFb` | paulistano, cansado e seco sem virar vilão |
 
 ## Reservas, na ordem
