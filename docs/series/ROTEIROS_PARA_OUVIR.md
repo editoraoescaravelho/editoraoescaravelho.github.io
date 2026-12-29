@@ -11,7 +11,7 @@ Retorno do Mestre sobre a 2ª versão: escrita natural aprovada ("o resto tá bo
 BENTINHO (come): Meu filho come igualzinho a um amigo meu que já morreu.
 BENTINHO (volta): Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.
 BENTINHO (olhos): Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele.
-BENTINHO (pergunta): E eu esperando ele perguntar, né? Por que é que eu deixei ele e a mãe na Suíça e nunca mais fui buscar. Passei o almoço inteiro esperando. Aí ele para de comer, olha pra mim e diz que a mãe falava de mim todo dia. Que homem melhor do que eu, pra ela, não existia.
+BENTINHO (pergunta): E eu o almoço inteiro esperando ele perguntar por que é que eu deixei ele e a mãe na Suíça e nunca mais fui buscar. Aí ele para de comer, olha pra mim e diz que a mãe falava de mim todo dia. Que homem melhor do que eu, pra ela, não existia.
 BENTINHO (vinho): Eu perguntei se ele queria mais vinho.
 BENTINHO (viagem): Depois ele quis fazer uma viagem pro Egito, pra ver umas ruínas, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá.
 BENTINHO (fim): E ele na minha frente, me agradecendo.
