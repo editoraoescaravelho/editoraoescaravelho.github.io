@@ -1,0 +1,75 @@
+{
+ "arquivo": "audio/voz/cena-ligacao-chefe-trem.mp3",
+ "duracao": 3.396,
+ "voz": "EmxmCxRTs2fDFCZkLsFb",
+ "modelo": "eleven_v4",
+ "marca": "1caf74027311",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "trem",
+   "inicio": 0.24,
+   "fim": 3.36,
+   "palavras": [
+    0,
+    10
+   ],
+   "corte": [
+    0.0,
+    3.396
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Mas",
+   "inicio": 0.24,
+   "fim": 0.48
+  },
+  {
+   "t": "o",
+   "inicio": 0.56,
+   "fim": 0.64
+  },
+  {
+   "t": "trem",
+   "inicio": 0.72,
+   "fim": 0.88
+  },
+  {
+   "t": "dele",
+   "inicio": 1.0,
+   "fim": 1.36
+  },
+  {
+   "t": "era",
+   "inicio": 1.44,
+   "fim": 1.52
+  },
+  {
+   "t": "o",
+   "inicio": 1.56,
+   "fim": 1.6
+  },
+  {
+   "t": "das",
+   "inicio": 1.68,
+   "fim": 1.92
+  },
+  {
+   "t": "cinco,",
+   "inicio": 2.08,
+   "fim": 2.36
+  },
+  {
+   "t": "minha",
+   "inicio": 2.4,
+   "fim": 2.56
+  },
+  {
+   "t": "senhora.",
+   "inicio": 2.64,
+   "fim": 3.36
+  }
+ ]
+}
