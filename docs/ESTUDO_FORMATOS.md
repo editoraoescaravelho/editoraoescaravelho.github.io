@@ -71,7 +71,7 @@ Piloto: **Bentinho** (*Dom Casmurro*). Todo mundo julga Capitu; o réu é ele.
 - Gancho: "O filho morreu. Ele jantou bem e foi ao teatro." Fato do cap. CXLVI ("Apesar de tudo, jantei bem e fui ao teatro.").
 - Acusação: deixou mulher e filho na Suíça.
 - Defesa: o menino era a cara do melhor amigo.
-- Prova escondida: ele chegou a dar café envenenado ao menino e recuou (cap. CXXXVI e CXXXVII). Reler os capítulos no original antes do roteiro.
+- Prova escondida: ele levou a xícara de café envenenado até o menino e recuou (cap. CXXXVI e CXXXVII). Reler os capítulos no original antes do roteiro.
 
 Próximos réus: Raskólnikov, Victor Frankenstein, a família de Gregor Samsa, Simão Bacamarte.
 
