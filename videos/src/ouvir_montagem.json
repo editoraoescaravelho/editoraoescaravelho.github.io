@@ -336,7 +336,8 @@
    {
     "voz": "cena-vizinha",
     "de": "carro",
-    "pausa": 0
+    "pausa": 0,
+    "ganho": 0.5
    },
    {
     "efeito": "ouvir/drop_002.wav",
@@ -346,20 +347,23 @@
    {
     "voz": "cena-vizinha",
     "de": "porta",
-    "pausa": 0.3
+    "pausa": 0.3,
+    "ganho": 2
    },
    {
     "voz": "cena-vizinha",
     "de": "janela",
-    "pausa": 1.0
+    "pausa": 1.0,
+    "ganho": 3
    },
    {
     "voz": "cena-vizinha",
     "de": "forma",
-    "pausa": 1.1
+    "pausa": 1.1,
+    "ganho": -2
    },
    {
-    "voz": "cena-vizinha-assina",
+    "voz": "ouvir-vizinha-narrador",
     "de": "assina",
     "pausa": 1.0
    }
@@ -388,7 +392,8 @@
    {
     "voz": "cena-ligacao-mae",
     "de": "vai",
-    "pausa": 0.15
+    "pausa": 0.15,
+    "ganho": 1
    },
    {
     "voz": "cena-ligacao-chefe",
@@ -399,7 +404,8 @@
    {
     "voz": "cena-ligacao-mae",
     "de": "moldura",
-    "pausa": 0.3
+    "pausa": 0.3,
+    "ganho": 2
    },
    {
     "voz": "cena-ligacao-chefe",
@@ -410,7 +416,8 @@
    {
     "voz": "cena-ligacao-mae",
     "de": "direito",
-    "pausa": 0.45
+    "pausa": 0.45,
+    "ganho": 6
    },
    {
     "voz": "cena-ligacao-chefe",
@@ -463,12 +470,14 @@
    {
     "voz": "cena-ligacao-mae",
     "de": "ele",
-    "pausa": 0.5
+    "pausa": 0.5,
+    "ganho": 1.5
    },
    {
     "voz": "cena-ligacao-mae",
     "de": "descontar",
-    "pausa": 1.5
+    "pausa": 1.5,
+    "ganho": 1
    },
    {
     "voz": "cena-ligacao-chefe",
@@ -495,7 +504,8 @@
    {
     "voz": "cena-sem-nome",
     "de": "entrar",
-    "pausa": 0.55
+    "pausa": 0.55,
+    "ganho": 1
    },
    {
     "voz": "cena-sem-nome",
@@ -503,17 +513,17 @@
     "pausa": 0.5
    },
    {
-    "voz": "cena-sem-nome",
+    "voz": "cena-sem-nome-quem",
     "de": "passos",
     "pausa": 0.6
    },
    {
-    "voz": "cena-sem-nome",
+    "voz": "cena-sem-nome-quem",
     "de": "quem",
     "pausa": 0.45
    },
    {
-    "voz": "cena-sem-nome",
+    "voz": "cena-sem-nome-quem",
     "de": "nome",
     "pausa": 0.6
    },
