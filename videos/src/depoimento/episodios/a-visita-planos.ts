@@ -60,7 +60,8 @@ export const APERTO = { d: [-24, -6.2, 0.5] as V3, dd: [0.97, 0.02, -0.2] as V3,
 /** Plano 3: os passos na luz debaixo da porta; as mãos agarradas; o velho, de olhos que não enxergam. */
 export const porta = (le: (n: string) => Malha): Plano => {
   const PASSOS = [49.495, 50.015, 50.515, 50.995], MAOS = 52.35, ROSTO = 59.45;
-  const s = criaSala(le, { revela: [-110, 34, 74], alvo: [0, 84, 14], lado: 80, alcance: 128 }), v = s.velho, c = criaPessoa(FICHAS.criatura, le, { corpo: s.corpo, pano: s.pano }); c.cabeca.visible = false; s.cena.add(c.no);
+  const s = criaSala(le, { revela: [-110, 34, 74], alvo: [0, 84, 14], lado: 80, alcance: 128 }), v = s.velho, c = criaPessoa(FICHAS.criatura, le, { corpo: s.corpo, pano: s.pano }); c.cabeca.visible = false; s.cena.add(c.no); c.no.traverse((o) => { o.castShadow = false; }); // o braço de cima não apaga a mão que ampara por baixo
+ 
   const cad = new THREE.Mesh(le("cadeira").geo, s.corpo); cad.castShadow = cad.receiveShadow = true; s.cena.add(cad);
   // a porta, longe da sala, vista do chão
   const p = new THREE.Group(), LX = 1000, basico = (cor: string) => new THREE.MeshBasicMaterial({ color: new THREE.Color(cor).convertLinearToSRGB(), side: THREE.DoubleSide }), pecaP = (o: [number, number][], cor: string, z: number, deitado = false) => { const m = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(o.map((a) => new THREE.Vector2(...a)))), basico(cor)); if (deitado) { m.rotation.x = -Math.PI / 2; m.position.y = z; } else m.position.z = z; p.add(m); return m; };
