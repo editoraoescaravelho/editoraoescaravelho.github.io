@@ -494,3 +494,11 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 - Era mesmo *Paraíso Perdido*, e ele atribui a definição ao professor Winchester, presente no jantar («Professor Winchester here»). Se o professor disse isso ou se é piada de Twain, o texto não diz: por isso a fala é "pôs a frase na conta de um professor", nunca "a frase é do professor".
 - Parecida e anterior, e aí é dele: *Following the Equator* (1897), epígrafe do cap. XXV, https://www.gutenberg.org/ebooks/2895 : «"Classic." A book which people praise and don't read.» (Pudd'nhead Wilson's New Calendar). Boa para resposta em comentário.
 - O gancho é paráfrase nossa, errada de propósito.
+
+### Frankenstein, "A visita" (Reel 92, conferido em 30/12/2026)
+
+- Fonte: Mary Shelley, *Frankenstein*, https://www.gutenberg.org/files/84/84-h/84-h.htm (numeração de capítulos desta edição).
+- Aparência: altura planejada de uns oito pés, cerca de 2,40 m (cap. 4); pele amarela que mal cobre músculos e artérias, cabelo preto lustroso e comprido, dentes muito brancos, olhos aguados, pele enrugada, lábios pretos e retos (cap. 5).
+- Esconderijo: puxado encostado nos fundos da casa, ao lado de um chiqueiro; ele espia por uma fresta quase invisível numa janela tapada com madeira. Sala caiada, limpa e quase vazia, o velho perto de um fogo pequeno (cap. 11).
+- Visita: a criatura senta numa cadeira perto do fogo; o velho tinha acabado de pôr o violão de lado. Quando a porta se abre entram Felix, Safie e Agatha (cap. 15).
+- A imagem de cabeça chata com parafusos é do cinema: não usar.

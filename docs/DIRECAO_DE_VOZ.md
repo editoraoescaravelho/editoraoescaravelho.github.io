@@ -24,3 +24,24 @@ O `eleven_v4` não obedece a "freie" ou "desça a voz". Quem dirige é o texto, 
 1. `scripts/medir_voz.py`: a gravação presta?
 2. `scripts/medir_tom.py`: as frases fecham? Há variação de velocidade? (Queda grande no fim não é sinal de locutor.)
 3. Prompt do Mestre no AI Studio, quando houver acesso: narrador até 4,5, personagem até 3.
+
+## Teste do Mestre nas nossas vozes (30/12/2026)
+Gemini Neon no AI Studio. "A visita" foi com o prompt dele; os outros dois, com uma versão mais curta do mesmo prompt. Uma rodada por arquivo, e a nota é a impressão de um modelo: serve para comparar, não para aprovar.
+
+| Áudio | Voz | Nota | Alvo |
+|---|---|---|---|
+| A visita (aprovada pelo Mestre) | Eduardo, criatura | **3** | 2 a 3 |
+| A visita, assinatura | Jacob | **7,5** | até 4,5 |
+| Reels do Twain | Jacob | **7,5** | até 4,5 |
+| O almoço | Betinho, Bentinho | **6** | 2 a 3 |
+| O almoço, assinatura (gravação antiga) | Jacob | **8** | até 4,5 |
+
+O que ele apontou no Jacob, nas três: pausa calculada antes da virada ("Livro bom… é o que você não lê"), palavra-chave recortada demais ("Clássico é…"), título dito como crédito de programa e pergunta final com subida de chamada.
+
+O que segurou a criatura em 3: suspiro antes de travar, "aí" esticado, finais que caem sem força, atropelo no pedido de socorro. Está tudo no texto e na tomada em blocos curtos, então dá para repetir no Bentinho.
+
+**O que muda na escrita do narrador:**
+1. Tirar a simetria. "Todo mundo quer ter lido e ninguém quer ler" pede declamação; quebrar uma das metades.
+2. Emendar título e autor na frase, com "tá no" e "da Mary Shelley", em vez de frase só para o crédito.
+3. Pergunta final curta e de resposta fácil, sem palavra de efeito.
+4. Gravar duas tomadas com `[conversational]` e ficar com a menos marcada.

@@ -330,3 +330,4 @@ Molde novo (vale para todo Reel de alcance a partir de agora):
 
 Pessoas alcançadas em 24 h. Sem "livro": Pessoa (26/12) 5 visualizações; Descartes (27/12) 277 pessoas, 334 visualizações, 13 interações, 1 seguidor. Nietzsche (28/12) postado, medir em 29/12. Com "livro": Lobato (29/12) e Twain (30/12).
 29/12: Nietzsche (sem "livro") com 143 pessoas, 165 visualizações em ~23 h, 4 interações. Lobato (com "livro") postado em 29/12, medir em 30/12.
+30/12: Lobato (com "livro") com 101 pessoas, 139 visualizações em ~25 h, 2 curtidas, média de 5 s assistidos. Twain (com "livro", em vetor) postado às 9h52, medir em 31/12. Placar parcial em 24 h: Descartes 277 pessoas, Nietzsche 143, Lobato 101, Pessoa 5. Com um dos dois "com livro" abaixo de 500, a regra de "adotar" já não se cumpre; se o Twain também ficar perto de 100, "livro" no gancho sai do plano, e se passar de 500, mais dois de cada em janeiro.
