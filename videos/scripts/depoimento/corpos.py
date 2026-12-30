@@ -31,10 +31,10 @@ def cadeira(P):
     def torno(q0, q1, r, n): q0, q1 = np.array(q0, float), np.array(q1, float); u = np.clip(((P - 0) @ (q1 - q0) - q0 @ (q1 - q0)) / ((q1 - q0) @ (q1 - q0)), 0, 1); return u, r * (1 + .28 * np.sin(u * np.pi * n) ** 6 - .22 * np.abs(np.sin(u * np.pi * n * .5)) ** 8)
     def peca(Q, q0, q1, r, n=4): q0, q1 = np.array(q0, np.float32), np.array(q1, np.float32); e = q1 - q0; u = np.clip(((Q - q0) @ e) / (e @ e), 0, 1); return np.linalg.norm(Q - q0 - u[..., None] * e, axis=-1) - r * (1 + .30 * np.sin(u * np.pi * n) ** 8 - .20 * passo(.06, 0, np.minimum(u, 1 - u)))
     d = une(a, peca(S, (20, 44, 19), (22, 0, 21), 2.1), .8); d = une(d, peca(S, (19, 44, -19), (21, 0, -24), 2.1), .8); d = une(d, peca(S, (21.2, 18, 20), (20.4, 18, -21.5), 1.25, 3), .6); d = une(d, peca(S, (0, 23, 19.8), (20.9, 23, 19.8), 1.3, 2), .6); d = une(d, peca(S, (0, 20, -21.6), (20.6, 20, -21.6), 1.2, 2), .6)
-    d = une(d, peca(S, (20, 45, -20), (23, 131, -31), 2.0, 5), .8); d = une(d, ovo(S, (23.2, 134.0, -31.4), (2.3, 3.2, 2.3)), .7)              # montantes e pinhas
-    zc = -29.6; topo = caixa(P, (0, 122 , 0), (22.5, 4.6 , 99), 1.2); topo = np.maximum(np.abs(P[..., 2] - (-29.9 - .0035 * P[..., 0] ** 2)) - 1.1, np.maximum(np.abs(P[..., 1] - 121 - 3.6 * np.cos(P[..., 0] / 23 * np.pi / 2)) - 4.0, S[..., 0] - 22.6)); d = une(d, topo - .4, .6)
+    d = une(d, peca(S, (20, 45, -20), (23, 121.5, -30.2), 2.0, 5), .8); d = une(d, ovo(S, (23.2, 124.3, -30.6), (2.3, 3.2, 2.3)), .7)              # montantes e pinhas
+    topo = np.maximum(np.abs(P[..., 2] - (-29.3 - .0035 * P[..., 0] ** 2)) - 1.1, np.maximum(np.abs(P[..., 1] - 111.5 - 3.6 * np.cos(P[..., 0] / 23 * np.pi / 2)) - 4.0, S[..., 0] - 22.6)); d = une(d, topo - .4, .6)
     d = une(d, np.maximum(np.maximum(np.abs(P[..., 2] + 22.4) - 1.0, np.abs(P[..., 1] - 62) - 2.0), S[..., 0] - 20.8) - .4, .6)
-    for i in range(3): d = une(d, peca(S, (i * 6.8, 62, -22.4), (i * 7.2, 121, -29.8), .95, 5), .4)
+    for i in range(3): d = une(d, peca(S, (i * 6.8, 62, -22.4), (i * 7.2, 111.5, -29.2), .95, 5), .4)
     return d
 def pano(p, cor, remendos=()):
     c = tinta(p, cor); return c
