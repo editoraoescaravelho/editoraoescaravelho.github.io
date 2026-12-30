@@ -3,12 +3,14 @@ import { type Ctx, VAIVEM, clamp, lerp, tela } from "../anuncios/krakatit/base";
 import type { Palavra } from "../vetor/classico/texto";
 import { type Quadro, QUADROS, type Ret, criaEstudio, criaPainel, criaPalco, enquadra } from "./estudio";
 import { FICHAS } from "./fichas";
-import { type Braco, type V3 } from "./gente3d";
+import { type Braco, type V3, punhoPara, vv } from "./gente3d";
 import { criaEtiqueta, criaFrase, criaLegenda } from "./letreiro";
 import { COR, type Malha } from "./tinta3d";
 
 // Um depoimento inteiro em função do tempo: estúdio + planos da história + letreiros. Quem muda por episódio é o JSON e o arquivo de episodios/.
-export type Atuacao = { tronco: V3; cabeca: V3; olhar: [number, number]; pisca: number; aberto?: number; dir: Braco; esq: Braco; ombros?: [number, number][]; lombar?: V3; joelhos?: [number, number]; mic: "mao" | "roupa" };
+export type Atuacao = { tronco: V3; cabeca: V3; olhar: [number, number]; pisca: number; aberto?: number; dir: Braco; esq: Braco; ombros?: [number, number][]; lombar?: V3; joelhos?: [number, number]; mic: "mao" | "roupa"; toca?: Toque[] };
+/** A mão que encosta em alguma coisa do próprio corpo: "preso" (na medida da mão) cai exatamente em "ponto", com força k de 0 a 1. Em "rosto" o ponto é dito no rosto; em "anel", na aliança da mão esquerda. */
+export type Toque = { onde: "rosto" | "anel"; ponto: V3; preso: V3; k: number };
 /** Plano curto da história: cena própria; t é o tempo do vídeo e "u" o tempo desde a entrada. */
 export type Plano = { cena: THREE.Scene; camera: THREE.PerspectiveCamera; poe: (t: number, u: number) => void };
 export type Episodio = { atua: (t: number) => Atuacao; pecas: string[]; planos: Record<string, (le: (n: string) => Malha) => Plano>; agitado: [number, number][] };
@@ -19,20 +21,25 @@ export const pecasDe = (cfg: Config, ep: Episodio) => { const f = FICHAS[cfg.fic
 
 export const criaFilme = (cfg: Config, ep: Episodio, pt: Palavra[], le: (n: string) => Malha) => {
   const r = criaPalco(W, H), est = criaEstudio(FICHAS[cfg.ficha], le), veu = criaPainel(true), legenda = criaLegenda(cfg.legenda, pt), etiqueta = criaEtiqueta(cfg.etiqueta, cfg.revelacao.etiqueta), planos = Object.fromEntries(Object.entries(ep.planos).map(([k, f]) => [k, f(le)]));
-  r.shadowMap.autoUpdate = false; est.mats.forEach((m) => { m.userData.u.uPenK.value = 1; m.userData.u.uPenY.value = 112; });
+  r.shadowMap.autoUpdate = false; est.mats.forEach((m) => { m.userData.u.uPenK.value = 1; m.userData.u.uPenY.value = 112; }); if (FICHAS[cfg.ficha].maoVisivel) (est.pessoa.maos.d.malha.material as typeof est.mats[0]).userData.u.uPenY.value = 400;
   const enq = enquadra(cfg.quadros.map((q) => ({ em: q.em, dura: q.dura, v: QUADROS[q.q as "aberto"] }))), R = cfg.revelacao;
+  const poeGente = (a: Atuacao) => {
+    const p = est.pessoa; p.poeCorpo(a); p.braco("e", a.esq); let d = a.dir;
+    for (const q of a.toca ?? []) if (q.k > 0.001) { p.no.updateMatrixWorld(true); const alvo = (q.onde === "rosto" ? p.rosto : est.anel ?? p.rosto).localToWorld(vv(q.ponto)); p.no.worldToLocal(alvo); const w = punhoPara(alvo.toArray() as V3, d.dedos, d.palma, q.preso, "d", FICHAS[cfg.ficha].escalaMao); d = { ...d, punho: d.punho.map((v, i) => lerp(v, w[i], q.k)) as V3 }; }
+    p.braco("d", d);
+  };
   const cadeira = (t: number, passa: number, luz: Ret | null) => {
     const a = ep.atua(t), p = est.pessoa, q = enq(t);
-    p.poeCorpo(a); p.braco("d", a.dir); p.braco("e", a.esq);
+    poeGente(a);
     // microfone: na ponta dos dedos e, depois, preso na lapela (anda com o peito)
-    const lap = new THREE.Vector3(-8.6, 12, 25.4), m = est.mic; p.no.updateMatrixWorld(true); const gp = new THREE.Quaternion(); p.peito.getWorldQuaternion(gp);
+    const lap = new THREE.Vector3(...(FICHAS[cfg.ficha].lapela ?? [-8.6, 12, 25.4])), m = est.mic; p.no.updateMatrixWorld(true); const gp = new THREE.Quaternion(); p.peito.getWorldQuaternion(gp);
     m.position.copy(p.peito.localToWorld(lap)); m.quaternion.copy(gp);
     if (a.mic === "mao") { const o = p.maos.d.malha.skeleton.bones, i = o[7].getWorldPosition(new THREE.Vector3()), k = o[4].getWorldPosition(new THREE.Vector3()), pega = i.lerp(k, 0.5), u = VAIVEM(clamp((t - 0.9) / 0.65)); m.position.lerpVectors(pega.add(new THREE.Vector3(1.6, 2.4, 0.5)), m.position, u); }
     // a passagem: a câmera passa por cima do ombro e vai até a luz, que se fecha no formato do plano
     const k = passa ** 2.2, c: Quadro = { ...q, de: [lerp(q.de[0], 0, k), lerp(q.de[1], 236, k ** 0.6), lerp(q.de[2], 40, k)], para: [lerp(q.para[0], 0, k), lerp(q.para[1], 236, k ** 0.6), lerp(q.para[2], -400, k)] };
     if (luz) c.painel = q.painel.map((v, i) => lerp(v, luz[i], VAIVEM(clamp(passa * 1.06)))) as Ret; est.poeCamera(c);
     const s = clamp((t - R.luz) / (R.rosto - R.luz)); // a luz sobe: pés, mãos, peito, queixo; no nome do livro, o rosto
-    const alt = t < R.luz ? -200 : t < R.rosto - 0.28 ? lerp(-60, 131, 1 - (1 - s / 0.935) ** 1.7) : lerp(131, 230, VAIVEM(clamp((t - R.rosto + 0.28) / 0.62))); est.sobe(alt, t < R.luz ? 0 : 1.25);
+    const [QUEIXO, TOPO] = FICHAS[cfg.ficha].luz ?? [131, 230], alt = t < R.luz ? -200 : t < R.rosto - 0.28 ? lerp(-60, QUEIXO, 1 - (1 - Math.min(1, s / 0.935)) ** 1.7) : lerp(QUEIXO, TOPO, VAIVEM(clamp((t - R.rosto + 0.28) / 0.62))); est.sobe(alt, t < R.luz ? 0 : 1.25);
     return est;
   };
   const instante = (c: Ctx, t: number, sombra: boolean) => {
@@ -58,5 +65,5 @@ export const criaFilme = (cfg: Config, ep: Episodio, pt: Palavra[], le: (n: stri
     const D = 112, e = cadeira(t, 0, null), p = enq(t).painel; e.painel.poe([p[0], p[1] + D, p[2], p[3] + D]); e.camera.setViewOffset(W, H, 0, -D, W, H); r.shadowMap.needsUpdate = true; r.render(e.cena, e.camera); e.camera.clearViewOffset();
     c.drawImage(r.domElement, 0, 0, W, H); c.save(); c.translate(0, D); etiqueta(c, 0); criaFrase(cfg.frase_capa, 286)(c); c.restore();
   };
-  return { quadro, capa, est, medidas: (t: number) => { const a = ep.atua(t); est.pessoa.poeCorpo(a); est.pessoa.braco("d", a.dir); est.pessoa.braco("e", a.esq); return { d: { ...est.pessoa.medida.d }, e: { ...est.pessoa.medida.e }, juntas: Object.fromEntries(Object.entries(est.pessoa.juntas).map(([k, v]) => [k, v.toArray()])) }; }, fundo: COR.noite2 };
+  return { quadro, capa, est, medidas: (t: number) => { poeGente(ep.atua(t)); return { d: { ...est.pessoa.medida.d }, e: { ...est.pessoa.medida.e }, juntas: Object.fromEntries(Object.entries(est.pessoa.juntas).map(([k, v]) => [k, v.toArray()])) }; }, fundo: COR.noite2 };
 };

@@ -70,15 +70,20 @@ const criaMicrofone = (mat: (c: string) => THREE.Material) => {
   p(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[0, 0.3, 1.2], [0.2, -1.6, 1.4], [1.0, -4.5, 1.0], [3.0, -7.5, 0.2], [5.4, -9.4, -1.6]].map((v) => new THREE.Vector3(...(v as V3)))), 40, 0.14, 8), "#20302C", 0, 0, 0); return g;
 };
 
-export type Estudio = { cena: THREE.Scene; camera: THREE.PerspectiveCamera; pessoa: Pessoa; painel: ReturnType<typeof criaPainel>; luz: ReturnType<typeof luzes>; mic: THREE.Group; mats: ReturnType<typeof tinta3d>[]; poeCamera: (q: Quadro, d?: V3) => void; sobe: (h: number, forca: number) => void };
+export type Estudio = { cena: THREE.Scene; camera: THREE.PerspectiveCamera; pessoa: Pessoa; painel: ReturnType<typeof criaPainel>; luz: ReturnType<typeof luzes>; mic: THREE.Group; anel: THREE.Object3D | null; mats: ReturnType<typeof tinta3d>[]; poeCamera: (q: Quadro, d?: V3) => void; sobe: (h: number, forca: number) => void };
 export const criaEstudio = (f: Ficha, le: (n: string) => Malha, escala = 1): Estudio => {
   const cena = new THREE.Scene(), camera = new THREE.PerspectiveCamera(27, 1080 / 1920, 5, 3000), corpo = tinta3d({ vertice: true }), pano = tinta3d({ vertice: true, lados: THREE.DoubleSide, repouso: true }), chao = tinta3d({ cor: "#D9B26C", tom: { escuro: COR.noite, penumbra: COR.noite2, contra: COR.ouroE } }), mats = [corpo, pano, chao];
   cena.background = new THREE.Color(COR.noite2).convertLinearToSRGB(); const painel = criaPainel(); cena.add(painel.no);
-  const pessoa = criaPessoa(f, le, { corpo, pano }); pessoa.no.scale.setScalar(escala); cena.add(pessoa.no);
-  const c = new THREE.Mesh(le("cadeira").geo, corpo); c.castShadow = c.receiveShadow = true; cena.add(c);
+  const mao = f.maoVisivel ? tinta3d({ vertice: true }) : undefined; if (mao) mats.push(mao);
+  const pessoa = criaPessoa(f, le, { corpo, pano, mao }); pessoa.no.scale.setScalar(escala); cena.add(pessoa.no);
+  // a cadeira é a mesma; para gente comum o encosto sobe um pouco, senão quem senta parece gigante
+  const gc = le("cadeira").geo.clone(); if (f.cadeira) { const [la, al] = f.cadeira, p = gc.attributes.position; for (let i = 0; i < p.count; i++) { p.setX(i, p.getX(i) * la); if (p.getY(i) > 48) p.setY(i, 48 + (p.getY(i) - 48) * al); } }
+  const c = new THREE.Mesh(gc, corpo); c.castShadow = c.receiveShadow = true; cena.add(c);
   // poça de luz no chão, com a sombra comprida da cadeira vindo para quem assiste
   const s = new THREE.Shape([new THREE.Vector2(-86, 130), new THREE.Vector2(86, 130), new THREE.Vector2(150, -210), new THREE.Vector2(-150, -210)]), g = new THREE.ShapeGeometry(s, 1); g.rotateX(-Math.PI / 2); const poca = new THREE.Mesh(semTinta(g), chao); poca.receiveShadow = true; cena.add(poca);
   const luz = luzes(cena, { revela: [-170, 120, 190], contra: [34, 118, -190], lado: 150 }), guarda = new Map<string, THREE.Material>(), mic = criaMicrofone((x) => { let m = guarda.get(x); if (!m) { const n = tinta3d({ cor: x, grao: 0 }); mats.push(n); m = n; guarda.set(x, m); } return m; }); mic.scale.setScalar(1.25); cena.add(mic);
+  // aliança no anelar da mão esquerda, presa ao osso do dedo
+  let anel: THREE.Mesh | null = null; if (f.alianca) { const m = new THREE.MeshBasicMaterial({ color: new THREE.Color("#E7AA3D").convertLinearToSRGB() }), g = new THREE.TorusGeometry(f.alianca, 0.2, 12, 40); g.scale(1, 1, 2.0); anel = new THREE.Mesh(semTinta(g), m); anel.castShadow = true; const o = pessoa.maos.e.malha.skeleton.bones[11]; anel.position.set(-0.13, 1.8, 0.62); anel.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), new THREE.Vector3(-0.32, 4.58, 1.4).normalize()); o.add(anel); }
   const poeCamera = (q: Quadro, d: V3 = [0, 0, 0]) => { camera.position.set(q.de[0] + d[0], q.de[1] + d[1], q.de[2] + d[2]); camera.lookAt(...q.para); luz.revela.shadow.needsUpdate = true; if (camera.fov !== q.fov) { camera.fov = q.fov; camera.updateProjectionMatrix(); } painel.poe(q.painel); };
-  return { cena, camera, pessoa, painel, luz, mic, mats, poeCamera, sobe: (h, forca) => { luz.revela.intensity = forca; luz.revela.visible = forca > 0; mats.forEach((m) => { m.userData.u.uSobe.value = h; }); } };
+  return { cena, camera, pessoa, painel, luz, mic, anel, mats, poeCamera, sobe: (h, forca) => { luz.revela.intensity = forca; luz.revela.visible = forca > 0; mats.forEach((m) => { m.userData.u.uSobe.value = h; }); } };
 };

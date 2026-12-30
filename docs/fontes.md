@@ -502,3 +502,12 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 - Esconderijo: puxado encostado nos fundos da casa, ao lado de um chiqueiro; ele espia por uma fresta quase invisível numa janela tapada com madeira. Sala caiada, limpa e quase vazia, o velho perto de um fogo pequeno (cap. 11).
 - Visita: a criatura senta numa cadeira perto do fogo; o velho tinha acabado de pôr o violão de lado. Quando a porta se abre entram Felix, Safie e Agatha (cap. 15).
 - A imagem de cabeça chata com parafusos é do cinema: não usar.
+
+## "O almoço", episódio 2 de "Identidade protegida" (Dom Casmurro, 30/12/2026)
+
+*Dom Casmurro*, cap. CXLV e CXLVI, Projeto Gutenberg: https://www.gutenberg.org/ebooks/55752 (grafia da edição):
+- O filho igual ao amigo: "Era o proprio, o exacto, o verdadeiro Escobar." Os dois de preto: "Vestia de luto pela mãe; eu tambem estava de preto."
+- O colégio, o vinho e o prato: "Estendeu o copo ao vinho que eu lhe offerecia, bebeu um gole, e continuou a comer. Escobar comia assim tambem, com a cara mettida no prato."
+- Os olhos fechados: "fechava os olhos para não ver gestos nem nada, mas o diabrete falava e ria, e o defuncto falava e ria por elle."
+- O dinheiro e a lepra: "os primeiros dinheiros precisos"; "antes lhe pagasse a lepra...."; "os olhos que elle me deitou foram ternos e agradecidos."
+- O episódio não responde se o filho era dele: o livro também não responde. A data de 1899 está na seção das pontes de 14/12/2026.

@@ -1577,6 +1577,136 @@
      "fala": "E ele na minha frente, me agradecendo."
     }
    ]
+  },
+  {
+   "id": "almoco-bloco-lepra",
+   "_nota": "30/12/2026: o Mestre ouviu a frase da lepra alegre demais ('tomara que pegue uma lepra por lá:D'). Mesmo texto, com a segunda frase numa batida própria para ter entrega própria",
+   "voz": {
+    "id": "5KSbcg11yf6suPHGjMBH",
+    "nome": "Doug",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "tomadas": {
+    "1": {
+     "ajustes": {
+      "stability": 0.3
+     },
+     "tags": {
+      "lepra": "bitter, dead serious",
+      "fim": "bitter, dead serious"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá."
+     }
+    },
+    "2": {
+     "ajustes": {
+      "stability": 0.3
+     },
+     "tags": {
+      "lepra": "ashamed, heavy-hearted, confessing something ugly",
+      "fim": "ashamed, heavy-hearted, confessing something ugly"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro, eu pensei assim: tomara que pegue uma lepra, por lá."
+     }
+    },
+    "3": {
+     "ajustes": {
+      "stability": 0.45
+     },
+     "tags": {
+      "lepra": "cold, resentful",
+      "fim": "cold, resentful"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim. Tomara que pegue uma lepra por lá."
+     }
+    },
+    "4": {
+     "ajustes": {
+      "stability": 0.45
+     },
+     "tags": {
+      "lepra": "dry, bitter, speaking in a normal voice",
+      "fim": "dry, bitter, speaking in a normal voice"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim. Tomara que pegue uma lepra por lá."
+     }
+    },
+    "5": {
+     "ajustes": {
+      "stability": 0.45
+     },
+     "tags": {
+      "viagem": "matter-of-fact, tired",
+      "lepra": "matter-of-fact, no smile, full voice",
+      "fim": "matter-of-fact, no smile, full voice"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim. Tomara que pegue uma lepra por lá."
+     }
+    },
+    "6": {
+     "ajustes": {
+      "stability": 0.45
+     },
+     "tags": {
+      "viagem": "serious, conversational",
+      "lepra": "firm voice, contempt",
+      "fim": "serious, conversational"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim. Tomara que pegue uma lepra por lá."
+     }
+    },
+    "7": {
+     "ajustes": {
+      "stability": 0.45
+     },
+     "tags": {
+      "viagem": "serious, conversational",
+      "lepra": "angry, holding it back, firm voice",
+      "fim": "serious, conversational"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim: tomara que pegue uma lepra por lá."
+     }
+    },
+    "8": {
+     "ajustes": {
+      "stability": 0.45
+     },
+     "tags": {
+      "viagem": "serious, conversational",
+      "lepra": "stern, blunt",
+      "fim": "serious, conversational"
+     },
+     "entonacao": {
+      "lepra": "E enquanto eu separava o dinheiro eu pensei assim. Tomara que pegue uma lepra por lá."
+     }
+    }
+   },
+   "roteiro": [
+    {
+     "id": "viagem",
+     "tag": "serious, tired",
+     "fala": "Depois ele quis ir pro Egito, ver umas ruínas, e eu paguei."
+    },
+    {
+     "id": "lepra",
+     "fala": "E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá."
+    },
+    {
+     "id": "fim",
+     "fala": "E ele na minha frente, me agradecendo."
+    }
+   ]
   }
  ]
 }

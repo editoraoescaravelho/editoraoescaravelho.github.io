@@ -12,6 +12,10 @@ Regras que o Mestre cobrou (30/12/2026: "a movimentação ainda tá muito em blo
 2. `src/depoimento/fichas.ts`: roupa e proporções do personagem. As formas são esculpidas em `scripts/depoimento/` (`cabecas.py`, `maos.py`, `corpos.py`). Rosto torto de propósito: `torce` em `cabecas.py` e `olhos.torto` na ficha.
 3. `src/depoimento/episodios/<id>.ts` (atuação na cadeira) e `<id>-planos.ts` (os planos fora dela), registrados em `episodios/index.ts`.
 
+**Tempos presos à fala:** em `depoimentos.json`, no `mixar.py` e nos episódios (`instante(T, ...)`), `"lepra.13"` é o começo da 14ª palavra da batida `lepra`, `"lepra.13f+0.2"` o fim dela mais 0,2 s. Regravou a voz: `tempos.py`, `mixar.py`, render; nada para acertar à mão.
+
+**Já existe e serve a outros episódios:** gente comum (`gente_comum.py`: cabeça, cabelo penteado, roupa de cidade do século XIX; o rosto da ficha com `ri` sabe sorrir), a sala de jantar com taça, garrafa que serve e prato (`jantar.ts`), a mão que encosta de verdade no rosto ou no anel (`toca`, na atuação), objeto preso à mão (`segura` e `punhoPara`, em `gente3d.ts`), cor de foto velha (`sepia`).
+
 **Ordem, de `videos/`:**
 ```
 bash scripts/depoimento/preparar.sh          # esculturas (public/depoimento/*.bin, fora do git) e tempos da voz
