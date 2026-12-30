@@ -72,4 +72,23 @@ def criatura():
     grava("criatura-cabeca", (p, n, t, c, *rigido(p)))
     p, n, t = enxuga(malha(cabelo_criatura, (-15.5, -19, -15), (15.5, 34, 13.5), .24), .5); c = tinta(p, "#2B2622"); pinta(c, .55 * passo(.75, 1, np.abs(np.sin(np.abs(np.arctan2(p[:, 0], p[:, 2] + 2.4)) * 13 + .5 * np.sin(p[:, 1] * .16 + np.sign(p[:, 0]))))), "#574C40"); o, w = rigido(p); o[:, 1] = 1; u = passo(6, -14, p[:, 1]); w[:, 0] = 1 - u; w[:, 1] = u; grava("criatura-cabelo", (p, n, t, c, o, w), ["cabeca", "peito"])
     olho("criatura-olho", "#B8B48E", "#E9E2C4", "#1A1712"); palpebra("criatura-palpebra", "#CDB47C", "#3A2A20")
+# ---------- o velho De Lacey: calvo no alto, cabelo prateado até o ombro, barba, olhos velados ----------
+def cabelo_velho(P):
+    x, y, z = P[..., 0], P[..., 1], P[..., 2]; zc = -2.4; th = np.abs(np.arctan2(x, z - zc)); lado = np.sign(x)
+    des = np.clip((14 - y) / 30, 0, 1); rx = 10.4 + 1.2 * des; rz = 12.9 - 3.2 * passo(16, -4, y); rr = np.sqrt((x / rx) ** 2 + ((z - zc) / rz) ** 2); casca = np.where(y > 19.9, ovo(P, (0, 19.9, zc), (10.4, 11.4, 12.9)), (rr - 1) * np.minimum(rx, rz)); casca = np.maximum(casca, -(casca + 3.4))
+    abre = np.radians(np.interp(y, [-12, -2, 8, 14, 18, 22, 25, 27.5, 29], [58, 66, 78, 84, 88, 104, 130, 165, 190])) + .06 * np.sin(y * .6 + lado); d = corta(casca, (abre - th) * 9.5, 1.8)
+    onda = th * 12 + 1.3 * np.sin(y * .3 + lado); d = corta(d, -9.5 + 2.6 * np.sin(th * 6 + lado) + 1.2 * np.sin(th * 15) - y, 1.6); return d - (.55 * np.abs(np.sin(onda)) ** .7 + .25 * np.abs(np.sin(onda * 2.3 + 1)) - .4)
+def barba_velho(P, base):
+    S = esp(P); x, y, z = P[..., 0], P[..., 1], P[..., 2]
+    d = une(ovo(P, (0, 1.4, 7.4), (6.4, 5.2, 5.0)), ovo(P, (0, -4.6, 7.2), (4.8, 7.4, 3.9)), 4); d = une(d, fio(S, [(2.0, 1.5, 9.0), (6.4, 4.6, 5.6), (8.6, 10.4, .8), (8.9, 14.5, -1.4)], [2.4, 2.2, 1.5, .7]), 2.5)
+    d = tira(d, ovo(P, (0, 6.0, 11.5), (3.7, 1.55, 4.5)), .8); big = fio(S, [(.3, 8.1, 11.7), (2.4, 7.5, 11.2), (4.6, 5.2, 9.2), (5.4, 2.6, 8.4)], [.75, 1.0, .9, .25]); d = une(d, big, .5)
+    m = np.arctan2(x, 7.0) * 11 + 1.2 * np.sin(y * .5 + np.sign(x)); d = d - (.38 * np.abs(np.sin(m)) ** .7 + .2 * np.abs(np.sin(m * 2.4 + 1)) - .3); return np.maximum(d, -(base + 1.2))
+def velho():
+    q = dict(cranio=8.8, queixada=5.4, sobrolho=1.35, cova=2.2, boca=-.25, nariz=.12, rugas=1); d = lambda P: une(rosto(P, q), pescoco(P, 4.9), 1.8); p, n, t = malha(d, (-12.5, -20, -14.5), (12.5, 31.5, 14.5), .17); c = tinta(p, "#E8B892"); S = np.abs(p) * [1, 0, 0] + p * [0, 1, 1]
+    pinta(c, .45 * passo(1.6, -.6, ovo(S, (3.6, 13.2, 10.0), (2.6, 2.2, 3))), "#B98466"); pinta(c, .5 * passo(2.2, 0, ovo(S, (5.6, 10.6, 7.6), (2.6, 2.0, 3.0))), "#D98E70"); pinta(c, .5 * passo(1.2, 0, ovo(P=p, c=(0, 10.2, 12.8), r=(1.4, 1.3, 1.4))), "#D98E70")
+    lab = np.minimum(linha(S, [(0, 6.75, 11.25), (1.5, 6.75, 10.95), (3.0, 6.2, 9.7)], [.4, .36, .1]), linha(S, [(0, 5.5, 11.1), (1.5, 5.55, 10.8), (2.9, 6.0, 9.6)], [.5, .44, .1])); pinta(c, .8 * passo(.22, .02, lab), "#A85C4C"); pinta(c, passo(.1, 0, linha(S, [(0, 6.2, 11.4), (1.6, 6.22, 11.05), (3.2, 6.35, 9.8)], [.1, .1, .06])), "#4A2420")
+    grava("velho-cabeca", (p, n, t, c, *rigido(p)))
+    sob = lambda P: fio(esp(P), [(1.5, 17.3, 11.5), (3.6, 18.5, 11.0), (6.6, 16.9, 8.8)], [.5, .75, .3]) - .22 * np.abs(np.sin(esp(P)[..., 0] * 3.2 + P[..., 1] * 1.6)); f = lambda P: une(une(cabelo_velho(P), barba_velho(P, d(P)), .3), sob(P), 0)
+    p, n, t = enxuga(malha(f, (-14, -15, -16.5), (14, 33, 15), .22), .5); c = tinta(p, "#D8D2C2"); m = np.sin(np.abs(np.arctan2(p[:, 0], p[:, 2] + 2.4)) * 24 + 2.6 * np.sin(p[:, 1] * .3)); pinta(c, .5 * passo(.6, 1, np.abs(m)), "#AFA898"); o, w = rigido(p); o[:, 1] = 1; grava("velho-cabelo", (p, n, t, c, o, w), ["cabeca", "peito"])
+    olho("velho-olho", "#A9B4B4", "#F0E8D6", "#8E9A9C", veu=True); palpebra("velho-palpebra", "#DDA782", "#A07058")
 if __name__ == "__main__": [globals()[k]() for k in sys.argv[1:]]

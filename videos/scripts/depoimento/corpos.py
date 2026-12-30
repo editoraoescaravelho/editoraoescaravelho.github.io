@@ -5,7 +5,7 @@ from esculpe import *
 from cabecas import cola
 def tronco(P, g=0.0):
     S = esp(P); d = ovo(P, (0, 110, -4), (22 + g, 25, 15 + g)); d = une(d, ovo(P, (0, 84, -5), (20 + g, 27, 14.5 + g)), 9); d = une(d, ovo(P, (0, 60, -6), (24 + g, 15, 18 + g)), 9)
-    d = une(d, fio(S, [(0, 137, -3), (10, 134.5, -4), (20.5, 128, -4), (25.5, 119, -3)], [6.5 + g * .5, 7.2 + g * .6, 7.6 + g * .7, 7.2 + g * .7]), 7); return une(d, ovo(S, (11, 118, 6), (10.5, 11, 8)), 8)
+    d = une(d, fio(S, [(0, 137, -3), (10, 134.5, -4), (20.5, 128, -4), (25.5, 119, -3)], [6.5 + g * .5, 7.2 + g * .6, 7.6 + g * .7, 7.2 + g * .7]), 7); return une(d, ovo(S, (11, 118, 6), (10.5 + g, 11 + g, 8 + g)), 8)
 def dobras(P, k=1.0): # pregas de pano pesado: caem do ombro, juntam na barriga de quem senta
     x, y, z = P[..., 0], P[..., 1], P[..., 2]; s = np.sign(x) + (x == 0); ax = np.abs(x)
     a = np.sin(ax * .52 + y * .16 + 1.2 * np.sin(y * .06 + s)) * passo(132, 104, y) * .55; b = np.sin(y * .62 - ax * .22 + 1.1 * np.sin(x * .11)) * passo(104, 84, y) * passo(58, 72, y) * .75; c = np.sin(ax * .8 + z * .5 + .06 * y) * passo(70, 50, y) * .9; return k * (a + b + c)
@@ -45,5 +45,26 @@ def pinta_casaco(c, p): # costuras à mostra e um remendo: roupa achada, não fe
     pinta(c, .55 * (1 - passo(.18, .4, np.abs(S - 20 - .04 * (130 - p[:, 1]) ** 1))) * f, "#2B3936")
 def criatura():
     duro("criatura-casaco", casaco, (-42, 18, -34), (42, 150, 32), .55, "#5C6F68", pinta_casaco); duro("criatura-camisa", camisa, (-36, 44, -26), (36, 150, 24), .6, "#DCCCA2"); duro("criatura-calcas", calcas, (-36, 11, -26), (36, 78, 60), .55, "#6A4A34"); duro("criatura-botas", botas, (-30, -1, 30), (30, 26, 72), .4, "#3B2A20")
+def colete(P):
+    S = esp(P); x, y, z = S[..., 0], P[..., 1], P[..., 2]; d = tronco(P, 1.2) - np.clip(dobras(P, .6), -.8, .8); d = np.maximum(d, 60 + .25 * x - y - 1.2 * passo(8, 0, x)); d = tira(d, ovo(S, (28, 120, -3), (9.5, 15, 13)), 1.2); ab = np.interp(y, [60, 104, 112, 134, 142], [.25, .25, 2.5, 8.5, 9]); d = tira(d, np.maximum(x - ab, -(z - 2)), .5)
+    d = np.maximum(d, -une(tronco(P, -2.0), haste(P, (0, 128, 0), (0, 150, 2), 9.0), 1.5))
+    return d
+def colete_botoes(P):
+    global BOT
+    if BOT is None: BOT = cola(P, colete, [(2.0, 68 + 8.6 * k, 16) for k in range(5)])
+    d = colete(P)
+    for q in BOT: d = une(d, ovo(P, q, (1.0, 1.0, .75)), .05)
+    return d
+BOT = None
+def camisa_velho(P): d = tronco(P, .1) - .45 * np.sin(P[..., 0] * .9 + .07 * P[..., 1] * np.sign(P[..., 0])) * passo(140, 110, P[..., 1]); d = une(d, haste(P, (0, 130, -.5), (0, 139.5, 1.0), 9.6, 8.0), 3); return np.maximum(d, -une(haste(P, (0, 130, 0), (0, 150, 2), 7.0, 7.0), haste(P, (0, 131, 13), (0, 142, 9), .8, 2.6), 1.2))
+from scipy.interpolate import PchipInterpolator
+OITO = PchipInterpolator([-1, 0, 3, 9, 16, 24, 30, 37, 43, 47, 49, 200], [4, 7, 13.5, 17.4, 17.6, 14.0, 11.4, 13.0, 12.4, 8.4, 4.0, 3.9])
+def violao(P): # viola antiga: oito de madeira, boca, braço e cravelhas; deitada em pé, tampo para +z, base em y = 0
+    x, y, z = P[..., 0], P[..., 1], P[..., 2]; L = OITO(np.clip(y, -1, 150)); c2 = np.abs(x) - L; d = np.maximum(np.maximum(c2 * .82, np.abs(z) - 4.2), np.maximum(-y + .3, y - 48.6)); d = -une(-np.maximum(c2 * .82, np.maximum(-y + .3, y - 48.6)), 4.2 - np.abs(z), 0) if False else d
+    d = tira(d, haste(P, (0, 31, 2.5), (0, 31, 9), 4.3), .1); d = une(d, caixa(P, (0, 66, 4.0), (2.3, 24, 1.2), .8), .3); d = une(d, caixa(P, (0, 94, 3.2), (3.2, 7, 1.0), .7, (-8, 0, 0)), .5); d = une(d, caixa(P, (0, 13, 4.6), (5.4, 1.0, .8), .4), .1)
+    for i in range(3): d = une(d, haste(esp(P), (3.0, 89.5 + 4 * i, 2.8), (5.0, 89.5 + 4 * i, 2.8), .55, .8), .1)
+    return d
+def pinta_violao(c, p): x, y, z = p.T; L = OITO(np.clip(y, -1, 150)); f = (z > 3.9) * (y < 48.7); pinta(c, f, "#D99A4C"); pinta(c, f * (np.abs(x) > L - 1.1), "#5A2F16"); r = np.hypot(x, y - 31); pinta(c, f * (np.abs(r - 5.4) < .55), "#5A2F16"); pinta(c, (y > 42) * (z > 4.6) * 1.0, "#3A2114"); pinta(c, (z > 3.6) * (y < 17) * (y > 9) * (z > 4.5), "#3A2114")
+def velho(): duro("velho-colete", colete_botoes, (-32, 54, -30), (32, 148, 30), .5, "#8E4A34"); duro("velho-camisa", camisa_velho, (-36, 44, -26), (36, 150, 24), .6, "#EADFC2"); duro("velho-calcas", calcas, (-36, 11, -26), (36, 78, 60), .55, "#4E5A54"); duro("violao", violao, (-20, -1, -6), (20, 104, 8), .34, "#A8642C", pinta_violao)
 def movel(): duro("cadeira", cadeira, (-27, -3, -38), (27, 140, 26), .38, "#8A5429", lambda c, p: pinta(c, .5 * passo(.35, .9, np.sin(p[:, 1] * .9 + 2 * np.sin(p[:, 0] * .7) + p[:, 2] * .5)), "#6B3D1C"))
 if __name__ == "__main__": [globals()[k]() for k in sys.argv[1:]]
