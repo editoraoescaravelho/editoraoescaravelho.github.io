@@ -27,6 +27,8 @@ const coxaD = b([-19, 78, 31], [0.2, -0.2, 0.95], [0.14, -0.97, -0.16], [-0.8, -
 const cot: V3 = [-1, -1, -0.1], cotE: V3 = [1, -1, -0.1];
 
 const OLHOS = w("olhos.5"), SOLTA = w("olhos.13");
+/** as mãos juntas sobem do colo à altura da barriga, para a aliança caber no enquadramento médio */
+const sobe = (v: Braco): Braco => ({ ...v, punho: [v.punho[0], v.punho[1] + 15, v.punho[2] - 1] });
 const dir: MarcaBraco[] = [
   { em: 0, v: b([-44, 107, 34], [0.28, 0.95, 0.1], [0.72, -0.1, -0.68], [-0.8, -1, 0], P.pinca) },
   { em: 1.45, dura: 1.15, arco: [0, 0, 7], v: b([-13, 91, 30], [0.36, 0.86, -0.32], [0.5, 0.1, -0.86], [-1, -0.6, 0], P.pinca) },
@@ -42,7 +44,7 @@ const dir: MarcaBraco[] = [
   { em: w("volta.16") + 0.1, dura: 0.65, v: b([-24, 106, 40], [0.3, 0.62, 0.7], [0.3, 0.6, -0.74], cot, leque), arco: [0, -2, 2] }, { em: w("volta.17") + 0.15, dura: 0.32, v: b([-21, 106, 35], [0.46, 0.76, 0.36], [0.4, 0.2, -0.9], cot, mole) }, { em: w("volta.19") + 0.15, dura: 0.6, v: b([-16, 106, 23], [0.9, 0.34, -0.14], [0.06, 0.1, -0.99], [-1, -0.8, 0.1], meia(0.4)), arco: [0, 0, 5] },
   // "meu": os dedos batem no peito; "e da minha mulher": a aliança
   { em: 18.45, dura: 0.6, v: b([-15, 107, 25], [0.86, 0.44, -0.24], [0.14, 0.1, -0.98], [-1, -0.8, 0.1], mole) }, { em: w("volta.50") + 0.12, dura: 0.22, v: b([-14, 107, 21.5], [0.9, 0.4, -0.1], [0.08, 0.1, -0.99], [-1, -0.8, 0.1], meia(0.6)) },
-  { em: w("volta.54") + 0.15, dura: 0.75, v: gira, arco: [-2, 0, 6] },
+  { em: w("volta.54") + 0.15, dura: 0.75, v: sobe(gira), arco: [-2, 0, 6] },
   // "eu fechei os olhos": o polegar e o indicador vão às pálpebras
   { em: OLHOS - 0.1, dura: 0.6, v: b([-15, 106, 38], [0.46, 0.6, 0.6], [0.5, 0.16, -0.85], cot, mole), arco: [0, 0, 3] }, { em: OLHOS + 0.42, dura: 0.65, v: b([-13, 136, 31], [0.4, 0.9, -0.18], [0.42, 0.0, -0.9], [-0.55, -1, 0.1], mistoPose(P.pinca, P.solta, 0.45)), arco: [-2, 0, 9] }, { em: SOLTA - 0.35, dura: 0.8, v: b([-12, 135, 31], [0.44, 0.88, -0.18], [0.4, -0.02, -0.91], [-0.55, -1, 0.1], P.pinca) },
   // "foi pior": a mão larga o rosto e se abre, sem ter o que fazer
@@ -68,7 +70,7 @@ const dir: MarcaBraco[] = [
 const esq: MarcaBraco[] = [
   { em: 0, v: colo }, { em: 1.9, dura: 1.0, v: coxaE, arco: [1, 3, 1] }, { em: w("come.9") + 0.15, dura: 0.7, v: b([22, 85, 38], [-0.1, 0.12, 0.98], [-0.3, 0.9, -0.24], cotE, concha), arco: [1, 2, 1] }, { em: 3.8, dura: 0.65, v: coxaE },
   { em: w("volta.8") + 0.1, dura: 0.7, v: b([21, 90, 42], [-0.16, 0.3, 0.94], [-0.6, 0.62, -0.4], cotE, meia(0.4)), arco: [1, 2, 2] }, { em: w("volta.11") + 0.25, dura: 0.6, v: b([14, 89, 41], [-0.56, 0.2, 0.8], [-0.4, 0.4, -0.8], cotE, mole) }, { em: w("volta.13") + 0.1, dura: 0.7, v: colo, arco: [0, 1, 1] }, { em: w("volta.19") + 0.2, dura: 0.9, v: coxaE, arco: [0, 2, 0] },
-  { em: 18.4, dura: 0.6, v: colo }, { em: w("volta.53"), dura: 0.6, v: coloAlto }, { em: w("olhos.4"), dura: 0.9, v: colo },
+  { em: 18.4, dura: 0.6, v: colo }, { em: w("volta.52"), dura: 0.75, v: sobe(coloAlto), arco: [0, 1, 2] }, { em: w("olhos.4"), dura: 0.9, v: colo },
   // enquanto a outra tapa os olhos, esta aperta a coxa; em "pior" ela se levanta também
   { em: OLHOS + 0.5, dura: 0.7, v: { ...coxaE, pose: aperta(0.8) } }, { em: w("olhos.14") + 0.18, dura: 0.65, v: b([23, 95, 42], [-0.06, 0.4, 0.9], [-0.46, 0.76, -0.44], cotE, leque), arco: [1, 2, 2] }, { em: w("olhos.16"), dura: 0.6, v: b([21, 87, 41], [-0.2, 0.06, 0.97], [-0.4, 0.86, -0.2], cotE, concha) }, { em: w("olhos.20"), dura: 0.75, v: coxaE },
   { em: w("pergunta.1") + 0.2, dura: 0.7, v: coloAlto, arco: [0, 2, 1] }, { em: w("pergunta.5"), dura: 0.7, v: colo },
