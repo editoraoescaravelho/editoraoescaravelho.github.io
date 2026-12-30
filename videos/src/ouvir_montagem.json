@@ -915,5 +915,55 @@
     "pausa": 1.0
    }
   ]
+ },
+ "depo-almoco-fundo": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "fundo": {
+   "efeito": "ouvir/sala-426767.ogg",
+   "abaixo": -33
+  },
+  "linha": [
+   {
+    "voz": "almoco-voz-c",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "almoco-bloco-volta-t2",
+    "de": "volta",
+    "pausa": 0.6
+   },
+   {
+    "voz": "almoco-voz-c",
+    "de": "olhos",
+    "pausa": 0.55
+   },
+   {
+    "voz": "almoco-bloco-pergunta-t2",
+    "de": "pergunta",
+    "pausa": 0.5
+   },
+   {
+    "voz": "almoco-bloco-pergunta-t2",
+    "de": "vinho",
+    "pausa": 0.75
+   },
+   {
+    "voz": "almoco-bloco-viagem-t2",
+    "de": "viagem",
+    "pausa": 0.8
+   },
+   {
+    "voz": "almoco-bloco-viagem-t2",
+    "de": "fim",
+    "pausa": 0.6
+   },
+   {
+    "voz": "depo-assinas-2",
+    "de": "almoco",
+    "pausa": 1.0
+   }
+  ]
  }
 }
