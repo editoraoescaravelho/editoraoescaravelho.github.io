@@ -1,0 +1,30 @@
+{
+  "a-visita": {
+    "_leia": "Episódio 1 de 'Identidade protegida'. Tempos em segundos do áudio montado (src/depoimento/tempos/a-visita.json). Na legenda: | quebra a linha, / troca o bloco, *destaque*. As palavras têm de ser as mesmas da voz, na mesma ordem.",
+    "ficha": "criatura",
+    "som": "audio/depoimento/a-visita.wav",
+    "frase_capa": "Quem me via costumava *gritar.*",
+    "etiqueta": "IDENTIDADE PROTEGIDA",
+    "revelacao": { "luz": 70.4, "rosto": 74.71, "etiqueta": [{ "t": "1818", "em": 72.95 }, { "t": "FRANKENSTEIN", "em": 74.71 }, { "t": "MARY SHELLEY", "em": 75.87 }] },
+    "quadros": [
+      { "em": 0, "q": "aberto" }, { "em": 13.2, "q": "medio", "dura": 0.05 }, { "em": 15.2, "q": "aberto", "dura": 0.75 },
+      { "em": 29.0, "q": "medio", "dura": 0.05 }, { "em": 38.7, "q": "maos", "dura": 0.8 }, { "em": 45.6, "q": "medio", "dura": 0.8 },
+      { "em": 63.3, "q": "aberto", "dura": 0.05 }, { "em": 74.9, "q": "medio", "dura": 3.4 }
+    ],
+    "planos": [
+      { "id": "fresta", "de": 4.62, "ate": 13.1, "luz": [500, 560, 580, 1920] },
+      { "id": "fogo", "de": 22.0, "ate": 29.0, "luz": [90, 1060, 640, 1500] },
+      { "id": "porta", "de": 49.1, "ate": 63.45, "luz": [150, 1356, 930, 1378] }
+    ],
+    "legenda": [
+      "Eu esperei a família|inteira sair de *casa* / pra ir bater|na porta do *velho.*",
+      "Fazia meses que|eu morava *escondido* / ali do lado, ouvindo|a conversa deles / pela *parede,* / e sabia que ele|era *cego.* / Isso ajudava, / porque quem me via|costumava *gritar.*",
+      "Ele perguntou|quem era, / mas já foi|mandando *entrar,* / e ainda pediu|desculpa, / que sozinho não ia|achar nada de comer / pra me oferecer. / Eu sentei|perto do *fogo* / e *travei.* / Tinha pensado tanto|naquela conversa, / e agora|não saía *nada.*",
+      "Aí ele foi|puxando assunto, / e eu contei que tava|indo procurar / uns *amigos,* / gente muito boa, / só que eles|nunca tinham visto / a minha *cara* / e podiam|se assustar. / Ele quis saber onde|esse pessoal morava. / *Aqui* *perto,*|eu falei. / E ele disse que então|conversava com eles / pra mim,|se fosse o caso. / Era a *primeira* *vez*|na vida / que alguém falava|comigo / daquele *jeito.*",
+      "Quando eu ouvi|os *passos* / da família voltando, / agarrei a *mão* dele / e falei tudo|de uma vez, / que os amigos|eram *eles,* / que pelo amor de Deus|não me mandasse embora.",
+      "E ele perguntou, / meu Deus, / mas *quem* *é* *você?*",
+      "Eu não sabia|responder. / *Nome,* ninguém|nunca me deu. / Ainda tava pensando|no que dizer / quando abriram|a *porta.*",
+      "Essa história é|de *1818.* / *Frankenstein,*|de Mary Shelley. / Você deixava|ele *ficar?*"
+    ]
+  }
+}

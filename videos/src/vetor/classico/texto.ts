@@ -8,8 +8,8 @@ export type Bloco = { l: number[][]; y: number; tam: number; ate: number; destaq
 export type Escuro = boolean | Path2D;
 
 export const TWAIN = { claro: K.CR, destClaro: K.OU, escuro: K.V0, destEscuro: K.VE };
-export const criaTexto = (pt: Palavra[], blocos: Bloco[], cor = TWAIN) => {
-  const med = tela(8, 8)[1], fonte = (n: number) => `700 ${n}px "Cormorant Garamond"`;
+export const criaTexto = (pt: Palavra[], blocos: Bloco[], cor = TWAIN, familia = "Cormorant Garamond") => {
+  const med = tela(8, 8)[1], fonte = (n: number) => `700 ${n}px "${familia}"`;
   const lay = blocos.map((b) => {
     med.font = fonte(b.tam);
     const lar = b.l.map((l) => med.measureText(l.map((i) => pt[i].t).join(" ")).width), tam = b.tam * Math.min(1, 800 / Math.max(...lar));

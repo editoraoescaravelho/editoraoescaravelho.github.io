@@ -45,6 +45,9 @@ def malha(f, lo, hi, h, corte=True):
     a, b, c = p[t[:, 0]], p[t[:, 1]], p[t[:, 2]]
     if (np.cross(b - a, c - a) * g[t[:, 0]]).sum() < 0: t = t[:, ::-1]
     return p, g, t.astype(np.uint32)
+def enxuga(m, k): # menos triângulos onde a forma é lisa; as normais vêm da malha cheia
+    import fast_simplification as fs; from scipy.spatial import cKDTree
+    p, n, t = m; q, u = fs.simplify(p, t.astype(np.int32), target_reduction=1 - k, agg=3); _, i = cKDTree(p).query(q, k=4); s = n[i].mean(1); return q.astype(np.float32), s / (np.linalg.norm(s, axis=1, keepdims=True) + 1e-9), u.astype(np.uint32)
 def junta(*M): # une malhas (p, n, t, cor, ossos, pesos)
     o = 0; T = []
     for m in M: T.append(m[2] + o); o += len(m[0])
