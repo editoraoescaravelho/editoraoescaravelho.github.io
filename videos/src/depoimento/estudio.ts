@@ -6,13 +6,24 @@ import { CANAL, COR, type Malha, semTinta, tinta3d } from "./tinta3d";
 
 // O estúdio da série: a cadeira contra a luz, os três enquadramentos, o microfone e a luz que sobe. É o mesmo em todos os episódios.
 export type Ret = [number, number, number, number]; // x0, y0, x1, y1 na tela (1080 x 1920)
-export type Quadro = { de: V3; para: V3; fov: number; painel: Ret };
+export type Quadro = { de: V3; para: V3; fov: number; painel: Ret; fixo?: number }; // fixo: altura da tela que não anda na aproximação (0 no centro, 1 no alto), para a cabeça não subir na legenda
 export const QUADROS: Record<"aberto" | "medio" | "maos", Quadro> = {
-  aberto: { de: [0, 120.5, 600], para: [0, 106.8, 0], fov: 26.5, painel: [140, 545, 940, 1440] },
-  medio: { de: [-34, 146, 380], para: [0, 142, 0], fov: 25, painel: [70, 560, 1010, 1980] },
+  aberto: { de: [0, 120.5, 600], para: [0, 106.8, 0], fov: 26.5, painel: [140, 545, 940, 1440], fixo: 0.461 },
+  medio: { de: [-34, 146, 380], para: [0, 142, 0], fov: 25, painel: [70, 560, 1010, 1980], fixo: 0.3 },
   maos: { de: [40, 118, 300], para: [-1, 87, 40], fov: 24.5, painel: [-60, 640, 1140, 1980] },
 };
 export const mistoQuadro = (a: Quadro, b: Quadro, k: number): Quadro => ({ de: mistoV(a.de, b.de, k), para: mistoV(a.para, b.para, k), fov: lerp(a.fov, b.fov, k), painel: a.painel.map((v, i) => lerp(v, b.painel[i], k)) as Ret });
+
+/** Nenhum plano parado: desde que o enquadramento começa a chegar (u = 0), a câmera se aproxima e anda um pouco de lado, em volta de quem fala. */
+export const empurra = (q: Quadro, u: number, lado: number): Quadro => {
+  const s = clamp(u / 10) * 10, e = 1 - 0.0125 * s, x = (q.de[0] ? -Math.sign(q.de[0]) : lado) * 2.6 * s, dy = (q.fixo ?? 0) * Math.tan((q.fov * Math.PI) / 360) * Math.hypot(q.de[0] - q.para[0], q.de[1] - q.para[1], q.de[2] - q.para[2]) * (1 - e);
+  return { ...q, de: [q.para[0] + (q.de[0] - q.para[0]) * e + x, q.para[1] + (q.de[1] - q.para[1]) * e + dy, q.para[2] + (q.de[2] - q.para[2]) * e], para: [q.para[0], q.para[1] + dy, q.para[2]] };
+};
+/** O enquadramento em cada instante. Cada um tem a própria aproximação e ela continua durante a troca: sem tranco. */
+export const enquadra = (m: Marca<Quadro>[]) => (t: number): Quadro => {
+  const em = (i: number) => empurra(m[i].v, t - m[i].em + (i ? m[i].dura ?? 0.6 : 0), i % 4 === 2 ? -1 : 1); let v = em(0);
+  for (let i = 1; i < m.length; i++) { const d = m[i].dura ?? 0.6, k = clamp((t - m[i].em + d) / d); if (k <= 0) break; v = k >= 1 ? em(i) : mistoQuadro(v, em(i), VAIVEM(k)); } return v;
+};
 
 export type Marca<T> = { em: number; dura?: number; v: T };
 /** Valor por marcas: cada marca diz quando a chegada termina ("em") e quanto ela leva ("dura"). */
