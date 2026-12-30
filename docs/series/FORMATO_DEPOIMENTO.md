@@ -37,7 +37,7 @@ O primeiro briefing de "A visita" era um filme único, com dez cenários feitos 
 ## Fila de episódios
 | Ep. | Quem fala | Assunto de todo mundo | Situação |
 | --- | --- | --- | --- |
-| A visita | a criatura (*Frankenstein*, 1818) | ser julgado pela aparência | áudio aprovado; animar primeiro |
+| A visita | a criatura (*Frankenstein*, 1818) | ser julgado pela aparência | **vídeo aprovado em 30/12** (post 92), é a régua dos próximos |
 | O almoço | Bentinho (*Dom Casmurro*, 1899) | o filho é meu? | texto aprovado; falta a voz e baixar para 1 minuto |
 | O funcionário | o patrão (*Bartleby*, Melville, 1853) | empregado que não faz e não sai | ideia; roteiro para o Mestre |
 | O filho que não levantou | a mãe (*A metamorfose*, 1915) | filho que não sai do quarto | ideia; aproveita "A ligação" |
