@@ -1296,6 +1296,156 @@
      "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
     }
    ]
+  },
+  {
+   "id": "depo-assinas-3a",
+   "_nota": "assinatura de A visita mais conversada, mesmo texto; a batida ancora2 puxa o tom grave e sai na montagem",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "ancora2",
+     "fala": "Aí, com febre, ele contou para o colega errado. Levaram o pote. Levaram a fórmula. Mas só ele sabe como se faz.",
+     "tag": "Brazilian Portuguese accent, serious"
+    },
+    {
+     "id": "visita",
+     "fala": "Essa história é de 1818. Frankenstein, de Mary Shelley. Você deixava ele ficar?",
+     "tag": "conversational"
+    }
+   ]
+  },
+  {
+   "id": "depo-assinas-3b",
+   "_nota": "assinatura de A visita mais conversada, texto B do briefing; a batida ancora2 sai na montagem",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "ancora2",
+     "fala": "Aí, com febre, ele contou para o colega errado. Levaram o pote. Levaram a fórmula. Mas só ele sabe como se faz.",
+     "tag": "Brazilian Portuguese accent, serious"
+    },
+    {
+     "id": "visita",
+     "fala": "Essa história é de 1818, tá no Frankenstein, da Mary Shelley. Você deixava ele ficar?",
+     "tag": "conversational"
+    }
+   ]
+  },
+  {
+   "id": "almoco-betinho-1",
+   "_nota": "Betinho em bloco curto (come, volta, olhos), como o Eduardo em A visita",
+   "voz": {
+    "id": "YTrpcDXt3fIRTDzyUzZM",
+    "nome": "Betinho",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "volta",
+     "fala": "Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher."
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    }
+   ]
+  },
+  {
+   "id": "almoco-voz-a",
+   "_nota": "teste de voz de uns 50 anos para o Bentinho (come e olhos)",
+   "voz": {
+    "id": "plASsyS7JE6GCAvx9uIc",
+    "nome": "Marcio",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    }
+   ]
+  },
+  {
+   "id": "almoco-voz-b",
+   "_nota": "teste de voz de uns 50 anos para o Bentinho (come e olhos)",
+   "voz": {
+    "id": "mJm5EpIPbgaWD68XVzoI",
+    "nome": "Lilson",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    }
+   ]
+  },
+  {
+   "id": "almoco-voz-c",
+   "_nota": "teste de voz de uns 50 anos para o Bentinho (come e olhos)",
+   "voz": {
+    "id": "5KSbcg11yf6suPHGjMBH",
+    "nome": "Doug",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    }
+   ]
   }
  ]
 }
