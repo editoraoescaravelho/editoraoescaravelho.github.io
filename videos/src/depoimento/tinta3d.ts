@@ -11,14 +11,14 @@ export const tinta3d = (o: { cor?: string; vertice?: boolean; tom?: Tom; grao?: 
   const u = {
     uBase: { value: new THREE.Color(o.cor ?? "#ffffff").convertLinearToSRGB() }, uVert: { value: o.vertice ? 1 : 0 }, uGrao: { value: o.grao ?? 1 },
     uLuz: { value: new THREE.Color(t.luz ?? "#FFE9BC").convertLinearToSRGB() }, uEsc: { value: new THREE.Color(t.escuro ?? COR.noite).convertLinearToSRGB() },
-    uPen: { value: new THREE.Color(t.penumbra ?? COR.penumbra).convertLinearToSRGB() }, uCon: { value: new THREE.Color(t.contra ?? COR.ouro).convertLinearToSRGB() }, uSoma: { value: 0 }, uSobe: { value: 1e4 }, uIncl: { value: 0.35 }, uPenY: { value: 95 }, uPenK: { value: 0 },
+    uPen: { value: new THREE.Color(t.penumbra ?? COR.penumbra).convertLinearToSRGB() }, uCon: { value: new THREE.Color(t.contra ?? COR.ouro).convertLinearToSRGB() }, uSoma: { value: 0 }, uSobe: { value: 1e4 }, uIncl: { value: 0.35 }, uPenY: { value: 95 }, uPenK: { value: 0 }, uFogo: { value: new THREE.Vector4(0, 0, 0, 1e6) },
   };
   if (o.repouso) (m as unknown as { defines: object }).defines = { COM_REPOUSO: 1 };
   m.onBeforeCompile = (s) => {
     Object.assign(s.uniforms, u);
     s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 tinta; varying vec4 vTinta; varying vec3 vRep; varying vec3 vMundo;\n#ifdef COM_REPOUSO\nattribute vec3 repouso;\n#endif").replace("#include <begin_vertex>", "#include <begin_vertex>\nvTinta = tinta; vRep = position;\n#ifdef COM_REPOUSO\nvRep = repouso;\n#endif").replace("#include <project_vertex>", "#include <project_vertex>\nvMundo = (modelMatrix * vec4(transformed, 1.)).xyz;");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", `#include <common>
-varying vec4 vTinta; varying vec3 vRep; varying vec3 vMundo; uniform float uSobe, uIncl, uPenY, uPenK;
+varying vec4 vTinta; varying vec3 vRep; varying vec3 vMundo; uniform float uSobe, uIncl, uPenY, uPenK; uniform vec4 uFogo;
 uniform vec3 uBase, uLuz, uEsc, uPen, uCon; uniform float uVert, uGrao, uSoma;
 float sorte(vec3 p){ p = fract(p * vec3(.1031, .1030, .0973)); p += dot(p, p.yxz + 33.33); return fract((p.x + p.y) * p.z); }
 // pontos presos à forma: moram no corpo em repouso e andam com ele. Uma volta só serve a todas as divisas (cada uma com a sua densidade).
@@ -27,7 +27,7 @@ bool prontas = false;
 void sementes(){ if (prontas) return; prontas = true; vec3 q = vRep * 2.1; vec3 g = floor(q - .5); for (int i = 0; i < 8; i++) { vec3 c = g + vec3(i & 1, (i >> 1) & 1, (i >> 2) & 1); float a = sorte(c), b = fract(a * 57.31), d = fract(a * 311.7), r = .16 + .2 * fract(a * 91.7); hr[i] = smoothstep(r, r * .7, length(q - c - vec3(b, d, fract(a * 173.3)))); hs[i] = fract(a * 733.1); } }
 float banda(float v, float a, float d, float n){ float w = fwidth(v) + 1e-4, e = smoothstep(a - w, a + w, v), k = .8 * smoothstep(a - d, a, v), m = 0.; if (e < 1. && k > .004) { sementes(); for (int i = 0; i < 8; i++) m = max(m, hr[i] * step(fract(hs[i] + n), k)); } return max(e, m * uGrao); }`)
       .replace("#include <opaque_fragment>", `
-vec3 L = reflectedLight.directDiffuse * PI; L.r *= smoothstep(uSobe + 5., uSobe - 5., vMundo.y + uIncl * vMundo.x); vec3 base = mix(uBase, vTinta.rgb, uVert); float cinza = dot(base, vec3(.3, .55, .15)); L.b *= mix(1., smoothstep(uPenY + 34., uPenY - 34., vMundo.y), uPenK);
+vec3 L = reflectedLight.directDiffuse * PI; L.r *= smoothstep(uSobe + 5., uSobe - 5., vMundo.y + uIncl * vMundo.x); vec3 base = mix(uBase, vTinta.rgb, uVert); float cinza = dot(base, vec3(.3, .55, .15)); L.r *= clamp(1.3 - distance(vMundo, uFogo.xyz) / uFogo.w, 0., 1.); L.b *= mix(1., smoothstep(uPenY + 34., uPenY - 34., vMundo.y), uPenK);
 vec3 cor = mix(uEsc, uPen, .22 + .3 * cinza); float alto_ = 1. - uPenK * smoothstep(uPenY - 20., uPenY + 25., vMundo.y);
 cor = mix(uEsc + base * .05 * alto_, mix(cor, base, .16), banda(L.b, .34, .3, 0.));
 cor = mix(cor, mix(uEsc, base, .42), .8 * banda(L.b, .74, .2, .13));

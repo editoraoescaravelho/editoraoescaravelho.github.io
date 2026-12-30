@@ -2,6 +2,7 @@ import { clamp } from "../../anuncios/krakatit/base";
 import type { Atuacao, Episodio } from "../filme";
 import { numero, trilhaBraco, vetor } from "../estudio";
 import type { Braco, V3 } from "../gente3d";
+import { fogo, fresta, porta } from "./a-visita-planos";
 import { POSES as P, mistoPose } from "../mao3d";
 
 // "A visita": o que só este episódio tem. A atuação da criatura na cadeira e os três planos da história.
@@ -44,4 +45,4 @@ const atua = (t: number): Atuacao => {
   const r = Math.sin(t * 1.35), T = tronco(t), H = cabeca(t); // respiração curta: o peito mexe, a mão apoiada no joelho não
   return { tronco: [T[0] + 0.009 * r, T[1], T[2]], cabeca: [H[0] - 0.006 * r, H[1], H[2]], olhar: [olho(t), altura(t)], pisca: clamp(pisca(t)), aberto: 0.36, dir: dir(t), esq: esq(t), mic: t < 1.62 ? "mao" : "roupa" };
 };
-export const aVisita: Episodio = { atua, planos: {}, pecas: [], agitado: [[0.2, 1.5], [2, 3.7], [16.4, 17.2], [35.4, 38], [39.9, 40.8], [42.1, 43.2], [65, 66.2], [70.4, 70.95]] };
+export const aVisita: Episodio = { atua, planos: { fresta, fogo, porta }, pecas: ["velho-colete", "velho-camisa", "velho-calcas", "velho-cabeca", "velho-cabelo", "velho-olho", "velho-palpebra", "velho-mao", "violao"], agitado: [[0.2, 1.5], [2, 3.7], [16.4, 17.2], [35.4, 38], [39.9, 40.8], [42.1, 43.2], [65, 66.2], [70.4, 70.95]] };
