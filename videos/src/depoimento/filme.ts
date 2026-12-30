@@ -4,7 +4,7 @@ import type { Palavra } from "../vetor/classico/texto";
 import { type Quadro, QUADROS, type Ret, criaEstudio, criaPainel, criaPalco, mistoQuadro, trilha } from "./estudio";
 import { FICHAS } from "./fichas";
 import { type Braco, type V3 } from "./gente3d";
-import { criaEtiqueta, criaLegenda } from "./letreiro";
+import { criaEtiqueta, criaFrase, criaLegenda } from "./letreiro";
 import { COR, type Malha } from "./tinta3d";
 
 // Um depoimento inteiro em função do tempo: estúdio + planos da história + letreiros. Quem muda por episódio é o JSON e o arquivo de episodios/.
@@ -12,7 +12,7 @@ export type Atuacao = { tronco: V3; cabeca: V3; olhar: [number, number]; pisca: 
 /** Plano curto da história: cena própria; t é o tempo do vídeo e "u" o tempo desde a entrada. */
 export type Plano = { cena: THREE.Scene; camera: THREE.PerspectiveCamera; poe: (t: number, u: number) => void };
 export type Episodio = { atua: (t: number) => Atuacao; pecas: string[]; planos: Record<string, (le: (n: string) => Malha) => Plano>; agitado: [number, number][] };
-export type Config = { ficha: string; som: string; etiqueta: string; legenda: string[]; revelacao: { luz: number; rosto: number; etiqueta: { t: string; em: number }[] }; quadros: { em: number; q: string; dura?: number }[]; planos: { id: string; de: number; ate: number; luz: number[] }[] };
+export type Config = { ficha: string; som: string; etiqueta: string; frase_capa: string; legenda: string[]; revelacao: { luz: number; rosto: number; etiqueta: { t: string; em: number }[] }; quadros: { em: number; q: string; dura?: number }[]; planos: { id: string; de: number; ate: number; luz: number[] }[] };
 
 const SAIDA = 0.55, CHEGADA = 0.62, W = 1080, H = 1920;
 export const pecasDe = (cfg: Config, ep: Episodio) => { const f = FICHAS[cfg.ficha]; return [...new Set([...f.pecas, ...["cabeca", "cabelo", "olho", "palpebra", "mao"].map((x) => `${f.nome}-${x}`), "cadeira", ...ep.pecas])]; };
@@ -53,5 +53,10 @@ export const criaFilme = (cfg: Config, ep: Episodio, pt: Palavra[], le: (n: stri
     for (let i = 0; i < n; i++) { instante(sub, Math.max(0, t + ((i + 0.5) / n - 0.5) * (0.5 / fps)), i === 0); u = sub.getImageData(0, 0, W, H); const d = u.data; for (let j = 0; j < d.length; j++) soma[j] += d[j]; }
     const o = u!.data; for (let j = 0; j < o.length; j++) o[j] = soma[j] / n + 0.5; c.putImageData(u!, 0, 0); letras(c, t); void subCv;
   };
-  return { quadro, est, medidas: (t: number) => { const a = ep.atua(t); est.pessoa.poeCorpo(a); est.pessoa.braco("d", a.dir); est.pessoa.braco("e", a.esq); return { d: { ...est.pessoa.medida.d }, e: { ...est.pessoa.medida.e }, juntas: Object.fromEntries(Object.entries(est.pessoa.juntas).map(([k, v]) => [k, v.toArray()])) }; }, fundo: COR.noite2 };
+  /** Capa, igual em todos os episódios: a cadeira do enquadramento aberto, 112 px mais baixa para caber no recorte 3:4 da grade, e a frase mais forte. */
+  const capa = (c: Ctx, t = 3.6) => {
+    const D = 112, e = cadeira(t, 0, null), p = enq(t).painel; e.painel.poe([p[0], p[1] + D, p[2], p[3] + D]); e.camera.setViewOffset(W, H, 0, -D, W, H); r.shadowMap.needsUpdate = true; r.render(e.cena, e.camera); e.camera.clearViewOffset();
+    c.drawImage(r.domElement, 0, 0, W, H); c.save(); c.translate(0, D); etiqueta(c, 0); criaFrase(cfg.frase_capa, 286)(c); c.restore();
+  };
+  return { quadro, capa, est, medidas: (t: number) => { const a = ep.atua(t); est.pessoa.poeCorpo(a); est.pessoa.braco("d", a.dir); est.pessoa.braco("e", a.esq); return { d: { ...est.pessoa.medida.d }, e: { ...est.pessoa.medida.e }, juntas: Object.fromEntries(Object.entries(est.pessoa.juntas).map(([k, v]) => [k, v.toArray()])) }; }, fundo: COR.noite2 };
 };

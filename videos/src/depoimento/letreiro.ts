@@ -13,6 +13,9 @@ export const leLegenda = (falas: string[], pt: Palavra[], y = 292, tam = 96): Bl
 };
 export const criaLegenda = (falas: string[], pt: Palavra[]) => { const d = criaTexto(pt, leLegenda(falas, pt), { claro: COR.creme, destClaro: COR.ouro, escuro: COR.noite, destEscuro: "#8C291F" }, "Cormorant Lin"); return (c: Ctx, t: number) => d(c, t, true); };
 
+/** Frase parada da capa, na mesma letra e no mesmo lugar da legenda. */
+export const criaFrase = (frase: string, y: number) => { const pt = frase.replace(/[*|]/g, " ").trim().split(/\s+/).map((t) => ({ t, em: 0, fim: 1 })), d = criaTexto(pt, leLegenda([frase], pt, y, 108), { claro: COR.creme, destClaro: COR.ouro, escuro: COR.noite, destEscuro: "#8C291F" }, "Cormorant Lin"); return (c: Ctx) => d(c, 1, true); };
+
 /** Etiqueta do alto: IDENTIDADE PROTEGIDA, que na revelação vira ano, livro e autor, um por vez, no lugar. */
 export const criaEtiqueta = (texto: string, partes: { t: string; em: number }[]) => {
   const Y = 244, H = 42;
