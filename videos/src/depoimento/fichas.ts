@@ -12,12 +12,12 @@ export const FICHAS: Record<string, Ficha> = {
   },
   // gente de cidade (scripts/depoimento/gente_comum.py): mesma altura de modelo, corpo mais estreito
   bento: {
-    nome: "bento", escalaMao: 1.2, ombro: [23, 121, -3], braco: 41, antebraco: 37.5, manga: { cor: "#454B52", raio: [8.4, 7.3, 5.9], sobra: 2.6, punho: "#F3EBD8" }, cadeira: [1.08, 1.16], alianca: 0.9, maoVisivel: true, lapela: [-8.0, 12, 24.6],
-    cabeca: [0, 143, 7], olhos: { x: 3.5, y: 13.9, z: 8.75, r: 1.6, cai: 0.09 }, pecas: ["bento-casaco", "bento-camisa", "bento-gravata", "bento-colete", "bento-corrente", "bento-calcas", "bento-botas"],
+    nome: "bento", escalaMao: 1.2, ombro: [22, 116.6, -4.4], braco: 41, antebraco: 37.5, manga: { cor: "#454B52", raio: [7.5, 6.8, 5.8], sobra: 2.6, punho: "#F3EBD8" }, cadeira: [1.08, 1.16], alianca: 1.17, maoVisivel: true, lapela: [-8.0, 12, 24.6],
+    cabeca: [0, 142, 4.6], olhos: { x: 3.5, y: 13.9, z: 8.75, r: 1.6, cai: 0.09 }, pecas: ["bento-casaco", "bento-camisa", "bento-gravata", "bento-colete", "bento-corrente", "bento-calcas", "bento-botas"],
   },
   filho: {
-    nome: "filho", ri: true, escalaMao: 1.16, ombro: [21.3, 121, -3], braco: 41, antebraco: 37.5, manga: { cor: "#3A4148", raio: [7.8, 6.8, 5.5], sobra: 2.6, punho: "#F3EBD8" },
-    cabeca: [0, 143, 7], olhos: { x: 3.5, y: 13.9, z: 8.75, r: 1.6, cai: 0.03 }, pecas: ["filho-casaco", "filho-camisa", "filho-gravata", "filho-colete", "filho-calcas"],
+    nome: "filho", ri: true, escalaMao: 1.16, ombro: [20.4, 116.6, -4.4], braco: 38, antebraco: 35.5, manga: { cor: "#3A4148", raio: [7.0, 6.3, 5.4], sobra: 2.6, punho: "#F3EBD8" },
+    cabeca: [0, 140.4, 4.6], olhos: { x: 3.5, y: 13.9, z: 8.75, r: 1.6, cai: 0.03 }, pecas: ["filho-casaco", "filho-camisa", "filho-gravata", "filho-colete", "filho-calcas"],
   },
 };
 /** O amigo é o filho de bigode: o mesmo corpo, o mesmo rosto. */
