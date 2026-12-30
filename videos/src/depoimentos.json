@@ -31,7 +31,7 @@
     "_leia": "Episódio 2. Os tempos vão presos à palavra: \"volta.36\" é o começo da 37ª palavra da batida \"volta\" (src/depoimento/tempo.ts); regravou a voz, a imagem acompanha.",
     "ficha": "bento",
     "som": "audio/depoimento/o-almoco.wav",
-    "frase_capa": "Meu filho come igualzinho|a um amigo meu|que já *morreu.*",
+    "frase_capa": "Meu filho come igualzinho|a um amigo meu que já *morreu.*",
     "etiqueta": "IDENTIDADE PROTEGIDA",
     "revelacao": { "luz": "assina.0-0.2", "rosto": "assina.5", "etiqueta": [{ "t": "1899", "em": "assina.4" }, { "t": "DOM CASMURRO", "em": "assina.5" }, { "t": "MACHADO DE ASSIS", "em": "assina.8" }] },
     "quadros": [

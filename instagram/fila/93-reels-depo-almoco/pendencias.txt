@@ -1,0 +1,6 @@
+O almoço (post 93): AGUARDANDO APROVAÇÃO DO MESTRE. NÃO POSTAR: a série estreia só com 3 episódios prontos.
+
+- Voz: áudio aprovado em 30/12/2026; a frase da lepra é a regravação com raiva ("Raiva soa melhor").
+- Duração: 66 s, porque a voz e as pausas aprovadas ficaram como estavam.
+- 27 a 33 s (mãos): a legenda passa sobre o peito escuro do personagem, como em A visita.
+- Música (gemini-04) e efeitos foram mixados por medida; falta o ouvido do Mestre, principalmente no silêncio depois de "por lá" (54 s).
