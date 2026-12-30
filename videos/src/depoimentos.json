@@ -3,7 +3,7 @@
     "_leia": "Episódio 1 de 'Identidade protegida'. Tempos em segundos do áudio montado (src/depoimento/tempos/a-visita.json). Na legenda: | quebra a linha, / troca o bloco, *destaque*. As palavras têm de ser as mesmas da voz, na mesma ordem.",
     "ficha": "criatura",
     "som": "audio/depoimento/a-visita.wav",
-    "frase_capa": "Quem me via costumava *gritar.*",
+    "frase_capa": "Quem me via|costumava *gritar.*",
     "etiqueta": "IDENTIDADE PROTEGIDA",
     "revelacao": { "luz": 70.4, "rosto": 74.71, "etiqueta": [{ "t": "1818", "em": 72.95 }, { "t": "FRANKENSTEIN", "em": 74.71 }, { "t": "MARY SHELLEY", "em": 75.87 }] },
     "quadros": [
