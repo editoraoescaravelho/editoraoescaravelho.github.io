@@ -44,7 +44,7 @@ const dir: MarcaBraco[] = [
   { em: w("volta.16") + 0.1, dura: 0.65, v: b([-24, 106, 40], [0.3, 0.62, 0.7], [0.3, 0.6, -0.74], cot, leque), arco: [0, -2, 2] }, { em: w("volta.17") + 0.15, dura: 0.32, v: b([-21, 106, 35], [0.46, 0.76, 0.36], [0.4, 0.2, -0.9], cot, mole) }, { em: w("volta.19") + 0.15, dura: 0.6, v: b([-16, 106, 23], [0.9, 0.34, -0.14], [0.06, 0.1, -0.99], [-1, -0.8, 0.1], meia(0.4)), arco: [0, 0, 5] },
   // "meu": os dedos batem no peito; "e da minha mulher": a aliança
   { em: 18.45, dura: 0.6, v: b([-15, 107, 25], [0.86, 0.44, -0.24], [0.14, 0.1, -0.98], [-1, -0.8, 0.1], mole) }, { em: w("volta.50") + 0.12, dura: 0.22, v: b([-14, 107, 21.5], [0.9, 0.4, -0.1], [0.08, 0.1, -0.99], [-1, -0.8, 0.1], meia(0.6)) },
-  { em: w("volta.54") + 0.15, dura: 0.75, v: sobe(gira), arco: [-2, 0, 6] },
+  { em: w("volta.54") + 0.15, dura: 0.75, v: b([-10, 101, 34], [0.7, -0.4, 0.59], [0.52, -0.26, -0.81], [-0.75, -0.95, 0.05], fina), arco: [-2, 0, 6] },
   // "eu fechei os olhos": o polegar e o indicador vão às pálpebras
   { em: OLHOS - 0.1, dura: 0.6, v: b([-15, 106, 38], [0.46, 0.6, 0.6], [0.5, 0.16, -0.85], cot, mole), arco: [0, 0, 3] }, { em: OLHOS + 0.42, dura: 0.65, v: b([-13, 136, 31], [0.4, 0.9, -0.18], [0.42, 0.0, -0.9], [-0.55, -1, 0.1], mistoPose(P.pinca, P.solta, 0.45)), arco: [-2, 0, 9] }, { em: SOLTA - 0.35, dura: 0.8, v: b([-12, 135, 31], [0.44, 0.88, -0.18], [0.4, -0.02, -0.91], [-0.55, -1, 0.1], P.pinca) },
   // "foi pior": a mão larga o rosto e se abre, sem ter o que fazer
