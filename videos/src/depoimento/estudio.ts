@@ -8,7 +8,7 @@ import { CANAL, COR, type Malha, semTinta, tinta3d } from "./tinta3d";
 export type Ret = [number, number, number, number]; // x0, y0, x1, y1 na tela (1080 x 1920)
 export type Quadro = { de: V3; para: V3; fov: number; painel: Ret };
 export const QUADROS: Record<"aberto" | "medio" | "maos", Quadro> = {
-  aberto: { de: [0, 118, 600], para: [0, 104, 0], fov: 26.5, painel: [140, 545, 940, 1440] },
+  aberto: { de: [0, 120.5, 600], para: [0, 106.8, 0], fov: 26.5, painel: [140, 545, 940, 1440] },
   medio: { de: [-34, 146, 380], para: [0, 142, 0], fov: 25, painel: [70, 560, 1010, 1980] },
   maos: { de: [40, 118, 300], para: [-1, 87, 40], fov: 24.5, painel: [-60, 640, 1140, 1980] },
 };

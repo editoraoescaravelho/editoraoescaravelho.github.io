@@ -8,7 +8,7 @@ export type V3 = [number, number, number];
 export const vv = (a: V3) => new THREE.Vector3(...a);
 export const mistoV = (a: V3, b: V3, k: number): V3 => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
 /** Onde a mão está (punho), para onde vão os dedos, para onde olha a palma, para onde aponta o cotovelo e a forma dos dedos. */
-export type Braco = { punho: V3; dedos: V3; palma: V3; cotovelo: V3; pose: Pose };
+export type Braco = { punho: V3; dedos: V3; palma: V3; cotovelo: V3; pose: Pose; livre?: boolean };
 export type Medida = { cotovelo: number; flexao: number; desvio: number; giro: number; falta: number };
 export type Ficha = { nome: string; escalaMao: number; ombro: V3; braco: number; antebraco: number; manga: { cor: string; raio: [number, number, number]; sobra: number; remendo?: string }; cabeca: V3; olhos: { x: number; y: number; z: number; r: number; cai: number }; pecas: string[]; cabelo?: boolean };
 
@@ -65,6 +65,7 @@ export const criaPessoa = (f: Ficha, le: (n: string) => Malha, mats: { corpo: TH
     if (falta) W.addScaledVector(d.clone().normalize(), -falta); const D = W.clone().sub(S), L = D.length(), u = D.clone().normalize(), x = (f.braco ** 2 - f.antebraco ** 2 + L * L) / (2 * L), h = Math.sqrt(Math.max(0, f.braco ** 2 - x * x)), p = vv(b.cotovelo); p.addScaledVector(u, -p.dot(u)).normalize(); const E = S.clone().addScaledVector(u, x).addScaledVector(p, h);
     const base = (Y: THREE.Vector3, Z: THREE.Vector3) => { const y = Y.clone().normalize(), z = Z.clone().addScaledVector(y, -Z.dot(y)).normalize(); return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3().crossVectors(y, z), y, z)); };
     const F = W.clone().sub(E), qH = base(vv(b.dedos), vv(b.palma)), qF = base(F, new THREE.Vector3(0, 0, 1).applyQuaternion(qH)), loc = qF.clone().invert().multiply(qH), m = maos[l]; if (l === "e") loc.set(loc.x, -loc.y, -loc.z, loc.w);
+    if (!b.livre) { const y = new THREE.Vector3(0, 1, 0).applyQuaternion(loc), a = Math.atan2(y.x, y.y), sobra = a - clamp(a, -0.45, 0.45); if (sobra) loc.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), sobra)); } // punho de gente dobra uns 26 graus para o lado, não mais
     m.no.position.copy(W); m.no.quaternion.copy(qF); m.punho.quaternion.copy(loc); m.poe(b.pose); mangas[l].poe(S, E, W);
     const dd = new THREE.Vector3(0, 1, 0).applyQuaternion(loc), n = p.clone(), zf = new THREE.Vector3(0, 0, 1).applyQuaternion(qF), eixo = F.clone().normalize(), ref = n.addScaledVector(eixo, -n.dot(eixo)).normalize(), g = 57.3;
     medida[l] = { cotovelo: 180 - g * Math.acos(clamp(E.clone().sub(S).normalize().dot(eixo), -1, 1)), flexao: g * Math.atan2(dd.z, dd.y), desvio: g * Math.atan2(dd.x, dd.y), giro: g * Math.atan2(new THREE.Vector3().crossVectors(ref, zf).dot(eixo) * -s, ref.dot(zf)), falta };
