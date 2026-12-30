@@ -95,8 +95,9 @@ Gerado por `videos/scripts/publicar_fila.py` a partir de `instagram/fila.json`.
 | 87 | `87-reels-frase-natal` | reels | MP4, 20 s | 24/12, ESPECIAL DE NATAL, PRIORIDADE 1 (postar 25/12 de manhã; o 84 passa para 26/12). Trilha: gemini-21 (piano antigo com chiado de vinil, inédita). Voz gravada (18,6 s; vídeo de 20,2 s). 6 imagens prontas. PRONTO PARA POSTAR. |
 | 88 | `88-post-natal-machado` | imagem | 1 imagem | Especial de Natal, imagem única para 25/12 à noite (post 88). |
 | 89 | `89-reels-frase-pais` | reels | MP4, 17 s | 26/12, para 29/12. Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Livro é melhor que tijolo.' → Monteiro Lobato (América, 1932). Aprovado em 27/12. Voz gravada (15,2 s; vídeo de 16,7 s). 7 imagens prontas; no nome entram as sobrancelhas e o paletó, sem retrato. PRONTO PARA POSTAR em 29/12. Trilha: gemini-01 (piano solo). REFEITO em 28/12 com 0,3 s de folga antes da voz (o Instagram corta a primeira sílaba): usar este arquivo. |
-| 90 | `90-reels-frase-classico` | reels | MP4, 18 s | 26/12, para 30/12 (Ano Novo). Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Livro bom é o que você não lê.' → Mark Twain (discurso The Disappearance of Literature, 20/11/1900). Aprovado em 27/12. 28/12: refeito em VETOR, sem cortes, no nível do anúncio de Krakatit (pedido do Mestre); composição Vetor-frase-classico, 18,4 s, mesma voz e mesma fala. APROVADO PELO MESTRE em 28/12 (imagem e música). PRONTO PARA POSTAR em 30/12. Trilha: 'Maple Leaf Rag' (Scott Joplin, 1899), no lugar do lo-fi do rascunho 1. As 8 imagens de prompts.txt não são mais necessárias: não gerar. |
+| 90 | `90-reels-frase-classico` | reels | MP4, 18 s | 26/12, para 30/12 (Ano Novo). Formato 'a frase fora de contexto', teste de 'livro' no gancho: 'Livro bom é o que você não lê.' → Mark Twain (discurso The Disappearance of Literature, 20/11/1900). Aprovado em 27/12. 28/12: refeito em VETOR, sem cortes, no nível do anúncio de Krakatit (pedido do Mestre); composição Vetor-frase-classico, 18,4 s, mesma voz e mesma fala. APROVADO PELO MESTRE em 28/12 (imagem e música). PRONTO PARA POSTAR em 30/12. Trilha: 'Maple Leaf Rag' (Scott Joplin, 1899), no lugar do lo-fi do rascunho 1. As 8 imagens de prompts.txt não são mais necessárias: não gerar. | POSTADO em 30/12 às 9h52. |
 | 91 | `91-anuncio-krakatit` | reels | MP4, 31 s | 28/12, para terça 05/01/2027 às 22h30. Anúncio de Krakatit (venda), roteiro em docs/anuncios/krakatit/ROTEIRO.md. APROVADO PELO MESTRE em 28/12 (rascunho 3). PRONTO PARA POSTAR em 05/01/2027 às 22h30. Composição Anuncio-krakatit, 30,5 s. Trilha: gemini-25 (valsa, aprovada pelo Mestre). |
+| 92 | `92-reels-depo-visita` | reels | MP4, 79 s | 30/12. Série 'Identidade protegida', episódio 1: A visita (Frankenstein, 1818). Reels de alcance, sem livro à venda. Composição Depoimento-a-visita, 79 s, capa em capa.jpg. NÃO POSTAR: espera o Mestre aprovar o vídeo e a série estreia só com 3 episódios prontos. Trilha: gemini-27. |
 
 ## Legendas
 
@@ -893,4 +894,12 @@ Krakatit, romance de Karel Čapek, o escritor que deu ao mundo a palavra robô. 
 Leia a amostra grátis: nº 10 no link da bio.
 Imagens: ilustrações geradas por código e voz por IA.
 #krakatit #karelcapek #ficcaocientifica #livros #literaturatcheca
+
+### 92 · reels-depo-visita
+
+Você deixava ele ficar?
+Ele aprendeu a falar ouvindo aquela família do outro lado da parede. Quando criou coragem de bater, escolheu a hora em que só o cego estava em casa.
+Quem você quer ver na cadeira?
+Imagens: ilustrações geradas por código e voz por IA.
+#classicos #literatura #livros #historias #frankenstein
 
