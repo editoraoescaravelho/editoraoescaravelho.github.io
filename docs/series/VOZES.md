@@ -125,3 +125,24 @@ Na 1ª, a voz começou igual ao trecho aprovado e foi virando narração, com o 
 | `visita-bloco-4` (passos, quem, nome), 1ª tomada | -83,0 | -27,0 | -35,3 | 8,6 | -19,0 LUFS | 5,2 | 53 / 32 |
 
 Os três blocos novos reprovam só no agudo. O 4 é o que mais destoa: soa teatral, e a regravação saiu mais locutor (45) e reprovou também na pausa (-61,0), então ficou a primeira.
+
+## Assinaturas em tom grave: `depo-assinas-2` (30/12/2026)
+
+Cada assinatura vem logo depois do seu próprio trecho grave do Krakatit (batidas `ancora` e `ancora2`, cortadas na montagem). Com uma âncora só no começo, a primeira assinatura desceu para 124 Hz e a segunda voltou a 154. Ficou a 2ª tomada; a 3ª não foi gasta.
+
+| | `depo-assinas` | 1ª tomada | **2ª tomada, `depo-assinas-2`** |
+|---|---|---|---|
+| tom das assinaturas (almoço / visita) | 154 / 159 Hz | 124 / 154 Hz | **118 / 119 Hz** |
+| fecho de 1899 / Assis | -8,9 / -12,3 | -1,1 / -9,3 | **-7,7 / -8,3** |
+| fecho de 1818 / Shelley | -6,3 / -13,1 | -0,6 / -6,9 | **-5,8 / -1,7** |
+| "s" de Assis | 6,4 kHz | 6,0 kHz | **6,3 kHz** (a reprovada tinha 5,5) |
+
+Fecho em semitons, medido com o Praat nos últimos 0,35 s com tom, contra a mediana da frase; no anúncio do Krakatit, aprovado, quase todos ficam entre -3 e -9. Conferido no espectrograma: as quatro frases terminam descendo.
+
+**Cuidado com o `medir_tom.py` nestes finais.** Ele compara a última palavra inteira, e "1899" é uma palavra só no texto, mas quase a frase toda na fala; em "Assis" e "Shelley" o final é tão grave que ele perde o tom. Por isso dá +0,5, -0,9, +1,0 e +0,4 em `depo-assinas-2`, e dava "no ar" em `depo-assinas`, que também descia. O tom médio dele confere.
+
+## Matheus no Bentinho: `almoco-matheus-1` (30/12/2026)
+
+Passa no `medir_voz.py` (pausa -80,6, resto -32,4, agudo -26,8, grave 0,2) e nenhuma frase passa de -9 no `medir_tom.py`, mas **soa novo demais para ter filho adulto**: idade estimada de 27 anos (Betinho 47 e Fernando 48 no mesmo trecho) e mais locutor (62, contra 52 e 20). Não gravei a segunda tomada. Notas de um modelo que ouve áudio, só para comparar.
+
+Queda grande no fim da frase, sozinha, não separa locutor de conversa: o Fernando, que é quem mais soa conversa, chega a -17,6 no `medir_tom.py`, mais que o Betinho (-13,1).

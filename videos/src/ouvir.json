@@ -1235,6 +1235,67 @@
      "tag": "shy, conversational, telling what happened to him"
     }
    ]
+  },
+  {
+   "id": "depo-assinas-2",
+   "_nota": "assinaturas em tom grave, fechando para baixo; as batidas ancora e ancora2 (trechos do Krakatit) puxam o tom e saem na montagem",
+   "voz": {
+    "id": "09A6pRiVqoyvb0aGCjup",
+    "nome": "Jacob L.",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "ancora",
+     "fala": "Toda terça e toda sexta, às dez e meia da noite, este pó explode sozinho. Ninguém encosta nele. O inventor guardou cento e cinquenta gramas num pote de porcelana.",
+     "tag": "Brazilian Portuguese accent, serious"
+    },
+    {
+     "id": "almoco",
+     "fala": "Essa história é de 1899. Dom Casmurro, de Machado de Assis. E aí, o filho era dele?"
+    },
+    {
+     "id": "ancora2",
+     "fala": "Aí, com febre, ele contou para o colega errado. Levaram o pote. Levaram a fórmula. Mas só ele sabe como se faz.",
+     "tag": "Brazilian Portuguese accent, serious"
+    },
+    {
+     "id": "visita",
+     "fala": "Essa história é de 1818. Frankenstein, de Mary Shelley. Você deixava ele ficar?"
+    }
+   ]
+  },
+  {
+   "id": "almoco-matheus-1",
+   "_nota": "teste do Matheus no Bentinho (come, volta, olhos): som limpo, mas soa novo demais para pai de homem feito",
+   "voz": {
+    "id": "NQmLEqxcRTkWYIYZSYod",
+    "nome": "Matheus",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "roteiro": [
+    {
+     "id": "come",
+     "fala": "Meu filho come igualzinho a um amigo meu que já morreu.",
+     "tag": "casual, telling an acquaintance something odd"
+    },
+    {
+     "id": "volta",
+     "fala": "Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher."
+    },
+    {
+     "id": "olhos",
+     "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
+    }
+   ]
   }
  ]
 }
