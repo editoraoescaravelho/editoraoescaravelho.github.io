@@ -6,14 +6,14 @@ Retorno do Mestre sobre a 2ª versão: escrita natural aprovada ("o resto tá bo
 
 ---
 ## 1 · `depo-almoco` · Dom Casmurro
-**Voz:** Fernando. Conta um caso que o incomoda, para quem está atrás da câmera. Passa o almoço com medo de uma pergunta; quando ela não vem, o alívio não melhora nada.
+**Voz:** Doug (escolhido pelo Mestre em 30/12/2026). Conta um caso que o incomoda, para quem está atrás da câmera. Passa o almoço com medo de uma pergunta; quando ela não vem, o alívio não melhora nada.
 
 BENTINHO (come): Meu filho come igualzinho a um amigo meu que já morreu.
-BENTINHO (volta): Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio correndo falar comigo, me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.
+BENTINHO (volta): Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher.
 BENTINHO (olhos): Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele.
 BENTINHO (pergunta): E eu o almoço inteiro esperando ele perguntar por que é que eu deixei ele e a mãe na Suíça e nunca mais fui buscar. Aí ele para de comer, olha pra mim e diz que a mãe falava de mim todo dia. Que homem melhor do que eu, pra ela, não existia.
 BENTINHO (vinho): Eu perguntei se ele queria mais vinho.
-BENTINHO (viagem): Depois ele quis fazer uma viagem pro Egito, pra ver umas ruínas, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá.
+BENTINHO (viagem): Depois ele quis ir pro Egito, ver umas ruínas, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá.
 BENTINHO (fim): E ele na minha frente, me agradecendo.
 NARRADOR (assina): Essa história é de 1899. Dom Casmurro, de Machado de Assis. E aí, o filho era dele?
 
@@ -33,6 +33,20 @@ CRIATURA (nome): Eu não sabia responder. Nome, ninguém nunca me deu. Ainda tav
 NARRADOR (assina): Essa história é de 1818. Frankenstein, de Mary Shelley. Você deixava ele ficar?
 
 Fonte: *Frankenstein* (1818), a visita ao velho De Lacey, cap. 15 na edição do Gutenberg (84): "Who is there? Come in"; o cego lamenta não conseguir comida; os amigos que nunca o viram; "Near this spot"; a oferta de ajuda; "from your lips first have I heard the voice of kindness"; os passos, a mão agarrada, "Who are you?", e a porta se abre nesse instante.
+
+---
+## 3 · `depo-funcionario` · Bartleby (RASCUNHO, 30/12/2026: espera o Mestre ler; nada gravado)
+**Voz:** homem de uns 60 anos, educado, meio envergonhado do que está contando. Ele acha que fez tudo que podia.
+
+PATRÃO (mudei): Eu tive que mudar meu escritório de endereço porque um funcionário não queria ir embora.
+PATRÃO (preferia): Ele não brigava nem nada. É que de uns tempos pra cá, tudo que eu pedia, ele respondia que preferia não, e quando eu mandei embora ele também preferiu não. Aí eu levei os móveis e deixei ele lá, em pé na sala vazia.
+PATRÃO (escada): Daí a uns dias me aparece o dono do prédio, reclamando que o homem passava o dia sentado na escada e de noite dormia na entrada, e que aquilo era problema meu.
+PATRÃO (emprego): Eu fui lá conversar. Falei de arrumar serviço numa loja, ele achou que ia ficar muito preso, e olha que ele não saía do meu escritório nem no domingo. Num bar também não quis. Falei até de uma viagem pra Europa, fazendo companhia pra um rapaz, e nada, mas disse que não era exigente.
+PATRÃO (casa): Aí eu chamei ele pra ir lá pra casa, até a gente resolver. Eu já tinha pensado nisso antes, pra falar a verdade. E ele disse que por enquanto preferia não mudar nada.
+PATRÃO (bilhete): Eu saí de lá quase correndo e fiquei uns dias sem aparecer no trabalho. Quando voltei tinha um bilhete na minha mesa, que a polícia já tinha levado ele. Diz que ele foi sem reclamar.
+NARRADOR (assina): Essa história é de 1853. Bartleby, de Herman Melville. Você mandava ele embora?
+
+Fonte: *Bartleby, the Scrivener* (Gutenberg 11231): "Since he will not quit me, I must quit him. I will change my offices"; a mudança e ele parado na sala vazia; o dono do prédio e os inquilinos ("sitting upon the banisters of the stairs by day, and sleeping in the entry by night"); a conversa na escada (loja, "too much confinement", bar, a Europa com um rapaz, "I am not particular"); "will you go home with me now", ideia que já lhe tinha passado antes; "at present I would prefer not to make any change at all"; a fuga e os dias fora; o bilhete do dono do prédio e a prisão, a que ele não opôs resistência. A mudança de endereço e a primeira visita de um advogado foram encurtadas. Conferir o ano (1853) com fonte antes de gravar.
 
 ---
 # Guardados da 2ª versão (escrita aprovada, fora do teste)

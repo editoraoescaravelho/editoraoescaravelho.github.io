@@ -1,0 +1,300 @@
+{
+ "arquivo": "audio/voz/almoco-bloco-volta-t2.mp3",
+ "duracao": 16.039,
+ "voz": "5KSbcg11yf6suPHGjMBH",
+ "modelo": "eleven_v4",
+ "marca": "3cdcbc67dbaf",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "volta",
+   "inicio": 0.154,
+   "fim": 16.081,
+   "palavras": [
+    0,
+    55
+   ],
+   "corte": [
+    0.0,
+    16.039
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Eu",
+   "inicio": 0.154,
+   "fim": 0.161
+  },
+  {
+   "t": "fui",
+   "inicio": 0.214,
+   "fim": 0.321
+  },
+  {
+   "t": "reparar",
+   "inicio": 0.401,
+   "fim": 0.721
+  },
+  {
+   "t": "nisso",
+   "inicio": 0.801,
+   "fim": 1.121
+  },
+  {
+   "t": "no",
+   "inicio": 1.201,
+   "fim": 1.281
+  },
+  {
+   "t": "dia",
+   "inicio": 1.361,
+   "fim": 1.441
+  },
+  {
+   "t": "em",
+   "inicio": 1.481,
+   "fim": 1.521
+  },
+  {
+   "t": "que",
+   "inicio": 1.561,
+   "fim": 1.601
+  },
+  {
+   "t": "ele",
+   "inicio": 1.681,
+   "fim": 1.761
+  },
+  {
+   "t": "voltou",
+   "inicio": 1.881,
+   "fim": 2.081
+  },
+  {
+   "t": "da",
+   "inicio": 2.161,
+   "fim": 2.201
+  },
+  {
+   "t": "Europa,",
+   "inicio": 2.241,
+   "fim": 2.881
+  },
+  {
+   "t": "já",
+   "inicio": 2.961,
+   "fim": 3.081
+  },
+  {
+   "t": "homem",
+   "inicio": 3.121,
+   "fim": 3.441
+  },
+  {
+   "t": "feito.",
+   "inicio": 3.521,
+   "fim": 4.321
+  },
+  {
+   "t": "Veio",
+   "inicio": 4.361,
+   "fim": 4.481
+  },
+  {
+   "t": "me",
+   "inicio": 4.561,
+   "fim": 4.641
+  },
+  {
+   "t": "chamando",
+   "inicio": 4.681,
+   "fim": 4.961
+  },
+  {
+   "t": "de",
+   "inicio": 5.041,
+   "fim": 5.121
+  },
+  {
+   "t": "papai,",
+   "inicio": 5.161,
+   "fim": 5.948
+  },
+  {
+   "t": "e",
+   "inicio": 5.974,
+   "fim": 6.001
+  },
+  {
+   "t": "na",
+   "inicio": 6.081,
+   "fim": 6.241
+  },
+  {
+   "t": "mesa",
+   "inicio": 6.321,
+   "fim": 6.561
+  },
+  {
+   "t": "só",
+   "inicio": 6.601,
+   "fim": 6.721
+  },
+  {
+   "t": "ria,",
+   "inicio": 6.801,
+   "fim": 7.201
+  },
+  {
+   "t": "lembrando",
+   "inicio": 7.281,
+   "fim": 7.681
+  },
+  {
+   "t": "de",
+   "inicio": 7.761,
+   "fim": 7.841
+  },
+  {
+   "t": "quando",
+   "inicio": 7.894,
+   "fim": 8.001
+  },
+  {
+   "t": "eu",
+   "inicio": 8.041,
+   "fim": 8.081
+  },
+  {
+   "t": "levava",
+   "inicio": 8.161,
+   "fim": 8.401
+  },
+  {
+   "t": "ele",
+   "inicio": 8.481,
+   "fim": 8.561
+  },
+  {
+   "t": "pro",
+   "inicio": 8.641,
+   "fim": 8.721
+  },
+  {
+   "t": "colégio.",
+   "inicio": 8.881,
+   "fim": 9.761
+  },
+  {
+   "t": "E",
+   "inicio": 9.801,
+   "fim": 9.841
+  },
+  {
+   "t": "eu",
+   "inicio": 9.921,
+   "fim": 10.001
+  },
+  {
+   "t": "ali,",
+   "inicio": 10.081,
+   "fim": 10.614
+  },
+  {
+   "t": "olhando",
+   "inicio": 10.668,
+   "fim": 10.881
+  },
+  {
+   "t": "ele",
+   "inicio": 11.001,
+   "fim": 11.121
+  },
+  {
+   "t": "comer",
+   "inicio": 11.201,
+   "fim": 11.441
+  },
+  {
+   "t": "com",
+   "inicio": 11.481,
+   "fim": 11.521
+  },
+  {
+   "t": "a",
+   "inicio": 11.601,
+   "fim": 11.681
+  },
+  {
+   "t": "cara",
+   "inicio": 11.734,
+   "fim": 11.841
+  },
+  {
+   "t": "enfiada",
+   "inicio": 11.921,
+   "fim": 12.321
+  },
+  {
+   "t": "no",
+   "inicio": 12.401,
+   "fim": 12.561
+  },
+  {
+   "t": "prato,",
+   "inicio": 12.641,
+   "fim": 13.094
+  },
+  {
+   "t": "que",
+   "inicio": 13.148,
+   "fim": 13.201
+  },
+  {
+   "t": "nem",
+   "inicio": 13.254,
+   "fim": 13.361
+  },
+  {
+   "t": "esse",
+   "inicio": 13.481,
+   "fim": 13.601
+  },
+  {
+   "t": "meu",
+   "inicio": 13.641,
+   "fim": 13.721
+  },
+  {
+   "t": "amigo.",
+   "inicio": 13.761,
+   "fim": 14.601
+  },
+  {
+   "t": "Meu",
+   "inicio": 14.641,
+   "fim": 15.121
+  },
+  {
+   "t": "e",
+   "inicio": 15.161,
+   "fim": 15.201
+  },
+  {
+   "t": "da",
+   "inicio": 15.281,
+   "fim": 15.361
+  },
+  {
+   "t": "minha",
+   "inicio": 15.401,
+   "fim": 15.521
+  },
+  {
+   "t": "mulher.",
+   "inicio": 15.561,
+   "fim": 16.081
+  }
+ ]
+}

@@ -1446,6 +1446,137 @@
      "fala": "Teve uma hora que eu fechei os olhos pra ver se passava, e foi pior, porque a voz também era a dele."
     }
    ]
+  },
+  {
+   "id": "almoco-bloco-volta",
+   "_nota": "O almoço em blocos curtos, texto apertado para 1 minuto; come e olhos vêm do almoco-voz-c, aprovado pelo Mestre em 30/12/2026",
+   "voz": {
+    "id": "5KSbcg11yf6suPHGjMBH",
+    "nome": "Doug",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "tomadas": {
+    "1": {
+     "ajustes": {
+      "stability": 0.3
+     }
+    },
+    "2": {
+     "ajustes": {
+      "stability": 0.3
+     }
+    },
+    "3": {
+     "ajustes": {
+      "stability": 0.3
+     },
+     "tag": "casual, mid-conversation, a bit embarrassed",
+     "entonacao": {
+      "volta": "Eu fui reparar nisso... no dia em que ele voltou da Europa, já homem feito, veio me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio, e eu ali... olhando ele comer, com a cara enfiada no prato, que nem esse meu amigo. Meu, e da minha mulher."
+     }
+    },
+    "4": {
+     "ajustes": {
+      "stability": 0.15
+     },
+     "tag": "casual, telling an acquaintance something odd",
+     "entonacao": {
+      "volta": "Eu fui reparar nisso... no dia em que ele voltou da Europa, já homem feito, veio me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio, e eu ali... olhando ele comer, com a cara enfiada no prato, que nem esse meu amigo. Meu, e da minha mulher."
+     }
+    }
+   },
+   "roteiro": [
+    {
+     "id": "volta",
+     "tag": "casual, telling an acquaintance something odd",
+     "fala": "Eu fui reparar nisso no dia em que ele voltou da Europa, já homem feito. Veio me chamando de papai, e na mesa só ria, lembrando de quando eu levava ele pro colégio. E eu ali, olhando ele comer com a cara enfiada no prato, que nem esse meu amigo. Meu e da minha mulher."
+    }
+   ]
+  },
+  {
+   "id": "almoco-bloco-pergunta",
+   "_nota": "O almoço em blocos curtos, texto apertado para 1 minuto; come e olhos vêm do almoco-voz-c, aprovado pelo Mestre em 30/12/2026",
+   "voz": {
+    "id": "5KSbcg11yf6suPHGjMBH",
+    "nome": "Doug",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "tomadas": {
+    "1": {
+     "ajustes": {
+      "stability": 0.3
+     }
+    },
+    "2": {
+     "ajustes": {
+      "stability": 0.3
+     }
+    },
+    "3": {
+     "ajustes": {
+      "stability": 0.3
+     },
+     "tag": "casual, mid-conversation, a bit embarrassed",
+     "entonacao": {
+      "pergunta": "E eu o almoço inteiro esperando ele perguntar por que é que eu deixei ele e a mãe na Suíça, e nunca mais fui buscar... aí ele para de comer, olha pra mim, e diz que a mãe falava de mim todo dia, que homem melhor do que eu, pra ela, não existia."
+     }
+    }
+   },
+   "roteiro": [
+    {
+     "id": "pergunta",
+     "tag": "casual, telling an acquaintance something odd",
+     "fala": "E eu o almoço inteiro esperando ele perguntar por que é que eu deixei ele e a mãe na Suíça e nunca mais fui buscar. Aí ele para de comer, olha pra mim e diz que a mãe falava de mim todo dia. Que homem melhor do que eu, pra ela, não existia."
+    },
+    {
+     "id": "vinho",
+     "fala": "Eu perguntei se ele queria mais vinho."
+    }
+   ]
+  },
+  {
+   "id": "almoco-bloco-viagem",
+   "_nota": "O almoço em blocos curtos, texto apertado para 1 minuto; come e olhos vêm do almoco-voz-c, aprovado pelo Mestre em 30/12/2026",
+   "voz": {
+    "id": "5KSbcg11yf6suPHGjMBH",
+    "nome": "Doug",
+    "modelo": "eleven_v4",
+    "ajustes": {
+     "stability": 0.3
+    }
+   },
+   "separador": "\n\n",
+   "tomadas": {
+    "1": {
+     "ajustes": {
+      "stability": 0.3
+     }
+    },
+    "2": {
+     "ajustes": {
+      "stability": 0.3
+     }
+    }
+   },
+   "roteiro": [
+    {
+     "id": "viagem",
+     "tag": "casual, telling an acquaintance something odd",
+     "fala": "Depois ele quis ir pro Egito, ver umas ruínas, e eu paguei. E enquanto eu separava o dinheiro eu pensei assim... tomara que pegue uma lepra por lá."
+    },
+    {
+     "id": "fim",
+     "fala": "E ele na minha frente, me agradecendo."
+    }
+   ]
   }
  ]
 }

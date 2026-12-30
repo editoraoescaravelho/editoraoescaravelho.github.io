@@ -171,3 +171,5 @@ O bloco curto não resolveu o Betinho: continuou soando locutor e reprovou na pa
 | **`almoco-voz-c`** | **Doug** | `5KSbcg11yf6suPHGjMBH` | -66,5 | -28,6 | -27,8 | 2,4 | **passa** | **80 / 16** | 43 |
 
 O Doug é o que mais conversa e o que recomendo; soa uns 43 anos, um pouco novo para o papel. Falta o ouvido do Mestre; o roteiro inteiro ainda não foi gravado.
+
+**Doug escolhido pelo Mestre em 30/12/2026 ("Pode sim, eu gostei").** Roteiro inteiro em blocos curtos: `come` e `olhos` são os do `almoco-voz-c`, que ele ouviu; o resto é a segunda tomada de `almoco-bloco-volta`, `-pergunta` e `-viagem`, todas aprovadas no `medir_voz.py`. O bloco `volta` é o que mais puxa para narração; pontuação mais solta (tomadas 3 e 4) não melhorou. Montagem: `depo-almoco-fundo`, 65 s, à espera do ouvido do Mestre.
