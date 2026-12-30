@@ -146,3 +146,28 @@ Fecho em semitons, medido com o Praat nos últimos 0,35 s com tom, contra a medi
 Passa no `medir_voz.py` (pausa -80,6, resto -32,4, agudo -26,8, grave 0,2) e nenhuma frase passa de -9 no `medir_tom.py`, mas **soa novo demais para ter filho adulto**: idade estimada de 27 anos (Betinho 47 e Fernando 48 no mesmo trecho) e mais locutor (62, contra 52 e 20). Não gravei a segunda tomada. Notas de um modelo que ouve áudio, só para comparar.
 
 Queda grande no fim da frase, sozinha, não separa locutor de conversa: o Fernando, que é quem mais soa conversa, chega a -17,6 no `medir_tom.py`, mais que o Betinho (-13,1).
+
+## Assinatura mais conversada de A visita: `depo-assinas-3a` e `-3b` (30/12/2026)
+
+Pedido depois do teste do Mestre (narrador em 7,5, alvo 4). Gravadas com a âncora do Krakatit antes e a tag `conversational`; as três passam no `medir_voz.py`. Escala de um modelo que ouve áudio (0 conversa, 10 comercial), só para comparar entre elas:
+
+| Tomada | Texto | Tom médio (Hz) | Escala | Natural |
+|---|---|---|---|---|
+| `depo-assinas-2` (aprovada) | o do roteiro | 119 | 6,8 | 61 |
+| `depo-assinas-3a` | o mesmo | 118 | 6,0 | 73 |
+| `depo-assinas-3b` | "tá no Frankenstein, da Mary Shelley" | 117 | **5,0** | 77 |
+
+Montagens no contexto (fim da fala da criatura, porta, assinatura): `visita-assina-atual`, `-a` e `-b`. Quem escolhe é o Mestre.
+
+## Bentinho: Betinho em bloco curto e vozes novas (30/12/2026)
+
+O bloco curto não resolveu o Betinho: continuou soando locutor e reprovou na pausa. Nova peneira das 592 prévias já medidas (sem os jovens e sem as vozes já testadas: 32 passam), e três gravadas com `come` e `olhos`:
+
+| Arquivo | Voz | `voice_id` | pausa | resto | agudo | grave | Resultado | Conversa / locutor | Idade que soa |
+|---|---|---|---|---|---|---|---|---|---|
+| `almoco-betinho-1` | Betinho, bloco de 26 s | `YTrpcDXt3fIRTDzyUzZM` | -58,9 | -27,0 | -30,0 | 6,5 | reprova na pausa | 61 / 71 | 48 |
+| `almoco-voz-a` | Marcio | `plASsyS7JE6GCAvx9uIc` | -62,0 | -27,5 | -26,2 | 5,4 | reprova na pausa | 80 / 26 | 42 |
+| `almoco-voz-b` | Lilson | `mJm5EpIPbgaWD68XVzoI` | -71,5 | -28,4 | -28,8 | 5,3 | passa | 76 / 30 | 42 |
+| **`almoco-voz-c`** | **Doug** | `5KSbcg11yf6suPHGjMBH` | -66,5 | -28,6 | -27,8 | 2,4 | **passa** | **80 / 16** | 43 |
+
+O Doug é o que mais conversa e o que recomendo; soa uns 43 anos, um pouco novo para o papel. Falta o ouvido do Mestre; o roteiro inteiro ainda não foi gravado.

@@ -751,5 +751,169 @@
     "pausa": 1.0
    }
   ]
+ },
+ "visita-assina-atual": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "fundo": {
+   "efeito": "ouvir/sala-426767.ogg",
+   "abaixo": -33
+  },
+  "linha": [
+   {
+    "voz": "visita-bloco-4",
+    "de": "nome",
+    "pausa": 0
+   },
+   {
+    "efeito": "ouvir/door_open_01.ogg",
+    "ganho": -19,
+    "pausa": 0.12
+   },
+   {
+    "voz": "depo-assinas-2",
+    "de": "visita",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "visita-assina-a": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "fundo": {
+   "efeito": "ouvir/sala-426767.ogg",
+   "abaixo": -33
+  },
+  "linha": [
+   {
+    "voz": "visita-bloco-4",
+    "de": "nome",
+    "pausa": 0
+   },
+   {
+    "efeito": "ouvir/door_open_01.ogg",
+    "ganho": -19,
+    "pausa": 0.12
+   },
+   {
+    "voz": "depo-assinas-3a",
+    "de": "visita",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "visita-assina-b": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "fundo": {
+   "efeito": "ouvir/sala-426767.ogg",
+   "abaixo": -33
+  },
+  "linha": [
+   {
+    "voz": "visita-bloco-4",
+    "de": "nome",
+    "pausa": 0
+   },
+   {
+    "efeito": "ouvir/door_open_01.ogg",
+    "ganho": -19,
+    "pausa": 0.12
+   },
+   {
+    "voz": "depo-assinas-3b",
+    "de": "visita",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "almoco-voz-a-teste": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "almoco-voz-a",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "almoco-voz-a",
+    "de": "olhos",
+    "pausa": 0.7
+   },
+   {
+    "voz": "depo-assinas-2",
+    "de": "almoco",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "almoco-voz-b-teste": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "almoco-voz-b",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "almoco-voz-b",
+    "de": "olhos",
+    "pausa": 0.7
+   },
+   {
+    "voz": "depo-assinas-2",
+    "de": "almoco",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "almoco-voz-c-teste": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "almoco-voz-c",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "almoco-voz-c",
+    "de": "olhos",
+    "pausa": 0.7
+   },
+   {
+    "voz": "depo-assinas-2",
+    "de": "almoco",
+    "pausa": 1.0
+   }
+  ]
+ },
+ "almoco-betinho-blocos": {
+  "inicio": 0.3,
+  "fim": 0.9,
+  "linha": [
+   {
+    "voz": "almoco-betinho-1",
+    "de": "come",
+    "pausa": 0
+   },
+   {
+    "voz": "almoco-betinho-1",
+    "de": "volta",
+    "pausa": 0.7
+   },
+   {
+    "voz": "almoco-betinho-1",
+    "de": "olhos",
+    "pausa": 0.6
+   },
+   {
+    "voz": "depo-assinas-2",
+    "de": "almoco",
+    "pausa": 1.0
+   }
+  ]
  }
 }

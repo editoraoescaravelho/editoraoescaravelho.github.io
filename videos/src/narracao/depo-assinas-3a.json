@@ -1,0 +1,213 @@
+{
+ "arquivo": "audio/voz/depo-assinas-3a.mp3",
+ "duracao": 14.028,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "0e36ca368914",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "ancora2",
+   "inicio": 0.16,
+   "fim": 8.48,
+   "palavras": [
+    0,
+    22
+   ],
+   "corte": [
+    0.0,
+    8.309
+   ]
+  },
+  {
+   "id": "visita",
+   "inicio": 8.56,
+   "fim": 14.08,
+   "palavras": [
+    22,
+    35
+   ],
+   "corte": [
+    8.309,
+    14.028
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Aí,",
+   "inicio": 0.16,
+   "fim": 0.6
+  },
+  {
+   "t": "com",
+   "inicio": 0.72,
+   "fim": 0.96
+  },
+  {
+   "t": "febre,",
+   "inicio": 1.04,
+   "fim": 1.6
+  },
+  {
+   "t": "ele",
+   "inicio": 1.68,
+   "fim": 1.76
+  },
+  {
+   "t": "contou",
+   "inicio": 1.84,
+   "fim": 2.16
+  },
+  {
+   "t": "para",
+   "inicio": 2.2,
+   "fim": 2.24
+  },
+  {
+   "t": "o",
+   "inicio": 2.28,
+   "fim": 2.32
+  },
+  {
+   "t": "colega",
+   "inicio": 2.4,
+   "fim": 2.64
+  },
+  {
+   "t": "errado.",
+   "inicio": 2.76,
+   "fim": 3.52
+  },
+  {
+   "t": "Levaram",
+   "inicio": 3.6,
+   "fim": 3.92
+  },
+  {
+   "t": "o",
+   "inicio": 4.0,
+   "fim": 4.08
+  },
+  {
+   "t": "pote.",
+   "inicio": 4.213,
+   "fim": 4.8
+  },
+  {
+   "t": "Levaram",
+   "inicio": 4.88,
+   "fim": 5.2
+  },
+  {
+   "t": "a",
+   "inicio": 5.28,
+   "fim": 5.36
+  },
+  {
+   "t": "fórmula.",
+   "inicio": 5.44,
+   "fim": 6.24
+  },
+  {
+   "t": "Mas",
+   "inicio": 6.36,
+   "fim": 6.48
+  },
+  {
+   "t": "só",
+   "inicio": 6.56,
+   "fim": 6.72
+  },
+  {
+   "t": "ele",
+   "inicio": 6.88,
+   "fim": 7.04
+  },
+  {
+   "t": "sabe",
+   "inicio": 7.12,
+   "fim": 7.36
+  },
+  {
+   "t": "como",
+   "inicio": 7.44,
+   "fim": 7.52
+  },
+  {
+   "t": "se",
+   "inicio": 7.6,
+   "fim": 7.68
+  },
+  {
+   "t": "faz.",
+   "inicio": 7.76,
+   "fim": 8.48
+  },
+  {
+   "t": "Essa",
+   "inicio": 8.56,
+   "fim": 8.72
+  },
+  {
+   "t": "história",
+   "inicio": 8.84,
+   "fim": 9.12
+  },
+  {
+   "t": "é",
+   "inicio": 9.2,
+   "fim": 9.253
+  },
+  {
+   "t": "de",
+   "inicio": 9.307,
+   "fim": 9.36
+  },
+  {
+   "t": "1818.",
+   "inicio": 9.44,
+   "fim": 11.04
+  },
+  {
+   "t": "Frankenstein,",
+   "inicio": 11.16,
+   "fim": 11.76
+  },
+  {
+   "t": "de",
+   "inicio": 11.8,
+   "fim": 11.84
+  },
+  {
+   "t": "Mary",
+   "inicio": 11.92,
+   "fim": 12.08
+  },
+  {
+   "t": "Shelley.",
+   "inicio": 12.16,
+   "fim": 12.8
+  },
+  {
+   "t": "Você",
+   "inicio": 12.92,
+   "fim": 13.04
+  },
+  {
+   "t": "deixava",
+   "inicio": 13.08,
+   "fim": 13.36
+  },
+  {
+   "t": "ele",
+   "inicio": 13.4,
+   "fim": 13.44
+  },
+  {
+   "t": "ficar?",
+   "inicio": 13.52,
+   "fim": 14.08
+  }
+ ]
+}
