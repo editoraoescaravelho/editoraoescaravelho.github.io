@@ -4,9 +4,12 @@ O molde está em `docs/series/FORMATO_DEPOIMENTO.md`. Aqui, só como o código f
 
 **Compartilhado (não mexer por episódio):** `estudio.ts` (cadeira, painel de luz, microfone, os três enquadramentos `aberto`, `medio` e `maos`, a luz que sobe), `filme.ts` (monta tudo em função do tempo, passagens e capa), `letreiro.ts` (legenda, etiqueta que vira ano, livro e autor, frase da capa), `tinta3d.ts` (cor chapada com pontilhado), `gente3d.ts` e `mao3d.ts` (corpo, braço e mão com juntas; o punho não passa do limite humano).
 
+**Movimento (`movimento.ts`, também compartilhado):** as regras dos scripts do Mestre (`scripts/corpo/movimento.py`) portadas para cá. O episódio só dá poses-chave para `atuacaoHumana({ dura, tronco, cabeca, dir, esq, fala })`; ela põe a cascata entre as juntas (cabeça e tronco antes, mão depois, dedos por último), arranque rápido e chegada mansa, antecipação, mola, assentamento, respiração, troca de peso, dedos que arrastam e o corpo marcando as palavras fortes da voz. `viva` e `vidaMao` fazem o mesmo para as mãos dos planos fora da cadeira. O corpo (`gente3d.ts`) tem lombar, peito, clavículas, pescoço e joelhos: nada gira como peça única.
+Regras que o Mestre cobrou (30/12/2026: "a movimentação ainda tá muito em blocos"): nunca animar gente só com passagem de pose a pose; gesto que dura mais de 1 s tem uma segunda pose no meio; a mão não volta sempre ao mesmo pouso; as duas mãos nunca chegam juntas.
+
 **Por episódio:**
 1. `src/depoimentos.json`: ficha, som, frase da capa, enquadramentos, até 3 planos da história, tempos da revelação e a legenda (`|` quebra linha, `/` troca o bloco, `*destaque*`; as palavras têm de ser as da voz).
-2. `src/depoimento/fichas.ts`: roupa e proporções do personagem. As formas são esculpidas em `scripts/depoimento/` (`cabecas.py`, `maos.py`, `corpos.py`).
+2. `src/depoimento/fichas.ts`: roupa e proporções do personagem. As formas são esculpidas em `scripts/depoimento/` (`cabecas.py`, `maos.py`, `corpos.py`). Rosto torto de propósito: `torce` em `cabecas.py` e `olhos.torto` na ficha.
 3. `src/depoimento/episodios/<id>.ts` (atuação na cadeira) e `<id>-planos.ts` (os planos fora dela), registrados em `episodios/index.ts`.
 
 **Ordem, de `videos/`:**

@@ -8,7 +8,7 @@ import { criaEtiqueta, criaFrase, criaLegenda } from "./letreiro";
 import { COR, type Malha } from "./tinta3d";
 
 // Um depoimento inteiro em função do tempo: estúdio + planos da história + letreiros. Quem muda por episódio é o JSON e o arquivo de episodios/.
-export type Atuacao = { tronco: V3; cabeca: V3; olhar: [number, number]; pisca: number; aberto?: number; dir: Braco; esq: Braco; mic: "mao" | "roupa" };
+export type Atuacao = { tronco: V3; cabeca: V3; olhar: [number, number]; pisca: number; aberto?: number; dir: Braco; esq: Braco; ombros?: [number, number][]; lombar?: V3; joelhos?: [number, number]; mic: "mao" | "roupa" };
 /** Plano curto da história: cena própria; t é o tempo do vídeo e "u" o tempo desde a entrada. */
 export type Plano = { cena: THREE.Scene; camera: THREE.PerspectiveCamera; poe: (t: number, u: number) => void };
 export type Episodio = { atua: (t: number) => Atuacao; pecas: string[]; planos: Record<string, (le: (n: string) => Malha) => Plano>; agitado: [number, number][] };
@@ -25,14 +25,14 @@ export const criaFilme = (cfg: Config, ep: Episodio, pt: Palavra[], le: (n: stri
     const a = ep.atua(t), p = est.pessoa, q = enq(t);
     p.poeCorpo(a); p.braco("d", a.dir); p.braco("e", a.esq);
     // microfone: na ponta dos dedos e, depois, preso na lapela (anda com o peito)
-    const lap = new THREE.Vector3(-8.6, 42, 25.4), m = est.mic; p.no.updateMatrixWorld(true); const gp = new THREE.Quaternion(); p.peito.getWorldQuaternion(gp);
+    const lap = new THREE.Vector3(-8.6, 12, 25.4), m = est.mic; p.no.updateMatrixWorld(true); const gp = new THREE.Quaternion(); p.peito.getWorldQuaternion(gp);
     m.position.copy(p.peito.localToWorld(lap)); m.quaternion.copy(gp);
     if (a.mic === "mao") { const o = p.maos.d.malha.skeleton.bones, i = o[7].getWorldPosition(new THREE.Vector3()), k = o[4].getWorldPosition(new THREE.Vector3()), pega = i.lerp(k, 0.5), u = VAIVEM(clamp((t - 0.9) / 0.65)); m.position.lerpVectors(pega.add(new THREE.Vector3(1.6, 2.4, 0.5)), m.position, u); }
     // a passagem: a câmera passa por cima do ombro e vai até a luz, que se fecha no formato do plano
     const k = passa ** 2.2, c: Quadro = { ...q, de: [lerp(q.de[0], 0, k), lerp(q.de[1], 236, k ** 0.6), lerp(q.de[2], 40, k)], para: [lerp(q.para[0], 0, k), lerp(q.para[1], 236, k ** 0.6), lerp(q.para[2], -400, k)] };
     if (luz) c.painel = q.painel.map((v, i) => lerp(v, luz[i], VAIVEM(clamp(passa * 1.06)))) as Ret; est.poeCamera(c);
     const s = clamp((t - R.luz) / (R.rosto - R.luz)); // a luz sobe: pés, mãos, peito, queixo; no nome do livro, o rosto
-    const alt = t < R.luz ? -200 : t < R.rosto - 0.28 ? lerp(-60, 138, 1 - (1 - s / 0.935) ** 1.7) : lerp(138, 230, VAIVEM(clamp((t - R.rosto + 0.28) / 0.62))); est.sobe(alt, t < R.luz ? 0 : 1.25);
+    const alt = t < R.luz ? -200 : t < R.rosto - 0.28 ? lerp(-60, 131, 1 - (1 - s / 0.935) ** 1.7) : lerp(131, 230, VAIVEM(clamp((t - R.rosto + 0.28) / 0.62))); est.sobe(alt, t < R.luz ? 0 : 1.25);
     return est;
   };
   const instante = (c: Ctx, t: number, sombra: boolean) => {

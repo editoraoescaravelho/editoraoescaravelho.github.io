@@ -1,8 +1,10 @@
 """Oficina de escultura dos depoimentos: formas em campo de distância (cm) → malha com cor e ossos → public/depoimento/<nome>.bin
 Eixos: y para cima, z para quem assiste, x para a direita da tela. Quem usa: gente.py (cabeças, mãos, corpos)."""
-import json, pathlib, struct
+import json, os, pathlib, struct
+from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from skimage import measure
+FIOS = min(4, os.cpu_count() or 1)
 SAI = pathlib.Path(__file__).resolve().parent.parent.parent / "public/depoimento"
 v = lambda *a: np.array(a, np.float32)
 # ---------- formas (P: ...x3) ----------
@@ -25,6 +27,10 @@ def fio(P, pts, rs, n=6): # haste ao longo de uma curva suave (Catmull-Rom)
     for i in range(1, len(a) - 2):
         for u in np.arange(n) / n: o.append(.5 * (2 * a[i] + (a[i + 1] - a[i - 1]) * u + (2 * a[i - 1] - 5 * a[i] + 4 * a[i + 1] - a[i + 2]) * u * u + (3 * a[i] - a[i - 1] - 3 * a[i + 1] + a[i + 2]) * u ** 3)); r.append(rs[i - 1] + (rs[i] - rs[i - 1]) * u)
     return linha(P, o + [a[-2]], r + [rs[-1]])
+def junto(d, P, pts, f, folga=1.6): # aplica f(d, P) só perto dos pontos: detalhe pequeno não precisa olhar o corpo inteiro
+    a = np.array(pts, np.float32); m = np.all((P > a.min(0) - folga) & (P < a.max(0) + folga), -1)
+    if m.any(): d[m] = f(d[m], P[m])
+    return d
 def caixa(P, c, m, r=0, g=None):
     q = P - v(*c)
     if g is not None: q = q @ rot(*g)
@@ -39,12 +45,16 @@ passo = lambda e0, e1, x: (lambda t: t * t * (3 - 2 * t))(np.clip((x - e0) / (e1
 # ---------- malha ----------
 def malha(f, lo, hi, h, corte=True):
     lo, hi = np.array(lo, float), np.array(hi, float); n = np.ceil((hi - lo) / h).astype(int) + 1; ax = [lo[i] + h * np.arange(n[i]) for i in range(3)]; D = np.empty(n, np.float32)
-    for i in range(0, n[0], 24): D[i:i + 24] = f(np.stack(np.meshgrid(ax[0][i:i + 24], ax[1], ax[2], indexing="ij"), -1).astype(np.float32))
+    def fatia(i): D[i:i + 12] = f(np.stack(np.meshgrid(ax[0][i:i + 12], ax[1], ax[2], indexing="ij"), -1).astype(np.float32))
+    with ThreadPoolExecutor(FIOS) as e: list(e.map(fatia, range(0, n[0], 12)))
     p, t, _, _ = measure.marching_cubes(D, 0, spacing=(h,) * 3, allow_degenerate=False); p = (p + lo).astype(np.float32); e = h * .7
     g = np.stack([f(p + e * np.eye(3, dtype=np.float32)[k]) - f(p - e * np.eye(3, dtype=np.float32)[k]) for k in range(3)], -1); g /= np.linalg.norm(g, axis=1, keepdims=True) + 1e-9
     a, b, c = p[t[:, 0]], p[t[:, 1]], p[t[:, 2]]
     if (np.cross(b - a, c - a) * g[t[:, 0]]).sum() < 0: t = t[:, ::-1]
     return p, g, t.astype(np.uint32)
+def inteiro(m): # joga fora as ilhas soltas: fica só o maior pedaço
+    from scipy.sparse import coo_matrix; from scipy.sparse.csgraph import connected_components
+    p, n, t = m; _, r = connected_components(coo_matrix((np.ones(len(t) * 2), (np.r_[t[:, 0], t[:, 1]], np.r_[t[:, 1], t[:, 2]])), (len(p),) * 2), directed=False); f = r == np.bincount(r).argmax(); novo = np.cumsum(f) - 1; return p[f], n[f], novo[t[f[t[:, 0]]]].astype(np.uint32)
 def enxuga(m, k): # menos triângulos onde a forma é lisa; as normais vêm da malha cheia
     import fast_simplification as fs; from scipy.spatial import cKDTree
     p, n, t = m; q, u = fs.simplify(p, t.astype(np.int32), target_reduction=1 - k, agg=3); _, i = cKDTree(p).query(q, k=4); s = n[i].mean(1); return q.astype(np.float32), s / (np.linalg.norm(s, axis=1, keepdims=True) + 1e-9), u.astype(np.uint32)
