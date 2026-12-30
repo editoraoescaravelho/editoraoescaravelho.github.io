@@ -28,6 +28,8 @@ const dir = trilhaBraco([
 ]);
 const esq = trilhaBraco([
   { em: 0, v: colE }, { em: 20.95, dura: 0.7, v: b([17, 77, 56], [-0.15, 0, 1], [-0.3, 0.95, -0.1], [0.8, -1, -0.3], P.aberta), arco: [2, 3, 2] }, { em: 22.6, dura: 0.9, v: colE },
+  // "uns amigos, gente muito boa": a palma aparece, como quem mostra que não é nada
+  { em: 32.75, dura: 0.75, v: b([20, 87, 55], [0.2, 0.25, 0.95], [-0.35, 0.9, -0.2], [0.8, -1, -0.3], P.aberta), arco: [2, 3, 3] }, { em: 34.0, dura: 0.5, v: b([21, 85.5, 56], [0.24, 0.15, 0.96], [-0.35, 0.92, -0.1], [0.8, -1, -0.3], mistoPose(P.aberta, P.solta, 0.35)) }, { em: 35.6, dura: 1.1, v: colE, arco: [1, 2, 4] },
   // "aqui perto, eu falei": a esquerda dele cruza e aponta para o lado
   { em: 40.55, dura: 0.6, v: b([9, 84, 60], [-0.93, 0.16, 0.3], [-0.1, -0.86, -0.4], [0.8, -1, -0.3], P.aponta), arco: [1, 4, 3] }, { em: 41.9, dura: 0.6, v: b([9.5, 83, 60], [-0.9, 0.1, 0.36], [-0.1, -0.86, -0.4], [0.8, -1, -0.3], P.aponta) }, { em: 43.1, dura: 0.95, v: colE, arco: [1, 3, 3] },
   { em: 46.6, dura: 0.8, v: b([9, 73.5, 59], [-0.66, -0.55, 0.42], [-0.4, -0.72, -0.55], [0.7, -1, -0.3], aperta) }, { em: 63.5, dura: 0.3, v: colE },
@@ -45,4 +47,4 @@ const atua = (t: number): Atuacao => {
   const r = Math.sin(t * 1.35), T = tronco(t), H = cabeca(t); // respiração curta: o peito mexe, a mão apoiada no joelho não
   return { tronco: [T[0] + 0.009 * r, T[1], T[2]], cabeca: [H[0] - 0.006 * r, H[1], H[2]], olhar: [olho(t), altura(t)], pisca: clamp(pisca(t)), aberto: 0.36, dir: dir(t), esq: esq(t), mic: t < 1.62 ? "mao" : "roupa" };
 };
-export const aVisita: Episodio = { atua, planos: { fresta, fogo, porta }, pecas: ["velho-colete", "velho-camisa", "velho-calcas", "velho-cabeca", "velho-cabelo", "velho-olho", "velho-palpebra", "velho-mao", "violao"], agitado: [[0.2, 1.5], [2, 3.7], [16.4, 17.2], [35.4, 38], [39.9, 40.8], [42.1, 43.2], [65, 66.2], [70.4, 70.95]] };
+export const aVisita: Episodio = { atua, planos: { fresta, fogo, porta }, pecas: ["velho-colete", "velho-camisa", "velho-calcas", "velho-cabeca", "velho-cabelo", "velho-olho", "velho-palpebra", "velho-mao", "violao"], agitado: [[52.7, 53.45], [31.9, 32.8], [0.2, 1.5], [2, 3.7], [16.4, 17.2], [35.4, 38], [39.9, 40.8], [42.1, 43.2], [65, 66.2], [70.4, 70.95]] };

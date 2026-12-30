@@ -98,3 +98,11 @@ Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no
 ## Som de sala para diálogo (`sfx/ouvir/`, 29/12/2026)
 
 Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no `LICENSE-NOTES.md` e no `LICENSES.md` da pasta: `sala-426767.ogg` (cMilan, https://freesound.org/people/cMilan/sounds/426767/) e `sala-329533.ogg` (leonelmail, https://freesound.org/people/leonelmail/sounds/329533/), silêncio gravado em apartamento; `door_open_01.ogg` (100 CC0 wood / metal SFX) e `sfx100v2_footstep_wood_01` a `04.ogg` (100 CC0 SFX #2).
+
+## A visita, "Identidade protegida" (30/12/2026)
+
+| Arquivo | Origem | Licença | Uso |
+| --- | --- | --- | --- |
+| `sfx/fogo/lareira.ogg` | "fireplace sound loop", https://opengameart.org/content/fireplace-sound-loop (licença conferida na página) | CC0 | o fogo do velho |
+| `musica/gemini/gemini-27-viola-harmonio-visita.mp3` | Gemini, conta do Mestre (`musica/gemini/CATALOGO.md`, nº 27) | uso do Mestre | trecho de 29,8 a 44,3 s, entrando em 45,0 s |
+| `depoimento/a-visita.wav` | mistura final de `scripts/depoimento/mixar.py` | O Escaravelho | som do vídeo (também usa `sfx/papel/cloth1.ogg`, `sfx/ouvir/wood_cracking_*.ogg` e `sfx/madeira/creak2.ogg`, já anotados acima) |

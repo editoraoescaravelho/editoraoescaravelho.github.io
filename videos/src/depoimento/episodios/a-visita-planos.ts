@@ -38,7 +38,7 @@ export const fresta = (le: (n: string) => Malha): Plano => {
 const sem2 = (s: number) => (s > 0 ? 21 : 34);
 
 /** Braço dito no mundo da cena, e não no corpo: serve para mão que encosta em outra pessoa. */
-const noMundo = (p: Pessoa, x: Braco): Braco => { p.no.updateMatrixWorld(true); const i = p.no.matrixWorld.clone().invert(), q = p.no.quaternion.clone().invert(), d = (a: V3): V3 => new THREE.Vector3(...a).applyQuaternion(q).toArray() as V3; return { punho: new THREE.Vector3(...x.punho).applyMatrix4(i).toArray() as V3, dedos: d(x.dedos), palma: d(x.palma), cotovelo: d(x.cotovelo), pose: x.pose }; };
+const noMundo = (p: Pessoa, x: Braco): Braco => { p.no.updateMatrixWorld(true); const i = p.no.matrixWorld.clone().invert(), q = p.no.quaternion.clone().invert(), d = (a: V3): V3 => new THREE.Vector3(...a).applyQuaternion(q).toArray() as V3; return { punho: new THREE.Vector3(...x.punho).applyMatrix4(i).toArray() as V3, dedos: d(x.dedos), palma: d(x.palma), cotovelo: d(x.cotovelo), pose: x.pose, livre: true }; };
 
 /** Plano 2: as mãos dele perto do fogo. Em "travei", tudo para, menos o fogo. */
 export const fogo = (le: (n: string) => Malha): Plano => {
