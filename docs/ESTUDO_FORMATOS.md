@@ -95,3 +95,4 @@ O Mestre cobrou que o estudo fosse aplicado de verdade. O erro nosso: depois de 
 
 **Como medir:** 5 episódios seguidos sem mexer na estrutura, com a régua da seção 6 (mediana de 150 views em 48 h; acima de 300 vira a série principal; abaixo de 150 encerra). Olhar o tempo médio primeiro: se ficar em 2 a 4 s, o problema está na primeira frase e no primeiro quadro.
 
+**30/12/2026:** o molde fechado da série, com a conferência ponto a ponto, está em `docs/series/FORMATO_DEPOIMENTO.md`. Nome da série: "Identidade protegida". A tabela acima continua valendo; mudou que o rosto fica apagado até a revelação, em todos os episódios.
