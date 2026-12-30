@@ -40,38 +40,111 @@ def cola(P, d, L): # encosta a linha na superfície, andando pelo gradiente
     for _ in range(12):
         g = np.stack([d(L + .05 * np.eye(3, dtype=np.float32)[k]) - d(L - .05 * np.eye(3, dtype=np.float32)[k]) for k in range(3)], -1); g /= np.linalg.norm(g, axis=1, keepdims=True) + 1e-9; L = L - d(L)[:, None] * g
     return L
-def olho(nome, iris, branco, pupila, veu=False): # globo de raio 1; o olhar é +z
+def olho(nome, iris, branco, pupila, veu=False, veias=False): # globo de raio 1; o olhar é +z
     p, n, t = malha(lambda P: bola(P, (0, 0, 0), 1), (-1.1,) * 3, (1.1,) * 3, .07); a = np.degrees(np.arccos(np.clip(p[:, 2], -1, 1))); c = tinta(p, branco); c[:, 3] = 0
-    pinta(c, 1 - passo(27, 29, a), "#2E2A1E"); pinta(c, 1 - passo(24.5, 26.5, a), iris); pinta(c, 1 - passo(10, 12, a), pupila)
+    if veias: f = np.arctan2(p[:, 1], p[:, 0]); pinta(c, .8 * passo(.93, .99, np.abs(np.sin(f * 5 + 1.1 * np.sin(a * .16) + .6 * np.sin(a * .43 + f * 3)))) * passo(33, 48, a), "#A8402F"); pinta(c, .5 * passo(58, 80, a), "#B0503C")
+    pinta(c, 1 - passo(27, 29, a), "#5A5138" if veias else "#2E2A1E"); pinta(c, 1 - passo(24.5, 26.5, a), iris); pinta(c, 1 - passo(10, 12, a), pupila)
     if veu: pinta(c, .75 * (1 - passo(25, 27, a)), "#E6E6D8")
     pinta(c, 1 - passo(4.6, 6.2, np.degrees(np.arccos(np.clip(p @ (np.array([-.24, .3, .92]) / np.linalg.norm([-.24, .3, .92])), -1, 1)))), "#FFF8E8", 255)
     grava(nome, (p, n, t, c, *rigido(p)))
 def palpebra(nome, pele, cilio): # casca que gira no eixo x: 0 aberta (cobre o alto do olho); a borda é o plano que passa pelo eixo
     f = lambda P: corta(corta(bola(P, (0, 0, 0), 1.2), -bola(P, (0, 0, 0), 1.05), 0), -P[..., 1] + 0, .06)
     p, n, t = malha(f, (-1.3, -.2, -1.3), (1.3, 1.3, 1.3), .07); c = tinta(p, pele); pinta(c, 1 - passo(.05, .13, p[:, 1]), cilio); grava(nome, (p, n, t, c, *rigido(p)))
+# ---------- a criatura: feia de propósito, pelo livro (pele amarela e murcha que mal cobre músculos e veias, olhos aguados, lábios pretos e retos, dentes muito brancos). Nada de cabeça chata nem parafuso ----------
+def torce(P): # rosto torto: um olho mais baixo que o outro, queixo puxado para um lado, crânio para o outro
+    x, y, z = P[..., 0], P[..., 1], P[..., 2]; g = passo(-1, 6, y) * passo(27, 19, y)
+    return np.stack([x - 1.0 * passo(9, 0, y) * passo(-9, -1, y) + .7 * passo(17, 29, y), y - .75 * np.tanh(x / 4) * g, z], -1).astype(np.float32)
+def feio_massa(Q):
+    S = esp(Q); d = ovo(Q, (0, 19.8, -1.8), (8.9, 9.6, 11.4)); d = une(d, ovo(Q, (3.2, 25.0, -.5), (5.6, 5.2, 8.0)), 2.5); d = tira(d, ovo(Q, (-4.6, 25.2, 7.8), (3.4, 2.9, 2.6)), 2.2)         # crânio com um calombo e um afundado
+    d = une(d, ovo(Q, (0, 11.6, 2.2), (6.7, 10.4, 7.9)), 3); d = une(d, caixa(Q, (0, 3.9, 3.6), (4.7, 2.5, 5.2), 2.2), 3.0); d = une(d, ovo(Q, (.2, 1.3, 8.2), (2.7, 2.2, 2.1)), 2.8)
+    d = une(d, linha(S, [(3.0, 10.9, 9.2), (6.0, 11.5, 7.9), (8.9, 12.8, 2.4)], [.8, 1.25, .8]), 1.7)                                                     # maçã: só osso
+    d = une(d, linha(S, [(0, 16.0, 10.5), (3.0, 16.9, 10.8), (6.7, 15.5, 7.9)], [1.35, 1.75, 1.25]), 1.5)                                                # testa pesada sobre os olhos
+    d = tira(d, ovo(S, (3.55, 13.5, 11.4), (2.95, 2.35, 3.2), (0, 12, -8)), 1.3); d = tira(d, ovo(Q, (-3.9, 12.6, 11.0), (2.4, 2.0, 2.6)), 1.4)              # órbitas fundas, a esquerda da tela mais caída
+    d = tira(d, ovo(S, (8.1, 6.6, 7.6), (2.7, 4.2, 3.7), (0, 30, 12)), 2.4); d = tira(d, ovo(S, (9.3, 17.4, 5.2), (2.0, 3.8, 3.8)), 2.2)
+    d = une(d, linha(Q, [(.1, 15.8, 10.3), (.75, 13.6, 11.5), (-.3, 11.6, 11.9), (-.25, 10.3, 12.5)], [.75, .95, .8, .85]), .9)                               # nariz quebrado
+    d = une(d, ovo(S, (1.35, 9.75, 11.3), (.75, .95, 1.2)), .7); d = tira(d, ovo(S, (.82, 9.15, 12.1), (.55, .85, .95), (18, 0, 0)), .35)
+    return une(d, ovo(Q, (0, 6.0, 8.3), (4.1, 2.9, 2.8)), 1.5)
+_mb = lambda x: 5.95 - .1 * x * x - .1 * x; _fe = lambda x: np.clip(1 - (np.abs(x) / 3.45) ** 2.4, 0, 1)                  # cantos para baixo: a boca é triste, não é sorriso
+BOCA_S = lambda x: _mb(x) + (.36 + .85 * np.exp(-((x + 1.75) / 1.1) ** 2)) * _fe(x)                                     # um lado do beiço repuxado mostra os dentes
+BOCA_I = lambda x: _mb(x) - (.34 + .28 * np.exp(-((x + 1.4) / 1.5) ** 2)) * _fe(x)
+def dentes(Q):
+    d = np.full(Q.shape[:-1], 9.0, np.float32); r = np.random.default_rng(5); x = -3.55
+    for k, l in enumerate((.72, .78, .84, .92, 1.05, 1.05, .9, .82, .76)):
+        c = x + l / 2; x += l; z = 10.35 - .15 * c * c; j = r.uniform(-.09, .09, 3); d = np.minimum(d, caixa(Q, (c, 6.85 - .1 * c * c - .1 * c + j[0], z + j[2]), (l * .5, 1.1, .5), .15, (0, 4 * c, 5 * j[1] * 6))); d = np.minimum(d, caixa(Q, (c + .1, 4.85 - .1 * c * c - .1 * c + j[1], z - .22 - j[2]), (l * .48, .95, .48), .14, (0, 4 * c, -5 * j[0] * 6)))
+    return d
+def feio_detalhe(Q, d):
+    S = esp(Q); x, y, z = Q[..., 0], Q[..., 1], Q[..., 2]
+    # músculo à vista por baixo da pele: da maçã à boca, o da mastigação e a têmpora
+    for a, b, r0, r1 in (((5.4, 11.0, 8.9), (3.5, 7.1, 10.2), .34, .26), ((6.6, 11.2, 7.9), (3.9, 6.0, 9.9), .38, .28), ((7.6, 11.4, 6.6), (4.3, 4.9, 9.2), .38, .26), ((8.4, 11.0, 4.6), (6.7, 2.2, 4.9), .55, .5), ((8.6, 11.0, 3.0), (7.0, 2.4, 3.0), .5, .45), ((3.2, 4.6, 9.9), (4.2, .8, 7.8), .36, .3)): d = une(d, haste(S, a, b, r0 * .85, r1 * .85), .8)
+    for k in range(4): d = une(d, haste(S, (8.0 - .1 * k, 13.6, 3.6 - 1.5 * k), (7.9 - .35 * abs(k - 1.5), 21.5 - .5 * k, 5.6 - 2.3 * k), .2, .08), .7)
+    for L in ([(-6.9, 17.6, 7.6), (-6.2, 20.0, 8.2), (-6.9, 22.4, 6.7), (-5.6, 25.4, 6.0)], [(-6.2, 20.0, 8.2), (-4.4, 21.8, 9.6), (-4.6, 24.0, 8.4)], [(1.2, 17.8, 11.2), (.6, 20.2, 10.9), (1.6, 22.6, 9.8), (1.0, 25.2, 7.8)], [(6.8, 18.2, 7.2), (6.0, 21.0, 7.9), (7.2, 23.4, 5.6)]): d = une(d, fio(Q, L, [.26] * (len(L) - 1) + [.1]), .5) # veias
+    # pele murcha: rugas fundas na testa, no canto do olho, do nariz à boca e em volta dos lábios
+    for i, h in enumerate((18.5, 19.6, 20.8, 22.1)): d = tira(d, fio(Q, [(-5.6, h - .5, 8.6 - .5 * i), (-2.6, h + .35, 11.0 - .5 * i), (.4, h - .25, 11.6 - .55 * i), (3.2, h + .4, 10.9 - .5 * i), (5.6, h - .2, 8.8 - .5 * i)], [.05, .17, .2, .17, .05]), .5)
+    d = tira(d, fio(S, [(1.7, 10.6, 11.4), (3.3, 8.6, 10.8), (4.2, 6.4, 9.7), (4.0, 3.6, 9.2)], [.16, .3, .26, .06]), .7); d = tira(d, haste(S, (.7, 16.2, 11.9), (.9, 18.6, 11.8), .24, .05), .5)
+    for a in (-1.5, -.6, .4, 1.3): d = tira(d, haste(S, (6.0, 13.6 + a * .3, 8.4), (8.0, 13.3 + a, 6.0), .17, .04), .4)
+    for k in range(3): d = tira(d, fio(S, [(1.8, 12.0 - .62 * k, 10.9), (3.6, 11.1 - .75 * k, 10.4), (5.7, 11.9 - .7 * k, 8.9)], [.06, .19, .05]), .4)       # bolsas dobradas
+    d = une(d, corta(bola(S, (3.5, 13.9, 8.75), 1.95), caixa(Q, (0, 11.35, 9), (9, 1.75, 4)), .2), .35)
+    for k in np.linspace(-3.0, 3.0, 11): z0 = 11.0 - .14 * k * k; d = tira(d, haste(Q, (k, BOCA_S(k) + .55, z0), (k * 1.1, BOCA_S(k) + 2.0, z0 + .1), .13, .03), .3); d = tira(d, haste(Q, (k, BOCA_I(k) - .55, z0 - .2), (k * 1.1, BOCA_I(k) - 1.9, z0 - .5), .13, .03), .3)
+    d = d + .085 * ruido(Q, 1.5, 3) * passo(3.2, 1.2, np.abs(y - 12) - 9) - .05 * np.abs(ruido(Q, 3.4, 8))
+    # boca: beiço seco e fino que não fecha sobre os dentes
+    bs, bi = BOCA_S(x), BOCA_I(x); fr = z > 6; ab = np.maximum(np.maximum(y - bs, bi - y), np.abs(x + .1) - 3.5) * .8; lab = np.maximum(np.abs(ab - .2) - .22, np.abs(d) - .3); d = np.where(fr, une(d, lab, .22), d); return np.where(fr, tira(d, np.maximum(ab, -d - 2.4), .12), d)
+def feio(P, fino=True):
+    Q = torce(P); d = feio_massa(Q); m = np.abs(d) < 2.6
+    if m.any(): d = d.copy(); d[m] = feio_detalhe(Q[m], d[m])
+    pe = pescoco(P); return une(d, np.maximum(pe, GOLA(P[..., 0]) - P[..., 1]), 1.4)
+GOLA = lambda x: -18.4 + .1 * x * x # a pele acaba na gola da camisa
+COSTURAS = [([(-8.2, 23.4, 3.6), (-6.2, 21.2, 8.0), (-4.6, 19.0, 10.2), (-4.4, 16.4, 10.6)], 9), ([(-4.9, 11.2, 9.6), (-5.6, 9.4, 8.8), (-6.0, 7.2, 8.2), (-4.9, 5.0, 9.0), (-3.6, 6.2, 9.8)], 9), ([(1.2, 26.8, 7.2), (3.8, 24.4, 8.8), (5.6, 21.6, 8.6), (8.2, 19.8, 5.0)], 9), ([(8.8, 9.6, 3.6), (6.9, 6.0, 7.0), (4.6, 3.2, 9.0), (2.0, 2.2, 10.4), (-.6, .4, 10.6)], 10), ([(-8, -3.2, 0), (-4, -4.6, 4), (0, -5.2, 4), (4, -4.2, 4), (8, -2.6, 0)], 10)]
+def curva(L, n): # polilinha suave com n pontos
+    a = np.array(L, float); from scipy.interpolate import CubicSpline; u = np.r_[0, np.cumsum(np.linalg.norm(np.diff(a, axis=0), axis=1))]; return CubicSpline(u, a)(np.linspace(0, u[-1], n))
+def emendas(d): # cicatriz saltada e linha grossa por cima, atravessando de lado a lado
+    C, T = [], []; r = np.random.default_rng(2)
+    for L, n in COSTURAS:
+        c = cola(None, d, curva(L, 26)); C.append(c)
+        for u in np.linspace(.05, .95, n) * 25:
+            i = min(int(u), 24); q = c[i] + (c[i + 1] - c[i]) * (u - i); e = c[i + 1] - c[i]; e /= np.linalg.norm(e); g = np.array([d(q[None] + .1 * k) - d(q[None] - .1 * k) for k in np.eye(3, dtype=np.float32)])[:, 0]; g /= np.linalg.norm(g); a = np.cross(e, g); a = a / np.linalg.norm(a) + e * r.uniform(-.35, .35); t = r.uniform(.75, 1.15); p2 = cola(None, d, np.array([q - a * t, q + a * t])); T.append((p2[0], q + g * .34, p2[1]))
+    return C, T
 def cabelo_criatura(P):
-    """Liso e comprido, repartido no meio: casca em volta do crânio, aberta na frente, com sulcos de mecha."""
-    x, y, z = P[..., 0], P[..., 1], P[..., 2]; zc = -2.4; th = np.abs(np.arctan2(x, z - zc)); lado = np.sign(x)
-    alto = np.clip((31.9 - y) / 12.0, 0, 1); R = np.where(y > 19.9, np.sqrt(np.clip(1 - ((y - 19.9) / 12.0) ** 2, 0, 1)), 1.0); des = np.clip((14 - y) / 30, 0, 1)
-    rx = 10.9 - .9 * des; rz = 13.0 - 4.4 * passo(16, -4, y); rr = np.sqrt((x / rx) ** 2 + ((z - zc) / rz) ** 2); casca = np.where(y > 19.9, ovo(P, (0, 19.9, zc), (10.9, 12.0, 13.0)), (rr - 1) * np.minimum(rx, rz))
-    casca = np.maximum(casca, -(casca + 3.6))                                                     # oca
-    abre = np.radians(np.interp(y, [-18, -4, 6, 14, 20, 24, 26.5, 28.4, 30.5], [40, 47, 55, 60, 57, 47, 33, 12, 0])) + .035 * np.sin(y * .55 + lado * 1.3)
-    d = corta(casca, (abre - th) * 9.5, 1.6)
-    ponta = -17.5 + 3.2 * np.sin(th * 7 + lado) + 1.6 * np.sin(th * 17); d = corta(d, ponta - y, 1.4)
-    f = th * 13 + .5 * np.sin(y * .16 + lado) ; sul = .5 * np.abs(np.sin(f)) ** .7 + .22 * np.abs(np.sin(f * 2.7 + 1)) ; d = d - (sul - .45) * passo(31.5, 25, y) * 1.05
-    m1 = fio(P, [(2.0, 30.6, 4.4), (5.4, 27.2, 8.4), (8.0, 21.0, 8.8), (8.7, 13.0, 8.6), (8.0, 5.0, 9.4), (7.0, -1.5, 9.4)], [.3, .8, .95, .85, .6, .1]); m2 = fio(P, [(-1.6, 30.8, 4.0), (-5.6, 27.0, 8.0), (-9.2, 18.0, 7.2), (-9.4, 6.0, 7.8), (-8.4, -5.0, 8.4)], [.3, .8, 1.0, .8, .1])
-    return une(une(d, m1, 1.0), m2, 1.0)
-def criatura():
-    q = dict(cranio=9.0, queixada=5.3, sobrolho=1.5, cova=2.8, boca=.3); d = lambda P: une(rosto(P, q), pescoco(P), 1.8); p, n, t = malha(d, (-12.5, -20, -14.5), (12.5, 31.5, 14.5), .15); S = np.abs(p) * [1, 0, 0] + p * [0, 1, 1]; c = tinta(p, "#E3CB8E")
-    pinta(c, .55 * passo(1.5, -.6, ovo(S, (3.6, 13.6, 10.0), (2.6, 2.2, 3))), "#8C7A5E"); pinta(c, .35 * passo(1.4, -1, ovo(S, (7.2, 7.4, 7.6), (2.6, 3.6, 3.2))), "#A88D5C")
-    lab = np.minimum(linha(S, [(0, 6.75, 11.25), (1.5, 6.75, 10.95), (3.0, 6.2, 9.7)], [.5, .46, .16]), linha(S, [(0, 5.5, 11.1), (1.5, 5.55, 10.8), (2.9, 6.0, 9.6)], [.62, .52, .14])); pinta(c, passo(.22, .02, lab), "#3A2226"); pinta(c, passo(.1, 0, linha(S, [(0, 6.2, 11.4), (1.6, 6.22, 11.05), (3.2, 6.05, 9.8)], [.1, .1, .06])), "#160C0E")
-    sob = linha(S, [(1.5, 17.9, 11.3), (3.4, 17.9, 10.9), (6.4, 16.3, 8.6)], [.5, .42, .1]); pinta(c, passo(.2, .02, sob), "#2A211C")
-    pinta(c, passo(.35, .1, np.abs(p[:, 0]) * 0 + linha(S, [(1.9, 13.2, 11.0), (3.6, 12.55, 10.6), (5.3, 13.5, 9.4)], [.05] * 3)) * .7, "#8A5A48") # beira avermelhada do olho
-    for L, k in (([(-6.6, 20.0, 9), (-3.6, 21.6, 11), (0, 21.0, 12), (3.4, 22.2, 11), (6.4, 21.0, 9)], 9), ([(7.6, 12.6, 6), (6.6, 9.4, 8), (6.2, 6, 8), (5.2, 2.6, 8)], 7), ([(-8, -3.0, 0), (-4, -4.4, 4), (0, -4.8, 4), (4, -4.2, 4), (8, -2.8, 0)], 9)):
-        L = np.array([np.interp(np.linspace(0, len(L) - 1, 17), range(len(L)), [a[i] for a in L]) for i in range(3)]).T; pontos(c, p, cola(p, d, L), n=k)
+    """Preto, comprido e ralo: mechas sebosas de tamanho desigual, falhas por onde o couro aparece, fios soltos na silhueta."""
+    x, y, z = P[..., 0], P[..., 1], P[..., 2]; zc = -2.4; an = np.arctan2(x, z - zc); th = np.abs(an); lado = np.sign(x)
+    alto = 19.6; des = np.clip((14 - y) / 30, 0, 1); rx = 10.3 - .4 * des; rz = 12.6 - 4.0 * passo(16, -4, y); rr = np.sqrt((x / rx) ** 2 + ((z - zc) / rz) ** 2); casca = np.where(y > alto, une(ovo(P, (-.4, alto, zc), (10.3, 11.0, 12.6)), ovo(P, (2.6, 25.4, -.8), (6.8, 6.2, 9.0)), 2), (rr - 1) * np.minimum(rx, rz)); casca = np.maximum(casca, -(casca + 3.2))
+    abre = np.radians(np.interp(y, [-18, -4, 6, 14, 20, 24, 27, 29, 31], [46, 52, 60, 66, 66, 60, 50, 30, 6])) + .035 * np.sin(y * .55 + lado * 1.3) + .02 * np.sin(y * 1.3 + 2 * lado)
+    d = corta(casca, (abre - th) * 9.5, 1.2); f = an * 8.5 + .9 * np.sin(y * .13 + 1.7 * lado) + .3 * np.sin(y * .41); m = np.abs(np.sin(f)); i = np.floor(f / np.pi); s = lambda k: np.abs(np.sin(i * 12.9898 + k) * 43758.5453) % 1
+    fim = -14.0 - 6.0 * s(1.3); d = corta(d, fim - y, .6) + passo(fim + 11, fim - .5, y) * (1.7 + 3.4 * (1 - m) ** .8)                                       # cada mecha termina numa altura
+    sul = 1.0 * (1 - m ** .55) + .35 * np.abs(np.sin(f * 3.1 + i)); d = d + sul * passo(31, 25, y) * 1.15 - .35; d = d + 2.6 * passo(12, -14, y) * (1 - m) ** 1.1; d = d + .5 * ruido(P, .32, 4) * passo(24, 31, y)
+    for L, R in (([(-.6, 30.4, 4.6), (-3.4, 28.0, 9.6), (-5.4, 22.4, 11.2), (-6.4, 16.4, 11.0), (-7.4, 9.0, 10.4), (-6.8, 2.0, 11.0), (-7.4, -4.0, 10.8)], [.3, .62, .6, .5, .42, .3, .06]), ([(.4, 30.6, 4.4), (4.8, 28.2, 8.6), (7.8, 22.0, 9.6), (8.9, 13.0, 9.0), (8.0, 4.0, 9.8), (8.8, -5.0, 9.0), (8.2, -11.0, 9.0)], [.3, .8, .8, .7, .55, .4, .08]), ([(-1.4, 30.6, 4.0), (-6.0, 27.4, 7.6), (-9.0, 19.0, 7.8), (-9.8, 7.0, 7.8), (-9.0, -6.0, 8.6), (-9.8, -13.0, 8.4)], [.3, .8, .9, .75, .5, .08]), ([(1.4, 30.4, 4.8), (1.9, 27.6, 9.0), (3.4, 23.2, 11.4), (3.0, 19.4, 12.3)], [.2, .3, .24, .05]), ([(-1.0, 30.6, 4.6), (-1.6, 27.0, 9.6), (-.6, 22.6, 11.9), (-1.2, 18.6, 12.6)], [.2, .26, .2, .05])): d = junto(d, P, curva(L, 12), lambda a, q: une(a, fio(q, L, R), .5))
+    r = np.random.default_rng(11)
+    for k in range(18): # fios soltos
+        a = r.uniform(-2.9, 2.9); y0 = r.uniform(14, 29); R0 = np.sqrt(max(0, 1 - ((max(y0, alto) - alto) / 11.5) ** 2)); u = np.array([np.sin(a) * 10.4, 0, np.cos(a) * 12.2]); 
+        if np.cos(a) > .45: continue
+        fora = r.uniform(1.0, 2.6); q = [(u[0] * R0 * .96, y0, zc + u[2] * R0 * .96), (u[0] * (R0 + .12) + np.sign(u[0]) * fora * .6, y0 - 4, zc + u[2] * (R0 + .1)), (u[0] * 1.02 + np.sign(u[0]) * fora, y0 - 11, zc + u[2] * .9), (u[0] * 1.0 + np.sign(u[0]) * fora * r.uniform(.2, 1.2), y0 - r.uniform(16, 24), zc + u[2] * .8)]; d = junto(d, P, curva(q, 12), lambda a, b: une(a, fio(b, q, [.26, .24, .2, .06], 4), .2))
+    return d
+def criatura_cabeca(h=.15):
+    d0 = feio; C, T = emendas(d0); C = [c.astype(np.float32) for c in C]
+    def mapa(G): # distância à peça mais próxima; cada peça só olha a própria vizinhança
+        def g(P):
+            d = np.full(P.shape[:-1], 9.0, np.float32)
+            for L, R in G: junto(d, P, L, lambda a, q: np.minimum(a, linha(q, L, R)))
+            return d
+        return g
+    cic = mapa([(c[i:i + 6], [.3] * 6) for c in C for i in range(0, 21, 5)]); sulco = mapa([(c[i:i + 6], [.09] * 6) for c in C for i in range(0, 21, 5)]); lin = mapa([(np.array(t, np.float32), [.12, .15, .12]) for t in T]); cx = [np.array([c.min(0) - 1.6, c.max(0) + 1.6]) for c in C]
+    def f(P):
+        d = d0(P); m = np.abs(d) < 1.2; m &= np.any([np.all((P > a) & (P < b), -1) for a, b in cx], 0)
+        if m.any(): q = P[m]; e = une(d[m], cic(q), .55); e = tira(e, sulco(q), .15); d[m] = np.minimum(e, lin(q))
+        return np.minimum(d, dentes(torce(P)))
+    p, n, t = malha(f, (-12.5, -20, -14.5), (12.5, 32.5, 14.5), h); Q = torce(p); S = np.abs(Q) * [1, 0, 0] + Q * [0, 1, 1]; x, y, z = Q.T; c = tinta(p, "#D9BE78")
+    # pedaços de gente diferente: a testa mais cinza, uma face mais escura
+    pinta(c, .55 * passo(.5, -.5, y - np.interp(x, [-9, -6.2, -4.6, 1, 9], [23.2, 21.4, 19.2, 40, 40])) * 0 + .6 * passo(-.4, .4, y - np.interp(x, [0, 1.2, 3.8, 5.6, 8.2, 12], [29, 26.8, 24.4, 21.6, 19.8, 17])) * (x > 0), "#A9A67C"); pinta(c, .5 * passo(.4, -.4, np.maximum(-x - 9, np.maximum(x + 3.7, np.maximum(4.9 - y, y - 11.6)))) * (z > 4), "#C08F5A"); pinta(c, .5 * passo(-.3, .3, np.interp(x, [-6, -.6, 2, 4.6, 6.9, 9], [-9, .4, 2.2, 3.2, 6, 9.6]) - y) * (z > 2) * (y > -3), "#B7A070")
+    pinta(c, .8 * passo(1.7, -.8, ovo(S, (3.6, 13.3, 10.2), (2.9, 2.5, 3.2))), "#7A5B48"); pinta(c, .45 * passo(1.4, -1, ovo(S, (7.4, 7.0, 7.4), (2.6, 3.9, 3.4))), "#8F6F42"); pinta(c, .4 * passo(.8, -.3, ovo(S, (0, 9.6, 12.6), (1.7, 1.3, 1.5))), "#A5603F")
+    pinta(c, .5 * passo(.25, .75, ruido(p, .9, 21)), "#B98F4E"); pinta(c, .5 * passo(.62, .95, ruido(p, 2.2, 5)), "#8A7A48")                                                     # manchas
+    for L in ([(-6.9, 17.6, 7.6), (-6.2, 20.0, 8.2), (-6.9, 22.4, 6.7), (-5.6, 25.4, 6.0)], [(-6.2, 20.0, 8.2), (-4.4, 21.8, 9.6), (-4.6, 24.0, 8.4)], [(1.2, 17.8, 11.2), (.6, 20.2, 10.9), (1.6, 22.6, 9.8), (1.0, 25.2, 7.8)], [(6.8, 18.2, 7.2), (6.0, 21.0, 7.9), (7.2, 23.4, 5.6)]): pinta(c, .7 * passo(.6, .3, fio(Q, L, [.15] * len(L))), "#6F7A58")
+    pinta(c, .85 * passo(.4, .1, linha(S, [(1.75, 13.2, 10.9), (3.6, 12.3, 10.6), (5.4, 13.4, 9.3)], [.1] * 3)), "#9A3F30")                                                    # beira vermelha do olho
+    for k, (a, b, q) in enumerate(((1.5, 5.6, .5), )): e = np.abs(y - (17.1 - .1 * (S[:, 0] - 3) ** 2)); pinta(c, .75 * passo(.5, .15, e) * (S[:, 0] > 1.3) * (S[:, 0] < 6.6) * (z > 7) * passo(-.1, .35, ruido(p, 3.2, 9) + .25), "#3A2C20") # sobrancelha falhada
+    bs, bi = BOCA_S(x), BOCA_I(x); ab = np.maximum(np.maximum(y - bs, bi - y), np.abs(x + .1) - 3.5) * .8; pinta(c, passo(.62, .42, ab) * (z > 7), "#1D1514"); de = dentes(Q); pinta(c, passo(.09, .03, de), "#FBF6E6"); pinta(c, passo(.09, .03, de) * passo(.55, .1, np.minimum(np.abs(y - 6.0), 9)) * .0, "#D8C48E"); pinta(c, passo(.09, .03, de) * .7 * np.maximum(passo(.35, .75, y - bs + .6), passo(.35, .75, bi - y + .6)), "#8E4A44")
+    pinta(c, .9 * passo(1.0, .5, p[:, 1] - GOLA(p[:, 0])), "#7A5F3C"); ci = cic(p); pinta(c, .85 * passo(.5, .0, ci), "#8C4A3A"); pinta(c, passo(.09, .03, lin(p)), "#17100E")
     grava("criatura-cabeca", (p, n, t, c, *rigido(p)))
-    p, n, t = enxuga(malha(cabelo_criatura, (-15.5, -19, -15), (15.5, 34, 13.5), .24), .5); c = tinta(p, "#2B2622"); pinta(c, .55 * passo(.75, 1, np.abs(np.sin(np.abs(np.arctan2(p[:, 0], p[:, 2] + 2.4)) * 13 + .5 * np.sin(p[:, 1] * .16 + np.sign(p[:, 0]))))), "#574C40"); o, w = rigido(p); o[:, 1] = 1; u = passo(6, -14, p[:, 1]); w[:, 0] = 1 - u; w[:, 1] = u; grava("criatura-cabelo", (p, n, t, c, o, w), ["cabeca", "peito"])
-    olho("criatura-olho", "#B8B48E", "#E9E2C4", "#1A1712"); palpebra("criatura-palpebra", "#CDB47C", "#3A2A20")
+def criatura_cabelo(h=.2):
+    p, n, t = enxuga(inteiro(malha(cabelo_criatura, (-15.5, -22, -17), (15.5, 34, 14.5), h)), .5); c = tinta(p, "#1F1C1A"); fz = np.arctan2(p[:, 0], p[:, 2] + 2.4) * 8.5 + .9 * np.sin(p[:, 1] * .13 + 1.7 * np.sign(p[:, 0])) + .3 * np.sin(p[:, 1] * .41); pinta(c, .6 * passo(.86, 1, np.abs(np.sin(fz))), "#4E473E"); o, w = rigido(p); o[:, 1] = 1; u = passo(6, -14, p[:, 1]); w[:, 0] = 1 - u; w[:, 1] = u; grava("criatura-cabelo", (p, n, t, c, o, w), ["cabeca", "peito"])
+def criatura_olho(): olho("criatura-olho", "#BDB58A", "#E2D6A6", "#241D15", veias=True); palpebra("criatura-palpebra", "#B79A62", "#4A2A20")
 # ---------- o velho De Lacey: calvo no alto, cabelo prateado até o ombro, barba, olhos velados ----------
 def cabelo_velho(P):
     x, y, z = P[..., 0], P[..., 1], P[..., 2]; zc = -2.4; th = np.abs(np.arctan2(x, z - zc)); lado = np.sign(x)

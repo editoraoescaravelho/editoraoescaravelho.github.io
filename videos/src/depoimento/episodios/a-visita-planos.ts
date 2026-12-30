@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { MACIO, clamp, lerp, sorteio } from "../../anuncios/krakatit/base";
-import { numero, trilhaBraco, vetor } from "../estudio";
+import { atuacaoHumana, vidaMao, viva } from "../movimento";
 import type { Plano } from "../filme";
 import type { Braco, V3 } from "../gente3d";
 import { POSES as P, mistoPose } from "../mao3d";
@@ -26,10 +26,10 @@ export const fresta = (le: (n: string) => Malha): Plano => {
     const r = sorteio(sem2(sinal)); for (let i = 0; i < 9; i++) { const x0 = sinal * (18.5 + i * 2.6 + r() * 1.4), o: [number, number][] = [], w = 0.16 + 0.2 * r(), fa = r() * 6; for (let j = 0; j <= 30; j++) o.push([x0 + 0.7 * Math.sin(j * 0.22 + fa), -60 + j * 4]); f([...o, ...o.slice().reverse().map(([x, y]) => [x + w, y] as [number, number])], "#133A31", 0.04); }
   }
   s.cena.add(tabuas);
-  const cab = vetor([[0, [0.2, 0.05, 0.05]], [7.2, [0.16, 0.0, 0.03], 1.6], [9.2, [0.05, 0.3, -0.05], 1.4], [11.6, [0.16, 0.12, 0.04], 1.6]]), joelhoD = b([-17, 77, 47], [0.2, -0.22, 0.95], [0.1, -0.97, -0.2], [-0.8, -1, -0.3], P.solta), joelhoE = b([18, 77, 46], [-0.2, -0.22, 0.95], [-0.1, -0.97, -0.2], [0.8, -1, -0.3], P.solta);
-  const dir = trilhaBraco([{ em: 0, v: joelhoD }, { em: 7.4, dura: 0.9, v: b([-16, 80.5, 48], [0.16, -0.06, 0.98], [0.1, -0.98, -0.06], [-0.8, -1, -0.3], P.aberta), arco: [0, 1, 0] }, { em: 9.6, dura: 1.0, v: joelhoD }]);
+  const joelhoD = b([-17, 77, 47], [0.2, -0.22, 0.95], [0.1, -0.97, -0.2], [-0.8, -1, -0.3], P.solta), joelhoE = b([18, 77, 46], [-0.2, -0.22, 0.95], [-0.1, -0.97, -0.2], [0.8, -1, -0.3], P.solta);
+  const corpo = atuacaoHumana({ dura: 14, tronco: [[0, [0.1, 0, 0]], [7.4, [0.13, 0.02, 0.02], 1.8], [9.4, [0.07, 0.05, -0.01], 1.6], [11.8, [0.12, 0.02, 0.01], 1.8]], cabeca: [[0, [0.2, 0.05, 0.05]], [7.2, [0.16, 0.0, 0.03], 1.8], [9.2, [0.05, 0.3, -0.05], 1.5], [11.6, [0.16, 0.12, 0.04], 1.8]], dir: [{ em: 0, v: joelhoD }, { em: 7.4, dura: 1.0, v: b([-16, 80.5, 48], [0.16, -0.06, 0.98], [0.1, -0.98, -0.06], [-0.8, -1, -0.3], P.aberta), arco: [0, 1, 0] }, { em: 9.7, dura: 1.2, v: joelhoD }], esq: [{ em: 0, v: joelhoE }] });
   return { cena: s.cena, camera: s.camera, poe: (t, u) => {
-    s.brilho(t); v.poeCorpo({ tronco: [0.1 + 0.008 * Math.sin(t * 1.5), 0, 0], cabeca: cab(t), olhar: [0.25, -0.05], pisca: Math.max(0, 1 - Math.abs(t - 8.3) / 0.1, 1 - Math.abs(t - 11.2) / 0.1), aberto: 0.2 }); v.braco("d", dir(t)); v.braco("e", joelhoE);
+    s.brilho(t); const k0 = corpo(t); v.poeCorpo({ ...k0, olhar: [0.25, -0.05], pisca: Math.max(0, 1 - Math.abs(t - 8.3) / 0.1, 1 - Math.abs(t - 11.2) / 0.1), aberto: 0.2 }); v.braco("d", k0.dir); v.braco("e", k0.esq);
     // a câmera chega perto da fresta e, em "ele era cego", vai ao rosto dele
     const k = MACIO(clamp(u / 4.4)), z = MACIO(clamp((t - 9.3) / 1.5)), de: V3 = [lerp(lerp(4, 6, k), 22, z), lerp(100, 116, z), lerp(lerp(430, 385, k), 268, z)], para: V3 = [lerp(lerp(4, 12, k), 32, z), lerp(98, 126, z), 0]; poeCam(s.camera, de, para, 26);
     const d = lerp(lerp(64, 59, k), 46, z), f = new THREE.Vector3(para[0] - de[0], para[1] - de[1], para[2] - de[2]).normalize(); tabuas.position.set(de[0] + f.x * d, de[1] + f.y * d, de[2] + f.z * d); tabuas.lookAt(...de); tabuas.scale.setScalar(0.42);
@@ -44,12 +44,14 @@ const noMundo = (p: Pessoa, x: Braco): Braco => { p.no.updateMatrixWorld(true); 
 export const fogo = (le: (n: string) => Malha): Plano => {
   const s = criaSala(le, { revela: [-120, 2, 14], alvo: [-20, 70, 20], lado: 90, alcance: 104 }), c = criaPessoa(FICHAS.criatura, le, { corpo: s.corpo, pano: s.pano }); s.velho.no.visible = false; s.fogo.no.scale.set(1.25, 1.95, 1); c.no.position.set(48, 0, 52); c.no.rotation.y = -2.1; s.cena.add(c.no); c.cabeca.visible = false;
   const TRAVA = 24.3, D = (p: V3, pose: Braco["pose"], dz = 0): Braco => ({ punho: p, dedos: [-0.86, 0.36 + dz, -0.36], palma: [-0.42, -0.62, -0.66], cotovelo: [0.2, -1, 0.5], pose });
-  const mexe = (t: number, f: number) => mistoPose(P.aberta, P.solta, (j) => 0.5 + 0.42 * Math.sin(Math.min(t, TRAVA) * 2.3 - j * 0.55 + f));
-  const chega = numero([[0, 1], [23.3, 0, 1.25]]), fecha = numero([[0, 0], [28.7, 1, 2.2]]);
+  // as mãos procuram o calor cada uma no seu tempo; em "travei" ficam presas no ar (só um resto de tremor) e, aos poucos, se fecham
+  const vd = vidaMao(1.3), ve = vidaMao(4.1), chegaD = viva(30, [[0, 1], [23.2, 0, 1.5], [26.6, 0.22, 2.4]]), chegaE = viva(30, [[0, 1], [23.6, 0, 1.6], [27.0, 0.18, 2.4]]), fechaD = viva(30, [[0, 0], [28.6, 1, 2.6]], "dedo"), fechaE = viva(30, [[0, 0], [29.0, 1, 2.6]], "dedo"), solta = viva(30, [[0, 1], [TRAVA + 0.5, 0.16, 0.7]], "dedo"), curva = viva(30, [[0, 0.24], [23.4, 0.33, 1.8], [27.2, 0.37, 2.4]], "tronco");
+  // o tempo das mãos anda devagar depois do susto, sem parar de uma vez
+  const rel = (t: number) => (t < TRAVA ? t : TRAVA + 0.35 * (1 - Math.exp(-(t - TRAVA) / 0.35)) + 0.12 * (t - TRAVA));
   return { cena: s.cena, camera: s.camera, poe: (t, u) => {
-    s.brilho(t); const e = chega(t), k = fecha(t), h = Math.min(t, TRAVA), o = 0.7 * Math.sin(h * 1.5); c.poeCorpo({ tronco: [0.34, 0, 0] });
-    const fim = (f: number) => mistoPose(mexe(t, f), P.agarra, k * 0.55);
-    c.braco("d", noMundo(c, D([-8 + 16 * e, 80 + o - 5 * e - 3 * k, -4 + 6 * e], fim(0)))); c.braco("e", noMundo(c, D([-2 + 16 * e, 77 + o * 0.8 - 5 * e - 3 * k, 24 + 6 * e], fim(1.4), -0.04)));
+    s.brilho(t); const h = rel(t) * 1.35, q = 0.35 + 0.65 * solta(t); c.poeCorpo({ tronco: [curva(t) + 0.012 * Math.sin(t * 1.7), 0.015 * Math.sin(t * 0.6), 0.01 * Math.sin(t * 0.8 + 1)] });
+    const p = (v: typeof vd, f: number, k: number) => v.dedos(mistoPose(mistoPose(P.aberta, P.solta, 0.45 + f), P.agarra, k * 0.55), h, 1.25 * q), treme = (f: number) => 0.09 * (1 - solta(t)) * Math.sin(t * 37 + f), e = chegaD(t), g = chegaE(t), a = vd.deriva(h, 1.3 * q), o = ve.deriva(h, 1.3 * q), kd = fechaD(t), ke = fechaE(t);
+    c.braco("d", noMundo(c, D([-8 + 16 * e + a[0], 80 - 5 * e - 3 * kd + a[1] + treme(0), -4 + 6 * e + a[2]], p(vd, 0, kd), 0.03 * a[1]))); c.braco("e", noMundo(c, D([5 + 16 * g + o[0], 68.5 - 5 * g - 3 * ke + o[1] + treme(2), 24 + 6 * g + o[2]], p(ve, 0.1, ke), -0.04 + 0.03 * o[1])));
     const z = MACIO(clamp(u / 7)); poeCam(s.camera, [lerp(-8, -12, z), lerp(83, 82, z), lerp(192, 166, z)], [lerp(-27, -27, z), lerp(81, 80, z), 0], 26);
   } };
 };
@@ -76,7 +78,8 @@ export const porta = (le: (n: string) => Malha): Plano => {
   const pes = PASSOS.map((em, i) => { const g = new THREE.Group(), x = [-25, -13.5, 9, 20.5][i], q = (o: [number, number][], y: number, cor: string) => { const m = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(o.map((a) => new THREE.Vector2(...a)))), basico(cor)); m.rotation.x = -Math.PI / 2; m.position.y = y; g.add(m); }; q([...new THREE.SplineCurve([[4.4, 0], [5.4, -10], [6.0, -26], [5.2, -48], [6.2, -80], [9.6, -124]].map((a) => new THREE.Vector2(...(a as [number, number])))).getPoints(40).map((v) => [v.x, v.y] as [number, number]), ...new THREE.SplineCurve([[-6.4, -124], [-4.4, -80], [-3.6, -48], [-5.2, -26], [-5.4, -10], [-4.4, 0]].map((a) => new THREE.Vector2(...(a as [number, number])))).getPoints(40).map((v) => [v.x, v.y] as [number, number])], 0.07, "#0B211C"); const f = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape([[-4.4, 0], [4.4, 0], [4.7, 4], [-4.7, 4]].map((a) => new THREE.Vector2(...(a as [number, number]))))), basico("#0B211C")); f.position.z = -3; g.add(f); p.add(g); return { g, x, em, lado: i < 2 ? -1 : 1 }; });
   s.fogo.no.scale.set(1.15, 1.5, 1); p.position.x = LX; s.cena.add(p);
   // as mãos: a do velho no meio, a direita da criatura por baixo e a esquerda por cima
-  const ap = numero([[0, 0], [53.35, 1, 0.75], [57.3, 1], [58.6, 1.12, 0.9]]), vCab = vetor([[0, [0.1, 0, 0]], [60.2, [0.02, 0.0, 0.05], 0.8], [61.5, [-0.05, 0.06, -0.03], 0.7], [62.7, [0.05, -0.03, 0.05], 0.7]]);
+  const apD = viva(64, [[0, 0], [53.2, 1, 0.8], [54.5, 0.9, 0.7], [56.35, 1.1, 0.6], [57.3, 1.16, 0.6], [58.6, 1.25, 0.9]]), apE = viva(64, [[0, 0], [53.45, 1, 0.8], [54.8, 0.9, 0.7], [56.5, 1.08, 0.6], [57.45, 1.14, 0.6], [58.7, 1.22, 0.9]]), puxa = viva(64, [[0, 0], [53.7, 0.6, 0.8], [55.0, 0, 1.0], [56.4, 0.8, 0.6], [57.3, 0.3, 0.6], [58.0, 1.2, 0.7], [59.2, 0.7, 0.9]]), vm = vidaMao(2.2), vv_ = vidaMao(5.5), X0 = 59, joe = [b([-17, 77, 47], [0.2, -0.22, 0.95], [0.1, -0.97, -0.2], [-0.8, -1, -0.3], P.solta), b([18, 77, 46], [-0.2, -0.22, 0.95], [-0.1, -0.97, -0.2], [0.8, -1, -0.3], P.solta)];
+  const espanto = atuacaoHumana({ dura: 5, tronco: [[0, [0.12, 0, 0]], [1.3, [0.08, 0.02, 0.01], 1.2], [2.7, [0.03, -0.02, -0.01], 1.2], [3.9, [0.1, 0, 0.01], 1.2]], cabeca: [[0, [0.1, 0, 0]], [1.3, [0.02, 0.0, 0.06], 1.0], [2.5, [-0.07, 0.08, -0.03], 0.9], [3.7, [0.05, -0.03, 0.05], 1.0]], dir: [{ em: 0, v: joe[0] }], esq: [{ em: 0, v: joe[1] }] });
   const fino = mistoPose(P.aberta, P.solta, 0.4);
   return { cena: s.cena, camera: s.camera, poe: (t) => {
     s.brilho(t, 1, t < ROSTO ? 46 : 120); const naPorta = t < MAOS, rosto = t >= ROSTO; p.visible = naPorta;
@@ -85,15 +88,15 @@ export const porta = (le: (n: string) => Malha): Plano => {
     v.no.scale.setScalar(0.78); v.no.position.set(rosto ? 8 : OX + 47, 0, rosto ? 10 : 6); v.no.rotation.y = rosto ? -0.2 : -1.25; cad.position.set(v.no.position.x, -10, v.no.position.z); cad.rotation.y = v.no.rotation.y; c.no.visible = !rosto;
         s.luz.revela.position.set(...((rosto ? [-110, 34, 74] : [OX - 34, 46, 190]) as V3)); s.luz.revela.target.position.x = OX;
     if (!rosto) {
-      c.no.position.set(OX - 66, 6, 26); c.no.rotation.y = 1.42; const a = ap(t), j = clamp(a), sob = 0.5 * Math.sin(t * 2.1), X = OX - 2, Y = 82 + sob * j, Z = 22, treme = 0.16 * Math.sin(t * 31) * clamp((t - 57) / 0.6);
-      v.poeCorpo({ tronco: [0.2, 0, 0] }); c.poeCorpo({ tronco: [0.3, 0, 0] });
-      v.braco("d", noMundo(v, { punho: [X + 11, Y - 0.4, Z], dedos: [-1, -0.03, 0.02], palma: [0, -1, 0.08], cotovelo: [0.3, -1, 0.4], pose: mistoPose(fino, P.aberta, 0.8 * j) })); v.braco("e", noMundo(v, { punho: [OX + 30, 60, 44], dedos: [-0.8, -0.3, 0.4], palma: [0, -1, 0], cotovelo: [0.5, -1, 0.5], pose: P.solta }));
+      c.no.position.set(OX - 66, 6, 26); c.no.rotation.y = 1.42; const a = apD(t), ae = apE(t), j = clamp(a), je = clamp(ae), dv = vm.deriva(t * 1.2, 0.45), pu = puxa(t), X = OX - 2 - 1.5 * pu + dv[0] * j, Y = 82 + (dv[1] + 0.9 * pu) * j, Z = 22 + dv[2] * j, treme = 0.16 * Math.sin(t * 31) * clamp((t - 57) / 0.6);
+      v.poeCorpo({ tronco: [0.18 + 0.02 * pu + 0.01 * Math.sin(t * 1.6), 0, 0] }); c.poeCorpo({ tronco: [0.24 + 0.07 * j + 0.025 * pu + 0.012 * Math.sin(t * 2.4), 0, 0] });
+      v.braco("d", noMundo(v, { punho: [X + 11, Y - 0.4, Z], dedos: [-1, -0.03, 0.02], palma: [0, -1, 0.08], cotovelo: [0.3, -1, 0.4], pose: vv_.dedos(mistoPose(fino, P.aberta, 0.8 * j), t, 0.6 * (1 - 0.8 * j)) })); v.braco("e", noMundo(v, { punho: [OX + 30, 60, 44], dedos: [-0.8, -0.3, 0.4], palma: [0, -1, 0], cotovelo: [0.5, -1, 0.5], pose: P.solta }));
       // a direita ampara por baixo, com o polegar do lado de cá; a esquerda cobre: a mão do velho some no meio das duas
       const A = APERTO; c.braco("d", noMundo(c, { punho: [X + A.d[0] - 24 * (1 - j), Y + A.d[1] - 10 * (1 - j) + treme, Z + A.d[2] + 3 * (1 - j)], dedos: A.dd, palma: A.dp, cotovelo: [-0.4, -1, 0.5], pose: mistoPose(P.aberta, P.agarra, A.dk * a) }));
-      c.braco("e", noMundo(c, { punho: [X + A.e[0] - 34 * (1 - j), Y + A.e[1] + 15 * (1 - j) + treme, Z + A.e[2] - 4 * (1 - j)], dedos: A.ed, palma: A.ep, cotovelo: [-0.6, -0.5, -0.6], pose: mistoPose(P.aberta, P.agarra, A.ek * a) }));
+      c.braco("e", noMundo(c, { punho: [X + A.e[0] - 34 * (1 - je), Y + A.e[1] + 15 * (1 - je) + treme, Z + A.e[2] - 4 * (1 - je)], dedos: A.ed, palma: A.ep, cotovelo: [-0.6, -0.5, -0.6], pose: mistoPose(P.aberta, P.agarra, A.ek * ae) }));
       const u = MACIO(clamp((t - MAOS) / 7)); poeCam(s.camera, [OX + lerp(5, 1, u), lerp(90, 88, u), lerp(160, 143, u)], [OX + lerp(-6, -4, u), lerp(82, 81, u), 10], 26);
     } else {
-      v.poeCorpo({ tronco: [0.12 + 0.01 * Math.sin(t * 1.6), 0, 0], cabeca: vCab(t), olhar: [0.32, 0.1], pisca: Math.max(0, 1 - Math.abs(t - 61.1) / 0.1), aberto: 0.42 }); v.braco("d", b([-17, 77, 47], [0.2, -0.22, 0.95], [0.1, -0.97, -0.2], [-0.8, -1, -0.3], P.solta)); v.braco("e", b([18, 77, 46], [-0.2, -0.22, 0.95], [-0.1, -0.97, -0.2], [0.8, -1, -0.3], P.solta));
+const k0 = espanto(t - X0); v.poeCorpo({ ...k0, olhar: [0.32, 0.1], pisca: Math.max(0, 1 - Math.abs(t - 61.1) / 0.1), aberto: 0.42 }); v.braco("d", k0.dir); v.braco("e", k0.esq);
       const u = MACIO(clamp((t - ROSTO) / 4)); poeCam(s.camera, [lerp(-4, -2, u), lerp(121, 122, u), lerp(196, 166, u)], [lerp(8, 8, u), lerp(131, 131, u), 0], 26);
     }
   } };

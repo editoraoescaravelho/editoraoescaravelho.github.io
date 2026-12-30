@@ -10,11 +10,24 @@ export const mistoV = (a: V3, b: V3, k: number): V3 => [lerp(a[0], b[0], k), ler
 /** Onde a mão está (punho), para onde vão os dedos, para onde olha a palma, para onde aponta o cotovelo e a forma dos dedos. */
 export type Braco = { punho: V3; dedos: V3; palma: V3; cotovelo: V3; pose: Pose; livre?: boolean };
 export type Medida = { cotovelo: number; flexao: number; desvio: number; giro: number; falta: number };
-export type Ficha = { nome: string; escalaMao: number; ombro: V3; braco: number; antebraco: number; manga: { cor: string; raio: [number, number, number]; sobra: number; remendo?: string }; cabeca: V3; olhos: { x: number; y: number; z: number; r: number; cai: number }; pecas: string[]; cabelo?: boolean };
+export type Ficha = { nome: string; escalaMao: number; ombro: V3; braco: number; antebraco: number; manga: { cor: string; raio: [number, number, number]; sobra: number; remendo?: string }; cabeca: V3; olhos: { x: number; y: number; z: number; r: number; cai: number; torto?: { y: number; r: [number, number]; palpebra: [number, number] } }; pecas: string[]; cabelo?: boolean };
 
 const PIVO: V3 = [0, 66, -8], N = 72, M = 44;
 const osso2 = (m: Malha, mat: THREE.Material) => {
   const a = new THREE.Bone(), b = new THREE.Bone(); a.add(b); return { a, b, monta: (p: V3) => { b.position.set(...p); const s = new THREE.SkinnedMesh(m.geo, mat); s.add(a); s.updateMatrixWorld(true); s.bind(new THREE.Skeleton([a, b])); s.castShadow = s.receiveShadow = true; s.frustumCulled = false; return s; } };
+};
+const suave = (a: number, b: number, x: number) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+/** Ossos do corpo vestido, calculados pela posição de cada ponto: quadril parado, lombar, peito, as duas clavículas e os dois joelhos. É a coluna que tira a cara de bloco. */
+const ALTO = 30; // o peito dobra 30 cm acima do quadril
+const corpoComColuna = (m: Malha, mat: THREE.Material) => {
+  const g = m.geo.clone(), p = g.attributes.position, V = p.count, id = new Uint8Array(V * 4), w = new Float32Array(V * 4);
+  for (let i = 0; i < V; i++) {
+    const x = p.getX(i), y = p.getY(i), z = p.getZ(i), a = suave(60, 86, y), b = suave(84, 114, y), l = x < 0 ? 0 : 1, c = suave(8, 22, Math.abs(x)) * suave(98, 122, y), j = (1 - a) * suave(4, 40, z) * suave(16, 58, y);
+    if (y < 80) { id.set([0, 1, 2, 5 + l], i * 4); w.set([(1 - a) - j, a * (1 - b), a * b, j], i * 4); } else { id.set([0, 1, 2, 3 + l], i * 4); w.set([1 - a, a * (1 - b), a * b * (1 - c), a * b * c], i * 4); }
+  }
+  g.setAttribute("skinIndex", new THREE.BufferAttribute(id, 4)); g.setAttribute("skinWeight", new THREE.BufferAttribute(w, 4));
+  const o = Array.from({ length: 7 }, () => new THREE.Bone()), [q, lo, pe, cd, ce, jd, je] = o; q.add(lo, jd, je); lo.add(pe); pe.add(cd, ce); lo.position.set(...PIVO); pe.position.set(0, ALTO, 0);
+  const s = new THREE.SkinnedMesh(g, mat); s.add(q); s.updateMatrixWorld(true); s.bind(new THREE.Skeleton(o)); s.castShadow = s.receiveShadow = true; s.frustumCulled = false; return { s, lo, pe, clav: [cd, ce], joe: [jd, je] };
 };
 const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
 
@@ -49,19 +62,22 @@ const criaManga = (f: Ficha, lado: number, mat: THREE.Material) => {
 };
 
 export const criaPessoa = (f: Ficha, le: (n: string) => Malha, mats: { corpo: THREE.Material; pano: THREE.Material }) => {
-  const no = new THREE.Group(), peito = new THREE.Group(), cabeca = new THREE.Group(), rosto = new THREE.Group(), ossos: THREE.Bone[] = []; no.add(peito); peito.position.set(...PIVO);
-  for (const n of f.pecas) { const o = osso2(le(n), mats.corpo), s = o.monta(PIVO); s.geometry = s.geometry.clone(); const ib = s.geometry.attributes.position as THREE.BufferAttribute; void ib; no.add(s); s.skeleton.boneInverses[1].makeTranslation(-PIVO[0], -PIVO[1], -PIVO[2]); ossos.push(o.b); }
+  const no = new THREE.Group(), lombar = new THREE.Group(), peito = new THREE.Group(), cabeca = new THREE.Group(), rosto = new THREE.Group(); no.add(lombar); lombar.position.set(...PIVO); lombar.add(peito); peito.position.set(0, ALTO, 0);
+  const ossos = f.pecas.map((n) => { const c = corpoComColuna(le(n), mats.corpo); no.add(c.s); return c; });
+  /** ponto dito no corpo em repouso → onde ele está com o tronco nesta pose */
+  const noPeito = (v: THREE.Vector3) => v.sub(new THREE.Vector3(PIVO[0], PIVO[1] + ALTO, PIVO[2])).applyQuaternion(peito.quaternion).add(peito.position).applyQuaternion(lombar.quaternion).add(lombar.position);
   // a cabeça gira na base do pescoço
-  cabeca.position.set(f.cabeca[0] - PIVO[0], f.cabeca[1] - 8 - PIVO[1], f.cabeca[2] - 3 - PIVO[2]); peito.add(cabeca); rosto.position.set(0, 8, 3); cabeca.add(rosto);
+  cabeca.position.set(f.cabeca[0] - PIVO[0], f.cabeca[1] - 8 - PIVO[1] - ALTO, f.cabeca[2] - 3 - PIVO[2]); peito.add(cabeca); rosto.position.set(0, 8, 3); cabeca.add(rosto);
   const poe = (n: string, pai: THREE.Object3D) => { const s = new THREE.Mesh(le(n).geo, mats.corpo); s.castShadow = s.receiveShadow = true; s.frustumCulled = false; pai.add(s); return s; };
-  poe(`${f.nome}-cabeca`, rosto);
+  // pescoço: a base fica no peito e só o alto vai com a cabeça
+  const nuca = (() => { const m = le(`${f.nome}-cabeca`), g = m.geo.clone(), p = g.attributes.position, id = new Uint8Array(p.count * 4), w = new Float32Array(p.count * 4), a = new THREE.Bone(), b = new THREE.Bone(); a.add(b); for (let i = 0; i < p.count; i++) { const k = suave(1.5, -13, p.getY(i)); id.set([0, 1, 0, 0], i * 4); w.set([1 - k, k, 0, 0], i * 4); } g.setAttribute("skinIndex", new THREE.BufferAttribute(id, 4)); g.setAttribute("skinWeight", new THREE.BufferAttribute(w, 4)); b.position.set(0, -8, -3); const s = new THREE.SkinnedMesh(g, mats.corpo); s.add(a); s.updateMatrixWorld(true); s.bind(new THREE.Skeleton([a, b])); s.castShadow = s.receiveShadow = true; s.frustumCulled = false; rosto.add(s); return b; })();
   let mecha: THREE.Bone | null = null; if (f.cabelo !== false) { const h = osso2(le(`${f.nome}-cabelo`), mats.corpo), s = h.monta([0, 6, -3]); s.skeleton.boneInverses[1].makeTranslation(0, -6, 3); rosto.add(s); mecha = h.b; }
-  const olhos = [-1, 1].map((l) => { const g = new THREE.Group(); g.position.set(l * f.olhos.x, f.olhos.y, f.olhos.z); g.scale.setScalar(f.olhos.r); g.rotation.z = l * -f.olhos.cai; rosto.add(g); return { g, globo: poe(`${f.nome}-olho`, g), palpebra: poe(`${f.nome}-palpebra`, g) }; });
+  const olhos = [-1, 1].map((l) => { const g = new THREE.Group(), to = f.olhos.torto, i = l < 0 ? 0 : 1; g.position.set(l * f.olhos.x, f.olhos.y + l * (to?.y ?? 0), f.olhos.z); g.scale.setScalar(to?.r[i] ?? f.olhos.r); g.rotation.z = l * -f.olhos.cai; rosto.add(g); return { g, globo: poe(`${f.nome}-olho`, g), palpebra: poe(`${f.nome}-palpebra`, g), cai: to?.palpebra[i] ?? 0 }; });
   const mm = le(`${f.nome}-mao`), maos: Record<"d" | "e", Mao> = { d: criaMao(mm, "d", mats.corpo, f.escalaMao), e: criaMao(mm, "e", mats.corpo, f.escalaMao) }; no.add(maos.d.no, maos.e.no);
   const mangas = { d: criaManga(f, 1, mats.pano), e: criaManga(f, -1, mats.pano) }; no.add(mangas.d.malha, mangas.e.malha);
-  const medida: Record<"d" | "e", Medida> = { d: {} as Medida, e: {} as Medida }, juntas = {} as Record<string, THREE.Vector3>;
+  const medida: Record<"d" | "e", Medida> = { d: {} as Medida, e: {} as Medida }, juntas = {} as Record<string, THREE.Vector3>, sobe = { d: [0, 0], e: [0, 0] };
   const braco = (l: "d" | "e", b: Braco) => { // a direita DELE fica à esquerda da tela (x < 0)
-    const s = l === "d" ? -1 : 1, S = vv([s * f.ombro[0], f.ombro[1] - PIVO[1], f.ombro[2] - PIVO[2]]).applyQuaternion(peito.quaternion).add(peito.position), W = vv(b.punho), d = W.clone().sub(S), alc = f.braco + f.antebraco - 0.4, falta = Math.max(0, d.length() - alc);
+    const s = l === "d" ? -1 : 1, S = noPeito(vv([s * f.ombro[0], f.ombro[1] + sobe[l][0], f.ombro[2] + sobe[l][1]])), W = vv(b.punho), d = W.clone().sub(S), alc = f.braco + f.antebraco - 0.4, falta = Math.max(0, d.length() - alc);
     if (falta) W.addScaledVector(d.clone().normalize(), -falta); const D = W.clone().sub(S), L = D.length(), u = D.clone().normalize(), x = (f.braco ** 2 - f.antebraco ** 2 + L * L) / (2 * L), h = Math.sqrt(Math.max(0, f.braco ** 2 - x * x)), p = vv(b.cotovelo); p.addScaledVector(u, -p.dot(u)).normalize(); const E = S.clone().addScaledVector(u, x).addScaledVector(p, h);
     const base = (Y: THREE.Vector3, Z: THREE.Vector3) => { const y = Y.clone().normalize(), z = Z.clone().addScaledVector(y, -Z.dot(y)).normalize(); return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3().crossVectors(y, z), y, z)); };
     const F = W.clone().sub(E), qH = base(vv(b.dedos), vv(b.palma)), qF = base(F, new THREE.Vector3(0, 0, 1).applyQuaternion(qH)), loc = qF.clone().invert().multiply(qH), m = maos[l]; if (l === "e") loc.set(loc.x, -loc.y, -loc.z, loc.w);
@@ -71,12 +87,15 @@ export const criaPessoa = (f: Ficha, le: (n: string) => Malha, mats: { corpo: TH
     medida[l] = { cotovelo: 180 - g * Math.acos(clamp(E.clone().sub(S).normalize().dot(eixo), -1, 1)), flexao: g * Math.atan2(dd.z, dd.y), desvio: g * Math.atan2(dd.x, dd.y), giro: g * Math.atan2(new THREE.Vector3().crossVectors(ref, zf).dot(eixo) * -s, ref.dot(zf)), falta };
     juntas[`om${l}`] = S; juntas[`co${l}`] = E; juntas[`pu${l}`] = W;
   };
-  /** curva e giro do tronco; cabeça [x: baixa o queixo, y: vira, z: tomba]; olhar [lado, altura]; pisca 0 aberto a 1 fechado */
-  const poeCorpo = (o: { tronco?: V3; cabeca?: V3; olhar?: [number, number]; pisca?: number; aberto?: number }) => {
-    const [a, b, c] = o.tronco ?? [0, 0, 0]; peito.rotation.set(a, b, c); ossos.forEach((x) => x.quaternion.copy(peito.quaternion)); const h = o.cabeca ?? [0, 0, 0]; cabeca.rotation.set(h[0], h[1], h[2], "YXZ"); if (mecha) mecha.rotation.set(-(h[0] + a) * 0.55, -h[1] * 0.25, -(h[2] + c) * 0.7);
-    const ab = o.aberto ?? 0.34; olhos.forEach((x) => { x.globo.rotation.set(-(o.olhar?.[1] ?? 0), o.olhar?.[0] ?? 0, 0); x.palpebra.rotation.x = lerp(-ab, 0.62, o.pisca ?? 0) + (o.olhar?.[1] ?? 0) * -0.5; });
+  /** ombros: [quantos cm sobe, quantos vai para a frente] do direito e do esquerdo (vale para o próximo braço posto); joelhos: cm para o lado;
+   *  curva e giro do tronco; cabeça [x: baixa o queixo, y: vira, z: tomba]; olhar [lado, altura]; pisca 0 aberto a 1 fechado */
+  const poeCorpo = (o: { tronco?: V3; cabeca?: V3; olhar?: [number, number]; pisca?: number; aberto?: number; ombros?: [number, number][]; lombar?: V3; joelhos?: [number, number] }) => {
+    [sobe.d, sobe.e] = o.ombros ?? [[0, 0], [0, 0]];
+    const [a, b, c] = o.tronco ?? [0, 0, 0], lb = o.lombar ?? [a * 0.6, b * 0.45, c * 0.6], jo = o.joelhos ?? [0, 0]; lombar.rotation.set(...lb); peito.quaternion.copy(lombar.quaternion).invert().multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(a, b, c)));
+    ossos.forEach((x) => { x.lo.quaternion.copy(lombar.quaternion); x.pe.quaternion.copy(peito.quaternion); x.clav[0].position.set(0, ...(sobe.d as [number, number])); x.clav[1].position.set(0, ...(sobe.e as [number, number])); x.joe.forEach((j, i) => j.position.set(jo[i], 0, 0)); }); const h = o.cabeca ?? [0, 0, 0]; cabeca.rotation.set(h[0], h[1], h[2], "YXZ"); nuca.quaternion.copy(cabeca.quaternion).invert(); if (mecha) mecha.rotation.set(-(h[0] + a) * 0.55, -h[1] * 0.25, -(h[2] + c) * 0.7);
+    const ab = o.aberto ?? 0.34; olhos.forEach((x) => { x.globo.rotation.set(-(o.olhar?.[1] ?? 0), o.olhar?.[0] ?? 0, 0); x.palpebra.rotation.x = lerp(-ab + x.cai, 0.62, o.pisca ?? 0) + (o.olhar?.[1] ?? 0) * -0.5; });
   };
   poeCorpo({});
-  return { no, peito, cabeca, rosto, maos, mangas, braco, poeCorpo, medida, juntas, olhos };
+  return { no, lombar, peito, noPeito, cabeca, rosto, maos, mangas, braco, poeCorpo, medida, juntas, olhos };
 };
 export type Pessoa = ReturnType<typeof criaPessoa>;
