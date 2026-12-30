@@ -950,14 +950,22 @@
     "pausa": 0.75
    },
    {
-    "voz": "almoco-bloco-viagem-t2",
+    "voz": "almoco-bloco-lepra-t7",
     "de": "viagem",
-    "pausa": 0.8
+    "pausa": 0.8,
+    "ganho": 0
    },
    {
-    "voz": "almoco-bloco-viagem-t2",
+    "voz": "almoco-bloco-lepra-t7",
+    "de": "lepra",
+    "pausa": 0.45,
+    "ganho": -2
+   },
+   {
+    "voz": "almoco-bloco-lepra-t7",
     "de": "fim",
-    "pausa": 0.6
+    "pausa": 0.7,
+    "ganho": 2.5
    },
    {
     "voz": "depo-assinas-2",

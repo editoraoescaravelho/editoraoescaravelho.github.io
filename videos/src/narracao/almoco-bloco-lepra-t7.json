@@ -1,0 +1,226 @@
+{
+ "arquivo": "audio/voz/almoco-bloco-lepra-t7.mp3",
+ "duracao": 11.729,
+ "voz": "5KSbcg11yf6suPHGjMBH",
+ "modelo": "eleven_v4",
+ "marca": "947ee617a24d",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "viagem",
+   "inicio": 0.218,
+   "fim": 3.84,
+   "palavras": [
+    0,
+    12
+   ],
+   "corte": [
+    0.0,
+    3.934
+   ]
+  },
+  {
+   "id": "lepra",
+   "inicio": 4.318,
+   "fim": 9.122,
+   "palavras": [
+    12,
+    28
+   ],
+   "corte": [
+    3.934,
+    8.9
+   ]
+  },
+  {
+   "id": "fim",
+   "inicio": 9.195,
+   "fim": 11.762,
+   "palavras": [
+    28,
+    35
+   ],
+   "corte": [
+    8.9,
+    11.729
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Depois",
+   "inicio": 0.218,
+   "fim": 0.4
+  },
+  {
+   "t": "ele",
+   "inicio": 0.52,
+   "fim": 0.64
+  },
+  {
+   "t": "quis",
+   "inicio": 0.72,
+   "fim": 0.8
+  },
+  {
+   "t": "ir",
+   "inicio": 0.88,
+   "fim": 0.96
+  },
+  {
+   "t": "pro",
+   "inicio": 1.0,
+   "fim": 1.04
+  },
+  {
+   "t": "Egito,",
+   "inicio": 1.12,
+   "fim": 1.84
+  },
+  {
+   "t": "ver",
+   "inicio": 1.92,
+   "fim": 2.0
+  },
+  {
+   "t": "umas",
+   "inicio": 2.12,
+   "fim": 2.24
+  },
+  {
+   "t": "ruínas,",
+   "inicio": 2.32,
+   "fim": 3.12
+  },
+  {
+   "t": "e",
+   "inicio": 3.16,
+   "fim": 3.2
+  },
+  {
+   "t": "eu",
+   "inicio": 3.28,
+   "fim": 3.36
+  },
+  {
+   "t": "paguei.",
+   "inicio": 3.467,
+   "fim": 3.84
+  },
+  {
+   "t": "E",
+   "inicio": 4.318,
+   "fim": 4.322
+  },
+  {
+   "t": "enquanto",
+   "inicio": 4.442,
+   "fim": 4.802
+  },
+  {
+   "t": "eu",
+   "inicio": 4.842,
+   "fim": 4.882
+  },
+  {
+   "t": "separava",
+   "inicio": 4.962,
+   "fim": 5.282
+  },
+  {
+   "t": "o",
+   "inicio": 5.322,
+   "fim": 5.362
+  },
+  {
+   "t": "dinheiro",
+   "inicio": 5.442,
+   "fim": 5.682
+  },
+  {
+   "t": "eu",
+   "inicio": 5.722,
+   "fim": 5.762
+  },
+  {
+   "t": "pensei",
+   "inicio": 5.842,
+   "fim": 6.162
+  },
+  {
+   "t": "assim...",
+   "inicio": 6.242,
+   "fim": 6.722
+  },
+  {
+   "t": "tomara",
+   "inicio": 6.882,
+   "fim": 7.282
+  },
+  {
+   "t": "que",
+   "inicio": 7.362,
+   "fim": 7.442
+  },
+  {
+   "t": "pegue",
+   "inicio": 7.522,
+   "fim": 7.682
+  },
+  {
+   "t": "uma",
+   "inicio": 7.762,
+   "fim": 7.842
+  },
+  {
+   "t": "lepra",
+   "inicio": 8.002,
+   "fim": 8.322
+  },
+  {
+   "t": "por",
+   "inicio": 8.402,
+   "fim": 8.482
+  },
+  {
+   "t": "lá.",
+   "inicio": 8.562,
+   "fim": 9.122
+  },
+  {
+   "t": "E",
+   "inicio": 9.195,
+   "fim": 9.202
+  },
+  {
+   "t": "ele",
+   "inicio": 9.282,
+   "fim": 9.442
+  },
+  {
+   "t": "na",
+   "inicio": 9.522,
+   "fim": 9.602
+  },
+  {
+   "t": "minha",
+   "inicio": 9.642,
+   "fim": 9.922
+  },
+  {
+   "t": "frente,",
+   "inicio": 10.002,
+   "fim": 10.562
+  },
+  {
+   "t": "me",
+   "inicio": 10.602,
+   "fim": 10.642
+  },
+  {
+   "t": "agradecendo.",
+   "inicio": 10.722,
+   "fim": 11.762
+  }
+ ]
+}

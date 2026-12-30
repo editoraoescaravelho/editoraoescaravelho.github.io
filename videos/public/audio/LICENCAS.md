@@ -105,4 +105,5 @@ Mesmo banco (https://github.com/Robj1925/free-sfx-library), CC0 1.0 conferida no
 | --- | --- | --- | --- |
 | `sfx/fogo/lareira.ogg` | "fireplace sound loop", https://opengameart.org/content/fireplace-sound-loop (licença conferida na página) | CC0 | o fogo do velho |
 | `musica/gemini/gemini-27-viola-harmonio-visita.mp3` | Gemini, conta do Mestre (`musica/gemini/CATALOGO.md`, nº 27) | uso do Mestre | trecho de 29,8 a 44,3 s, entrando em 45,0 s |
+| `musica/gemini/gemini-04-violoncelo-drone-reflexao.mp3` | Gemini, conta do Mestre (`musica/gemini/CATALOGO.md`, nº 04) | uso do Mestre | O almoço (episódio 2): do começo da faixa, entrando em 20,6 s |
 | `depoimento/a-visita.wav` | mistura final de `scripts/depoimento/mixar.py` | O Escaravelho | som do vídeo (também usa `sfx/papel/cloth1.ogg`, `sfx/ouvir/wood_cracking_*.ogg` e `sfx/madeira/creak2.ogg`, já anotados acima) |
