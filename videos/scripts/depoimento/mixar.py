@@ -23,7 +23,7 @@ RECEITAS = {"a-visita": dict(
     ],
     toques=[("sfx/papel/cloth1.ogg", 1.0, -10), ("sfx/ouvir/wood_cracking_*.ogg", 3.4, -13), ("sfx/juri/dishes_03.ogg", 10.25, -12), ("sfx/juri/dishes_01.ogg", 13.3, -13), ("sfx/juri/dishes_03.ogg", 15.25, -9), ("sfx/juri/dishes_01.ogg", 16.2, -10), ("sfx/juri/dishes_03.ogg", 18.2, -12),
             ("sfx/papel/cloth1.ogg", 21.3, -13), ("sfx/madeira/creak2.ogg", 26.75, -16), ("sfx/juri/dishes_01.ogg", 34.05, -9), ("sfx/anuncio/ceramica-1.ogg", 42.15, -16),
-            ("sfx/juri/paper_01.ogg", "viagem.11+0.15", -9), ("sfx/juri/paper_03.ogg", "lepra.3-0.14", -10), ("sfx/juri/paper_01.ogg", "lepra.5f-0.05", -10), ("sfx/juri/paper_03.ogg", "lepra.13+0.02", -6), ("sfx/papel/cloth1.ogg", "lepra.15-0.12", -14), ("sfx/ouvir/wood_cracking_*.ogg", "assina.0-0.13", -10)],
+            ("sfx/juri/paper_01.ogg", "viagem.11+0.4", -9), ("sfx/juri/paper_03.ogg", "lepra.5f-1.1", -14), ("sfx/juri/paper_01.ogg", "lepra.5f-0.05", -10), ("sfx/juri/paper_03.ogg", "lepra.8-0.05", -14), ("sfx/juri/paper_03.ogg", "lepra.13+0.18", -6), ("sfx/papel/cloth1.ogg", "lepra.15-0.12", -14), ("sfx/ouvir/wood_cracking_*.ogg", "assina.0-0.13", -10)],
     confere=[(15, 18), (24, 26.5), (31, 33.4), (36, 42), (42.7, 44), ("lepra.2", "lepra.15")])}
 def le(p):
     x = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True).stdout; return np.frombuffer(x, np.float32).reshape(-1, 2).astype(float)

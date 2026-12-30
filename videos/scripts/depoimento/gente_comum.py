@@ -54,8 +54,14 @@ def amigo_cabelo():
     f = lambda P: np.minimum(np.minimum(une(cabelo_curto(P, JOVEM, vol=1.0, topete=1.0, onda=.8, fio_=8.0), cost(P), .5), big(P)), sobrancelha(P, .7)); grava_pelo("amigo-cabelo", pelo("amigo-cabelo", f, "#4A2F1E", "#7A5232"))
 def filho_olho(): olho("filho-olho", "#7C9A86", "#F6EEDC", "#22201A"); palpebra("filho-palpebra", "#E6AB84", "#7A4A34")
 # ---------- roupa de cidade: as mesmas medidas do corpo da série, mais estreitas (o corpo de 2,40 m é o da criatura) ----------
+def ombro_de_gente(p):
+    """O corpo da série nasceu da criatura (2,40 m): ombro alto, redondo, encostado na orelha. Aqui ele desce da nuca para fora, estreita e recua: aparece pescoço e o ombro faz canto."""
+    x, y, z = p[:, 0], p[:, 1], p[:, 2]; t = passo(92, 126, y); fora = passo(7, 21, np.abs(x)); q = p.copy()
+    q[:, 0] = x * (1 - .05 * t); q[:, 1] = y - t * (3.0 + 2.0 * fora); q[:, 2] = z - t * 1.6 + .10 * t * np.minimum(z + 4, 0) * -1.0; return q
+def veste(p, n): # aplica a mudança de corpo e vira as normais junto
+    e = .05; J = np.stack([(ombro_de_gente(p + d) - ombro_de_gente(p - d)) / (2 * e) for d in np.eye(3) * e], 2); m = np.linalg.solve(np.transpose(J, (0, 2, 1)), n[:, :, None])[:, :, 0]; return ombro_de_gente(p), m / np.linalg.norm(m, axis=1, keepdims=True)
 def estreito(nome, f, lo, hi, h, cor, pint, k, lx): # duro() com a largura do corpo encolhida
-    p, n, t = enxuga(malha(f, lo, hi, h), k); p[:, 0] *= lx; n[:, 0] /= lx; n /= np.linalg.norm(n, axis=1, keepdims=True); c = tinta(p, cor); pint and pint(c, p / v(lx, 1, 1)); o = np.zeros((len(p), 4), np.uint8); w = np.zeros((len(p), 4), np.float32); w[:, 0] = 1; grava(nome, (p, n, t, c, o, w), ["quadril", "peito"])
+    p, n, t = enxuga(malha(f, lo, hi, h), k); p[:, 0] *= lx; n[:, 0] /= lx; n /= np.linalg.norm(n, axis=1, keepdims=True); c = tinta(p, cor); pint and pint(c, p / v(lx, 1, 1)); p, n = veste(p, n); o = np.zeros((len(p), 4), np.uint8); w = np.zeros((len(p), 4), np.float32); w[:, 0] = 1; grava(nome, (p, n, t, c, o, w), ["quadril", "peito"])
 def colarinho(P, alto=141.5): # camisa engomada: colarinho em pé com as pontas viradas
     d = np.maximum(tronco(P, -.2), 90 - P[..., 1]); g = haste(P, (0, 126, -1.0), (0, alto + 3, .9), 9.4, 7.6); g = np.maximum(g, P[..., 1] - alto - .16 * P[..., 2]); d = une(d, g, 1.5); d = np.maximum(d, -haste(P, (0, 139.5, .1), (0, 152, 2), 7.4, 6.9))
     S = esp(P); aba = caixa(S, (3.6, alto - 1.6, 8.6), (2.3, 2.0, .35), .3, (-10, 26, 24)); return une(d, aba, .3)
@@ -100,7 +106,7 @@ def garfo(P): # dentes para +y, origem onde os dedos seguram (cabo), costas da c
     for i in (-1.5, -.5, .5, 1.5): d = np.minimum(d, haste(q, (i * .62, 8.2, 0), (i * .62, 12.6, 0), .19, .11))
     return d
 def faca(P):
-    x, y, z = P[..., 0], P[..., 1], P[..., 2]; d = caixa(P, (0, -4, 0), (.55, 4.2, .42), .4); l = np.maximum(np.maximum(np.abs(z) - .09, np.abs(x + .1) - .95 + .5 * passo(9, 13.4, y)), np.maximum(-y, y - 13.4)); return une(d, l, .25)
+    x, y, z = P[..., 0], P[..., 1], P[..., 2]; d = caixa(P, (0, -5.9, 0), (.55, 6.1, .42), .4); l = np.maximum(np.maximum(np.abs(z) - .09, np.abs(x + .1) - .95 + .5 * passo(9, 13.4, y)), np.maximum(-y, y - 13.4)); return une(d, l, .25)
 def monte(P, c, r, amp, esc, sem): return ovo(P, c, r) - amp * ruido(P, esc, sem) - amp * .6 * ruido(P, esc * 2.1, sem + 9)
 def comida(P): # arroz, feijão, bife e couve, dentro do prato (raio 9)
     d = np.minimum(monte(P, (-3.2, .9, 1.8), (4.4, 2.5, 4.1), .13, 5.5, 1), monte(P, (3.6, .5, 2.6), (4.0, 1.5, 3.5), .16, 3.6, 2)); d = np.minimum(d, une(ovo(P, (2.4, 1.0, -3.6), (4.7, 1.0, 2.9), (0, 18, 0)), ovo(P, (4.6, 1.1, -2.6), (2.4, .9, 2.2)), 1.5) - .09 * np.sin(P[..., 0] * 1.7 + P[..., 2] * .7))
@@ -109,9 +115,10 @@ def pinta_comida(c, p):
     pinta(c, 1.0 * (ovo(p, (3.6, .5, 2.6), (4.2, 1.9, 3.7)) < .1) * (p[:, 0] > .6), "#5A2A1C"); pinta(c, 1.0 * (ovo(p, (3.0, 1.0, -3.4), (5.4, 1.5, 3.4), (0, 18, 0)) < .1) * (p[:, 2] < -.6), "#8A4A2C"); pinta(c, .6 * passo(.3, .9, np.sin(p[:, 0] * 2.2 + p[:, 2])) * (p[:, 2] < -.6) * (p[:, 0] > -.8) * (p[:, 1] > 1.2), "#4A2116"); pinta(c, 1.0 * (ovo(p, (-4.4, .7, -4.0), (3.9, 1.9, 3.1)) < .1) * (p[:, 2] < -1.6), "#3E6B3A")
 def pao(P): d = ovo(P, (0, 2.6, 0), (8.6, 3.3, 3.9)); return np.maximum(d + .5 * passo(.55, .15, np.abs(((P[..., 0] * .8 + P[..., 2] * .5 + 20) % 4.0) - 2.0)) * passo(3.6, 4.8, P[..., 1]), -P[..., 1])
 def mesa():
-    rigida("garfo", garfo, (-1.8, -9, -1.2), (1.8, 13.4, 1.6), .1, "#D9DDD6"); rigida("faca", faca, (-1.8, -9, -.9), (1.8, 14, .9), .1, "#D9DDD6", lambda c, p: pinta(c, passo(.2, -.1, p[:, 1]), "#EADFC2")); rigida("comida", comida, (-10, -.8, -8.6), (10, 5, 8), .12, "#F4EBD2", pinta_comida); rigida("pao", pao, (-9.4, -.4, -4.8), (9.4, 6.6, 4.8), .16, "#C98A45", lambda c, p: pinta(c, passo(.6, .3, np.abs(((p[:, 0] * .8 + p[:, 2] * .5 + 20) % 4.0) - 2.0)) * passo(3.6, 4.8, p[:, 1]), "#F0D9A8"))
-def mao_bento(): maos.faz("bento-mao", 1.0, .45, "#E3AE88", "#C4835F", "#F2D6BE", "#A9684C", False, "#A58D8C")
-def mao_filho(): maos.faz("filho-mao", 1.02, 0, "#F0BC95", "#DD9A76", "#FBE2CE", "#C4805F", False, None)
+    rigida("garfo", garfo, (-1.8, -9, -1.2), (1.8, 13.4, 1.6), .1, "#D9DDD6"); rigida("faca", faca, (-1.8, -12.8, -.9), (1.8, 14, .9), .1, "#D9DDD6", lambda c, p: pinta(c, passo(.2, -.1, p[:, 1]), "#EADFC2")); rigida("comida", comida, (-10, -.8, -8.6), (10, 5, 8), .12, "#F4EBD2", pinta_comida); rigida("pao", pao, (-9.4, -.4, -4.8), (9.4, 6.6, 4.8), .16, "#C98A45", lambda c, p: pinta(c, passo(.6, .3, np.abs(((p[:, 0] * .8 + p[:, 2] * .5 + 20) % 4.0) - 2.0)) * passo(3.6, 4.8, p[:, 1]), "#F0D9A8"))
+CARNE = dict(gordo=1.36, larga=1.2, abre=3.5)
+def mao_bento(): maos.faz("bento-mao", .92, 0, "#E3AE88", "#CF9672", "#F2D6BE", "#A9684C", False, None, **CARNE)
+def mao_filho(): maos.faz("filho-mao", .94, 0, "#F0BC95", "#DD9A76", "#FBE2CE", "#C4805F", False, None, **dict(CARNE, gordo=1.3))
 def bento(): bento_cabeca(); bento_cabelo(); bento_olho()
 def filho(): filho_cabeca(); filho_cabelo(); amigo_cabelo(); filho_olho()
 if __name__ == "__main__": [globals()[k]() for k in sys.argv[1:]]

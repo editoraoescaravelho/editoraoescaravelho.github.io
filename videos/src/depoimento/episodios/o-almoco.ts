@@ -10,7 +10,7 @@ import tempos from "../tempos/o-almoco.json";
 
 // "O almoço": Bentinho, sessenta e tantos anos, senta ereto e fala baixo. O gesto dele é girar a aliança; em repouso, a mão volta para ela.
 // Todo tempo vem da palavra ("lepra.9" = começo da 10ª palavra da batida "lepra"), então regravar a voz não desmonta a cena.
-const w = (x: string) => instante(tempos, x), b = (punho: V3, dedos: V3, palma: V3, cotovelo: V3, pose: Braco["pose"]): Braco => ({ punho, dedos, palma, cotovelo, pose });
+const w = (x: string) => instante(tempos, x), b = (punho: V3, dedos: V3, palma: V3, cotovelo: V3, pose: Braco["pose"]): Braco => ({ punho, dedos, palma, cotovelo: [0.5 * cotovelo[0], cotovelo[1], cotovelo[2] - 0.25], pose }); // cotovelo junto do corpo, como quem está sentado à vontade
 const meia = (k: number) => mistoPose(P.aberta, P.solta, k), aperta = (k: number) => mistoPose(P.solta, P.agarra, k);
 /** a esquerda deitada na coxa, virada para o meio; a direita vem por cima e pega a aliança */
 const colo = b([11, 75, 46], [-0.72, -0.2, 0.66], [0, -0.96, -0.3], [0.8, -1, -0.3], P.solta), coloAlto = b([10.5, 77, 47], [-0.8, -0.06, 0.6], [0.04, -0.98, -0.2], [0.8, -1, -0.3], meia(0.7));
@@ -62,7 +62,9 @@ const PISCAS = [w("assina.5") + 0.42, w("assina.8"), w("assina.11") - 0.15, w("a
 /** quando os dedos estão mesmo na aliança, e quando estão nos olhos */
 const F = tempos.duracao + 1, naAlianca = viva(F, [[0, 0], [18.0, 1, 0.8], [w("olhos.4") - 0.35, 0, 0.5], [w("pergunta.3") + 0.1, 1, 0.8], [w("pergunta.12") - 0.05, 0, 0.5], [52, 1, 0.8], [w("assina.0") - 0.25, 0, 0.5]]), nosOlhos = viva(F, [[0, 0], [OLHOS + 0.5, 1, 0.7], [SOLTA - 0.05, 0, 0.5]]);
 
-const corpo = atuacaoHumana({ dura: F, tronco, cabeca, dir, esq, fala: tempos.palavras, vida: 0.9 });
+/** as marcas do tronco dizem a direção; gente ereta se inclina menos da metade do que está escrito (o Mestre achou o personagem corcunda, 30/12/2026) */
+const ereto = tronco.map(([em, v, d]) => [em, [0.42 * v[0] - 0.015, v[1], v[2]], d] as [number, V3, number?]);
+const corpo = atuacaoHumana({ dura: F, tronco: ereto, cabeca, dir, esq, fala: tempos.palavras, vida: 0.9 });
 const atua = (t: number): Atuacao => {
   const c = corpo(t), k = clamp(naAlianca(t)), r = 0.22 * Math.sin(t * 2.1 + 0.6 * Math.sin(t * 0.7)) * k; // a aliança roda de leve entre os dedos
   return { ...c, dir: { ...c.dir, palma: [c.dir.palma[0] - r, c.dir.palma[1] - 0.4 * r, c.dir.palma[2]] }, olhar: [olho(t), altura(t)], pisca: clamp(pisca(t)), aberto: 0.3, mic: t < 1.62 ? "mao" : "roupa", toca: [{ onde: "anel", ponto: [0, 0, 0], preso: [3.9, 12.9, 5.0], k }, { onde: "rosto", ponto: [-0.6, 21, 13.4], preso: [3.4, 11.9, 6.2], k: clamp(nosOlhos(t)) }] };
