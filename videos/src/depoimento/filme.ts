@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { type Ctx, VAIVEM, clamp, lerp, tela } from "../anuncios/krakatit/base";
 import type { Palavra } from "../vetor/classico/texto";
-import { type Quadro, QUADROS, type Ret, criaEstudio, criaPainel, criaPalco, mistoQuadro, trilha } from "./estudio";
+import { type Quadro, QUADROS, type Ret, criaEstudio, criaPainel, criaPalco, enquadra } from "./estudio";
 import { FICHAS } from "./fichas";
 import { type Braco, type V3 } from "./gente3d";
 import { criaEtiqueta, criaFrase, criaLegenda } from "./letreiro";
@@ -20,16 +20,16 @@ export const pecasDe = (cfg: Config, ep: Episodio) => { const f = FICHAS[cfg.fic
 export const criaFilme = (cfg: Config, ep: Episodio, pt: Palavra[], le: (n: string) => Malha) => {
   const r = criaPalco(W, H), est = criaEstudio(FICHAS[cfg.ficha], le), veu = criaPainel(true), legenda = criaLegenda(cfg.legenda, pt), etiqueta = criaEtiqueta(cfg.etiqueta, cfg.revelacao.etiqueta), planos = Object.fromEntries(Object.entries(ep.planos).map(([k, f]) => [k, f(le)]));
   r.shadowMap.autoUpdate = false; est.mats.forEach((m) => { m.userData.u.uPenK.value = 1; m.userData.u.uPenY.value = 112; });
-  const enq = trilha<Quadro>(cfg.quadros.map((q) => ({ em: q.em, dura: q.dura, v: QUADROS[q.q as "aberto"] })), mistoQuadro), R = cfg.revelacao;
+  const enq = enquadra(cfg.quadros.map((q) => ({ em: q.em, dura: q.dura, v: QUADROS[q.q as "aberto"] }))), R = cfg.revelacao;
   const cadeira = (t: number, passa: number, luz: Ret | null) => {
-    const a = ep.atua(t), p = est.pessoa, q = enq(t), corte = [...cfg.quadros].reverse().find((x) => t >= x.em) ?? cfg.quadros[0], emp = 1 - 0.0065 * Math.min(8, t - corte.em); // aproximação lenta: nenhum plano parado
+    const a = ep.atua(t), p = est.pessoa, q = enq(t);
     p.poeCorpo(a); p.braco("d", a.dir); p.braco("e", a.esq);
     // microfone: na ponta dos dedos e, depois, preso na lapela (anda com o peito)
     const lap = new THREE.Vector3(-8.6, 42, 25.4), m = est.mic; p.no.updateMatrixWorld(true); const gp = new THREE.Quaternion(); p.peito.getWorldQuaternion(gp);
     m.position.copy(p.peito.localToWorld(lap)); m.quaternion.copy(gp);
     if (a.mic === "mao") { const o = p.maos.d.malha.skeleton.bones, i = o[7].getWorldPosition(new THREE.Vector3()), k = o[4].getWorldPosition(new THREE.Vector3()), pega = i.lerp(k, 0.5), u = VAIVEM(clamp((t - 0.9) / 0.65)); m.position.lerpVectors(pega.add(new THREE.Vector3(1.6, 2.4, 0.5)), m.position, u); }
     // a passagem: a câmera passa por cima do ombro e vai até a luz, que se fecha no formato do plano
-    const k = passa ** 2.2, c: Quadro = { ...q, de: [lerp(q.para[0] + (q.de[0] - q.para[0]) * emp, 0, k), lerp(q.para[1] + (q.de[1] - q.para[1]) * emp, 236, k ** 0.6), lerp(q.de[2] * emp, 40, k)], para: [lerp(q.para[0], 0, k), lerp(q.para[1], 236, k ** 0.6), lerp(q.para[2], -400, k)] };
+    const k = passa ** 2.2, c: Quadro = { ...q, de: [lerp(q.de[0], 0, k), lerp(q.de[1], 236, k ** 0.6), lerp(q.de[2], 40, k)], para: [lerp(q.para[0], 0, k), lerp(q.para[1], 236, k ** 0.6), lerp(q.para[2], -400, k)] };
     if (luz) c.painel = q.painel.map((v, i) => lerp(v, luz[i], VAIVEM(clamp(passa * 1.06)))) as Ret; est.poeCamera(c);
     const s = clamp((t - R.luz) / (R.rosto - R.luz)); // a luz sobe: pés, mãos, peito, queixo; no nome do livro, o rosto
     const alt = t < R.luz ? -200 : t < R.rosto - 0.28 ? lerp(-60, 138, 1 - (1 - s / 0.935) ** 1.7) : lerp(138, 230, VAIVEM(clamp((t - R.rosto + 0.28) / 0.62))); est.sobe(alt, t < R.luz ? 0 : 1.25);
