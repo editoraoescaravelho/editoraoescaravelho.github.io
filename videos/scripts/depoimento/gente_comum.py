@@ -57,7 +57,7 @@ def filho_olho(): olho("filho-olho", "#7C9A86", "#F6EEDC", "#22201A"); palpebra(
 def estreito(nome, f, lo, hi, h, cor, pint, k, lx): # duro() com a largura do corpo encolhida
     p, n, t = enxuga(malha(f, lo, hi, h), k); p[:, 0] *= lx; n[:, 0] /= lx; n /= np.linalg.norm(n, axis=1, keepdims=True); c = tinta(p, cor); pint and pint(c, p / v(lx, 1, 1)); o = np.zeros((len(p), 4), np.uint8); w = np.zeros((len(p), 4), np.float32); w[:, 0] = 1; grava(nome, (p, n, t, c, o, w), ["quadril", "peito"])
 def colarinho(P, alto=141.5): # camisa engomada: colarinho em pé com as pontas viradas
-    d = tronco(P, -.2); g = haste(P, (0, 126, -1.0), (0, alto + 3, .9), 9.4, 7.6); g = np.maximum(g, P[..., 1] - alto - .16 * P[..., 2]); d = une(d, g, 1.5); d = np.maximum(d, -haste(P, (0, 139.5, .1), (0, 152, 2), 7.4, 6.9))
+    d = np.maximum(tronco(P, -.2), 90 - P[..., 1]); g = haste(P, (0, 126, -1.0), (0, alto + 3, .9), 9.4, 7.6); g = np.maximum(g, P[..., 1] - alto - .16 * P[..., 2]); d = une(d, g, 1.5); d = np.maximum(d, -haste(P, (0, 139.5, .1), (0, 152, 2), 7.4, 6.9))
     S = esp(P); aba = caixa(S, (3.6, alto - 1.6, 8.6), (2.3, 2.0, .35), .3, (-10, 26, 24)); return une(d, aba, .3)
 def gravata(P, laco): # laço de gravata preta sobre a camisa
     S = esp(P); n = ovo(P, (0, 134.8, 10.6), (1.7, 1.5, 1.3)) if laco else ovo(P, (0, 136.0, 9.9), (2.9, 2.3, 1.7))
@@ -75,6 +75,8 @@ BOTOES = {}
 def botoes(b): BOTOES[b] = []; BOTOES[b] = cola(None, lambda q: colete_cidade(q, b), [(1.9, 66 + 7.4 * k, 18) for k in range(5)]).tolist()
 def casaca(P): # sobrecasaca abotoável, sem as pregas de roupa achada da criatura
     d = casaco(P); return d
+def calcas_cidade(P): # sem a prega caída entre as pernas: o vão fica reto e fundo, na sombra do assento
+    x, y, z = P[..., 0], P[..., 1], P[..., 2]; vao = np.maximum(np.maximum(np.abs(x) - 7.5, 8.0 - z), y - 74); return corta(calcas(P), -vao, 2.5)
 BOLSO = {}
 def corrente(nome, barriga, lx): # corrente do relógio, elo por elo, do bolso à casa do colete
     u = np.linspace(0, 1, 34); L = cola(None, lambda q: colete_cidade(q, barriga) - .35, np.stack([-11.0 + 14.6 * u, 85.2 - 9.5 * np.sin(np.pi * u) * (1 - .3 * u) - 1.6 * u, 0 * u + 20], 1)); T = np.gradient(L, axis=0); T /= np.linalg.norm(T, axis=1, keepdims=True)
@@ -87,7 +89,7 @@ def roupas(nome, lx, casaco_, colete_, calca, barriga, laco, corrente_):
     if corrente_: BOLSO[barriga] = cola(None, lambda q: tronco(q, .9) if not barriga else colete_cidade(q, barriga), [(-15.2 + .7 * k, 86 + .05 * k, 16) for k in range(9)]).tolist()
     botoes(barriga); listra = lambda c, p: pinta(c, .35 * (np.sin(np.arctan2(p[:, 0], p[:, 2]) * 60) > .82), "#1C2124")
     estreito(f"{nome}-casaco", casaca, (-42, 18, -34), (42, 150, 32), .5, casaco_, None, .45, lx); estreito(f"{nome}-camisa", colarinho, (-36, 44, -26), (36, 150, 26), .5, "#F3EBD8", None, .4, lx); estreito(f"{nome}-gravata", lambda P: gravata(P, laco), (-10, 96, 4), (10, 140, 20), .25, "#20262A", None, .5, 1.0)
-    estreito(f"{nome}-colete", lambda P: colete_cidade(P, barriga), (-34, 54, -30), (34, 148, 32), .45, colete_, None, .5, lx); estreito(f"{nome}-calcas", calcas, (-36, 11, -26), (36, 78, 60), .55, calca, listra if corrente_ else None, .45, lx); estreito(f"{nome}-botas", corpos.botas, (-30, -1, 30), (30, 26, 72), .4, "#1E1A18", None, .4, lx)
+    estreito(f"{nome}-colete", lambda P: colete_cidade(P, barriga), (-34, 54, -30), (34, 148, 32), .45, colete_, None, .5, lx); estreito(f"{nome}-calcas", calcas_cidade, (-36, 11, -26), (36, 78, 60), .55, calca, listra if corrente_ else None, .45, lx); estreito(f"{nome}-botas", corpos.botas, (-30, -1, 30), (30, 26, 72), .4, "#1E1A18", None, .4, lx)
 def roupas_bento(): roupas("bento", .94, "#454B52", "#7C2F2B", "#59605F", 3.5, True, True); corrente("bento", 3.5, .94)
 def roupas_filho(): roupas("filho", .87, "#3A4148", "#333A40", "#3A4148", 0.0, False, False)
 # ---------- a mesa ----------
