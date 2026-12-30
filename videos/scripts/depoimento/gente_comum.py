@@ -3,7 +3,7 @@ Uso: python3 gente_comum.py bento | filho | roupas_bento | roupas_filho | maos |
 import sys
 from esculpe import *
 from cabecas import rosto, olho, palpebra, cola
-from corpos import tronco, casaco, calcas, colete, duro, dobras
+from corpos import casaco, calcas, colete, duro, dobras
 import corpos, maos
 FI = lambda P: np.degrees(np.arctan2(np.abs(P[..., 0]), P[..., 1] - 14)) # 0 no alto da cabeça, 90 na têmpora, 180 na nuca
 def penteado(x, y, z, risca, varre=.14): # em que mecha está cada ponto: da testa para trás e, na nuca, para baixo
@@ -37,7 +37,7 @@ Q_BENTO = dict(cranio=9.1, queixada=6.0, sobrolho=1.5, cova=1.3, boca=.28, nariz
 ENTRADAS = [(0, 5.6), (18, 5.2), (34, 2.6), (48, 1.6), (62, 4.4), (76, 5.6), (92, 4.8), (101, 2.8), (112, -2.4), (126, -4.0), (180, -4.6)]
 def massa_bento(P, d): # rosto mais cheio, papada e bolsa
     S = esp(P); d = une(d, ovo(S, (5.4, 5.4, 6.2), (2.6, 3.0, 3.4)), 2.6); d = une(d, ovo(P, (0, -.6, 5.0), (5.0, 2.4, 4.6)), 2.6); return une(d, corta(bola(S, (3.6, 12.6, 8.9), 1.9), caixa(P, (0, 11.2, 9), (9, .9, 4)), .3), .6)
-def bento_cabeca(): cabeca("bento", Q_BENTO, "#E3AE88", "#CF8468", "#A97558", "#9C5548", extra=massa_bento, pesc=5.3)
+def bento_cabeca(): cabeca("bento", Q_BENTO, "#E3AE88", "#CF8468", "#A97558", "#9C5548", extra=massa_bento, pesc=6.7)
 def bento_cabelo():
     bigode = lambda P: fios(P, [(.25, 8.3, 12.0), (2.2, 7.6, 11.9), (4.4, 5.9, 10.5), (6.3, 4.9, 8.6)], [.95, 1.35, 1.1, .3], 2.2, .34); suica = lambda P: fios(P, [(8.9, 18.0, 1.6), (9.0, 13.0, 2.4), (8.5, 8.4, 3.9), (7.1, 4.6, 6.2)], [1.5, 1.9, 2.5, 1.5], 1.7, .42)
     f = lambda P: np.minimum(une(une(cabelo_curto(P, ENTRADAS, vol=.85, onda=.6), suica(P), .5), bigode(P), .1), sobrancelha(P, .85)); m = pelo("bento-cabelo", f, "#A9A498", "#DEDACC"); pinta(m[3], .55 * passo(8, 20, m[0][:, 1]) * passo(6, -6, m[0][:, 2]), "#6E695F"); grava_pelo("bento-cabelo", m)
@@ -47,19 +47,33 @@ def bento_olho(): olho("bento-olho", "#6B4A2C", "#F1E7D2", "#1F1812"); palpebra(
 Q_FILHO = dict(cranio=8.9, queixada=5.3, sobrolho=1.15, cova=1.5, boca=-.42, nariz=-.1)
 JOVEM = [(0, 7.2), (25, 6.9), (42, 5.6), (58, 5.6), (76, 5.8), (92, 4.6), (101, 2.2), (112, -2.6), (126, -4.0), (180, -4.6)]
 def filho_cabeca():
-    cabeca("filho", Q_FILHO, "#F0BC95", "#E58E6E", "#C98E6C", "#BE6552", pesc=4.7)
+    cabeca("filho", Q_FILHO, "#F0BC95", "#E58E6E", "#C98E6C", "#BE6552", pesc=6.1)
 def filho_cabelo(): f = lambda P: np.minimum(cabelo_curto(P, JOVEM, vol=1.15, topete=1.5, onda=1.0, fio_=8.0), sobrancelha(P, .62)); grava_pelo("filho-cabelo", pelo("filho-cabelo", f, "#4A2F1E", "#7A5232"))
 def amigo_cabelo():
     big = lambda P: fios(P, [(.25, 8.2, 12.0), (2.1, 7.6, 11.7), (4.0, 6.6, 10.3), (5.6, 6.9, 8.7)], [.75, .95, .7, .2], 2.4, .28); cost = lambda P: fios(P, [(8.8, 17.0, 1.8), (8.7, 12.0, 2.8), (8.2, 8.6, 4.2)], [1.3, 1.5, 1.0], 1.7, .34)
     f = lambda P: np.minimum(np.minimum(une(cabelo_curto(P, JOVEM, vol=1.0, topete=1.0, onda=.8, fio_=8.0), cost(P), .5), big(P)), sobrancelha(P, .7)); grava_pelo("amigo-cabelo", pelo("amigo-cabelo", f, "#4A2F1E", "#7A5232"))
 def filho_olho(): olho("filho-olho", "#7C9A86", "#F6EEDC", "#22201A"); palpebra("filho-palpebra", "#E6AB84", "#7A4A34")
 # ---------- roupa de cidade: as mesmas medidas do corpo da série, mais estreitas (o corpo de 2,40 m é o da criatura) ----------
+# Medidas de gente de verdade: medianas de 4.082 homens (ANSUR II, 2012, dados públicos), em alturas de cabeça (23,1 cm) e já no tamanho do modelo (x 1,33):
+#   topo da cabeça ao osso do ombro 31,6 cm -> 42 | meia largura no osso do ombro 20,8 -> 27,6 | meia largura com os braços 25,5 -> 33,8 | pescoço, raio 6,3 -> 8,3
+#   ombro ao cotovelo 30 -> 40 | cotovelo ao punho 26,7 -> 35 | mão 19,3 -> 25,7 | meia largura do quadril sentado 18,9 -> 25
+# A linha do ombro cai uns 19 graus do pescoço ao braço. A versão 1 caía 30 e escondia o pescoço; a versão 2 desceu o ombro para 37 graus e ficou com cara de sino.
+def tronco(P, g=0.0):
+    S = esp(P); d = ovo(P, (0, 112, -4), (21 + g, 24, 14.2 + g)); d = une(d, ovo(P, (0, 85, -4.5), (18.4 + g, 27, 13.2 + g)), 9); d = une(d, ovo(P, (0, 60, -6), (23 + g, 15, 17 + g)), 9)
+    d = une(d, fio(S, [(0, 137, -3.2), (9, 134.8, -3.8), (19, 131.4, -4.0), (26.6, 126.0, -3.4)], [6.3 + g * .5, 6.5 + g * .5, 6.5 + g * .6, 5.9 + g * .7]), 6); return une(d, ovo(S, (10.5, 117, 5), (10.5 + g, 11.5 + g, 7.6 + g)), 8)
+corpos.tronco = tronco; corpos.SAIA = .88
 def ombro_de_gente(p):
-    """O corpo da série nasceu da criatura (2,40 m): ombro alto, redondo, encostado na orelha. Aqui ele desce da nuca para fora, estreita e recua: aparece pescoço e o ombro faz canto."""
-    x, y, z = p[:, 0], p[:, 1], p[:, 2]; t = passo(92, 126, y); fora = passo(7, 21, np.abs(x)); q = p.copy()
-    q[:, 0] = x * (1 - .05 * t); q[:, 1] = y - t * (3.0 + 2.0 * fora); q[:, 2] = z - t * 1.6 + .10 * t * np.minimum(z + 4, 0) * -1.0; return q
+    """O peito abre: do meio das costas para cima o corpo recua, até o pescoço ficar por cima do quadril e a orelha quase por cima do ombro."""
+    y, z = p[:, 1], p[:, 2]; t = passo(88, 128, y); q = p.copy(); q[:, 1] = y - 3.0 * t; q[:, 2] = z - 3.4 * t; return q
+def senta_solto(p):
+    """Ninguém senta espelhado: um pé vai para a frente, o outro recua para baixo da cadeira, os joelhos abrem diferente e as pontas dos pés viram para fora."""
+    x, y, z = p[:, 0], p[:, 1], p[:, 2]; e = passo(-5, 5, x); j = passo(12, 44, z); b = 1 - passo(6, 58, y); q = p.copy(); l = 2 * e - 1; pe = passo(24, 12, y) * passo(22, 34, z)
+    q[:, 0] = x + j * (3.4 * e - 1.2 * (1 - e)) + b * j * (1.8 * e + .6 * (1 - e)); q[:, 2] = z + b * passo(10, 30, z) * (8.0 * e - 9.0 * (1 - e)); g = np.radians(13 * e + 9 * (1 - e)) * pe * l
+    c = np.c_[20 * l, np.full(len(p), 44.)]; dx, dz = x - c[:, 0], z - c[:, 1]; q[:, 0] += np.cos(g) * dx + np.sin(g) * dz - dx; q[:, 2] += np.cos(g) * dz - np.sin(g) * dx - dz; return q
+SOLTO = False
 def veste(p, n): # aplica a mudança de corpo e vira as normais junto
-    e = .05; J = np.stack([(ombro_de_gente(p + d) - ombro_de_gente(p - d)) / (2 * e) for d in np.eye(3) * e], 2); m = np.linalg.solve(np.transpose(J, (0, 2, 1)), n[:, :, None])[:, :, 0]; return ombro_de_gente(p), m / np.linalg.norm(m, axis=1, keepdims=True)
+    F = (lambda q: senta_solto(ombro_de_gente(q))) if SOLTO else ombro_de_gente; p = p.astype(float)
+    e = .05; J = np.stack([(F(p + d) - F(p - d)) / (2 * e) for d in np.eye(3) * e], 2); m = np.linalg.solve(np.transpose(J, (0, 2, 1)), n[:, :, None].astype(float))[:, :, 0]; return F(p).astype(np.float32), (m / np.linalg.norm(m, axis=1, keepdims=True)).astype(np.float32)
 def estreito(nome, f, lo, hi, h, cor, pint, k, lx): # duro() com a largura do corpo encolhida
     p, n, t = enxuga(malha(f, lo, hi, h), k); p[:, 0] *= lx; n[:, 0] /= lx; n /= np.linalg.norm(n, axis=1, keepdims=True); c = tinta(p, cor); pint and pint(c, p / v(lx, 1, 1)); p, n = veste(p, n); o = np.zeros((len(p), 4), np.uint8); w = np.zeros((len(p), 4), np.float32); w[:, 0] = 1; grava(nome, (p, n, t, c, o, w), ["quadril", "peito"])
 def colarinho(P, alto=141.5): # camisa engomada: colarinho em pé com as pontas viradas
@@ -96,8 +110,10 @@ def roupas(nome, lx, casaco_, colete_, calca, barriga, laco, corrente_):
     botoes(barriga); listra = lambda c, p: pinta(c, .35 * (np.sin(np.arctan2(p[:, 0], p[:, 2]) * 60) > .82), "#1C2124")
     estreito(f"{nome}-casaco", casaca, (-42, 18, -34), (42, 150, 32), .5, casaco_, None, .45, lx); estreito(f"{nome}-camisa", colarinho, (-36, 44, -26), (36, 150, 26), .5, "#F3EBD8", None, .4, lx); estreito(f"{nome}-gravata", lambda P: gravata(P, laco), (-10, 96, 4), (10, 140, 20), .25, "#20262A", None, .5, 1.0)
     estreito(f"{nome}-colete", lambda P: colete_cidade(P, barriga), (-34, 54, -30), (34, 148, 32), .45, colete_, None, .5, lx); estreito(f"{nome}-calcas", calcas_cidade, (-36, 11, -26), (36, 78, 60), .55, calca, listra if corrente_ else None, .45, lx); estreito(f"{nome}-botas", corpos.botas, (-30, -1, 30), (30, 26, 72), .4, "#1E1A18", None, .4, lx)
-def roupas_bento(): roupas("bento", .94, "#454B52", "#7C2F2B", "#59605F", 3.5, True, True); corrente("bento", 3.5, .94)
-def roupas_filho(): roupas("filho", .87, "#3A4148", "#333A40", "#3A4148", 0.0, False, False)
+def roupas_bento():
+    global SOLTO; SOLTO = True; roupas("bento", .95, "#454B52", "#7C2F2B", "#59605F", 3.5, True, True); corrente("bento", 3.5, .95)
+def roupas_filho():
+    global SOLTO; SOLTO = False; roupas("filho", .90, "#3A4148", "#333A40", "#3A4148", 0.0, False, False)
 # ---------- a mesa ----------
 def rigida(nome, f, lo, hi, h, cor, pint=None, k=.5): p, n, t = enxuga(malha(f, lo, hi, h), k) if k < 1 else malha(f, lo, hi, h); c = tinta(p, cor); pint and pint(c, p); grava(nome, (p, n, t, c, *rigido(p)))
 def garfo(P): # dentes para +y, origem onde os dedos seguram (cabo), costas da concha para -z

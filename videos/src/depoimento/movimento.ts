@@ -42,18 +42,47 @@ const ruido = (fs: number[], am: number[], fa: number[]) => (t: number) => fs.re
 /** As palavras em que a voz pesa: o corpo marca essas, não todas. */
 const pesos = (fala: Palavra[]) => { const r: { t: number; k: number; lado: number }[] = []; let ult = -9; fala.forEach((p, i) => { const n = p.t.replace(/[^\p{L}]/gu, "").length, ponto = /[.?!,]$/.test(p.t); if (n < 5 && !ponto) return; const t = p.em + 0.08; if (t - ult < 1.15) return; ult = t; const a = Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1; r.push({ t, k: 0.45 + 0.55 * a, lado: a > 0.5 ? 1 : -1 }); }); return r; };
 
+/** As batidas da mão: mais frequentes que as do corpo, cada uma com a sua força, o seu giro e a sua mão (às vezes as duas). A mão arma antes da palavra e solta em cima dela. */
+const golpes = (fala: Palavra[]) => { const r: { t: number; k: [number, number]; giro: number; abre: number }[] = []; let ult = -9; const z = (i: number) => Math.abs(Math.sin(i * 78.233 + 1.7) * 43758.5453) % 1; fala.forEach((p, i) => { const n = p.t.replace(/[^\p{L}]/gu, "").length; if (n < 4 || p.em - ult < 0.5) return; ult = p.em; const a = z(i), b = z(i + 91), c = z(i + 37), forca = 0.45 + 0.55 * a; r.push({ t: p.em + 0.05, k: b < 0.45 ? [forca, 0.25 * forca] : b < 0.7 ? [0.25 * forca, forca] : [forca, 0.8 * forca], giro: 2 * c - 1, abre: 0.4 + 0.6 * z(i + 13) }); }); return r; };
+/** dobra o punho (positivo: para o lado da palma) e gira o antebraço em volta dos dedos; ângulos em radianos */
+const torce = (d: V3, p: V3, dobra: number, giro: number): [V3, V3] => {
+  const ld = Math.hypot(...d) || 1, y = d.map((v) => v / ld) as V3, e = p[0] * y[0] + p[1] * y[1] + p[2] * y[2]; let z = p.map((v, i) => v - e * y[i]) as V3; const lz = Math.hypot(...z) || 1; z = z.map((v) => v / lz) as V3;
+  const x: V3 = [y[1] * z[2] - y[2] * z[1], y[2] * z[0] - y[0] * z[2], y[0] * z[1] - y[1] * z[0]], cg = Math.cos(giro), sg = Math.sin(giro), zg = z.map((v, i) => v * cg + x[i] * sg) as V3, c = Math.cos(dobra), n = Math.sin(dobra); return [y.map((v, i) => ld * (v * c + zg[i] * n)) as V3, zg.map((v, i) => v * c - y[i] * n) as V3];
+};
+
 export type MarcaBraco = Marca<Braco> & { arco?: V3 };
-export type Papel = { dura: number; tronco: [number, V3, number?][]; cabeca: [number, V3, number?][]; dir: MarcaBraco[]; esq: MarcaBraco[]; fala?: Palavra[]; vida?: number };
+export type Papel = { dura: number; tronco: [number, V3, number?][]; cabeca: [number, V3, number?][]; dir: MarcaBraco[]; esq: MarcaBraco[]; fala?: Palavra[]; vida?: number; /** mãos soltas: 0 deixa como estava (A visita); 1 é gente conversando, com punho, antebraço e dedos trabalhando na fala */ maos?: number; /** quanto cada mão está livre em cada instante (0 quando segura ou encosta em algo) */ livre?: [(t: number) => number, (t: number) => number] };
 export type Corpo = { tronco: V3; cabeca: V3; lombar: V3; dir: Braco; esq: Braco; ombros: [number, number][]; joelhos: [number, number] };
 
+type Lado = { punho: Float64Array[]; dedos: Float64Array[]; palma: Float64Array[]; pose: Float64Array[][] };
+/** O que faltava para a mão não parecer de boneco de ventríloquo (Mestre, 30/12/2026): o punho dobra e o antebraço gira na fala, cada dedo tem o seu tempo e a sua abertura, e a mão fecha um pouco ao sair e abre ao chegar. */
+const soltaMaos = (N: number, forca: number, o: Papel, lados: Lado[]) => {
+  const G2 = golpes(o.fala ?? []);
+  lados.forEach((l, k) => {
+    const dobra = new Float64Array(N), giro = new Float64Array(N), sobe = new Float64Array(N), abre = new Float64Array(N), viaja = new Float64Array(N);
+    for (const b of G2) { const f = b.k[k]; for (let i = Math.max(0, Math.floor((b.t - 0.34) * F)); i < Math.min(N, (b.t + 1.3) * F); i++) { const q = i / F - b.t, arma = q < -0.02 ? sai((q + 0.34) / 0.32) : Math.exp(-(q + 0.02) / 0.07), cai = q > -0.02 ? sai((q + 0.02) / 0.14) * Math.exp(-Math.max(0, q - 0.12) / 0.3) : 0; dobra[i] += f * (-0.3 * arma + 0.34 * cai); sobe[i] += f * (2.0 * arma - 2.3 * cai); giro[i] += f * b.giro * 0.34 * (arma * 0.4 + cai); abre[i] += f * b.abre * (0.7 * arma + 1.0 * cai); } }
+    // mão que sai fecha um pouco; mão que chega abre
+    const m = k ? o.esq : o.dir; for (let j = 1; j < m.length; j++) { const d = m[j].dura ?? 0.8, a = m[j - 1].v.punho, c = m[j].v.punho, L = clamp((Math.hypot(c[0] - a[0], c[1] - a[1], c[2] - a[2]) - 7) / 22), t0 = m[j].em - d; for (let i = Math.max(0, Math.floor(t0 * F)); i < Math.min(N, (t0 + 1.5 * d) * F); i++) { const u = (i / F - t0) / d; viaja[i] += L * (Math.exp(-(((u - 0.38) / 0.2) ** 2)) - 0.55 * Math.exp(-(((u - 0.98) / 0.2) ** 2))); } }
+    const md = mola(dobra, [3.4, 0.6]), mg = mola(giro, [2.6, 0.6]), ms = mola(sobe, [3.2, 0.7]), ma = mola(abre, [3.8, 0.65]), mv = mola(viaja, [4.2, 0.8]);
+    const np = ruido([0.23 + 0.03 * k, 0.47, 0.81], [1, 0.6, 0.3], [k * 2.2, 1.1 + k, 3.4]), ng = ruido([0.16 + 0.03 * k, 0.35, 0.62], [1, 0.6, 0.3], [1.3 + k * 2.9, k, 2.2]), nd = DEDOS.map((_, f) => ruido([0.27 + 0.041 * f, 0.58 - 0.031 * f, 1.07 + 0.06 * f], [1, 0.75, 0.35], [f * 1.9 + k * 2.4, f * 2.7 + k, f * 0.8])), na = DEDOS.map((_, f) => ruido([0.21 + 0.03 * f, 0.49], [1, 0.6], [f * 2.3 + k, f * 1.1]));
+    const gd = [0.6, 1.0, 0.8, 0.95, 1.15];
+    for (let i = 0; i < N; i++) {
+      const t = i / F, g = forca * clamp(o.livre?.[k](t) ?? 1), ar = clamp((l.punho[1][i] - 78) / 9), q = g * (0.22 + 0.78 * ar); // no colo a mão só mexe os dedos; no ar, trabalha inteira
+      const [d, p] = torce([0, 1, 2].map((c) => l.dedos[c][i]) as V3, [0, 1, 2].map((c) => l.palma[c][i]) as V3, q * (md[i] + 0.09 * np(t)), (k ? -1 : 1) * q * (mg[i] + 0.11 * ng(t))); for (let c = 0; c < 3; c++) { l.dedos[c][i] = d[c]; l.palma[c][i] = p[c]; }
+      l.punho[1][i] += q * ms[i];
+      l.pose.forEach((x, f) => { const e = g * (0.55 + 0.45 * ar) * nd[f](t), a = q * ma[i] * gd[f], v = g * mv[i] * gd[f]; x[0][i] += 4.6 * e * (f ? 1 : 0.6) - 13 * a * (f ? 1 : 0.7) + 13 * v; x[1][i] += 6.2 * e * (f ? 1 : 0.6) - 15 * a * (f ? 1 : 0.5) + 17 * v; x[2][i] += 3.2 * e - 7 * a + 9 * v; x[3][i] += g * 2.0 * na[f](t) + a * [4, 4, 0.5, -3.5, -8][f]; if (f) for (let c = 0; c < 3; c++) x[c][i] = Math.max(x[c][i], c ? 1 : -9); });
+    }
+  });
+};
+
 export const atuacaoHumana = (o: Papel) => {
-  const N = Math.ceil(o.dura * F) + 2, vida = o.vida ?? 1, simples = (m: [number, V3, number?][]): Passo[] => m.map(([em, v, d]) => ({ em, v, dura: d ?? 0.6 }));
+  const N = Math.ceil(o.dura * F) + 2, vida = o.vida ?? 1, maos = o.maos ?? 0, simples = (m: [number, V3, number?][]): Passo[] => m.map(([em, v, d]) => ({ em, v, dura: d ?? 0.6 }));
   const T = grupo(N, simples(o.tronco), GR.tronco), H = grupo(N, simples(o.cabeca), GR.cabeca);
   const lados = ([o.dir, o.esq]).map((m) => {
     const p = (f: (b: Braco) => number[], arco = false): Passo[] => m.map((x) => ({ em: x.em, dura: x.dura ?? 0.8, v: f(x.v), arco: arco ? x.arco : undefined }));
     // no caminho o cotovelo cai: dobra primeiro, abre depois
     const cai = m.map((x, i) => { if (!i) return 0; const a = m[i - 1].v.punho, b = x.v.punho; return clamp((Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) - 14) / 40); });
-    return { punho: grupo(N, p((b) => b.punho, true), GR.mao), cotovelo: grupo(N, p((b) => b.cotovelo).map((x, i) => ({ ...x, arco: cai[i] ? [0, -0.9 * cai[i], -0.3 * cai[i]] : undefined })), GR.cotovelo), dedos: grupo(N, p((b) => b.dedos), GR.palma), palma: grupo(N, p((b) => b.palma), GR.palma), pose: DEDOS.map((d, i) => grupo(N, p((b) => b.pose[d]), GR.dedo, 0.035 * (4 - i))) };
+    return { punho: grupo(N, p((b) => b.punho, true), GR.mao), cotovelo: grupo(N, p((b) => b.cotovelo).map((x, i) => ({ ...x, arco: cai[i] ? [0, -0.9 * cai[i], -0.3 * cai[i]] : undefined })), GR.cotovelo), dedos: grupo(N, p((b) => b.dedos), GR.palma), palma: grupo(N, p((b) => b.palma), GR.palma), pose: DEDOS.map((d, i) => grupo(N, p((b) => b.pose[d]), maos ? { ...GR.dedo, mola: [4.6 - 0.35 * i, 0.72] as [number, number] } : GR.dedo, (maos ? 0.055 : 0.035) * (4 - i))) };
   });
   // repouso: 1 quando nada anda, perto de 0 no meio de um gesto. A vida miúda aparece quando o gesto acaba.
   const v = new Float64Array(N), vel = (x: Float64Array, i: number) => (i ? (x[i] - x[i - 1]) * F : 0); for (let i = 1; i < N; i++) v[i] = Math.hypot(...T.map((x) => 8 * vel(x, i)), ...H.map((x) => 4 * vel(x, i)), ...lados.flatMap((l) => l.punho.map((x) => vel(x, i) / 22)));
@@ -76,12 +105,13 @@ export const atuacaoHumana = (o: Papel) => {
       l.punho[0][i] += c0 * dx[0] + vida * (amp * deriva[k][0](t) * (0.4 + 0.6 * r) + s * 0.35 * B[i]); l.punho[1][i] += c0 * dx[1] + vida * (0.8 * amp * deriva[k][1](t) * (0.4 + 0.6 * r) + (0.35 + 1.5 * solto) * B[i] * (k ? 1 : 0.75)); l.punho[2][i] += c0 * dx[2] + vida * (amp * deriva[k][2](t) * (0.4 + 0.6 * r) + 0.6 * solto * B[i]);
       l.palma[0][i] += vida * 0.05 * deriva[k][1](t + 7) * r; l.palma[1][i] += vida * 0.05 * deriva[k][0](t + 3) * r; l.dedos[0][i] += vida * 0.045 * deriva[k][2](t + 5) * r;
       l.pose.forEach((p, f) => { const e = 1.35 * vida * coca[k][f](t) * (f ? 1 : 0.45), ab = vida * B[i] * (f ? 1 : 0.4); p[0][i] += 2.6 * e - 3.2 * ab; p[1][i] += 3.4 * e - 3.6 * ab; p[2][i] += 1.5 * e - 1.6 * ab; });
-      ombros[k][i] = vida * (0.9 * br + 0.5 * A[i]) + 3.2 * clamp((y - 84) / 26); // mão sobe, ombro sobe junto
+      ombros[k][i] = vida * (0.9 * br + 0.5 * A[i]) + (maos ? 1.5 : 3.2) * clamp((y - 84) / 26); // mão sobe, ombro sobe junto
       frente[k][i] = clamp((l.punho[2][i] - 50) * 0.16, -1, 1.6) + clamp((Math.abs(l.punho[0][i]) - 12) * -0.12, -1, 1) + 2.0 * clamp((y - 80) / 20);
     });
   }
   // os dedos arrastam atrás da mão
-  lados.forEach((l) => { const c = [0, 1, 2].map((k) => { const x = new Float64Array(N); let s = 0; for (let i = 1; i < N; i++) { s += ((l.punho[k][i] - l.punho[k][i - 1]) * F - s) * 0.14; x[i] = s; } return x; }); c.forEach((x, k) => { for (let i = 0; i < N; i++) l.dedos[k][i] -= clamp(x[i] * 0.0017, -0.32, 0.32); }); });
+  lados.forEach((l) => { const c = [0, 1, 2].map((k) => { const x = new Float64Array(N); let s = 0; for (let i = 1; i < N; i++) { s += ((l.punho[k][i] - l.punho[k][i - 1]) * F - s) * 0.14; x[i] = s; } return x; }); c.forEach((x, k) => { for (let i = 0; i < N; i++) { const s = maos ? 0.62 : 0.32; l.dedos[k][i] -= maos ? s * Math.tanh((x[i] * 0.0034) / s) : clamp(x[i] * 0.0017, -s, s); } }); });
+  if (maos) soltaMaos(N, maos, o, lados);
   return (t: number): Corpo => {
     const x = Math.max(0, Math.min(N - 1.001, t * F)), i = Math.floor(x), k = x - i, le = (a: Float64Array) => a[i] + (a[i + 1] - a[i]) * k, antes = (a: Float64Array) => a[Math.min(N - 1, i + 9)] * (1 - k) + a[Math.min(N - 1, i + 10)] * k, v3 = (a: Float64Array[]) => a.map(le) as V3;
     const b = (l: (typeof lados)[0]): Braco => ({ punho: v3(l.punho), dedos: v3(l.dedos), palma: v3(l.palma), cotovelo: v3(l.cotovelo), pose: Object.fromEntries(DEDOS.map((d, j) => [d, l.pose[j].map(le)])) as Pose });

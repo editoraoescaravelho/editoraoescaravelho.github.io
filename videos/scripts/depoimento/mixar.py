@@ -21,7 +21,7 @@ RECEITAS = {"a-visita": dict(
         dict(arq="musica/gemini/gemini-04-violoncelo-drone-reflexao.mp3", de=0.0, entra=20.6, sai="lepra.15+0.48", nivel=-19, curva=[(20.6, -50), (22.4, 0), (33.6, 0), (34.5, 3), (41.8, 3), (42.2, 0), ("viagem.9-0.3", 0), ("lepra.8", 3), ("lepra.15", 4), ("lepra.15+0.48", -60)]),
         dict(arq="sfx/juri/sfx100v2_loop_water_01.ogg", de=0.6, entra=42.62, sai=44.35, nivel=-17, curva=[(42.62, -40), (42.8, 0), (43.8, 2), (44.35, -50)]),
     ],
-    toques=[("sfx/papel/cloth1.ogg", 1.0, -10), ("sfx/ouvir/wood_cracking_*.ogg", 3.4, -13), ("sfx/juri/dishes_03.ogg", 10.25, -12), ("sfx/juri/dishes_01.ogg", 13.3, -13), ("sfx/juri/dishes_03.ogg", 15.25, -9), ("sfx/juri/dishes_01.ogg", 16.2, -10), ("sfx/juri/dishes_03.ogg", 18.2, -12),
+    toques=[("sfx/papel/cloth1.ogg", 1.0, -10), ("sfx/papel/cloth1.ogg", 3.45, -14), ("sfx/ouvir/wood_cracking_*.ogg", 3.75, -14), ("sfx/papel/cloth1.ogg", 9.2, -16), ("sfx/juri/dishes_03.ogg", 10.25, -12), ("sfx/juri/dishes_01.ogg", 13.95, -13), ("sfx/juri/dishes_03.ogg", 15.25, -9), ("sfx/juri/dishes_01.ogg", 16.2, -10), ("sfx/juri/dishes_03.ogg", 18.2, -12),
             ("sfx/papel/cloth1.ogg", 21.3, -13), ("sfx/madeira/creak2.ogg", 26.75, -16), ("sfx/juri/dishes_01.ogg", 34.05, -9), ("sfx/anuncio/ceramica-1.ogg", 42.15, -16),
             ("sfx/juri/paper_01.ogg", "viagem.11+0.4", -9), ("sfx/juri/paper_03.ogg", "lepra.5f-1.1", -14), ("sfx/juri/paper_01.ogg", "lepra.5f-0.05", -10), ("sfx/juri/paper_03.ogg", "lepra.8-0.05", -14), ("sfx/juri/paper_03.ogg", "lepra.13+0.18", -6), ("sfx/papel/cloth1.ogg", "lepra.15-0.12", -14), ("sfx/ouvir/wood_cracking_*.ogg", "assina.0-0.13", -10)],
     confere=[(15, 18), (24, 26.5), (31, 33.4), (36, 42), (42.7, 44), ("lepra.2", "lepra.15")])}

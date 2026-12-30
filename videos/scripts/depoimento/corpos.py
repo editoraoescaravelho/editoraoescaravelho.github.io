@@ -9,9 +9,10 @@ def tronco(P, g=0.0):
 def dobras(P, k=1.0): # pregas de pano pesado: caem do ombro, juntam na barriga de quem senta
     x, y, z = P[..., 0], P[..., 1], P[..., 2]; s = np.sign(x) + (x == 0); ax = np.abs(x)
     a = np.sin(ax * .52 + y * .16 + 1.2 * np.sin(y * .06 + s)) * passo(132, 104, y) * .55; b = np.sin(y * .62 - ax * .22 + 1.1 * np.sin(x * .11)) * passo(104, 84, y) * passo(58, 72, y) * .75; c = np.sin(ax * .8 + z * .5 + .06 * y) * passo(70, 50, y) * .9; return k * (a + b + c)
+SAIA = 1.0 # largura das abas do casaco: a gente comum usa mais estreita
 def casaco(P):
     S = esp(P); x, y, z = S[..., 0], P[..., 1], P[..., 2]; d = tronco(P, 1.6)
-    saia = ovo(P, (0, 58, -4), (29, 24, 22)); lado = une(haste(S, (21, 62, 2), (25, 34, 6), 9, 8), haste(S, (21, 60, -10), (24, 30, -14), 10, 9), 10); d = une(d, une(saia, lado, 10), 10); d = corta(d, 27 + 1.5 * np.sin(P[..., 0] * .35) - y, 2)
+    k = SAIA; saia = ovo(P, (0, 58, -4), (29 * k, 24, 22)); lado = une(haste(S, (21 * k, 62, 2), (25 * k, 34, 6), 9, 8), haste(S, (21 * k, 60, -10), (24 * k, 30, -14), 10, 9), 10); d = une(d, une(saia, lado, 10), 10); d = corta(d, 27 + 1.5 * np.sin(P[..., 0] * .35) - y, 2)
     ab = np.interp(y, [20, 60, 84, 100, 118, 134, 142], [15, 12.5, 7.5, 5.0, 7.5, 9.5, 9.5]); d = tira(d, np.maximum(x - ab, -(z - 2)), 1.4)                   # aberto na frente
     d = np.maximum(d, -np.maximum(np.maximum(haste(P, (0, 128, 2), (0, 150, 4), 9.8), -(y - 130)), -99))
     d = d - np.clip(dobras(P) * .85, -1.3, 1.3)
