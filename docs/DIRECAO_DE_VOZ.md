@@ -22,5 +22,5 @@ O `eleven_v4` não obedece a "freie" ou "desça a voz". Quem dirige é o texto, 
 
 ## Antes de mandar para o Mestre
 1. `scripts/medir_voz.py`: a gravação presta?
-2. `scripts/medir_tom.py`: as frases fecham? Há variação de velocidade?
+2. `scripts/medir_tom.py`: as frases fecham? Há variação de velocidade? (Queda grande no fim não é sinal de locutor.)
 3. Prompt do Mestre no AI Studio, quando houver acesso: narrador até 4,5, personagem até 3.
