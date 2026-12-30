@@ -33,10 +33,8 @@ A sala do velho é caiada e quase vazia: fogo pequeno, cadeira e o violão que e
 Usar `videos/scripts/corpo/`. O Mestre cobra mão trocada, mão torta, mão que some atrás do corpo, salto e coisa voando. As duas mãos agarradas são o plano de maior risco: conferir quadro a quadro.
 
 ## Som
-- **Música:** nova, do Gemini, diferente de todas do catálogo. Entra baixinha em "Era a primeira vez na vida" (perto de 45 s), cresce com o "agarrei a mão dele" e **para** em "quem é você?". Do "nome" até o fim, silêncio e som de sala. O coordenador gera.
+- **Música:** pronta, `gemini-27-viola-harmonio-visita.mp3` (feita para este vídeo). Usar o trecho de 29,8 s a 44,3 s da faixa, entrando em 45,0 s do vídeo. Assim a faixa silencia sozinha enquanto os passos soam (49,5 s) e o harmônio entra junto com "Quando eu ouvi os passos". Entra baixinha, cresce no "agarrei a mão dele" e **para** em "quem é você?" (59,5 s), com saída de 0,3 s. Do "nome" até o fim, silêncio e som de sala. Medido só no gráfico: conferir de ouvido com a voz por cima, e a voz sempre na frente.
 - **Efeitos (CC0):** fogo baixo no plano 2, madeira da cadeira quando ele se mexe. Porta e passos já estão no áudio. Nada de eco.
-
-**Pedido para o Gemini:** "Instrumental, 40 segundos. Uma viola de arco sozinha, tocada bem perto, arco leve, tom menor, 58 bpm, melodia simples de poucas notas que parece esperançosa e insegura. No meio entra um harmônio pequeno e antigo sustentando duas notas. Sem percussão, sem coro, sem crescendo de trailer. Termina de repente, com a frase da viola pela metade."
 
 ## Régua e entrega
 1. Acabamento do anúncio de Krakatit (seção 0 da skill), com menos cenas. Acabamento vale mais que quantidade.

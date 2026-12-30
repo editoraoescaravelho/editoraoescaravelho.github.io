@@ -66,7 +66,7 @@ uma linha nesta tabela com origem, autor e licença, e o arquivo de licença do 
 
 | Arquivo | Origem | Licença | Uso |
 | --- | --- | --- | --- |
-| `musica/gemini/gemini-01..26-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre em 15/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
+| `musica/gemini/gemini-01..27-*.mp3` | Gemini (Google), ferramenta "Criar música" (modelo Lyria), modo Instrumental, gerado pela conta Google do Mestre entre 15 e 30/12/2026, a pedido dele. Lista e descrição de cada faixa em `musica/gemini/CATALOGO.md`. As faixas carregam a marca d'água inaudível SynthID do Google. | Conteúdo gerado pelo usuário sob os Termos de IA generativa do Google; uso nos vídeos do selo autorizado pelo Mestre. | trilha de fundo dos Reels e documentários |
 
 ## Efeitos gravados do anúncio de Krakatit — `sfx/anuncio/` (27/12/2026)
 
