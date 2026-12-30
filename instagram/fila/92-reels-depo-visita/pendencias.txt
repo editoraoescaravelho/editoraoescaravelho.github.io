@@ -1,6 +1,7 @@
 A visita (post 92): o que ainda incomoda. NÃO POSTAR sem aprovação do Mestre e sem 3 episódios prontos.
 
-- Ritmo: 22% do tempo com a imagem quase parada (meta da régua: 15%; o anúncio de Krakatit também marca 22%). Os trechos mais calmos são 16 a 20 s, 30 a 32 s, 46 a 48 s e 64 a 70 s, todos na cadeira.
+- Versão 2 (30/12): movimento refeito pelas regras dos scripts do Mestre (scripts/corpo) e rosto da criatura mais feio. Tempo quase parado caiu de 22% para 8% (meta: 15%). A segunda versão ainda não foi vista por ele.
+- Ele não mexe a boca nem quando o rosto aparece (74 s em diante): ali quem fala é o Jacob.
 - Duração: 79 s, porque a voz e as pausas aprovadas ficaram como estavam.
 - 39 a 45 s (mãos): a legenda passa sobre o peito escuro do personagem. Lê bem, mas é o único trecho em que o texto não está sobre o fundo.
 - 57 a 59 s: "que pelo amor de Deus não me mandasse embora" sai em letra menor que as outras, para caber em duas linhas.
