@@ -1,0 +1,317 @@
+{
+ "arquivo": "audio/voz/frase-promessa.mp3",
+ "duracao": 15.647,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "2df5be015d88",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.08,
+   "fim": 1.84,
+   "palavras": [
+    0,
+    5
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 2.0,
+   "fim": 4.12,
+   "palavras": [
+    5,
+    11
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 4.32,
+   "fim": 8.133,
+   "palavras": [
+    11,
+    25
+   ]
+  },
+  {
+   "id": "contexto",
+   "inicio": 8.187,
+   "fim": 14.28,
+   "palavras": [
+    25,
+    47
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 14.32,
+   "fim": 15.68,
+   "palavras": [
+    47,
+    52
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Promessa",
+   "inicio": 0.08,
+   "fim": 0.4
+  },
+  {
+   "t": "de",
+   "inicio": 0.48,
+   "fim": 0.52
+  },
+  {
+   "t": "Ano-Novo",
+   "inicio": 0.56,
+   "fim": 1.04
+  },
+  {
+   "t": "é",
+   "inicio": 1.12,
+   "fim": 1.2
+  },
+  {
+   "t": "golpe.",
+   "inicio": 1.24,
+   "fim": 1.84
+  },
+  {
+   "t": "Sabe",
+   "inicio": 2.0,
+   "fim": 2.16
+  },
+  {
+   "t": "quem",
+   "inicio": 2.2,
+   "fim": 2.32
+  },
+  {
+   "t": "disse",
+   "inicio": 2.4,
+   "fim": 2.56
+  },
+  {
+   "t": "isso?",
+   "inicio": 2.64,
+   "fim": 3.0
+  },
+  {
+   "t": "Oscar",
+   "inicio": 3.2,
+   "fim": 3.52
+  },
+  {
+   "t": "Wilde.",
+   "inicio": 3.56,
+   "fim": 4.12
+  },
+  {
+   "t": "Boa",
+   "inicio": 4.32,
+   "fim": 4.48
+  },
+  {
+   "t": "resolução",
+   "inicio": 4.56,
+   "fim": 5.12
+  },
+  {
+   "t": "é",
+   "inicio": 5.2,
+   "fim": 5.28
+  },
+  {
+   "t": "cheque",
+   "inicio": 5.4,
+   "fim": 5.68
+  },
+  {
+   "t": "que",
+   "inicio": 5.72,
+   "fim": 5.76
+  },
+  {
+   "t": "a",
+   "inicio": 5.8,
+   "fim": 5.84
+  },
+  {
+   "t": "gente",
+   "inicio": 5.92,
+   "fim": 6.08
+  },
+  {
+   "t": "passa",
+   "inicio": 6.16,
+   "fim": 6.32
+  },
+  {
+   "t": "num",
+   "inicio": 6.4,
+   "fim": 6.48
+  },
+  {
+   "t": "banco",
+   "inicio": 6.56,
+   "fim": 6.72
+  },
+  {
+   "t": "onde",
+   "inicio": 6.84,
+   "fim": 6.96
+  },
+  {
+   "t": "não",
+   "inicio": 7.013,
+   "fim": 7.12
+  },
+  {
+   "t": "tem",
+   "inicio": 7.2,
+   "fim": 7.28
+  },
+  {
+   "t": "conta.",
+   "inicio": 7.44,
+   "fim": 8.133
+  },
+  {
+   "t": "No",
+   "inicio": 8.187,
+   "fim": 8.24
+  },
+  {
+   "t": "livro,",
+   "inicio": 8.36,
+   "fim": 8.68
+  },
+  {
+   "t": "quem",
+   "inicio": 8.72,
+   "fim": 8.8
+  },
+  {
+   "t": "escuta",
+   "inicio": 8.92,
+   "fim": 9.2
+  },
+  {
+   "t": "isso",
+   "inicio": 9.28,
+   "fim": 9.44
+  },
+  {
+   "t": "é",
+   "inicio": 9.467,
+   "fim": 9.493
+  },
+  {
+   "t": "um",
+   "inicio": 9.52,
+   "fim": 9.56
+  },
+  {
+   "t": "rapaz",
+   "inicio": 9.6,
+   "fim": 9.92
+  },
+  {
+   "t": "que",
+   "inicio": 10.0,
+   "fim": 10.08
+  },
+  {
+   "t": "tinha",
+   "inicio": 10.133,
+   "fim": 10.24
+  },
+  {
+   "t": "prometido",
+   "inicio": 10.32,
+   "fim": 10.72
+  },
+  {
+   "t": "virar",
+   "inicio": 10.8,
+   "fim": 11.04
+  },
+  {
+   "t": "uma",
+   "inicio": 11.12,
+   "fim": 11.2
+  },
+  {
+   "t": "pessoa",
+   "inicio": 11.333,
+   "fim": 11.6
+  },
+  {
+   "t": "boa.",
+   "inicio": 11.88,
+   "fim": 12.2
+  },
+  {
+   "t": "A",
+   "inicio": 12.24,
+   "fim": 12.32
+  },
+  {
+   "t": "promessa",
+   "inicio": 12.4,
+   "fim": 12.72
+  },
+  {
+   "t": "dele",
+   "inicio": 12.8,
+   "fim": 12.96
+  },
+  {
+   "t": "não",
+   "inicio": 13.013,
+   "fim": 13.12
+  },
+  {
+   "t": "durou",
+   "inicio": 13.2,
+   "fim": 13.44
+  },
+  {
+   "t": "um",
+   "inicio": 13.52,
+   "fim": 13.68
+  },
+  {
+   "t": "dia.",
+   "inicio": 13.96,
+   "fim": 14.28
+  },
+  {
+   "t": "E",
+   "inicio": 14.32,
+   "fim": 14.36
+  },
+  {
+   "t": "a",
+   "inicio": 14.4,
+   "fim": 14.48
+  },
+  {
+   "t": "sua,",
+   "inicio": 14.52,
+   "fim": 15.0
+  },
+  {
+   "t": "já",
+   "inicio": 15.04,
+   "fim": 15.093
+  },
+  {
+   "t": "quebrou?",
+   "inicio": 15.12,
+   "fim": 15.68
+  }
+ ]
+}
