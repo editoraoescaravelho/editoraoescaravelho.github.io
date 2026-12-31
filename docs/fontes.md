@@ -511,3 +511,21 @@ Livro "em breve" (nunca "à venda"). Fatos do livro: seção "Documentário 5: K
 - Os olhos fechados: "fechava os olhos para não ver gestos nem nada, mas o diabrete falava e ria, e o defuncto falava e ria por elle."
 - O dinheiro e a lepra: "os primeiros dinheiros precisos"; "antes lhe pagasse a lepra...."; "os olhos que elle me deitou foram ternos e agradecidos."
 - O episódio não responde se o filho era dele: o livro também não responde. A data de 1899 está na seção das pontes de 14/12/2026.
+
+### Newton, "atração" (Reel 94, conferido em 31/12/2026)
+
+- *Principia* (1687), Livro III, Proposição VII: a gravidade pertence a todos os corpos, na proporção da quantidade de matéria de cada um. Tradução de Andrew Motte, https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/BookIII-Prop1
+- Corolário 1 da mesma proposição: ele responde por que não percebemos a atração entre os corpos daqui; é muito menor do que os sentidos conseguem notar («must be far less»). Ele fala de corpos na Terra, não de pessoas: manter "entre os corpos aqui da Terra".
+- O gancho é paráfrase nossa, errada de propósito.
+
+### Oscar Wilde, "boas resoluções" (Reel 95, conferido em 31/12/2026)
+
+- *O retrato de Dorian Gray*, cap. 8, https://en.wikisource.org/wiki/The_Picture_of_Dorian_Gray_(1891)/Chapter_8 : «They are simply cheques that men draw on a bank where they have no account.» Tradução nossa.
+- Quem fala é o personagem Lorde Henry, respondendo a Dorian, que diz que as boas resoluções sempre chegam tarde e que as dele chegaram. Dorian tinha resolvido, na mesma madrugada, voltar para Sibyl e se casar com ela; na mesma tarde fica sabendo que ela morreu. Dizer na legenda do post que é fala de personagem.
+- O gancho é paráfrase nossa, errada de propósito.
+
+### Pascal, "quieto num quarto" (Reel 96, conferido em 31/12/2026)
+
+- *Pensamentos* (póstumo, 1670), fragmento "Divertissement" (Brunschvicg 139): «tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre». Texto crítico em http://www.penseesdepascal.fr/Divertissement/Divertissement.php
+- A lebre, no mesmo fragmento: «le lièvre qu'on court, on n'en voudrait pas s'il était offert».
+- O gancho é paráfrase nossa, errada de propósito.

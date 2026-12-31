@@ -44,7 +44,7 @@ PATRÃO (escada): Daí a uns dias me aparece o dono do prédio, reclamando que o
 PATRÃO (emprego): Eu fui lá conversar. Falei de arrumar serviço numa loja, ele achou que ia ficar muito preso, e olha que ele não saía do meu escritório nem no domingo. Num bar também não quis. Falei até de uma viagem pra Europa, fazendo companhia pra um rapaz, e nada, mas disse que não era exigente.
 PATRÃO (casa): Aí eu chamei ele pra ir lá pra casa, até a gente resolver. Eu já tinha pensado nisso antes, pra falar a verdade. E ele disse que por enquanto preferia não mudar nada.
 PATRÃO (bilhete): Eu saí de lá quase correndo e fiquei uns dias sem aparecer no trabalho. Quando voltei tinha um bilhete na minha mesa, que a polícia já tinha levado ele. Diz que ele foi sem reclamar.
-NARRADOR (assina): Essa história é de 1853. Bartleby, de Herman Melville. Você mandava ele embora?
+NARRADOR (assina): Essa história é de 1853. Bartleby, de Herman Melville. Você levava ele pra sua casa?
 
 Fonte: *Bartleby, the Scrivener* (Gutenberg 11231): "Since he will not quit me, I must quit him. I will change my offices"; a mudança e ele parado na sala vazia; o dono do prédio e os inquilinos ("sitting upon the banisters of the stairs by day, and sleeping in the entry by night"); a conversa na escada (loja, "too much confinement", bar, a Europa com um rapaz, "I am not particular"); "will you go home with me now", ideia que já lhe tinha passado antes; "at present I would prefer not to make any change at all"; a fuga e os dias fora; o bilhete do dono do prédio e a prisão, a que ele não opôs resistência. A mudança de endereço e a primeira visita de um advogado foram encurtadas. Conferir o ano (1853) com fonte antes de gravar.
 

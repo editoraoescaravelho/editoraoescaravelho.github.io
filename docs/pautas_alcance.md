@@ -143,6 +143,41 @@ Fonte: fontes.md › Nietzsche (Gutenberg 7203 e 7202).
 
 O 90 abre com as mesmas palavras do 81 ("Livro bom é o que…"). Se quiser variar sem perder "livro": "Livro bom mesmo, ninguém lê."
 
+## Encomenda de 31/12/2026 (94 a 96): virada do ano, 16 a 20 s, em vetor
+
+Por que vetor: o Twain (90) foi o primeiro da série em vetor e fez 396 pessoas em 23 h, com 8 s de média assistida, a maior da série. O Lobato (89), também com "livro" no gancho, fez 101. A palavra não explica a diferença; a imagem em movimento contínuo é a melhor suspeita. Estes três testam isso.
+
+**Repetir o visual do 90** (regra do formato repetido): mesmo `kit.ts`, mesma paleta, mesma letra, mesma abertura com a frase no alto e o objeto embaixo, mesmo jeito de o nome entrar. Muda o assunto e o objeto. Uma música diferente para cada um, do catálogo do Gemini, sem repetir o que já saiu.
+
+**Voz:** o Jacob deu 7,5 no teste (alvo 4). Usar `[conversational]`, sem pausa calculada antes da virada, sem recortar palavra. Duas tomadas, ficar com a menos marcada (`docs/DIRECAO_DE_VOZ.md`).
+
+### Fila 94 · "Quem exagerou na ceia ficou mais atraente." (Newton) · trocadilho em atração · para 01/01
+1. Quem exagerou na ceia ficou mais atraente.
+2. Sabe quem disse isso? Isaac Newton.
+3. Quanto mais matéria tem um corpo, mais ele atrai os outros.
+4. Só que ele mesmo avisou que, entre os corpos aqui da Terra, essa atração é tão fraca que ninguém sente.
+5. Você repetiu o prato ontem?
+
+Ideia visual: a mesa da ceia; o prato cheio puxa o talher, a taça, a cadeira, tudo devagar na direção dele. Na fala 4 tudo para e cai no lugar. É o modelo de frase que o Mestre deu em 20/12, em versão de Ano-Novo.
+
+### Fila 95 · "Promessa de Ano-Novo é golpe." (Oscar Wilde) · trocadilho em cheque sem fundo · para 02/01
+1. Promessa de Ano-Novo é golpe.
+2. Sabe quem disse isso? Oscar Wilde.
+3. Boa resolução é cheque que a gente passa num banco onde não tem conta.
+4. No livro, quem escuta isso é um rapaz que tinha prometido virar uma pessoa boa. A promessa dele não durou um dia.
+5. E a sua, já quebrou?
+
+Ideia visual: a lista de promessas vira um talão de cheques; a folha é destacada e volta carimbada. Sem fazer piada com prisão: Wilde foi preso de verdade.
+
+### Fila 96 · "Todos os seus problemas começaram quando você saiu da cama." (Pascal) · para segunda, 04/01
+1. Todos os seus problemas começaram quando você saiu da cama.
+2. Sabe quem disse isso? Blaise Pascal.
+3. Que toda a infelicidade dos homens vem de uma coisa só: não saber ficar quieto num quarto.
+4. O exemplo dele é o caçador, que passa o dia correndo atrás de uma lebre que não ia querer nem de presente.
+5. Você aguenta uma hora quieto num quarto, sem celular?
+
+Ideia visual: a cama, o despertador e a porta; a lebre sai correndo por baixo da coberta e puxa o dia inteiro atrás dela.
+
 ### Outros temas no mesmo molde (sem a mecânica da frase)
 
 ## A. Os bombeiros que foram apagar o céu
