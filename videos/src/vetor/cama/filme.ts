@@ -64,11 +64,12 @@ export const criaFilme = (palavras: Tempo[]) => {
     const perto = pr(t, T.cerca, T.bote + 0.1, MACIO), ac = pr(t, T.acorda, T.acorda + 0.3, ASSENTA), lev = pr(t, T.bote, T.morde, PESO), desce = pr(t, T.afunda, 4.5, (k) => k ** 1.6);
     const b = boia(t), bt: Cama = { x: b.x, y: b.y - 330 * lev + 1300 * desce, g: b.g + 0.24 * lev + batida(t, T.morde, 0.1, 6, 26) };
     if (t < T.bote + 0.2) fins(c, t, 0, perto, 1330); q.mar(c, 1330 + nivel, t, 0);
-    if (t < T.afunda + 0.02) {
+    if (t < 4.7) {
       // o tubarão levanta a cama
-      if (t > T.bote - 0.02) q.tubarao(c, 560, lerp(1560, 960, lev) + 20 * Math.sin(t * 20) * pr(t, T.morde, T.afunda), 0.86, lerp(1, 0.35, pr(t, T.morde, T.morde + 0.1)), 0.05 * Math.sin(t * 9));
+      if (t > T.bote - 0.02) q.tubarao(c, 560, lerp(1560, 960, lev) + 1000 * desce + 20 * Math.sin(t * 20) * pr(t, T.morde, T.afunda), 0.86, lerp(1, 0.35, pr(t, T.morde, T.morde + 0.1)), 0.05 * Math.sin(t * 9));
       const fora = pr(t, T.pe, T.molha, VAIVEM), sai = t >= T.foge;
-      cama(c, t, bt, 1 - 0.75 * ac, sai ? null : () => { const x = lerp(lerp(-215, -110, ac), 190, fora), y = lerp(lerp(-112, -168, ac), -150, fora) - 60 * Math.sin(Math.PI * fora); if (fora < 0.02) p.aranha(c, x, y, 0.86, -0.08 * (1 - ac), { pernas: 0.7 * ac, passo: t * 6, sono: t < T.acorda + 0.04 ? 1 : pisca(t, [2.3]) }); });
+      if (t >= T.afunda) em(c, bt.x, bt.y, 1, bt.g + 0.5 * desce, () => { q.leito(c); q.travesseiro(c); }); // colchão afunda com o tubarão
+      else cama(c, t, bt, 1 - 0.75 * ac, sai ? null : () => { const x = lerp(lerp(-215, -110, ac), 190, fora), y = lerp(lerp(-112, -168, ac), -150, fora) - 60 * Math.sin(Math.PI * fora); if (fora < 0.02) p.aranha(c, x, y, 0.86, -0.08 * (1 - ac), { pernas: 0.7 * ac, passo: t * 6, sono: t < T.acorda + 0.04 ? 1 : pisca(t, [2.3]) }); });
       // sentada na beira, com a pata na água
       if (!sai && fora >= 0.02) { const [x, y] = gira(bt.x, bt.y, bt.g, lerp(-110, 190, fora), lerp(-168, -150, fora) - 70 * Math.sin(Math.PI * fora)), m = pr(t, T.molha - 0.12, T.molha, SAI) * (1 - pr(t, T.cerca + 0.06, T.cerca + 0.14)); p.aranha(c, x, y - 26 * Math.max(0, batida(t, T.cerca, 1.6, 5, 14)), 0.86, 0.1 * fora * m, { pernas: 0.9, passo: t * 7 }); if (m > 0) { const a = q.marY(960, t, 2) + 1430; poli(c, [[x + 60, y + 10], [x + 150, y + 20], [lerp(x + 150, 1000, m), lerp(y + 20, a, m)], [lerp(x + 132, 984, m), lerp(y + 26, a, m)], [x + 130, y + 42], [x + 58, y + 30]], K.V2); } }
     }
