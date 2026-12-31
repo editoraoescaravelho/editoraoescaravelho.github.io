@@ -1,0 +1,377 @@
+{
+ "arquivo": "audio/voz/frase-cama.mp3",
+ "duracao": 19.069,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "0248b4564ba9",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.22,
+   "fim": 3.2,
+   "palavras": [
+    0,
+    10
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 3.28,
+   "fim": 5.52,
+   "palavras": [
+    10,
+    16
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 5.64,
+   "fim": 10.88,
+   "palavras": [
+    16,
+    33
+   ]
+  },
+  {
+   "id": "contexto",
+   "inicio": 10.907,
+   "fim": 16.16,
+   "palavras": [
+    33,
+    55
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 16.28,
+   "fim": 19.12,
+   "palavras": [
+    55,
+    64
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Todos",
+   "inicio": 0.22,
+   "fim": 0.24
+  },
+  {
+   "t": "os",
+   "inicio": 0.32,
+   "fim": 0.4
+  },
+  {
+   "t": "seus",
+   "inicio": 0.44,
+   "fim": 0.56
+  },
+  {
+   "t": "problemas",
+   "inicio": 0.64,
+   "fim": 1.04
+  },
+  {
+   "t": "começaram",
+   "inicio": 1.16,
+   "fim": 1.6
+  },
+  {
+   "t": "quando",
+   "inicio": 1.64,
+   "fim": 1.76
+  },
+  {
+   "t": "você",
+   "inicio": 1.84,
+   "fim": 2.08
+  },
+  {
+   "t": "saiu",
+   "inicio": 2.133,
+   "fim": 2.32
+  },
+  {
+   "t": "da",
+   "inicio": 2.4,
+   "fim": 2.48
+  },
+  {
+   "t": "cama.",
+   "inicio": 2.56,
+   "fim": 3.2
+  },
+  {
+   "t": "Sabe",
+   "inicio": 3.28,
+   "fim": 3.44
+  },
+  {
+   "t": "quem",
+   "inicio": 3.48,
+   "fim": 3.6
+  },
+  {
+   "t": "disse",
+   "inicio": 3.68,
+   "fim": 3.84
+  },
+  {
+   "t": "isso?",
+   "inicio": 3.92,
+   "fim": 4.24
+  },
+  {
+   "t": "Blaise",
+   "inicio": 4.4,
+   "fim": 4.72
+  },
+  {
+   "t": "Pascal.",
+   "inicio": 4.76,
+   "fim": 5.52
+  },
+  {
+   "t": "Que",
+   "inicio": 5.64,
+   "fim": 5.76
+  },
+  {
+   "t": "toda",
+   "inicio": 5.84,
+   "fim": 6.0
+  },
+  {
+   "t": "a",
+   "inicio": 6.04,
+   "fim": 6.08
+  },
+  {
+   "t": "infelicidade",
+   "inicio": 6.16,
+   "fim": 6.72
+  },
+  {
+   "t": "dos",
+   "inicio": 6.8,
+   "fim": 6.96
+  },
+  {
+   "t": "homens",
+   "inicio": 7.04,
+   "fim": 7.36
+  },
+  {
+   "t": "vem",
+   "inicio": 7.413,
+   "fim": 7.52
+  },
+  {
+   "t": "de",
+   "inicio": 7.56,
+   "fim": 7.6
+  },
+  {
+   "t": "uma",
+   "inicio": 7.72,
+   "fim": 7.84
+  },
+  {
+   "t": "coisa",
+   "inicio": 7.88,
+   "fim": 8.16
+  },
+  {
+   "t": "só:",
+   "inicio": 8.24,
+   "fim": 8.72
+  },
+  {
+   "t": "não",
+   "inicio": 8.76,
+   "fim": 8.96
+  },
+  {
+   "t": "saber",
+   "inicio": 9.067,
+   "fim": 9.28
+  },
+  {
+   "t": "ficar",
+   "inicio": 9.36,
+   "fim": 9.52
+  },
+  {
+   "t": "quieto",
+   "inicio": 9.68,
+   "fim": 9.96
+  },
+  {
+   "t": "num",
+   "inicio": 10.0,
+   "fim": 10.16
+  },
+  {
+   "t": "quarto.",
+   "inicio": 10.2,
+   "fim": 10.88
+  },
+  {
+   "t": "O",
+   "inicio": 10.907,
+   "fim": 10.933
+  },
+  {
+   "t": "exemplo",
+   "inicio": 10.96,
+   "fim": 11.28
+  },
+  {
+   "t": "dele",
+   "inicio": 11.36,
+   "fim": 11.6
+  },
+  {
+   "t": "é",
+   "inicio": 11.64,
+   "fim": 11.68
+  },
+  {
+   "t": "o",
+   "inicio": 11.72,
+   "fim": 11.76
+  },
+  {
+   "t": "caçador,",
+   "inicio": 11.84,
+   "fim": 12.48
+  },
+  {
+   "t": "que",
+   "inicio": 12.56,
+   "fim": 12.64
+  },
+  {
+   "t": "passa",
+   "inicio": 12.72,
+   "fim": 12.853
+  },
+  {
+   "t": "o",
+   "inicio": 12.907,
+   "fim": 12.96
+  },
+  {
+   "t": "dia",
+   "inicio": 13.08,
+   "fim": 13.2
+  },
+  {
+   "t": "correndo",
+   "inicio": 13.28,
+   "fim": 13.52
+  },
+  {
+   "t": "atrás",
+   "inicio": 13.6,
+   "fim": 13.76
+  },
+  {
+   "t": "de",
+   "inicio": 13.8,
+   "fim": 13.84
+  },
+  {
+   "t": "uma",
+   "inicio": 13.92,
+   "fim": 14.0
+  },
+  {
+   "t": "lebre",
+   "inicio": 14.08,
+   "fim": 14.32
+  },
+  {
+   "t": "que",
+   "inicio": 14.36,
+   "fim": 14.4
+  },
+  {
+   "t": "não",
+   "inicio": 14.48,
+   "fim": 14.56
+  },
+  {
+   "t": "ia",
+   "inicio": 14.64,
+   "fim": 14.72
+  },
+  {
+   "t": "querer",
+   "inicio": 14.8,
+   "fim": 15.04
+  },
+  {
+   "t": "nem",
+   "inicio": 15.093,
+   "fim": 15.2
+  },
+  {
+   "t": "de",
+   "inicio": 15.28,
+   "fim": 15.36
+  },
+  {
+   "t": "presente.",
+   "inicio": 15.56,
+   "fim": 16.16
+  },
+  {
+   "t": "Você",
+   "inicio": 16.28,
+   "fim": 16.4
+  },
+  {
+   "t": "aguenta",
+   "inicio": 16.48,
+   "fim": 16.8
+  },
+  {
+   "t": "uma",
+   "inicio": 16.92,
+   "fim": 17.04
+  },
+  {
+   "t": "hora",
+   "inicio": 17.12,
+   "fim": 17.28
+  },
+  {
+   "t": "quieto",
+   "inicio": 17.36,
+   "fim": 17.64
+  },
+  {
+   "t": "num",
+   "inicio": 17.68,
+   "fim": 17.84
+  },
+  {
+   "t": "quarto,",
+   "inicio": 17.88,
+   "fim": 18.24
+  },
+  {
+   "t": "sem",
+   "inicio": 18.32,
+   "fim": 18.4
+  },
+  {
+   "t": "celular?",
+   "inicio": 18.48,
+   "fim": 19.12
+  }
+ ]
+}
