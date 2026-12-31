@@ -39,7 +39,7 @@ O primeiro briefing de "A visita" era um filme único, com dez cenários feitos 
 | --- | --- | --- | --- |
 | A visita | a criatura (*Frankenstein*, 1818) | ser julgado pela aparência | **vídeo aprovado em 30/12** (post 92), é a régua dos próximos |
 | O almoço | Bentinho (*Dom Casmurro*, 1899) | o filho é meu? | voz do Doug aprovada; áudio montado (`depo-almoco-fundo`, 65 s) espera o Mestre |
-| O funcionário | o patrão (*Bartleby*, Melville, 1853) | empregado que não faz e não sai | áudio encomendado em 31/12 para o Mestre ouvir e aprovar (fila 97) |
+| O funcionário | o patrão (*Bartleby*, Melville, 1853) | empregado que não faz e não sai | roteiro espera a aprovação do Mestre; nada gravado. Pergunta final nova sugerida pelo coordenador em 31/12 |
 | O filho que não levantou | a mãe (*A metamorfose*, 1915) | filho que não sai do quarto | ideia; aproveita "A ligação" |
 | A forma de bolo | a vizinha (*A cartomante*, Machado) | vizinha que viu tudo | ideia; ela não existe no conto, a revelação precisa de outra solução |
 
