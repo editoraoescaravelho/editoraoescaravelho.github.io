@@ -25,6 +25,7 @@ candidatos = (json.loads((raiz / "src" / "pontes.json").read_text())["pontes"] +
               + json.loads((raiz / "src" / "documentarios.json").read_text())["documentarios"]
               + json.loads((raiz / "src" / "alcance.json").read_text())["reels"]
               + json.loads((raiz / "src" / "anuncios.json").read_text())["anuncios"]
+              + json.loads((raiz / "src" / "vetores.json").read_text())["reels"]
               + json.loads((raiz / "src" / "julgamentos.json").read_text())["episodios"]
               + json.loads((raiz / "src" / "ouvir.json").read_text())["vozes"])
 ponte = next(p for p in candidatos if p["id"] == ident)
