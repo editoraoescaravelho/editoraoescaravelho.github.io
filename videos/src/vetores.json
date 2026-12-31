@@ -1,0 +1,175 @@
+{
+  "_nota": "Reels da série 'a frase fora de contexto' em vetor (encomenda de 31/12/2026, docs/pautas_alcance.md). Composição Vetor-<id>, filme em src/vetor/<filme>/. Voz: gerar_voz.py <id> --tomada 1 e 2; fica a menos marcada.",
+  "reels": [
+    {
+      "id": "frase-ceia",
+      "fila": 94,
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Newton, atração",
+      "tomadas": {
+        "1": {
+          "tag": "conversational"
+        },
+        "2": {
+          "tag": "conversational",
+          "ajustes": {
+            "stability": 0.35
+          }
+        },
+        "3": {
+          "tag": "conversational",
+          "ajustes": {
+            "stability": 0.8
+          },
+          "entonacao": {
+            "revela": "Sabe quem disse isso? Isaque Niúton."
+          }
+        },
+        "4": {
+          "tag": "conversational, offhand",
+          "ajustes": {
+            "stability": 0.6
+          },
+          "entonacao": {
+            "revela": "Sabe quem disse isso? Isaque Niúton.",
+            "gancho": "Quem exagerou na ceia ficou mais atraente,"
+          }
+        }
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Quem exagerou na ceia ficou mais atraente."
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Isaac Newton."
+        },
+        {
+          "id": "verdade",
+          "fala": "Quanto mais matéria tem um corpo, mais ele atrai os outros."
+        },
+        {
+          "id": "contexto",
+          "fala": "Só que ele mesmo avisou que, entre os corpos aqui da Terra, essa atração é tão fraca que ninguém sente."
+        },
+        {
+          "id": "pergunta",
+          "fala": "Você repetiu o prato ontem?"
+        }
+      ]
+    },
+    {
+      "id": "frase-promessa",
+      "fila": 95,
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Oscar Wilde, boas resoluções",
+      "tomadas": {
+        "1": {
+          "tag": "conversational, offhand",
+          "ajustes": {
+            "stability": 0.6
+          },
+          "entonacao": {
+            "revela": "Sabe quem disse isso? Óscar Uáild.",
+            "gancho": "Promessa de Ano-Novo é golpe,"
+          }
+        },
+        "2": {
+          "tag": "conversational, offhand",
+          "ajustes": {
+            "stability": 0.8
+          },
+          "entonacao": {
+            "revela": "Sabe quem disse isso? Óscar Uáild.",
+            "gancho": "Promessa de Ano-Novo é golpe,"
+          }
+        }
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Promessa de Ano-Novo é golpe."
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Oscar Wilde."
+        },
+        {
+          "id": "verdade",
+          "fala": "Boa resolução é cheque que a gente passa num banco onde não tem conta."
+        },
+        {
+          "id": "contexto",
+          "fala": "No livro, quem escuta isso é um rapaz que tinha prometido virar uma pessoa boa. A promessa dele não durou um dia."
+        },
+        {
+          "id": "pergunta",
+          "fala": "E a sua, já quebrou?"
+        }
+      ]
+    },
+    {
+      "id": "frase-cama",
+      "fila": 96,
+      "voz": {
+        "id": "09A6pRiVqoyvb0aGCjup",
+        "nome": "Jacob L.",
+        "modelo": "eleven_v4"
+      },
+      "fonte": "fontes.md › Pascal, quieto num quarto",
+      "tomadas": {
+        "1": {
+          "tag": "conversational, offhand",
+          "ajustes": {
+            "stability": 0.6
+          },
+          "entonacao": {
+            "revela": "Sabe quem disse isso? Blése Pascal.",
+            "gancho": "Todos os seus problemas começaram quando você saiu da cama,"
+          }
+        },
+        "2": {
+          "tag": "conversational, offhand",
+          "ajustes": {
+            "stability": 0.8
+          },
+          "entonacao": {
+            "revela": "Sabe quem disse isso? Blése Pascal.",
+            "gancho": "Todos os seus problemas começaram quando você saiu da cama,"
+          }
+        }
+      },
+      "roteiro": [
+        {
+          "id": "gancho",
+          "fala": "Todos os seus problemas começaram quando você saiu da cama."
+        },
+        {
+          "id": "revela",
+          "fala": "Sabe quem disse isso? Blaise Pascal."
+        },
+        {
+          "id": "verdade",
+          "fala": "Que toda a infelicidade dos homens vem de uma coisa só: não saber ficar quieto num quarto."
+        },
+        {
+          "id": "contexto",
+          "fala": "O exemplo dele é o caçador, que passa o dia correndo atrás de uma lebre que não ia querer nem de presente."
+        },
+        {
+          "id": "pergunta",
+          "fala": "Você aguenta uma hora quieto num quarto, sem celular?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+ "arquivo": "audio/voz/frase-ceia.mp3",
+ "duracao": 16.353,
+ "voz": "09A6pRiVqoyvb0aGCjup",
+ "modelo": "eleven_v4",
+ "marca": "981f2e64d571",
+ "ritmo": 1.0,
+ "batidas": [
+  {
+   "id": "gancho",
+   "inicio": 0.08,
+   "fim": 2.72,
+   "palavras": [
+    0,
+    7
+   ]
+  },
+  {
+   "id": "revela",
+   "inicio": 2.8,
+   "fim": 5.2,
+   "palavras": [
+    7,
+    13
+   ]
+  },
+  {
+   "id": "verdade",
+   "inicio": 5.24,
+   "fim": 8.56,
+   "palavras": [
+    13,
+    24
+   ]
+  },
+  {
+   "id": "contexto",
+   "inicio": 8.6,
+   "fim": 14.64,
+   "palavras": [
+    24,
+    44
+   ]
+  },
+  {
+   "id": "pergunta",
+   "inicio": 14.76,
+   "fim": 16.32,
+   "palavras": [
+    44,
+    49
+   ]
+  }
+ ],
+ "palavras": [
+  {
+   "t": "Quem",
+   "inicio": 0.08,
+   "fim": 0.16
+  },
+  {
+   "t": "exagerou",
+   "inicio": 0.24,
+   "fim": 0.72
+  },
+  {
+   "t": "na",
+   "inicio": 0.84,
+   "fim": 0.96
+  },
+  {
+   "t": "ceia",
+   "inicio": 1.04,
+   "fim": 1.28
+  },
+  {
+   "t": "ficou",
+   "inicio": 1.36,
+   "fim": 1.6
+  },
+  {
+   "t": "mais",
+   "inicio": 1.64,
+   "fim": 1.76
+  },
+  {
+   "t": "atraente.",
+   "inicio": 1.84,
+   "fim": 2.72
+  },
+  {
+   "t": "Sabe",
+   "inicio": 2.8,
+   "fim": 2.96
+  },
+  {
+   "t": "quem",
+   "inicio": 3.0,
+   "fim": 3.12
+  },
+  {
+   "t": "disse",
+   "inicio": 3.2,
+   "fim": 3.36
+  },
+  {
+   "t": "isso?",
+   "inicio": 3.44,
+   "fim": 3.92
+  },
+  {
+   "t": "Isaac",
+   "inicio": 4.04,
+   "fim": 4.4
+  },
+  {
+   "t": "Newton.",
+   "inicio": 4.48,
+   "fim": 5.2
+  },
+  {
+   "t": "Quanto",
+   "inicio": 5.24,
+   "fim": 5.52
+  },
+  {
+   "t": "mais",
+   "inicio": 5.56,
+   "fim": 5.68
+  },
+  {
+   "t": "matéria",
+   "inicio": 5.76,
+   "fim": 6.16
+  },
+  {
+   "t": "tem",
+   "inicio": 6.2,
+   "fim": 6.24
+  },
+  {
+   "t": "um",
+   "inicio": 6.32,
+   "fim": 6.4
+  },
+  {
+   "t": "corpo,",
+   "inicio": 6.52,
+   "fim": 7.04
+  },
+  {
+   "t": "mais",
+   "inicio": 7.12,
+   "fim": 7.28
+  },
+  {
+   "t": "ele",
+   "inicio": 7.36,
+   "fim": 7.44
+  },
+  {
+   "t": "atrai",
+   "inicio": 7.56,
+   "fim": 7.733
+  },
+  {
+   "t": "os",
+   "inicio": 7.787,
+   "fim": 7.84
+  },
+  {
+   "t": "outros.",
+   "inicio": 7.96,
+   "fim": 8.56
+  },
+  {
+   "t": "Só",
+   "inicio": 8.6,
+   "fim": 8.68
+  },
+  {
+   "t": "que",
+   "inicio": 8.72,
+   "fim": 8.88
+  },
+  {
+   "t": "ele",
+   "inicio": 9.0,
+   "fim": 9.12
+  },
+  {
+   "t": "mesmo",
+   "inicio": 9.2,
+   "fim": 9.36
+  },
+  {
+   "t": "avisou",
+   "inicio": 9.52,
+   "fim": 9.84
+  },
+  {
+   "t": "que,",
+   "inicio": 9.92,
+   "fim": 10.24
+  },
+  {
+   "t": "entre",
+   "inicio": 10.32,
+   "fim": 10.4
+  },
+  {
+   "t": "os",
+   "inicio": 10.48,
+   "fim": 10.56
+  },
+  {
+   "t": "corpos",
+   "inicio": 10.64,
+   "fim": 10.88
+  },
+  {
+   "t": "aqui",
+   "inicio": 10.92,
+   "fim": 11.12
+  },
+  {
+   "t": "da",
+   "inicio": 11.2,
+   "fim": 11.28
+  },
+  {
+   "t": "Terra,",
+   "inicio": 11.387,
+   "fim": 11.76
+  },
+  {
+   "t": "essa",
+   "inicio": 11.84,
+   "fim": 11.92
+  },
+  {
+   "t": "atração",
+   "inicio": 12.04,
+   "fim": 12.32
+  },
+  {
+   "t": "é",
+   "inicio": 12.44,
+   "fim": 12.56
+  },
+  {
+   "t": "tão",
+   "inicio": 12.64,
+   "fim": 12.8
+  },
+  {
+   "t": "fraca",
+   "inicio": 12.88,
+   "fim": 13.2
+  },
+  {
+   "t": "que",
+   "inicio": 13.28,
+   "fim": 13.36
+  },
+  {
+   "t": "ninguém",
+   "inicio": 13.48,
+   "fim": 13.84
+  },
+  {
+   "t": "sente.",
+   "inicio": 13.947,
+   "fim": 14.64
+  },
+  {
+   "t": "Você",
+   "inicio": 14.76,
+   "fim": 14.88
+  },
+  {
+   "t": "repetiu",
+   "inicio": 14.96,
+   "fim": 15.28
+  },
+  {
+   "t": "o",
+   "inicio": 15.32,
+   "fim": 15.36
+  },
+  {
+   "t": "prato",
+   "inicio": 15.4,
+   "fim": 15.68
+  },
+  {
+   "t": "ontem?",
+   "inicio": 15.76,
+   "fim": 16.32
+  }
+ ]
+}
