@@ -18,7 +18,7 @@ export const T = {
 };
 
 const BLOCOS: Bloco[] = [
-  { l: [[0, 1, 2, 3], [4, 5, 6]], y: 250, tam: 112, ate: 2.98, destaque: [6], inteiro: true },
+  { l: [[0, 1, 2, 3], [4, 5, 6]], y: 236, tam: 112, ate: 2.98, destaque: [6], inteiro: true, entre: 1.16 },
   { l: [[7, 8], [9, 10]], y: 250, tam: 112, ate: 4.16, destaque: [] },
   { l: [[11, 12]], y: 290, tam: 142, ate: 5.4, destaque: [11, 12] },
   { l: [[13, 14, 15], [16, 17, 18]], y: 250, tam: 112, ate: 7.3, destaque: [15] },
